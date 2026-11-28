@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1795899619652,
+      "ip": "209.151.150.110",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/user/balance",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1795899621920,
       "ip": "13.57.148.235",
       "dev": "cce20c987440cc9fb9447f56f260f816",
