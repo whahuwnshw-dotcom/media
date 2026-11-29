@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+    "scope": "comic",
+    "key": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+    "ep": "",
+    "chapter": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai-chapter-245",
+    "page": 7,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Chapter 245",
+    "href": "/chapter/kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai-chapter-245?comic=kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+    "updatedAt": 1795941249411
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|the-baby-dragon-only-wants-to-live-alone-with-the-princess",
     "scope": "comic",
     "key": "the-baby-dragon-only-wants-to-live-alone-with-the-princess",
