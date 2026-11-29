@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|supreme-curse-master",
+    "scope": "comic",
+    "key": "supreme-curse-master",
+    "ep": "",
+    "chapter": "supreme-curse-master-chapter-94",
+    "page": 2,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              Supreme Curse Master Chapter 94",
+    "href": "/chapter/supreme-curse-master-chapter-94?comic=supreme-curse-master",
+    "updatedAt": 1795941624123
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|rta-sousha-wa-game-sekai-kara-kaerenai",
     "scope": "comic",
     "key": "rta-sousha-wa-game-sekai-kara-kaerenai",
