@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|250964-the-extras-academy-survival-guide",
+    "scope": "comic",
+    "key": "250964-the-extras-academy-survival-guide",
+    "ep": "",
+    "chapter": "the-extras-academy-survival-guide-chapter-134",
+    "page": 10,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              The Extra’s Academy Survival Guide Chapter 134",
+    "href": "/chapter/the-extras-academy-survival-guide-chapter-134?comic=250964-the-extras-academy-survival-guide",
+    "updatedAt": 1795944275974
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore",
     "scope": "comic",
     "key": "shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore",
