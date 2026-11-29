@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|my-avatar-is-becoming-the-final-boss-remake",
+    "scope": "comic",
+    "key": "my-avatar-is-becoming-the-final-boss-remake",
+    "ep": "",
+    "chapter": "my-avatar-is-becoming-the-final-boss-remake-chapter-73",
+    "page": 20,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              My Avatar Is Becoming the Final Boss (Remake) Chapter 73",
+    "href": "/chapter/my-avatar-is-becoming-the-final-boss-remake-chapter-73?comic=my-avatar-is-becoming-the-final-boss-remake",
+    "updatedAt": 1795941505244
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|im-only-shy-in-front-of-you",
     "scope": "comic",
     "key": "im-only-shy-in-front-of-you",
@@ -124,20 +138,6 @@
     "label": "Komik\n              Who Let Him Cultivate Immortality?! Chapter 41",
     "href": "/komik/who-let-him-cultivate-immortality",
     "updatedAt": 1795940977202
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|my-avatar-is-becoming-the-final-boss-remake",
-    "scope": "comic",
-    "key": "my-avatar-is-becoming-the-final-boss-remake",
-    "ep": "",
-    "chapter": "my-avatar-is-becoming-the-final-boss-remake-chapter-72",
-    "page": 17,
-    "time": 0,
-    "duration": 0,
-    "label": "Komik\n              My Avatar Is Becoming the Final Boss (Remake) Chapter 72",
-    "href": "/chapter/my-avatar-is-becoming-the-final-boss-remake-chapter-72?comic=my-avatar-is-becoming-the-final-boss-remake",
-    "updatedAt": 1795940889715
   },
   {
     "userId": "admin-master",
