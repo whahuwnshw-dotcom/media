@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|my-avatar-is-becoming-the-final-boss-remake",
+    "scope": "comic",
+    "key": "my-avatar-is-becoming-the-final-boss-remake",
+    "ep": "",
+    "chapter": "my-avatar-is-becoming-the-final-boss-remake-chapter-72",
+    "page": 17,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              My Avatar Is Becoming the Final Boss (Remake) Chapter 72",
+    "href": "/chapter/my-avatar-is-becoming-the-final-boss-remake-chapter-72?comic=my-avatar-is-becoming-the-final-boss-remake",
+    "updatedAt": 1795940889715
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|my-female-apprentices-are-all-big-shots-from-the-future",
     "scope": "comic",
     "key": "my-female-apprentices-are-all-big-shots-from-the-future",
