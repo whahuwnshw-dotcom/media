@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|my-female-apprentices-are-all-big-shots-from-the-future",
+    "scope": "comic",
+    "key": "my-female-apprentices-are-all-big-shots-from-the-future",
+    "ep": "",
+    "chapter": "my-female-apprentices-are-all-big-shots-from-the-future-chapter-423",
+    "page": 20,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              My Female Apprentices Are All Big Shots From the Future Chapter 423",
+    "href": "/chapter/my-female-apprentices-are-all-big-shots-from-the-future-chapter-423?comic=my-female-apprentices-are-all-big-shots-from-the-future",
+    "updatedAt": 1795941158947
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|467056-suterare-ouji-ga-saizensen-de-tekikoku-no-heishi-wo-chiryou-shitara-jitsu-wa-dainana-oujo-datta-ken",
     "scope": "comic",
     "key": "467056-suterare-ouji-ga-saizensen-de-tekikoku-no-heishi-wo-chiryou-shitara-jitsu-wa-dainana-oujo-datta-ken",
@@ -26,20 +40,6 @@
     "label": "Komik\n              RTA Sousha wa Game Sekai kara Kaerenai Chapter 16",
     "href": "/komik/rta-sousha-wa-game-sekai-kara-kaerenai",
     "updatedAt": 1795941108133
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|my-female-apprentices-are-all-big-shots-from-the-future",
-    "scope": "comic",
-    "key": "my-female-apprentices-are-all-big-shots-from-the-future",
-    "ep": "",
-    "chapter": "my-female-apprentices-are-all-big-shots-from-the-future-chapter-422",
-    "page": 24,
-    "time": 0,
-    "duration": 0,
-    "label": "Komik\n              My Female Apprentices Are All Big Shots From the Future Chapter 422",
-    "href": "/komik/my-female-apprentices-are-all-big-shots-from-the-future",
-    "updatedAt": 1795941071477
   },
   {
     "userId": "admin-master",
