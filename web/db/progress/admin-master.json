@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|donghua:lbx-little-battlers-experience-season-2-b8ggl",
+    "scope": "last",
+    "key": "donghua:lbx-little-battlers-experience-season-2-b8ggl",
+    "ep": "lbx-little-battlers-experience-season-2-b8ggl-epis",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/donghua/episode/lbx-little-battlers-experience-season-2-b8ggl-episode-1",
+    "updatedAt": 1796033745726
+  },
+  {
+    "userId": "admin-master",
     "id": "last|animeindo:n2-shijou-saikyou-no-daimaou-murabito-a-ni-tensei-suru-sub-indo",
     "scope": "last",
     "key": "animeindo:n2-shijou-saikyou-no-daimaou-murabito-a-ni-tensei-suru-sub-indo",
