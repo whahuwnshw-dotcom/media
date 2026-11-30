@@ -5,7 +5,7 @@
     "kind": "info",
     "by": "admin-master",
     "at": 1795933213310,
-    "status": "pending",
+    "status": "rejected",
     "label": "Stand by Me Doraemon 2 (2020) 1",
     "info": {
       "title": "Stand by Me Doraemon 2 (2020) 1",
@@ -16,6 +16,9 @@
       "airedEnd": "",
       "studios": "",
       "categories": []
-    }
+    },
+    "reviewedBy": "admin-master",
+    "reviewedAt": 1795998046376,
+    "note": ""
   }
 ]
