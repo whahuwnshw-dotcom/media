@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|842584-negai-o-kanaete-moraou-to-akuma-o-shoukan-shitakedo-kawaikattanode-kekkonshimashita-akuma-no-niidzuma",
+    "scope": "comic",
+    "key": "842584-negai-o-kanaete-moraou-to-akuma-o-shoukan-shitakedo-kawaikattanode-kekkonshimashita-akuma-no-niidzuma",
+    "ep": "",
+    "chapter": "negai-o-kanaete-moraou-to-akuma-o-shoukan-shitakedo-kawaikattanode-kekkonshimashita-akuma-no-niidzuma-chapter-20",
+    "page": 39,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              Negai o Kanaete Moraou to Akuma o Shoukan Shitakedo, Kawaikattanode Kekkonshimashita ~Akuma no Niidzuma~ Chapter 20",
+    "href": "/komik/842584-negai-o-kanaete-moraou-to-akuma-o-shoukan-shitakedo-kawaikattanode-kekkonshimashita-akuma-no-niidzuma",
+    "updatedAt": 1796019333468
+  },
+  {
+    "userId": "admin-master",
     "id": "last|donghua:youkai-watch-9yomm",
     "scope": "last",
     "key": "donghua:youkai-watch-9yomm",
