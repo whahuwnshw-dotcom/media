@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-shijou-saikyou-no-daimaou-murabito-a-ni-tensei-suru-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-shijou-saikyou-no-daimaou-murabito-a-ni-tensei-suru-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/shijou-saikyou-no-daimaou-murabito-a-ni-tensei-suru-sub-indo/1",
+    "updatedAt": 1796026975324
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|falling-for-it",
     "scope": "comic",
     "key": "falling-for-it",
