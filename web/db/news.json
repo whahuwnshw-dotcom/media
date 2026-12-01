@@ -1,4 +1,13 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "633894e36f",
+      "type": "admin",
+      "title": "Tes",
+      "body": "Notifikasi tester",
+      "href": "/",
+      "ts": 1796095007553
+    }
+  ],
   "seen": {}
 }
