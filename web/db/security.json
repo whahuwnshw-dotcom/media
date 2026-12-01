@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796108925253,
+      "ip": "13.57.148.235",
+      "dev": "cec5841a102e2bad2e602d5ab92820b9",
+      "site": "komik-iehrhq2zn-users-projects-16a5f489.vercel.app",
+      "path": "/api/realtime-config",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796108925688,
       "ip": "13.57.148.235",
       "dev": "cac8fa68fd2cd4405d6fcfc1a8aa9854",
