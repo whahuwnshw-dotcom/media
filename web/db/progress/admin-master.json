@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-saikyosoubi-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-saikyosoubi-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/saikyosoubi-sub-indo/1",
+    "updatedAt": 1796091063779
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|to-save-seven-villainesses-i-went-full-harem",
     "scope": "comic",
     "key": "to-save-seven-villainesses-i-went-full-harem",
