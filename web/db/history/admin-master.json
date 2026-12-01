@@ -1,5 +1,15 @@
 [
   {
+    "type": "film",
+    "key": "f2-lucifer-UQASHYbVPB2",
+    "sub": "S1 E1",
+    "title": "Lucifer S1-S6",
+    "cover": "https://pbcdnw.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
+    "related": "",
+    "href": "/film2/d/lucifer-UQASHYbVPB2?s=1&e=1",
+    "updatedAt": 1796094862750
+  },
+  {
     "type": "animeindo",
     "key": "n2-doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
     "sub": "Episode 1",
@@ -8,16 +18,6 @@
     "related": "",
     "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo/1",
     "updatedAt": 1796094767878
-  },
-  {
-    "type": "film",
-    "key": "f2-lucifer-UQASHYbVPB2",
-    "sub": "S1 E1",
-    "title": "Lucifer S1-S6",
-    "cover": "https://pbcdnw.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
-    "related": "",
-    "href": "/film2/d/lucifer-UQASHYbVPB2?s=1&e=1",
-    "updatedAt": 1796094734588
   },
   {
     "type": "animeindo",
