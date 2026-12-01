@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796090420942,
+      "ip": "13.57.148.235",
+      "dev": "b67b505acb4359aee773837bc1f5b0c0",
+      "site": "komik-1ufmt2r6r-users-projects-16a5f489.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796090303235,
       "ip": "13.57.148.235",
       "dev": "58486e84ba9ebb0ff56735e844148070",
