@@ -1,6 +1,16 @@
 [
   {
     "type": "komik",
+    "key": "love-quest",
+    "sub": "Love Quest Chapter 42",
+    "title": "Love Quest",
+    "cover": "/api/manhwadesu?op=img&u=aHR0cHM6Ly9pMC53cC5jb20vbWFuaHdhZGVzdS5yZXN0L3dwLWNvbnRlbnQvdXBsb2Fkcy9pbWFnZXMvdGh1bWJzL2xvdmUtcXVlc3QvNjlhNTBiOTBhMDM1Yi5qcGc&s=YEAjKG1ypFpWkzi1cRTnMrgfXR2tbl5Z",
+    "related": "",
+    "href": "/chapter/love-quest-chapter-42?src=md&comic=love-quest",
+    "updatedAt": 1796239776290
+  },
+  {
+    "type": "komik",
     "key": "healing-at-the-academy-convenience-store",
     "sub": "Healing at the Academy Convenience Store Chapter 26",
     "title": "Healing at the Academy Convenience Store Bahasa Indonesia",
