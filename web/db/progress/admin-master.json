@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|undercover-butler-to-the-grand-duke",
+    "scope": "comic",
+    "key": "undercover-butler-to-the-grand-duke",
+    "ep": "",
+    "chapter": "undercover-butler-to-the-grand-duke-chapter-27",
+    "page": 12,
+    "time": 0,
+    "duration": 0,
+    "label": "Undercover Butler to the Grand Duke Chapter 27",
+    "href": "/chapter/undercover-butler-to-the-grand-duke-chapter-27?src=ks&comic=undercover-butler-to-the-grand-duke",
+    "updatedAt": 1796191305383
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-3408|40267",
     "scope": "video",
     "key": "n3-3408",
