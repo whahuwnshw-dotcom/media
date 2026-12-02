@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "id": "7140db6f50",
+      "type": "admin",
+      "title": "Anime account",
+      "body": "Anime telah tersedia",
+      "href": "/",
+      "ts": 1796192001819
+    },
+    {
       "id": "57c4dddb25",
       "type": "admin",
       "title": "Testing",
