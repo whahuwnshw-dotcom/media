@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|love-quest",
+    "scope": "comic",
+    "key": "love-quest",
+    "ep": "",
+    "chapter": "love-quest-chapter-42",
+    "page": 7,
+    "time": 0,
+    "duration": 0,
+    "label": "Love Quest Chapter 42",
+    "href": "/chapter/love-quest-chapter-42?src=md&comic=love-quest",
+    "updatedAt": 1796239807341
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|healing-at-the-academy-convenience-store",
     "scope": "comic",
     "key": "healing-at-the-academy-convenience-store",
@@ -1930,20 +1944,6 @@
     "label": "Episode 1",
     "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo/1",
     "updatedAt": 1795397432158
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|love-quest",
-    "scope": "comic",
-    "key": "love-quest",
-    "ep": "",
-    "chapter": "love-quest-chapter-37",
-    "page": 6,
-    "time": 0,
-    "duration": 0,
-    "label": "Love Quest Chapter 37",
-    "href": "/chapter/love-quest-chapter-37?src=md&comic=love-quest",
-    "updatedAt": 1795397320729
   },
   {
     "userId": "admin-master",
