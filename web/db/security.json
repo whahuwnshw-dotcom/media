@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796237660935,
+      "ip": "54.183.149.156",
+      "dev": "df7fb473d7f02445a20288ba9e9d7522",
+      "site": "komik-c09t0a5el-users-projects-16a5f489.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796237661394,
+      "ip": "13.57.148.235",
+      "dev": "57aaa73ea066471f7500bf66130892a0",
+      "site": "komik-c09t0a5el-users-projects-16a5f489.vercel.app",
+      "path": "/api/manual",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796237866761,
       "ip": "114.79.7.67",
       "dev": "c648d7e257acb6486714624a056ad1ef",
