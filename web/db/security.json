@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796206867177,
+      "ip": "66.249.82.34",
+      "dev": "df26866f5a19e2a9fe5cead463946b8f",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/manual",
+      "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 M",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796206791356,
       "ip": "114.79.5.35",
       "dev": "c648d7e257acb6486714624a056ad1ef",
