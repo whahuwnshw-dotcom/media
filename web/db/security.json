@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796206876418,
+      "ip": "66.249.82.35",
+      "dev": "3dc044e13455703a2a005659f4d54b6c",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796207116728,
+      "ip": "74.125.209.162",
+      "dev": "c1ec0a987c7a07b89e08bd93ad322d73",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/realtime-config",
+      "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 M",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796206867177,
       "ip": "66.249.82.34",
       "dev": "df26866f5a19e2a9fe5cead463946b8f",
