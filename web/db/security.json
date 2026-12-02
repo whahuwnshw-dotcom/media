@@ -3,6 +3,76 @@
   "devices": [],
   "log": [
     {
+      "t": 1796190677316,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/detail/6623",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190678204,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190678270,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190678302,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190678335,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190678381,
+      "ip": "98.81.160.108",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796190825022,
+      "ip": "209.151.150.110",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/user/quota",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796190668746,
       "ip": "114.79.1.85",
       "dev": "c648d7e257acb6486714624a056ad1ef",
