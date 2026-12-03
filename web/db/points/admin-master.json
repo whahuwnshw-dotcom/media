@@ -1,0 +1,11 @@
+{
+  "balance": 50,
+  "log": [
+    {
+      "at": 1796292788194,
+      "delta": 50,
+      "why": "Klaim harian"
+    }
+  ],
+  "lastClaim": "2026-12-03"
+}
