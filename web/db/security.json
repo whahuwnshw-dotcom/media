@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796277586071,
+      "ip": "18.204.220.247",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796277625959,
       "ip": "114.79.3.143",
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
