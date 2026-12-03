@@ -8,5 +8,6 @@
   "accent": "blue",
   "theme": "system",
   "ADBLOCK": true,
-  "GLASS": false
+  "GLASS": false,
+  "READ_MODE": true
 }
