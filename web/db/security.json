@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796338847326,
+      "ip": "114.79.4.129",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/episode/s3.the-substitute/1",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796338095872,
       "ip": "114.79.0.1",
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
@@ -2988,16 +2998,6 @@
       "dev": "c648d7e257acb6486714624a056ad1ef",
       "site": "komik-nine.vercel.app",
       "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796241161329,
-      "ip": "114.79.6.151",
-      "dev": "c648d7e257acb6486714624a056ad1ef",
-      "site": "komik-nine.vercel.app",
-      "path": "/api/maintenance",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
