@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796289059044,
+      "ip": "23.27.145.215",
+      "dev": "d61399cab63602c4c8c878c79f1c5f03",
+      "site": "komik2-kappa.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796288975321,
       "ip": "114.79.0.1",
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
