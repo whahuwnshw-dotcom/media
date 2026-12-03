@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796294037670,
+      "ip": "114.79.0.1",
+      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
+      "site": "komik2-kappa.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796294473375,
+      "ip": "114.79.0.1",
+      "dev": "98abab98945403decbf7f9b190b79ddc",
+      "site": "komik2-kappa.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796294473266,
       "ip": "114.79.0.1",
       "dev": "98abab98945403decbf7f9b190b79ddc",
