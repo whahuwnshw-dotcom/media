@@ -9,6 +9,6 @@
   "theme": "system",
   "ADBLOCK": true,
   "GLASS": false,
-  "READ_MODE": true,
+  "READ_MODE": false,
   "VIBRATE": true
 }
