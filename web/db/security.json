@@ -3,6 +3,76 @@
   "devices": [],
   "log": [
     {
+      "t": 1796378544326,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/section",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378548361,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378548384,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378548398,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378548411,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/popular",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378548435,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796378677444,
+      "ip": "52.203.132.48",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796378676210,
       "ip": "52.203.132.48",
       "dev": "",
@@ -2924,76 +2994,6 @@
     },
     {
       "t": 1796332616365,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332617982,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332618847,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332618931,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332617949,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332616361,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332475962,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796332312600,
       "ip": "114.79.0.1",
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
       "site": "komik2-kappa.vercel.app",
