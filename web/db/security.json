@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796358176883,
+      "ip": "114.79.0.1",
+      "dev": "27c1c024f0484e30fdabca1ff4e611a0",
+      "site": "komik-fawn-nine.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796358143331,
       "ip": "114.79.0.1",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2988,16 +2998,6 @@
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
       "site": "komik2-kappa.vercel.app",
       "path": "/api/realtime-auth",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796292196180,
-      "ip": "114.79.4.129",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/animeindo3",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
