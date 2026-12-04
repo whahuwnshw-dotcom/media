@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796385835901,
+      "ip": "114.79.6.185",
+      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
+      "site": "komik-fawn-nine.vercel.app",
+      "path": "/api/komikstation",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796385834048,
       "ip": "114.79.6.185",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2988,16 +2998,6 @@
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
       "site": "komik-fawn-nine.vercel.app",
       "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796353031117,
-      "ip": "114.79.4.129",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/manual",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
