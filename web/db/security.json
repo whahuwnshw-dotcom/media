@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796378509684,
+      "ip": "57.141.18.106",
+      "dev": "08e7ad453fa98acdf5cc83d2ca615596",
+      "site": "komik-fawn-nine.vercel.app",
+      "path": "/api/realtime-config",
+      "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796378544349,
+      "ip": "18.215.168.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796378391777,
       "ip": "44.192.22.97",
       "dev": "",
@@ -2979,26 +2999,6 @@
       "site": "komik-nine.vercel.app",
       "path": "/api/komikstation",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796331914018,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796331835819,
-      "ip": "114.79.0.1",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
     }
