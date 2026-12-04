@@ -1,5 +1,20 @@
 {
   "privacy": "private",
+  "pv": {
+    "comments": "public",
+    "activity": "public",
+    "online": "public"
+  },
+  "profile": {
+    "name": "",
+    "bio": "",
+    "gender": "",
+    "birth": "",
+    "banner": ""
+  },
+  "watchDays": {
+    "2026-12-04": 90
+  },
   "friends": [
     "1795309692359"
   ],
@@ -12,5 +27,5 @@
   "dmRead": {
     "1795309692359": 1796026368325
   },
-  "watchSecs": 3380
+  "watchSecs": 3470
 }
