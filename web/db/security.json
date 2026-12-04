@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796356227632,
+      "ip": "114.79.0.1",
+      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
+      "site": "komik-fawn-nine.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796355956356,
       "ip": "74.125.212.201",
       "dev": "7310a4ebc584f6091c5d5b42fa95b3a8",
@@ -2984,16 +2994,6 @@
     },
     {
       "t": 1796279856216,
-      "ip": "114.79.3.143",
-      "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
-      "site": "komik2-kappa.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796279846201,
       "ip": "114.79.3.143",
       "dev": "5bfa202af6456ab71f88ff9c3ae864c9",
       "site": "komik2-kappa.vercel.app",
