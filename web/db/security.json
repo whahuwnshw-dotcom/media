@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1796357568877,
+      "ip": "74.125.208.163",
+      "dev": "df59e2cd0a6b36fe92186b529b3851e9",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/komikstation",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796357571613,
+      "ip": "142.250.33.36",
+      "dev": "6c8981626c2ee19546a5ff4b7d556cf5",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/komikstation",
+      "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 M",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796358020905,
+      "ip": "74.125.212.203",
+      "dev": "331d1808c144b254e5d1c6fc1346e43d",
+      "site": "komik-nine.vercel.app",
+      "path": "/api/komikstation",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796357564819,
       "ip": "74.125.212.200",
       "dev": "0df295f4231430713c289509cbddcd4c",
@@ -2968,36 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796287345482,
-      "ip": "32.197.230.229",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796287345526,
-      "ip": "32.197.230.229",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796287345574,
-      "ip": "32.197.230.229",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/latest",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
