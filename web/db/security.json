@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796352709119,
+      "ip": "114.79.4.129",
+      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
+      "site": "komik-fawn-nine.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796352705723,
       "ip": "114.79.4.129",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2988,16 +2998,6 @@
       "dev": "0da4e1ba3d9ac666b0143d6f36f54e0d",
       "site": "komik2-49rsjixwm-users-projects-16a5f489.vercel.app",
       "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796271267217,
-      "ip": "54.183.149.156",
-      "dev": "deed37dbd3700b63073a843fb8270fdf",
-      "site": "komik-8o2nj5tw8-users-projects-16a5f489.vercel.app",
-      "path": "/api/animeindo3",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
       "blocked": false,
       "why": ""
