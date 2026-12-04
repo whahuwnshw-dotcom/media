@@ -3,6 +3,76 @@
   "devices": [],
   "log": [
     {
+      "t": 1796382341889,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382341928,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382341990,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382357659,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/section",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382357723,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382357768,
+      "ip": "54.198.217.23",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796382464014,
+      "ip": "3.226.243.137",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796382430923,
       "ip": "114.79.6.185",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2931,76 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1796341339359,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796341338494,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796341185434,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/v1/key",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796341185488,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/self",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796341185457,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/quota",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796341185421,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/balance",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796341184765,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/info",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
     }
   ]
 }
