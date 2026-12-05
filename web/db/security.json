@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796435147663,
+      "ip": "44.215.110.100",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796435286476,
+      "ip": "54.165.28.50",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796435284055,
       "ip": "114.79.6.185",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2981,26 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1796355145877,
-      "ip": "114.79.0.1",
-      "dev": "",
-      "site": "www.debugbear.com",
-      "path": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZ",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796355145927,
-      "ip": "114.79.0.1",
-      "dev": "",
-      "site": "www.debugbear.com",
-      "path": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": true,
-      "why": "eksternal"
     }
   ]
 }
