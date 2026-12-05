@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796494265057,
+      "ip": "114.79.2.168",
+      "dev": "6a198112c1f14676594ddb4394b25d12",
+      "site": "komik2-ten.vercel.app",
+      "path": "home",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796494143669,
       "ip": "18.232.94.153",
       "dev": "",
@@ -2988,16 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/user/info",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796396615664,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/current",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
       "blocked": true,
       "why": "eksternal"
