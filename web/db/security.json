@@ -3,6 +3,76 @@
   "devices": [],
   "log": [
     {
+      "t": 1796491586113,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491586125,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/section",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491586205,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491586271,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491586302,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491586315,
+      "ip": "32.202.118.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/popular",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796491713143,
+      "ip": "34.232.62.2",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796491711896,
       "ip": "34.232.62.2",
       "dev": "",
@@ -2931,76 +3001,6 @@
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
-    },
-    {
-      "t": 1796378391692,
-      "ip": "44.192.22.97",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796378391709,
-      "ip": "44.192.22.97",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/drama/home",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796378391738,
-      "ip": "44.192.22.97",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796378391791,
-      "ip": "44.192.22.97",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/popular",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796378391811,
-      "ip": "44.192.22.97",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/latest",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796378509678,
-      "ip": "57.141.18.91",
-      "dev": "08e7ad453fa98acdf5cc83d2ca615596",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/maintenance",
-      "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796378509684,
-      "ip": "57.141.18.106",
-      "dev": "08e7ad453fa98acdf5cc83d2ca615596",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/realtime-config",
-      "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
-      "blocked": false,
-      "why": ""
     }
   ]
 }
