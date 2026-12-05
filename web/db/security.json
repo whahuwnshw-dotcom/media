@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796493579445,
+      "ip": "114.79.2.168",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/episode/s3.sword-silence/1",
+      "ua": "WhatsApp/2.23.20.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796493510203,
       "ip": "114.79.2.168",
       "dev": "6a198112c1f14676594ddb4394b25d12",
@@ -2988,16 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/drama/home",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796382357701,
-      "ip": "54.198.217.23",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
