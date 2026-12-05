@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796494265036,
+      "ip": "114.79.2.168",
+      "dev": "6a198112c1f14676594ddb4394b25d12",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796494382200,
+      "ip": "160.79.106.18",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +claude-user@anthropic.com)",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796494380537,
       "ip": "160.79.106.16",
       "dev": "",
@@ -2981,26 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1796396615722,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/v1/key",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796396615663,
-      "ip": "209.151.150.110",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/user/dashboard",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-      "blocked": true,
-      "why": "eksternal"
     }
   ]
 }
