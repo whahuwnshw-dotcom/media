@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
+    "scope": "comic",
+    "key": "takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
+    "ep": "",
+    "chapter": "takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu-chapter-7",
+    "page": 2,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              Takou no Ichigun Gyaru to Eki no Hoomu de Hajimaru Aoharu Chapter 7",
+    "href": "/chapter/takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu-chapter-7?comic=takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
+    "updatedAt": 1796475947403
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-3408|40267",
     "scope": "video",
     "key": "n3-3408",
