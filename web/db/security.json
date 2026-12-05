@@ -3,6 +3,76 @@
   "devices": [],
   "log": [
     {
+      "t": 1796438158891,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438158921,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/section",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438158967,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/drama/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438159047,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438159060,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/popular",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438159088,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438312890,
+      "ip": "100.48.195.202",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/popular",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796438158950,
       "ip": "35.175.201.36",
       "dev": "",
@@ -2928,76 +2998,6 @@
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
       "site": "komik-fawn-nine.vercel.app",
       "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358125552,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358122168,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358105239,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358088019,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358087334,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358062789,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/history",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358054540,
-      "ip": "114.79.0.1",
-      "dev": "",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/web/avatar_admin-master_1794667530697.gif",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
