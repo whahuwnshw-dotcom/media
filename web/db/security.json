@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796455247544,
+      "ip": "13.57.148.235",
+      "dev": "e89864bfad903174f99e24c51369b281",
+      "site": "komik2-nmweyytp3-users-projects-9d6b9767.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796454962249,
       "ip": "114.79.2.168",
       "dev": "0537f83b37b4e814430d8b844b5be8ee",
@@ -2986,16 +2996,6 @@
       "t": 1796373913311,
       "ip": "54.183.149.156",
       "dev": "596d20d5f9b7dabd57f763c324d64836",
-      "site": "komik2-156biada2-users-projects-16a5f489.vercel.app",
-      "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796373913306,
-      "ip": "13.57.148.235",
-      "dev": "140ce4825059abb2809445c39e27325a",
       "site": "komik2-156biada2-users-projects-16a5f489.vercel.app",
       "path": "/api/maintenance",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
