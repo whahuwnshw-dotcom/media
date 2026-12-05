@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796475741830,
+      "ip": "114.79.2.168",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796475699343,
       "ip": "54.183.149.156",
       "dev": "902bc96f1816da734de1c0cc5d1d31ff",
@@ -2986,16 +2996,6 @@
       "t": 1796374043811,
       "ip": "13.57.148.235",
       "dev": "b0771fba48d6fcefa49a9f53240446d9",
-      "site": "komik2-7dhsq1bfm-users-projects-16a5f489.vercel.app",
-      "path": "/api/realtime-config",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796374043569,
-      "ip": "13.57.148.235",
-      "dev": "16beaa39008de2659e80b51c7cc7f2ae",
       "site": "komik2-7dhsq1bfm-users-projects-16a5f489.vercel.app",
       "path": "/api/realtime-config",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
