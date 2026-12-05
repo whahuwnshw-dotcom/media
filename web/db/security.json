@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1796438158950,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438159001,
+      "ip": "35.175.201.36",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796438311827,
+      "ip": "100.48.195.202",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796438157373,
       "ip": "103.120.170.95",
       "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
@@ -2968,36 +2998,6 @@
       "dev": "",
       "site": "komik-fawn-nine.vercel.app",
       "path": "/web/avatar_admin-master_1794667530697.gif",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358073050,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358070824,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796358069803,
-      "ip": "114.79.0.1",
-      "dev": "3a13e12f7c07e9537941bd61d5f5e42c",
-      "site": "komik-fawn-nine.vercel.app",
-      "path": "/api/preferences",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
