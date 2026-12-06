@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796569035456,
+      "ip": "3.87.246.17",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796569036639,
       "ip": "114.79.7.146",
       "dev": "6a198112c1f14676594ddb4394b25d12",
