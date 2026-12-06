@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796523032433,
+      "ip": "54.183.149.156",
+      "dev": "11de228eb229f02443bd9104623e4d4c",
+      "site": "komik2-ggar1fpxe-users-projects-9d6b9767.vercel.app",
+      "path": "/api/realtime-config",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796523035382,
       "ip": "13.57.148.235",
       "dev": "b93296457e3e19e4976bb289f0e0485f",
@@ -2988,16 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796434685544,
-      "ip": "100.52.182.246",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/latest",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
