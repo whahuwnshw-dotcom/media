@@ -7,7 +7,7 @@
       "users": [
         "admin-master"
       ],
-      "last": 7
+      "last": 8
     },
     "animeindo:6623": {
       "type": "animeindo",
@@ -24,8 +24,9 @@
       "title": "Magical★Explorer",
       "users": [
         "admin-master"
-      ]
+      ],
+      "last": 11
     }
   },
-  "lastRun": 1796545929577
+  "lastRun": 1796554739019
 }
