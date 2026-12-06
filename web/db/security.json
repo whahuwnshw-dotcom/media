@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796554729106,
+      "ip": "114.79.2.74",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/web/avatar_admin-master_1794667530697",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796554729118,
       "ip": "114.79.2.74",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
