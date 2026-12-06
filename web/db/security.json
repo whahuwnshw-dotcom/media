@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796523052875,
+      "ip": "54.234.82.56",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796523642358,
+      "ip": "114.79.7.146",
+      "dev": "6a198112c1f14676594ddb4394b25d12",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796523595579,
       "ip": "114.79.7.146",
       "dev": "6a198112c1f14676594ddb4394b25d12",
@@ -2978,26 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo/detail/6623",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796434697954,
-      "ip": "54.165.28.50",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796434697995,
-      "ip": "54.165.28.50",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
