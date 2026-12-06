@@ -163,7 +163,7 @@
       "why": ""
     }
   ],
-  "mode": "public",
+  "mode": "route",
   "allowIps": [],
   "allowDomains": []
 }
