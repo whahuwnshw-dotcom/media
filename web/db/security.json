@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796554740036,
+      "ip": "54.87.221.121",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/latest",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796554737596,
       "ip": "54.87.221.121",
       "dev": "",
