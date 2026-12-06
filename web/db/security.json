@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796545755622,
+      "ip": "114.79.7.146",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796545755584,
       "ip": "114.79.7.146",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
@@ -2988,16 +2998,6 @@
       "dev": "902bc96f1816da734de1c0cc5d1d31ff",
       "site": "komik2-ejztjd21o-users-projects-9d6b9767.vercel.app",
       "path": "/api/maintenance",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796475699337,
-      "ip": "54.183.149.156",
-      "dev": "902bc96f1816da734de1c0cc5d1d31ff",
-      "site": "komik2-ejztjd21o-users-projects-9d6b9767.vercel.app",
-      "path": "/api/realtime-config",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
       "blocked": false,
       "why": ""
