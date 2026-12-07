@@ -3,6 +3,96 @@
   "devices": [],
   "log": [
     {
+      "t": 1796649921161,
+      "ip": "18.215.154.105",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/home",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649933772,
+      "ip": "3.235.186.102",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649933789,
+      "ip": "54.146.38.87",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649949644,
+      "ip": "3.82.41.78",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649949671,
+      "ip": "18.212.245.73",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649955552,
+      "ip": "114.79.6.10",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796649972214,
+      "ip": "54.146.38.87",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649979821,
+      "ip": "18.212.245.73",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796650028331,
+      "ip": "98.92.203.112",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796649933892,
       "ip": "18.212.176.121",
       "dev": "",
