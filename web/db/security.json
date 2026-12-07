@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796649933896,
+      "ip": "54.235.224.149",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796649820911,
       "ip": "114.79.6.10",
       "dev": "",
