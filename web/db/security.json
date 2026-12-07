@@ -3,6 +3,66 @@
   "devices": [],
   "log": [
     {
+      "t": 1796649648383,
+      "ip": "44.201.198.119",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649648391,
+      "ip": "54.235.224.149",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649648458,
+      "ip": "184.72.100.137",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649650687,
+      "ip": "114.79.6.10",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796649691928,
+      "ip": "18.212.176.121",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796649691998,
+      "ip": "3.237.0.240",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796649629626,
       "ip": "13.57.148.235",
       "dev": "507f4a1b56e5242858a17b49ea40c9d0",
