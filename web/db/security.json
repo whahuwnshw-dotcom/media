@@ -3,6 +3,13 @@
   "devices": [],
   "log": [],
   "mode": "public",
-  "allowIps": [],
+  "allowIps": [
+    {
+      "v": "114.79.1.102",
+      "note": "",
+      "by": "branpediaid.com",
+      "at": 1796621729365
+    }
+  ],
   "allowDomains": []
 }
