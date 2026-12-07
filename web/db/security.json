@@ -1,7 +1,38 @@
 {
   "ips": [],
   "devices": [],
-  "log": [],
+  "log": [
+    {
+      "t": 1796649629633,
+      "ip": "13.57.148.235",
+      "dev": "507f4a1b56e5242858a17b49ea40c9d0",
+      "site": "komik2-dixacmd9i-users-projects-9d6b9767.vercel.app",
+      "path": "/api/manual",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796649643932,
+      "ip": "114.79.6.10",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796649648264,
+      "ip": "100.54.207.250",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": false,
+      "why": "eksternal"
+    }
+  ],
   "mode": "private",
   "allowIps": [],
   "allowDomains": []
