@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796649945941,
+      "ip": "114.79.6.10",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1796649949518,
+      "ip": "3.94.162.198",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/admin",
+      "ua": "Go-http-client/2.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796649933760,
       "ip": "3.237.0.240",
       "dev": "",
