@@ -13,7 +13,7 @@
       "why": ""
     }
   ],
-  "mode": "route",
+  "mode": "public",
   "allowIps": [],
   "allowDomains": []
 }
