@@ -23,7 +23,7 @@
       "why": "eksternal"
     }
   ],
-  "mode": "route",
+  "mode": "private",
   "allowIps": [
     {
       "v": "114.79.1.102",
