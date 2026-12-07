@@ -4,12 +4,5 @@
   "log": [],
   "mode": "public",
   "allowIps": [],
-  "allowDomains": [
-    {
-      "v": "komik2-ten.vercel.app",
-      "note": "",
-      "by": "branpediaid.com",
-      "at": 1796621682401
-    }
-  ]
+  "allowDomains": []
 }
