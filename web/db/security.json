@@ -503,7 +503,7 @@
       "why": "eksternal"
     }
   ],
-  "mode": "private",
+  "mode": "public",
   "allowIps": [
     {
       "v": "114.79.1.102",
