@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796611001298,
+      "ip": "13.57.148.235",
+      "dev": "71931f76aca80049b2f8d18c82bf01a0",
+      "site": "komik2-68xwnpg8x-users-projects-9d6b9767.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796611000157,
       "ip": "13.57.148.235",
       "dev": "71931f76aca80049b2f8d18c82bf01a0",
