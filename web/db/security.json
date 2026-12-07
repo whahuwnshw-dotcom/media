@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796629170657,
+      "ip": "44.192.51.62",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo/detail/6623",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796629176809,
+      "ip": "114.79.6.10",
+      "dev": "",
+      "site": "(ketik langsung)",
+      "path": "/api/popular",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796629173144,
       "ip": "44.192.51.62",
       "dev": "",
