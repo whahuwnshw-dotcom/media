@@ -1463,7 +1463,7 @@
       "why": "eksternal"
     }
   ],
-  "mode": "private",
+  "mode": "public",
   "allowIps": [],
   "allowDomains": []
 }
