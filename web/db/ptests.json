@@ -4,13 +4,23 @@
       "id": "9f1d7302a7",
       "at": 1796554860000,
       "by": "admin-master",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "pushed": true,
+        "why": "",
+        "ranAt": 1796712892827
+      }
     },
     {
       "id": "6740f1cd6a",
       "at": 1796658780000,
       "by": "admin-master",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "pushed": true,
+        "why": "",
+        "ranAt": 1796712893344
+      }
     }
   ]
 }
