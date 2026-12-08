@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796769295030,
+      "ip": "103.216.221.81",
+      "dev": "abeca1f9fc1c009a63371c5cda161094",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796768734692,
       "ip": "13.218.233.196",
       "dev": "",
