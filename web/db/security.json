@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796740534471,
+      "ip": "44.200.162.233",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796740242022,
       "ip": "100.53.142.222",
       "dev": "",
@@ -2984,16 +2994,6 @@
     },
     {
       "t": 1796691033468,
-      "ip": "114.79.6.174",
-      "dev": "75b0340405c89053c7170549c1a99132",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796691024455,
       "ip": "114.79.6.174",
       "dev": "75b0340405c89053c7170549c1a99132",
       "site": "komik2-ten.vercel.app",
