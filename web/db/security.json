@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796767813639,
+      "ip": "3.234.209.134",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796768137185,
+      "ip": "13.218.233.196",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796767805118,
       "ip": "114.79.2.170",
       "dev": "abeca1f9fc1c009a63371c5cda161094",
