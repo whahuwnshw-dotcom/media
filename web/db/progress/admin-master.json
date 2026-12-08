@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|donghua:renegade-immortal",
+    "scope": "last",
+    "key": "donghua:renegade-immortal",
+    "ep": "renegade-immortal-episode-170-subtitle-indonesia",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 170",
+    "href": "/donghua/episode/renegade-immortal-episode-170-subtitle-indonesia",
+    "updatedAt": 1796691102644
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-3544|42013",
     "scope": "video",
     "key": "n3-3544",
@@ -26,20 +40,6 @@
     "label": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi “yandere-ka” Shitemasen Ka? Chapter 16",
     "href": "/history",
     "updatedAt": 1796650121202
-  },
-  {
-    "userId": "admin-master",
-    "id": "last|donghua:renegade-immortal",
-    "scope": "last",
-    "key": "donghua:renegade-immortal",
-    "ep": "renegade-immortal-episode-170-subtitle-indonesia",
-    "chapter": "",
-    "page": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Episode 170",
-    "href": "/donghua/episode/renegade-immortal-episode-170-subtitle-indonesia",
-    "updatedAt": 1796649956924
   },
   {
     "userId": "admin-master",
