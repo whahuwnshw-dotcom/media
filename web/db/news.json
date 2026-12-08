@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "548c60275c",
+      "type": "anime",
+      "title": "Anime baru: Gensou Suikoden",
+      "body": "Gensou Suikoden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensou-suikoden-sub-indo",
+      "ts": 1796751041283,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmNlMjE2NDhiZjZkNTZiMGZkN2VkOGMuanBn&s=B8UMi4I6XOFQQnWjzU5O0xm5g_tYkQHc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c743f3db66",
       "type": "komik",
       "title": "Komik baru: A Veteran Player Is Needed In The Apocalypse",
