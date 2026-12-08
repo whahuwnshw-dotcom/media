@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796721431574,
+      "ip": "114.79.2.170",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796721036555,
       "ip": "13.218.141.225",
       "dev": "",
@@ -2988,16 +2998,6 @@
       "dev": "",
       "site": "komik2-ten.vercel.app",
       "path": "/api/img/aHR0cHM6Ly9rb21pa3N0YXRpb24ub3JnL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI1LzAxL1R",
-      "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796650486842,
-      "ip": "114.79.6.10",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/img/aHR0cHM6Ly9rb21pa3N0YXRpb24ub3JnL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEwL1R",
       "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
       "blocked": false,
       "why": ""
