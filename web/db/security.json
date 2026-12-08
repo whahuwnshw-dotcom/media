@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796727036442,
+      "ip": "13.216.252.147",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796727035565,
       "ip": "13.216.252.147",
       "dev": "",
@@ -2988,16 +2998,6 @@
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
       "site": "komik2-ten.vercel.app",
       "path": "latest",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796658684268,
-      "ip": "114.79.1.102",
-      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo3",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
