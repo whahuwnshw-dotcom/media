@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796724240911,
+      "ip": "54.147.49.163",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796724333864,
+      "ip": "44.199.201.128",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796724228806,
       "ip": "114.79.2.170",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
@@ -2981,26 +3001,6 @@
       "ua": "Go-http-client/2.0",
       "blocked": false,
       "why": "eksternal"
-    },
-    {
-      "t": 1796651287313,
-      "ip": "50.16.160.98",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/admin",
-      "ua": "Go-http-client/2.0",
-      "blocked": false,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796651536390,
-      "ip": "114.79.1.102",
-      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-      "blocked": false,
-      "why": ""
     }
   ],
   "mode": "public",
