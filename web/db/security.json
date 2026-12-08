@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796707197414,
+      "ip": "116.203.134.67",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/preferences",
+      "ua": "Mozilla/4.0 (compatible; cron-job.org; http://cron-job.org/abuse/)",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796706737591,
       "ip": "114.79.2.170",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
