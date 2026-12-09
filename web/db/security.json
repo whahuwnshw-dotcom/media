@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796824236036,
+      "ip": "98.81.100.196",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796824533803,
+      "ip": "44.223.77.2",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796824525082,
       "ip": "103.120.170.120",
       "dev": "35bc178ce1fd5dd0b67d86dd154c3efe",
