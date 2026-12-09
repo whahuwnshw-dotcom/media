@@ -1,4 +1,5 @@
 {
   "SRV_KOMIK": "2",
-  "NSFW": true
+  "NSFW": true,
+  "READ_MODE": false
 }
