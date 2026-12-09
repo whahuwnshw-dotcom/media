@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796815731218,
+      "ip": "114.79.0.206",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/web/avatar_admin-master_1794667530697",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796815534171,
       "ip": "44.197.117.213",
       "dev": "",
@@ -2988,16 +2998,6 @@
       "dev": "679d5f742906f843858227d033d6f6c9",
       "site": "komik2-51rgn8y6p-users-projects-9d6b9767.vercel.app",
       "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796764810844,
-      "ip": "13.57.148.235",
-      "dev": "f7ac0cccef24377bb148bf289dec8aea",
-      "site": "komik2-51rgn8y6p-users-projects-9d6b9767.vercel.app",
-      "path": "/api/maintenance",
       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
       "blocked": false,
       "why": ""
