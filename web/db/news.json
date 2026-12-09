@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7247cf427c",
+      "type": "komik",
+      "title": "Komik baru: Colorist",
+      "body": "Colorist sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/colorist",
+      "ts": 1796844934843,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "1da6e24665",
       "type": "komik",
       "title": "Komik baru: The Academy’s Weapon Replicator",
