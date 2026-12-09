@@ -1,0 +1,25 @@
+{
+  "privacy": "private",
+  "pv": {
+    "comments": "public",
+    "activity": "public",
+    "online": "public"
+  },
+  "profile": {
+    "name": "",
+    "bio": "",
+    "gender": "",
+    "birth": "",
+    "banner": ""
+  },
+  "watchDays": {},
+  "friends": [],
+  "incoming": [],
+  "outgoing": [],
+  "likedBy": [],
+  "followers": [],
+  "following": [],
+  "checkins": {},
+  "dmRead": {},
+  "watchSecs": 0
+}
