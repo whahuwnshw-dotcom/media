@@ -1,20 +1,6 @@
 [
   {
     "userId": "admin-master",
-    "id": "comic|falling-for-it",
-    "scope": "comic",
-    "key": "falling-for-it",
-    "ep": "",
-    "chapter": "falling-for-it-chapter-45",
-    "page": 37,
-    "time": 0,
-    "duration": 0,
-    "label": "Falling For It Chapter 45",
-    "href": "/chapter/falling-for-it-chapter-45?src=ks&comic=falling-for-it",
-    "updatedAt": 1796818919954
-  },
-  {
-    "userId": "admin-master",
     "id": "last|donghua2:renegade-immortal",
     "scope": "last",
     "key": "donghua2:renegade-immortal",
@@ -138,20 +124,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1796690819490
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka",
-    "scope": "comic",
-    "key": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka",
-    "ep": "",
-    "chapter": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka-chapter-16",
-    "page": 36,
-    "time": 0,
-    "duration": 0,
-    "label": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi “yandere-ka” Shitemasen Ka? Chapter 16",
-    "href": "/history",
-    "updatedAt": 1796650121202
   },
   {
     "userId": "admin-master",
@@ -407,20 +379,6 @@
   },
   {
     "userId": "admin-master",
-    "id": "comic|takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
-    "scope": "comic",
-    "key": "takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
-    "ep": "",
-    "chapter": "takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu-chapter-7",
-    "page": 2,
-    "time": 0,
-    "duration": 0,
-    "label": "Komik\n              Takou no Ichigun Gyaru to Eki no Hoomu de Hajimaru Aoharu Chapter 7",
-    "href": "/chapter/takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu-chapter-7?comic=takou-no-ichigun-gyaru-to-eki-no-hoomu-de-hajimaru-aoharu",
-    "updatedAt": 1796475947403
-  },
-  {
-    "userId": "admin-master",
     "id": "video|n3-3408|40267",
     "scope": "video",
     "key": "n3-3408",
@@ -488,33 +446,5 @@
     "label": "",
     "href": "",
     "updatedAt": 1796378223928
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita",
-    "scope": "comic",
-    "key": "yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita",
-    "ep": "",
-    "chapter": "yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita-chapter-26-1",
-    "page": 15,
-    "time": 0,
-    "duration": 0,
-    "label": "Yuumei VTuber no Ani Dakedo, Nazeka Ore ga Yuumei ni Natteita Chapter 26.1",
-    "href": "/chapter/yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita-chapter-26-1?src=ks&comic=yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita",
-    "updatedAt": 1796374878228
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|the-perks-of-being-a-villainess",
-    "scope": "comic",
-    "key": "the-perks-of-being-a-villainess",
-    "ep": "",
-    "chapter": "the-perks-of-being-a-villainess-chapter-112",
-    "page": 46,
-    "time": 0,
-    "duration": 0,
-    "label": "The Perks of Being a Villainess Chapter 112",
-    "href": "/komik/the-perks-of-being-a-villainess?src=ks",
-    "updatedAt": 1796374878224
   }
 ]
