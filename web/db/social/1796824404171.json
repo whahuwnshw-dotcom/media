@@ -1,7 +1,7 @@
 {
   "privacy": "private",
   "pv": {
-    "comments": "public",
+    "comments": "private",
     "activity": "public",
     "online": "public"
   },
