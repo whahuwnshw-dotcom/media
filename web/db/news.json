@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "afc720bcae",
+      "type": "komik",
+      "title": "Komik baru: Reality Quest",
+      "body": "Reality Quest sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/923226-reality-quest",
+      "ts": 1796846140760,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0NTk0NC8wMjQ3ODI3Ni0yYzIwLTQyZmQtODBmZS0zYTJhODc3OTVlOTUva29taWstcmVhbGl0eS1xdWVzdC0yMjF4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "76582c34fd",
       "type": "komik",
       "title": "Komik baru: Solo Leveling: Ragnarok",
