@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f719ca64f0",
+      "type": "anime",
+      "title": "Anime baru: Hirayasumi",
+      "body": "Hirayasumi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6692",
+      "ts": 1796795734167,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzcxLzE2MDI5MS53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ac9c617908",
       "type": "anime",
       "title": "Anime baru: Himekishi-sama no Himo",
