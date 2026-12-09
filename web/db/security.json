@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796848837331,
+      "ip": "34.207.55.35",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
       "t": 1796848836528,
       "ip": "34.207.55.35",
       "dev": "",
