@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796818897895,
+      "ip": "3.94.127.101",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796819024164,
+      "ip": "114.79.0.206",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796819008840,
       "ip": "114.79.0.206",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
@@ -2975,26 +2995,6 @@
     {
       "t": 1796769936312,
       "ip": "18.207.184.162",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo2",
-      "ua": "subs-check",
-      "blocked": false,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796769636757,
-      "ip": "18.209.8.230",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": false,
-      "why": "eksternal"
-    },
-    {
-      "t": 1796769635869,
-      "ip": "18.209.8.230",
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo2",
