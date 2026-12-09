@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aba011fb34",
+      "type": "anime",
+      "title": "Baru tayang: Juuou Mujin Dandivine",
+      "body": "Juuou Mujin Dandivine sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6642",
+      "ts": 1796838037160,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "5f309e975d",
       "type": "anime",
       "title": "Anime baru: Xie Wang Zhui Qi",
