@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796818486959,
+      "ip": "13.57.148.235",
+      "dev": "39c9ac5c891f01d12795ed857756e11e",
+      "site": "komik2-rbo7k1laq-users-projects-9d6b9767.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796818485682,
       "ip": "13.57.148.235",
       "dev": "39c9ac5c891f01d12795ed857756e11e",
@@ -2988,16 +2998,6 @@
       "dev": "abeca1f9fc1c009a63371c5cda161094",
       "site": "komik2-ten.vercel.app",
       "path": "episode/spare-me-great-lord-season-3-episode-13-subtitle-indonesia",
-      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796767804531,
-      "ip": "114.79.2.170",
-      "dev": "abeca1f9fc1c009a63371c5cda161094",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/preferences",
       "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) Appl",
       "blocked": false,
       "why": ""
