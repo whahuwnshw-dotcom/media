@@ -12,7 +12,9 @@
     "birth": "",
     "banner": ""
   },
-  "watchDays": {},
+  "watchDays": {
+    "2026-12-09": 60
+  },
   "friends": [],
   "incoming": [],
   "outgoing": [],
@@ -21,5 +23,5 @@
   "following": [],
   "checkins": {},
   "dmRead": {},
-  "watchSecs": 0
+  "watchSecs": 60
 }
