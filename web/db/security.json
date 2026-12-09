@@ -1,7 +1,18 @@
 {
   "ips": [],
   "devices": [],
-  "log": [],
+  "log": [
+    {
+      "t": 1796819441124,
+      "ip": "3.87.82.233",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    }
+  ],
   "mode": "public",
   "allowIps": [],
   "allowDomains": []
