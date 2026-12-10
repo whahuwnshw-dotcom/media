@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|anime:fx-fighter-kurumi-chan-rnnzc8",
+    "scope": "last",
+    "key": "anime:fx-fighter-kurumi-chan-rnnzc8",
+    "ep": "11",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 11",
+    "href": "/anime/fx-fighter-kurumi-chan-rnnzc8/11",
+    "updatedAt": 1796936479062
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2776|42510",
     "scope": "video",
     "key": "n3-2776",
