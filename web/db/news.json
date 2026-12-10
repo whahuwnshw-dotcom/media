@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a1e7e84e9f",
+      "type": "anime",
+      "title": "Anime baru: The Guardian of Daxia",
+      "body": "The Guardian of Daxia sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-guardian-of-daxia-v6vj23",
+      "ts": 1796872538241,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e03c73232b",
       "type": "donghua",
       "title": "Donghua baru: The Guardian of Daxia Episode 24 Subtitle Indonesia",
