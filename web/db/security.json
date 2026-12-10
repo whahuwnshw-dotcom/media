@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796899541169,
+      "ip": "114.79.5.33",
+      "dev": "2bb5227d80a79b50f66efb0ab4f87854",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1796899537401,
       "ip": "34.239.160.210",
       "dev": "",
@@ -2988,16 +2998,6 @@
       "dev": "35bc178ce1fd5dd0b67d86dd154c3efe",
       "site": "komik2-ten.vercel.app",
       "path": "episode/renegade-immortal-episode-170-subtitle-indonesia",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796851620093,
-      "ip": "103.120.170.120",
-      "dev": "35bc178ce1fd5dd0b67d86dd154c3efe",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/maintenance",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
