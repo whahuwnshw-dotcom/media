@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1796915779450,
+      "ip": "3.236.235.65",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1796916036860,
+      "ip": "3.236.235.65",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796915764281,
       "ip": "114.79.6.188",
       "dev": "2bb5227d80a79b50f66efb0ab4f87854",
