@@ -1,6 +1,16 @@
 [
   {
     "type": "komik",
+    "key": "love-quest",
+    "sub": "Love Quest Chapter 43",
+    "title": "Love Quest",
+    "cover": "/api/manhwadesu?op=img&u=aHR0cHM6Ly9pMC53cC5jb20vbWFuaHdhZGVzdS5wbHVzL3dwLWNvbnRlbnQvdXBsb2Fkcy9pbWFnZXMvdGh1bWJzL2xvdmUtcXVlc3QvNjlhNTBiOTBhMDM1Yi5qcGc&s=EzVj6JUvre4reMUZ7G3qDxTc-2WTZ8wm",
+    "related": "",
+    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
+    "updatedAt": 1796910897106
+  },
+  {
+    "type": "komik",
     "key": "breaking-into-the-body-of-the-emperors-daughter",
     "sub": "Komik\n              Breaking Into The Body of The Emperor’s Daughter Chapter 96",
     "title": "Breaking Into The Body of The Emperor’s Daughter",
@@ -118,16 +128,6 @@
     "related": "",
     "href": "/anime-indo/x/2362/42412",
     "updatedAt": 1796822121809
-  },
-  {
-    "type": "komik",
-    "key": "love-quest",
-    "sub": "Love Quest Chapter 43",
-    "title": "Love Quest",
-    "cover": "/api/manhwadesu?op=img&u=aHR0cHM6Ly9pMC53cC5jb20vbWFuaHdhZGVzdS5wbHVzL3dwLWNvbnRlbnQvdXBsb2Fkcy9pbWFnZXMvdGh1bWJzL2xvdmUtcXVlc3QvNjlhNTBiOTBhMDM1Yi5qcGc&s=EzVj6JUvre4reMUZ7G3qDxTc-2WTZ8wm",
-    "related": "",
-    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
-    "updatedAt": 1796820924951
   },
   {
     "type": "donghua",
