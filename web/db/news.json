@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "323d374931",
+      "type": "donghua",
+      "title": "Donghua baru: The Guardian of Daxia",
+      "body": "The Guardian of Daxia Ongoing sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/donghua/detail/the-guardian-of-daxia",
+      "ts": 1796877937099,
+      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvVGhlLUd1YXJkaWFuLW9mLURheGlhLndlYnA",
+      "tag": "Donghua · Server 1",
+      "ep": "Ongoing"
+    },
+    {
       "id": "06c0b8bd51",
       "type": "anime",
       "title": "Anime baru: To Heart: Remember My Memories",
