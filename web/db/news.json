@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "efe468f4be",
+      "type": "anime",
+      "title": "Baru tayang: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6602",
+      "ts": 1796908236360,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjcxNjdjOWE1YTU1MjE4MjcyZGYyMmNjYWIyMmM0NjQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "15f2e56dfc",
       "type": "anime",
       "title": "Anime baru: FX Fighter Kurumi-chan",
