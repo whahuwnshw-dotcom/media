@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "172badbe33",
+      "type": "donghua",
+      "title": "Donghua baru: Oriental Martial Academy",
+      "body": "Oriental Martial Academy Ongoing sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/donghua/detail/oriental-martial-academy",
+      "ts": 1796874939584,
+      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvT3JpZW50YWwtTWFydGlhbC1BY2FkZW15LTc2OHgxMTUyLmpwZw",
+      "tag": "Donghua · Server 1",
+      "ep": "Ongoing"
+    },
+    {
       "id": "87e75341a5",
       "type": "komik",
       "title": "Komik baru: The Academy’s Weapon Replicator",
