@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e14868882d",
+      "type": "anime",
+      "title": "Anime baru: Ayashi no Ceres",
+      "body": "Ayashi no Ceres sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ayashi-no-ceres-sub-indo",
+      "ts": 1796891734343,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGIyMjI1YTI5MWUwOWQyZGU5N2VjMzYucG5n&s=JdSQze4TTc8PUsiH4javv_-qgm1iAmro",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c1df5eb78",
       "type": "donghua",
       "title": "Donghua baru: Oriental Martial Academy Episode 22 Subtitle Indonesia",
