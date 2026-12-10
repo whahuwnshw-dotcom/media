@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|love-quest",
+    "scope": "comic",
+    "key": "love-quest",
+    "ep": "",
+    "chapter": "love-quest-chapter-43",
+    "page": 8,
+    "time": 0,
+    "duration": 0,
+    "label": "Love Quest Chapter 43",
+    "href": "/history",
+    "chs": "{\"love-quest-chapter-43\":[8,8,1796910913189]}",
+    "updatedAt": 1796910918022
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|breaking-into-the-body-of-the-emperors-daughter",
     "scope": "comic",
     "key": "breaking-into-the-body-of-the-emperors-daughter",
@@ -125,20 +140,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1796822287392
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|love-quest",
-    "scope": "comic",
-    "key": "love-quest",
-    "ep": "",
-    "chapter": "love-quest-chapter-43",
-    "page": 1,
-    "time": 0,
-    "duration": 0,
-    "label": "Love Quest Chapter 43",
-    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
-    "updatedAt": 1796820934257
   },
   {
     "userId": "admin-master",
