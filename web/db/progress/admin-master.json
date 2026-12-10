@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:6426",
+    "scope": "last",
+    "key": "animeindo:6426",
+    "ep": "322804",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 24",
+    "href": "/anime-indo/episode/322804",
+    "updatedAt": 1796920571689
+  },
+  {
+    "userId": "admin-master",
     "id": "video|animein:6426|24",
     "scope": "video",
     "key": "animein:6426",
