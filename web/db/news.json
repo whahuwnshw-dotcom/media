@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9488c60c53",
+      "type": "donghua",
+      "title": "Donghua baru: Against the Gods",
+      "body": "Against the Gods Ongoing sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/donghua/detail/against-the-gods",
+      "ts": 1796866534205,
+      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDkvYWdhaW5zdC10aGUtZ29kcy1zMi03Njh4MTI0OS5qcGc",
+      "tag": "Donghua · Server 1",
+      "ep": "Ongoing"
+    },
+    {
       "id": "7186878ff0",
       "type": "komik",
       "title": "Komik baru: The Perks of Being a Villainess",
