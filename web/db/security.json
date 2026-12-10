@@ -1,7 +1,18 @@
 {
   "ips": [],
   "devices": [],
-  "log": [],
+  "log": [
+    {
+      "t": 1796899836468,
+      "ip": "54.162.245.224",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "eksternal"
+    }
+  ],
   "mode": "public",
   "allowIps": [],
   "allowDomains": []
