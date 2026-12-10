@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-season-2-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-season-2-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-season-2-sub-indo/1",
+    "updatedAt": 1796887084046
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2732|42416",
     "scope": "video",
     "key": "n3-2732",
