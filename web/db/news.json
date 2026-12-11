@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2d06314ebd",
+      "type": "anime",
+      "title": "Baru tayang: Hotaru no Yomeiri",
+      "body": "Hotaru no Yomeiri sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6540",
+      "ts": 1797003637118,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTIxZjVhZDZlYWY4NDc1OWU3NjRhYjk5NDI5OTJlYTIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "d00c0c504a",
       "type": "anime",
       "title": "Anime baru: Firefly Wedding",
