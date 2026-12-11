@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9610077c62",
+      "type": "donghua",
+      "title": "Donghua baru: Dao of the Bizarre Immortal",
+      "body": "Dao of the Bizarre Immortal Upcoming sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/donghua/detail/dao-of-the-bizarre-immortal",
+      "ts": 1796998538662,
+      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRGFvLW9mLXRoZS1CaXphcnJlLUltbW9ydGFsLmpwZw",
+      "tag": "Donghua · Server 1",
+      "ep": "Upcoming"
+    },
+    {
       "id": "e4589a72c4",
       "type": "anime",
       "title": "Anime baru: Demons' Crest",
