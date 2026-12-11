@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1796949938035,
+      "ip": "100.53.79.14",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1796949936726,
       "ip": "100.53.79.14",
       "dev": "",
@@ -2991,16 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1796934334185,
-      "ip": "13.218.23.173",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
     }
   ],
   "mode": "private",
