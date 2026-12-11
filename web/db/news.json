@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "89341dfebf",
+      "type": "anime",
+      "title": "Anime baru: Baka to Test to Shoukanjuu",
+      "body": "Baka to Test to Shoukanjuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-sub-indo",
+      "ts": 1797006342043,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGJmNDEwNzVkMzUwMGYxMTY2MzU4NDguanBn&s=itrYhWRIsL7eHmBQZkxo8bx4xDNPkIer",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d2f824e334",
       "type": "anime",
       "title": "Baru tayang: Tougen Anki: Nikko Kegon no Taki-hen",
