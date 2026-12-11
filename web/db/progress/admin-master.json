@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|love-quest",
+    "scope": "comic",
+    "key": "love-quest",
+    "ep": "",
+    "chapter": "love-quest-chapter-43",
+    "page": 4,
+    "time": 0,
+    "duration": 0,
+    "label": "Love Quest Chapter 43",
+    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
+    "chs": "{\"love-quest-chapter-43\":[4,8,1796969361566]}",
+    "updatedAt": 1796969363350
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2776|41768",
     "scope": "video",
     "key": "n3-2776",
@@ -98,21 +113,6 @@
     "href": "/chapter/if-you-are-a-good-disciple-you-can-be-a-teacher-chapter-118?comic=if-you-are-a-good-disciple-you-can-be-a-teacher",
     "chs": "{\"if-you-are-a-good-disciple-you-can-be-a-teacher-chapter-118\":[15,15,1796912459091]}",
     "updatedAt": 1796912475143
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|love-quest",
-    "scope": "comic",
-    "key": "love-quest",
-    "ep": "",
-    "chapter": "love-quest-chapter-43",
-    "page": 8,
-    "time": 0,
-    "duration": 0,
-    "label": "Love Quest Chapter 43",
-    "href": "/history",
-    "chs": "{\"love-quest-chapter-43\":[8,8,1796910913189]}",
-    "updatedAt": 1796910918022
   },
   {
     "userId": "admin-master",
