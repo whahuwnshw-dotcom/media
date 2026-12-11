@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d50897e903",
+      "type": "anime",
+      "title": "Anime baru: 11eyes",
+      "body": "11eyes sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/11eyes-sub-indo",
+      "ts": 1797001257554,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjM0Mzg5NzM4N2Y5ZTk1ZmUzMjExNWEuanBn&s=KSCtRorFLvm7lXGifkwYJey7aJmCLQA5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ee105a7b07",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
