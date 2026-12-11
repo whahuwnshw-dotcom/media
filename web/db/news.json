@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c06d3accd",
+      "type": "anime",
+      "title": "Baru tayang: Demons' Crest",
+      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6654",
+      "ts": 1796991940959,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWFiYTEyNTUwNjg4MjU5ZjgzNGMxMjY5MGViMmEwNzkuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "bd0b5a0be7",
       "type": "anime",
       "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
