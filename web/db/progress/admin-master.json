@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|when-a-genius-employee-crosses-the-line",
+    "scope": "comic",
+    "key": "when-a-genius-employee-crosses-the-line",
+    "ep": "",
+    "chapter": "when-a-genius-employee-crosses-the-line-chapter-71",
+    "page": 46,
+    "time": 0,
+    "duration": 0,
+    "label": "When a Genius Employee Crosses the Line Chapter 71",
+    "href": "/chapter/when-a-genius-employee-crosses-the-line-chapter-71?src=ks&comic=when-a-genius-employee-crosses-the-line",
+    "chs": "{\"when-a-genius-employee-crosses-the-line-chapter-71\":[46,46,1796976020255]}",
+    "updatedAt": 1796976097370
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2776|42510",
     "scope": "video",
     "key": "n3-2776",
