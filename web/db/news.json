@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0f2aa12567",
+      "type": "anime",
+      "title": "Anime baru: Welsh & Shedar",
+      "body": "Welsh & Shedar sudah tersedia, tonton sekarang!",
+      "href": "/anime/welsh-shedar-yqahut",
+      "ts": 1796996166764,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg5NS1PZng0RlNLRmE0Q1EuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b4ca6f6714",
       "type": "anime",
       "title": "Anime baru: Devils' Crest",
