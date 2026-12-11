@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797029927799,
+      "ip": "54.183.149.156",
+      "dev": "b7d441b775b60a29e68467a750f32e6c",
+      "site": "komik2-nwrrn4m90-users-projects-9d6b9767.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.59 Safari/537",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1797029928877,
       "ip": "54.183.149.156",
       "dev": "1e512e57923549ead9839d5f8708514e",
@@ -2988,16 +2998,6 @@
       "dev": "8cb10c8e30c80770c5f195d7f498f680",
       "site": "komik2-ten.vercel.app",
       "path": "/api/auth",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796995033319,
-      "ip": "114.79.3.245",
-      "dev": "8cb10c8e30c80770c5f195d7f498f680",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/preferences",
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
