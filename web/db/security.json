@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1797030563526,
+      "ip": "114.79.4.158",
+      "dev": "abeca1f9fc1c009a63371c5cda161094",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1797030577131,
+      "ip": "13.221.72.246",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797030498178,
       "ip": "13.57.148.235",
       "dev": "b33359e67a3e78d322298311ec40b764",
@@ -2979,26 +2999,6 @@
       "site": "komik2-ten.vercel.app",
       "path": "/api/animeindo3",
       "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796995829397,
-      "ip": "173.252.95.46",
-      "dev": "cf28509d1f512cc1675b1f627a82ecda",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/auth/handshake",
-      "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1796995782435,
-      "ip": "114.79.3.245",
-      "dev": "8cb10c8e30c80770c5f195d7f498f680",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
     }
