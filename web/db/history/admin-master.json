@@ -1,5 +1,15 @@
 [
   {
+    "type": "komik",
+    "key": "love-quest",
+    "sub": "Love Quest Chapter 43",
+    "title": "Love Quest",
+    "cover": "/api/manhwadesu?op=img&u=aHR0cHM6Ly9pMC53cC5jb20vbWFuaHdhZGVzdS5wbHVzL3dwLWNvbnRlbnQvdXBsb2Fkcy9pbWFnZXMvdGh1bWJzL2xvdmUtcXVlc3QvNjlhNTBiOTBhMDM1Yi5qcGc&s=EzVj6JUvre4reMUZ7G3qDxTc-2WTZ8wm",
+    "related": "",
+    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
+    "updatedAt": 1796969332707
+  },
+  {
     "type": "animeindo",
     "key": "n3-2776-41768",
     "sub": "Episode 10",
@@ -88,16 +98,6 @@
     "related": "",
     "href": "/chapter/if-you-are-a-good-disciple-you-can-be-a-teacher-chapter-118?comic=if-you-are-a-good-disciple-you-can-be-a-teacher",
     "updatedAt": 1796912453960
-  },
-  {
-    "type": "komik",
-    "key": "love-quest",
-    "sub": "Love Quest Chapter 43",
-    "title": "Love Quest",
-    "cover": "/api/manhwadesu?op=img&u=aHR0cHM6Ly9pMC53cC5jb20vbWFuaHdhZGVzdS5wbHVzL3dwLWNvbnRlbnQvdXBsb2Fkcy9pbWFnZXMvdGh1bWJzL2xvdmUtcXVlc3QvNjlhNTBiOTBhMDM1Yi5qcGc&s=EzVj6JUvre4reMUZ7G3qDxTc-2WTZ8wm",
-    "related": "",
-    "href": "/chapter/love-quest-chapter-43?src=md&comic=love-quest",
-    "updatedAt": 1796910897106
   },
   {
     "type": "komik",
