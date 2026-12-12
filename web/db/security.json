@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797099337825,
+      "ip": "54.166.206.133",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797099036165,
       "ip": "54.166.206.133",
       "dev": "",
