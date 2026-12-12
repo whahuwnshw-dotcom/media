@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797078713177,
+      "ip": "54.183.149.156",
+      "dev": "60247753b7c0f3a35e3cecb527a1b388",
+      "site": "komik2-mxnhb5wsx-users-projects-9d6b9767.vercel.app",
+      "path": "/api/manual",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.59 Safari/537",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1797078712859,
       "ip": "54.183.149.156",
       "dev": "82c0ed08124ad8e12ca1513440e3c861",
@@ -2991,16 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1797062133829,
-      "ip": "44.197.111.146",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/komikstation",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
     }
   ],
   "mode": "private",
