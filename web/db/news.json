@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dc7951cd9e",
+      "type": "anime",
+      "title": "Baru tayang: #Zombie Sagashitemasu",
+      "body": "#Zombie Sagashitemasu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6611",
+      "ts": 1797090045543,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWQ4YTRmZjllNzQzZTI1ODMxNTUxYTgwNGQ3NzgzOGYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "9c3330a820",
       "type": "anime",
       "title": "Baru tayang: Black Clover 2nd Season",
