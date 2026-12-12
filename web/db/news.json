@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5dcf71b3b2",
+      "type": "anime",
+      "title": "Baru tayang: Romelia Senki",
+      "body": "Romelia Senki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6609",
+      "ts": 1797081637208,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzE2YTY4MTg3ZDM2Njg1YjM0ZDYxM2E2NDczNjc5N2IuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "53fdb4321f",
       "type": "anime",
       "title": "Baru tayang: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
