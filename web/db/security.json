@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797039043269,
+      "ip": "3.238.86.78",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/preferences",
+      "ua": "vercel-cron/1.0",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797039040947,
       "ip": "32.200.247.39",
       "dev": "",
