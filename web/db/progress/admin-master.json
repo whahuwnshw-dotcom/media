@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|the-oracle-of-the-villainous-baby",
+    "scope": "comic",
+    "key": "the-oracle-of-the-villainous-baby",
+    "ep": "",
+    "chapter": "the-oracle-of-the-villainous-baby-chapter-40",
+    "page": 29,
+    "time": 0,
+    "duration": 0,
+    "label": "The Oracle of the Villainous Baby Chapter 40",
+    "href": "/chapter/the-oracle-of-the-villainous-baby-chapter-40?src=ks&comic=the-oracle-of-the-villainous-baby",
+    "chs": "{\"the-oracle-of-the-villainous-baby-chapter-40\":[29,29,1797078988733]}",
+    "updatedAt": 1797078990294
+  },
+  {
+    "userId": "admin-master",
     "id": "last|donghua:a-record-of-mortals-journey-to-immortality-season-3",
     "scope": "last",
     "key": "donghua:a-record-of-mortals-journey-to-immortality-season-3",
@@ -223,21 +238,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1797035286899
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|the-oracle-of-the-villainous-baby",
-    "scope": "comic",
-    "key": "the-oracle-of-the-villainous-baby",
-    "ep": "",
-    "chapter": "the-oracle-of-the-villainous-baby-chapter-40",
-    "page": 7,
-    "time": 0,
-    "duration": 0,
-    "label": "The Oracle of the Villainous Baby Chapter 40",
-    "href": "/chapter/the-oracle-of-the-villainous-baby-chapter-40?src=ks&comic=the-oracle-of-the-villainous-baby",
-    "chs": "{\"the-oracle-of-the-villainous-baby-chapter-40\":[7,29,1797029022532]}",
-    "updatedAt": 1797029031857
   },
   {
     "userId": "admin-master",
