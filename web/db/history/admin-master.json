@@ -1,6 +1,16 @@
 [
   {
     "type": "donghua",
+    "key": "wan-jie-du-zun-ten-thousand-worlds",
+    "sub": "Episode 1",
+    "title": "Wan Jie Du Zun [Ten Thousand Worlds] Episode 1 Subtitle",
+    "cover": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvV2FuLUppZS1EdS1adW4tMjAyNi03Njh4MTA3Ny5qcGc",
+    "related": "",
+    "href": "/donghua/episode/wan-jie-du-zun-ten-thousand-worlds-episode-1-subtitle",
+    "updatedAt": 1797078839210
+  },
+  {
+    "type": "donghua",
     "key": "a-record-of-a-mortals-journey-to-immortality",
     "sub": "Episode 204",
     "title": "A Record of A Mortal’s Journey to Immortality Episode 204 Subtitle Indonesia",
@@ -78,16 +88,6 @@
     "related": "",
     "href": "/anime-indo/n/fx-senshi-kurumi-chan-sub-indo/1",
     "updatedAt": 1797061204767
-  },
-  {
-    "type": "donghua",
-    "key": "wan-jie-du-zun-ten-thousand-worlds",
-    "sub": "Episode 1",
-    "title": "Wan Jie Du Zun [Ten Thousand Worlds] Episode 1 Subtitle",
-    "cover": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvV2FuLUppZS1EdS1adW4tMjAyNi03Njh4MTA3Ny5qcGc",
-    "related": "",
-    "href": "/donghua/episode/wan-jie-du-zun-ten-thousand-worlds-episode-1-subtitle",
-    "updatedAt": 1797061118341
   },
   {
     "type": "komik",
