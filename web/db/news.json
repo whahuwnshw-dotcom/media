@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1356314dd1",
+      "type": "anime",
+      "title": "Baru tayang: Pokémon (2023)",
+      "body": "Pokémon (2023) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5090",
+      "ts": 1797092146605,
+      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyL2JjZTEzMDI2M2U5NGNmZjFhOTA3ZGIyZWMzOGIzYmE1LmpwZw",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "dc7951cd9e",
       "type": "anime",
       "title": "Baru tayang: #Zombie Sagashitemasu",
