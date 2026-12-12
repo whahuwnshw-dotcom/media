@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-rakudai-kishi-no-cavalry-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-rakudai-kishi-no-cavalry-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/rakudai-kishi-no-cavalry-sub-indo/1",
+    "updatedAt": 1797095671328
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-883|11932",
     "scope": "video",
     "key": "n3-883",
