@@ -2,5 +2,8 @@
   "SRV_KOMIK": "2",
   "NSFW": true,
   "READ_MODE": false,
-  "NEWS_SEEN": "1797010537039"
+  "NEWS_SEEN": "1797010537039",
+  "SRV_PICK": {
+    "donghua": "Dailymotion [ADS]|"
+  }
 }
