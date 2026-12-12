@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b027c7a3e4",
+      "type": "anime",
+      "title": "Baru tayang: Vertex Force",
+      "body": "Vertex Force sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6631",
+      "ts": 1797094856039,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjhkYjc1OTk1MTJkZmFkZDZjNDE1Y2IzNmJiYjIxMDcuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "bee3c81f73",
       "type": "anime",
       "title": "Baru tayang: Magical★Explorer",
