@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b94cb5f25d",
+      "type": "anime",
+      "title": "Baru tayang: Shuiro no Kamen",
+      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6600",
+      "ts": 1797070843893,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjE0ZWJhOGQ2ZjUxODVkOGQyNzQxZWM0YzZlOGQyYTYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e2955fbbb7",
       "type": "anime",
       "title": "Baru tayang: Ghost Meets Gal!",
