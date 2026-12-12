@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:6483",
+    "scope": "last",
+    "key": "animeindo:6483",
+    "ep": "321296",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/episode/321296",
+    "updatedAt": 1797060294638
+  },
+  {
+    "userId": "admin-master",
     "id": "video|animein:6483|1",
     "scope": "video",
     "key": "animein:6483",
