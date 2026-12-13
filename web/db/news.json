@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "93d09f96bb",
+      "type": "anime",
+      "title": "Baru tayang: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6615",
+      "ts": 1797177658006,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzk4MDFlZmQ0NTY4ZGRkNGE5ZTNjYWUyNzhkZDdiNjYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "05e8165b51",
       "type": "anime",
       "title": "Baru tayang: Hotel Inhumans 2nd Season",
