@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797124536827,
+      "ip": "184.195.168.183",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797124537767,
       "ip": "184.195.168.183",
       "dev": "",
@@ -2989,16 +2999,6 @@
       "site": "komik2-ten.vercel.app",
       "path": "/api/animeindo3",
       "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 M",
-      "blocked": false,
-      "why": ""
-    },
-    {
-      "t": 1797106737993,
-      "ip": "64.233.172.65",
-      "dev": "bfa8ac9ee32c5dd8fa41ce9ad8ce399f",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari",
       "blocked": false,
       "why": ""
     }
