@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7d6ce41a4d",
+      "type": "anime",
+      "title": "Baru tayang: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5854",
+      "ts": 1797180647199,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "70f638c13c",
       "type": "anime",
       "title": "Baru tayang: Mushen Ji",
