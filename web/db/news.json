@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cb51aba994",
+      "type": "anime",
+      "title": "Baru tayang: Lian Qi Shi Wan Nian",
+      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6128",
+      "ts": 1797180347922,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "9bc8ab1bce",
       "type": "anime",
       "title": "Baru tayang: Wan Jie Du Zun",
