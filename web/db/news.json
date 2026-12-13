@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0f5868367d",
+      "type": "anime",
+      "title": "Baru tayang: Ojisan wa Kawaii Mono ga Osuki.",
+      "body": "Ojisan wa Kawaii Mono ga Osuki. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6626",
+      "ts": 1797173146660,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNDI1Nzk1NDNkYTk3Njg1YjI1MTlkNWM2NzBkYjI0NDkuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "de8c201f34",
       "type": "anime",
       "title": "Baru tayang: Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite",
