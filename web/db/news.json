@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b9a52bdf96",
+      "type": "anime",
+      "title": "Baru tayang: Wu Shang Shen Di",
+      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6068",
+      "ts": 1797183645565,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "d08ae9984d",
       "type": "anime",
       "title": "Baru tayang: Da Zhuzai: Nian Fan 2",
