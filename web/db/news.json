@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1fc2b9e966",
+      "type": "anime",
+      "title": "Baru tayang: Kanata kara",
+      "body": "Kanata kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6624",
+      "ts": 1797181256558,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjkxMDg1NDFhYzVlZTA1ZGIxMzZiY2RhNmU5MGE5NTUuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e9afe6cb81",
       "type": "anime",
       "title": "Baru tayang: Ni Tian Zhizun",
