@@ -3,6 +3,46 @@
   "devices": [],
   "log": [
     {
+      "t": 1797130565352,
+      "ip": "114.79.4.100",
+      "dev": "8cb10c8e30c80770c5f195d7f498f680",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1797130578032,
+      "ip": "3.95.131.124",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797130578049,
+      "ip": "3.95.131.124",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797131036313,
+      "ip": "114.79.4.100",
+      "dev": "8cb10c8e30c80770c5f195d7f498f680",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1797131020522,
       "ip": "114.79.4.100",
       "dev": "8cb10c8e30c80770c5f195d7f498f680",
@@ -2954,46 +2994,6 @@
     },
     {
       "t": 1797117035441,
-      "ip": "3.216.124.7",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797117035416,
-      "ip": "3.216.124.7",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797116733666,
-      "ip": "3.216.124.7",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797116734478,
-      "ip": "3.216.124.7",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797116733677,
       "ip": "3.216.124.7",
       "dev": "",
       "site": "(tanpa asal)",
