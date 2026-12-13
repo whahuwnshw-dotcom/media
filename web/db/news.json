@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70f638c13c",
+      "type": "anime",
+      "title": "Baru tayang: Mushen Ji",
+      "body": "Mushen Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6207",
+      "ts": 1797180645418,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWI4ZTcyMTg1NDdmM2M3YzIwNzBmZjk5ODBlNTUwOWIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e7bddebf3f",
       "type": "anime",
       "title": "Baru tayang: Ni Tian Xie Shen",
