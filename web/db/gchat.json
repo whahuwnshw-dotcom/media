@@ -305,19 +305,5 @@
     "from": "admin-master",
     "text": ".cekai",
     "at": 1797254644479
-  },
-  {
-    "id": "mxnb0fxdby8s",
-    "from": "bot-komik",
-    "text": "Cek AI: BELUM aktif. Isi DEEPSEEK_API_KEY (atau DEEPSEEK_TOKEN / DEEPSEEK_EMAIL + DEEPSEEK_PASSWORD) di Vercel > Environment Variables lalu deploy ulang.",
-    "at": 1797254645665,
-    "reply": {
-      "id": "mxnb0f0fn7ah",
-      "from": "admin-master",
-      "text": ".cekai"
-    },
-    "mentions": [
-      "admin-master"
-    ]
   }
 ]
