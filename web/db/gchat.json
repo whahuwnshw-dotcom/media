@@ -285,5 +285,19 @@
     "from": "admin-master",
     "text": "@KomikBot  hai",
     "at": 1797254439112
+  },
+  {
+    "id": "mxnaw1g3bpql",
+    "from": "bot-komik",
+    "text": "Maaf, otak AI-ku belum tersambung. Minta admin mengisi kunci DeepSeek dulu ya 🙏",
+    "at": 1797254440275,
+    "reply": {
+      "id": "mxnaw0jsdt1m",
+      "from": "admin-master",
+      "text": "@KomikBot  hai"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
