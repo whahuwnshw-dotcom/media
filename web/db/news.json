@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "97819fa064",
+      "type": "anime",
+      "title": "Baru tayang: Psyren",
+      "body": "Psyren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6565",
+      "ts": 1797260744663,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNmVkNDhmY2MyYWI1YzExZTBmZjhmZDQ2MjViNWZjZTcuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "9e9c32ddd5",
       "type": "anime",
       "title": "Baru tayang: Tensei Goblin dakedo Shitsumon Aru?",
