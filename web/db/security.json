@@ -3,6 +3,16 @@
   "devices": [],
   "log": [
     {
+      "t": 1797229840657,
+      "ip": "44.204.177.82",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797229840678,
       "ip": "44.204.177.82",
       "dev": "",
@@ -2989,16 +2999,6 @@
       "site": "(tanpa asal)",
       "path": "/api/preferences",
       "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797211840731,
-      "ip": "44.201.122.218",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
     }
