@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1797254359923,
+      "ip": "54.183.149.156",
+      "dev": "aa9bd650f9d69c9562c3f43c933b9bd8",
+      "site": "komik2-mw4hulm69-users-projects-9d6b9767.vercel.app",
+      "path": "/api/manual",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.59 Safari/537",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1797254384057,
+      "ip": "114.79.1.114",
+      "dev": "8cb10c8e30c80770c5f195d7f498f680",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
       "t": 1797254436461,
       "ip": "44.210.23.242",
       "dev": "",
@@ -2975,26 +2995,6 @@
     {
       "t": 1797236671234,
       "ip": "98.92.142.159",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797236671244,
-      "ip": "98.92.142.159",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797237334313,
-      "ip": "13.219.183.125",
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo3",
