@@ -7,6 +7,16 @@
       "ip": "98.92.36.171",
       "dev": "",
       "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797250537291,
+      "ip": "98.92.36.171",
+      "dev": "",
+      "site": "(tanpa asal)",
       "path": "/api/komikstation",
       "ua": "subs-check",
       "blocked": true,
@@ -2985,16 +2995,6 @@
     {
       "t": 1797234695471,
       "ip": "44.211.231.212",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797234822556,
-      "ip": "44.223.20.229",
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/donghua2",
