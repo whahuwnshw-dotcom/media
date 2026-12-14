@@ -269,5 +269,16 @@
     "from": "admin-master",
     "text": "@KomikBot ui",
     "at": 1797126368737
+  },
+  {
+    "id": "mxmz97y3xftt",
+    "from": "admin-master",
+    "text": "P",
+    "at": 1797234899835,
+    "reply": {
+      "id": "mxks524pbex5",
+      "from": "bot-komik",
+      "text": "🏓 Pong! Status web: NORMAL 🟡 · Baca data 96 ms · Tulis data 1073 ms · Wilayah server iad"
+    }
   }
 ]
