@@ -3,6 +3,26 @@
   "devices": [],
   "log": [
     {
+      "t": 1797234933778,
+      "ip": "54.196.204.161",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797235533678,
+      "ip": "100.53.94.181",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797235533703,
       "ip": "100.53.94.181",
       "dev": "",
@@ -2978,26 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797222333750,
-      "ip": "18.233.155.111",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797222333746,
-      "ip": "18.233.155.111",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/komikstation",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
