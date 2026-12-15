@@ -7,6 +7,16 @@
       "ip": "54.237.186.254",
       "dev": "",
       "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797347737385,
+      "ip": "54.237.186.254",
+      "dev": "",
+      "site": "(tanpa asal)",
       "path": "/api/animeindo3",
       "ua": "subs-check",
       "blocked": true,
@@ -2991,16 +3001,6 @@
       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
       "blocked": false,
       "why": ""
-    },
-    {
-      "t": 1797330036486,
-      "ip": "100.54.101.109",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
     }
   ],
   "mode": "private",
