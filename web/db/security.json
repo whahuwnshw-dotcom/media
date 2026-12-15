@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797369035595,
+      "ip": "44.200.205.37",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "44.200.205.37"
+      }
+    },
+    {
       "t": 1797369035633,
       "ip": "44.200.205.37",
       "dev": "",
@@ -5168,16 +5195,6 @@
     },
     {
       "t": 1797352241608,
-      "ip": "44.200.125.115",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797351934210,
       "ip": "44.200.125.115",
       "dev": "",
       "site": "(tanpa asal)",
