@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e00af9622",
+      "type": "anime",
+      "title": "Baru tayang: Ni Tian Zhizun",
+      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6584",
+      "ts": 1797325256575,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3d9d240a7d",
       "type": "anime",
       "title": "Baru tayang: Wushen Zhuzai",
