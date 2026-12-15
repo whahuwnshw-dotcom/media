@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11f59404fa",
+      "type": "anime",
+      "title": "Baru tayang: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6295",
+      "ts": 1797351647314,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjRmZDc5ZTExZTMwNWYxNzcwOTg1OGE1MjcyNTMwODQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "6d8f83073f",
       "type": "anime",
       "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
