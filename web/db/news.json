@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a47b1faea",
+      "type": "anime",
+      "title": "Baru tayang: Wu Shang Shen Di",
+      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6068",
+      "ts": 1797324942110,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "4b4b6dc805",
       "type": "anime",
       "title": "Baru tayang: Lian Qi Shi Wan Nian",
