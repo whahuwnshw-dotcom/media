@@ -3,6 +3,46 @@
   "devices": [],
   "log": [
     {
+      "t": 1797323571304,
+      "ip": "54.183.149.156",
+      "dev": "ba2765a0c796ae51c448a149bc91af93",
+      "site": "komik2-b1b7piqx7-users-projects-9d6b9767.vercel.app",
+      "path": "latest",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.59 Safari/537",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1797323582285,
+      "ip": "114.79.7.186",
+      "dev": "8cb10c8e30c80770c5f195d7f498f680",
+      "site": "komik2-ten.vercel.app",
+      "path": "latest",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": ""
+    },
+    {
+      "t": 1797323592876,
+      "ip": "3.235.74.8",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797323734213,
+      "ip": "35.170.74.109",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
       "t": 1797323590914,
       "ip": "3.235.74.8",
       "dev": "",
@@ -2954,46 +2994,6 @@
     },
     {
       "t": 1797308733528,
-      "ip": "35.168.10.118",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797308435411,
-      "ip": "35.168.10.118",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/komikstation",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797308435456,
-      "ip": "35.168.10.118",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797308435412,
-      "ip": "35.168.10.118",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797308435419,
       "ip": "35.168.10.118",
       "dev": "",
       "site": "(tanpa asal)",
