@@ -7,6 +7,16 @@
       "ip": "3.239.58.75",
       "dev": "",
       "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal"
+    },
+    {
+      "t": 1797362734239,
+      "ip": "3.239.58.75",
+      "dev": "",
+      "site": "(tanpa asal)",
       "path": "/api/animeindo2",
       "ua": "subs-check",
       "blocked": true,
@@ -2988,16 +2998,6 @@
       "dev": "",
       "site": "(tanpa asal)",
       "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal"
-    },
-    {
-      "t": 1797344436474,
-      "ip": "54.237.186.254",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
       "ua": "subs-check",
       "blocked": true,
       "why": "eksternal"
