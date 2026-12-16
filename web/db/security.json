@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797430236339,
+      "ip": "54.225.54.35",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "54.225.54.35"
+      }
+    },
+    {
       "t": 1797430236367,
       "ip": "54.225.54.35",
       "dev": "",
@@ -8088,32 +8115,6 @@
         "ref": "https://komik2-ten.vercel.app/anime-indo",
         "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36",
         "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.3.205"
-      }
-    },
-    {
-      "t": 1797412388627,
-      "ip": "114.79.3.205",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo2",
-      "ua": "WhatsApp/2.23.20.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "WhatsApp/2.23.20.0",
-        "lang": "in",
         "cty": "ID",
         "city": "Jakarta",
         "xff": "114.79.3.205"
