@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797435042582,
+      "ip": "44.220.181.170",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "44.220.181.170"
+      }
+    },
+    {
       "t": 1797434734425,
       "ip": "44.220.181.170",
       "dev": "",
@@ -8050,33 +8077,6 @@
     },
     {
       "t": 1797417042608,
-      "ip": "98.93.5.71",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfm": "cors",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "98.93.5.71"
-      }
-    },
-    {
-      "t": 1797416734043,
       "ip": "98.93.5.71",
       "dev": "",
       "site": "(tanpa asal)",
