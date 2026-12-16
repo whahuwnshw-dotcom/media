@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797395440869,
+      "ip": "32.194.87.191",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "32.194.87.191"
+      }
+    },
+    {
       "t": 1797395440867,
       "ip": "32.194.87.191",
       "dev": "",
@@ -8069,33 +8096,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "44.201.69.183"
-      }
-    },
-    {
-      "t": 1797377439822,
-      "ip": "3.87.27.224",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/komikstation",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfm": "cors",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "3.87.27.224"
       }
     }
   ],
