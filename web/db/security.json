@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797402036172,
+      "ip": "98.81.162.93",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "98.81.162.93"
+      }
+    },
+    {
       "t": 1797402036167,
       "ip": "98.81.162.93",
       "dev": "",
@@ -8098,31 +8125,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "44.201.69.183"
-      }
-    },
-    {
-      "t": 1797384643222,
-      "ip": "100.54.91.77",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "100.54.91.77"
       }
     }
   ],
