@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3424d1ce5d",
+      "type": "anime",
+      "title": "Anime baru: Mahou no Shimai Lulutto Lilly Part 2",
+      "body": "Mahou no Shimai Lulutto Lilly Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahou-no-shimai-lulutto-lilly-part-2-sub-indo",
+      "ts": 1797505843312,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmE4ZGI2ODFhYTZkNDA2MjY5ZTA0NTgud2VicA&s=8tZGhub42bfq-7VTNrAiihkLUyUEkpQU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f45472bd6e",
       "type": "komik",
       "title": "Komik baru: Stage Zero Education: The Boy Who Took the Fall",
@@ -5084,16 +5094,6 @@
       "href": "/komik/kimi-to-issho-ja-mama-naranai",
       "ts": 1796826647777,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgyMi83MDZkODNkYi1iMmIxLTRlMDQtOGJmMy1mYmUyNjUzMDFjNjkva29taWsta2ltaS10by1pc3Noby1qYS1tYW1hLW5hcmFuYWktMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "69f18e6241",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start",
-      "ts": 1796826642358,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
