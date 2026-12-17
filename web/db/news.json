@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "74af682d1a",
+      "type": "anime",
+      "title": "Anime baru: DARKER THAN BLACK: Kuro no Keiyakusha",
+      "body": "DARKER THAN BLACK: Kuro no Keiyakusha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/darker-than-black-kuro-no-keiyakusha-sub-indo",
+      "ts": 1797537650368,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGNiNjQ4YjZkZWNhMWE1YTViNWYzYjkucG5n&s=3AcNuqCrZNQ-49WqY2T1B4IVcwdK5RCS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0d50e0db32",
       "type": "anime",
       "title": "Anime baru: Hua Jianghu: Ling Zhu",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6600",
       "ts": 1797070843893,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjE0ZWJhOGQ2ZjUxODVkOGQyNzQxZWM0YzZlOGQyYTYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "e2955fbbb7",
-      "type": "anime",
-      "title": "Baru tayang: Ghost Meets Gal!",
-      "body": "Ghost Meets Gal! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6634",
-      "ts": 1797043242804,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWE4MTM1MDc2MDJlNTlkZDMxZDY5N2YwY2FlMDc1YjQuanBn",
       "tag": "Baru tayang"
     }
   ],
