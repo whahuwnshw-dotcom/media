@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b2470d66e",
+      "type": "donghua",
+      "title": "Donghua baru: Spirit Cage Season 2",
+      "body": "Spirit Cage Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/spirit-cage-season-2",
+      "ts": 1797535844353,
+      "thumb": "https://anichin.moe/wp-content/uploads/2023/11/photo_2025-06-13_17-05-28.webp",
+      "tag": "Donghua"
+    },
+    {
       "id": "10036f6794",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5060,17 +5070,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2022/03/Reincarne-Vol-3-211x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 16.2"
-    },
-    {
-      "id": "b9a87ab7c0",
-      "type": "komik",
-      "title": "Komik baru: Return of the High-Ranking Civil Servant",
-      "body": "Return of the High-Ranking Civil Servant Chapter 99 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/return-of-the-high-ranking-civil-servant?src=komikstation",
-      "ts": 1797012636675,
-      "thumb": "https://komikstation.org/wp-content/uploads/2024/11/Return-of-the-High-Ranking-Civil-Servant-210x300.jpeg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 99"
     }
   ],
   "seen": {
