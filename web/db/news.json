@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "93b937af54",
+      "type": "komik",
+      "title": "Komik baru: You’re the Only One I Can See",
+      "body": "You’re the Only One I Can See Chapter 41 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/youre-the-only-one-i-can-see?src=komikstation",
+      "ts": 1797481962944,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/04/Youre-the-Only-One-I-Can-See-207x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 41"
+    },
+    {
       "id": "dbcd7ef41c",
       "type": "komik",
       "title": "Komik baru: Mijuku na Futari de Gozaimasu ga",
@@ -4841,14 +4852,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/senryuu-shoujo-sub-indo",
       "ts": 1796565518132
-    },
-    {
-      "id": "c83999bea1",
-      "type": "anime",
-      "title": "Anime baru: Yozakura-san Chi no Daisakusen Season 2 Part 2",
-      "body": "Ketuk untuk membuka.",
-      "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-part-2-sub-indo",
-      "ts": 1796562253936
     }
   ],
   "seen": {
