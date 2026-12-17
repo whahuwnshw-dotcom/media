@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ebf619e03",
+      "type": "anime",
+      "title": "Anime baru: Digimon Adventure",
+      "body": "Digimon Adventure sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/digimon-adventure-sub-indo",
+      "ts": 1797495039111,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9kMTQ4OGM3YS1kM2JiLTBkZmMtN2Q5Zi0wYzlhNzkxNzQ2NDIud2VicA&s=b4ueQzUjIZywJyrbdJksqGd_VCDBsV1-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f797a79d34",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5090,17 +5100,6 @@
       "href": "/anime-indo/x/2973",
       "ts": 1796748338619,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305653846-q8bsi03e.png",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
-    },
-    {
-      "id": "e6f8b11dac",
-      "type": "anime",
-      "title": "Anime baru: Choujun! Choujou-senpai",
-      "body": "Choujun! Choujou-senpai Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2974",
-      "ts": 1796747685070,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305879219-xmp4415p.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
     }
