@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5f3d17c66a",
+      "type": "anime",
+      "title": "Anime baru: Nezha: Zhi Mo Tong Nao Hai",
+      "body": "Nezha: Zhi Mo Tong Nao Hai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nezha-zhi-mo-tong-nao-hai-movie-sub-indo",
+      "ts": 1797504338242,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTVlNzcxZjk5YTY5MjgwYzgzZjQ3MWMud2VicA&s=okuOXr_yxyjKlBojJSzcT-7Et4DuDXgF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6d7cfd0a60",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5087,16 +5097,6 @@
       "href": "/komik/teinen-go-wa-isekai-de-taneuma-seikatsu",
       "ts": 1796820934369,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODU0MS9hYWQ0ODA5Yi00YjRjLTRhY2UtOGNjOC1lZjQ3MGRkMjYwNDEva29taWstdGVpbmVuLWdvLXdhLWlzZWthaS1kZS10YW5ldW1hLXNlaWthdHN1LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f58140fdc9",
-      "type": "komik",
-      "title": "Komik baru: Orcsen Oukokushi ~Yaban na Orc no Kuni wa, Ikanishite Heiwa na Elf no Kuni wo Yakiharau ",
-      "body": "Orcsen Oukokushi ~Yaban na Orc no Kuni wa, Ikanishite Heiwa na Elf no Kuni wo Yakiharau ni Itatta ka~ sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/orcsen-oukokushi-yaban-na-orc-no-kuni-wa-ikanishite-heiwa-na-elf-no-kuni-wo-yakiharau-ni-itatta-ka",
-      "ts": 1796820041661,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODE4MS8zOTViOWJjZi02M2EyLTQ5NWUtOWIxYy1hMjg5YzdmODBiMTIva29taWstb3Jjc2VuLW91a29rdXNoaS15YWJhbi1uYS1vcmMtbm8ta3VuaS13YS1pa2FuaXNoaXRlLWhlaXdhLW5hLWVsZi1uby1rdW5pLXdvLXlha2loYXJhdS1uaS1pdGF0dGEta2EtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
