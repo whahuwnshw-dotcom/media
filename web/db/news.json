@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "59a695a4ee",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797527145160,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "73203e5318",
       "type": "komik",
       "title": "Komik baru: Bungou Stray Dogs",
@@ -5066,17 +5076,6 @@
       "ts": 1796998541951,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDI3YzAyZTdiYzhlYzBlMDBlYTU1ZjEuanBn&s=ynWHAd8_P3hv-ScD7PBI_GVHlz4N6oHl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9610077c62",
-      "type": "donghua",
-      "title": "Donghua baru: Dao of the Bizarre Immortal",
-      "body": "Dao of the Bizarre Immortal Upcoming sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/donghua/detail/dao-of-the-bizarre-immortal",
-      "ts": 1796998538662,
-      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRGFvLW9mLXRoZS1CaXphcnJlLUltbW9ydGFsLmpwZw",
-      "tag": "Donghua · Server 1",
-      "ep": "Upcoming"
     }
   ],
   "seen": {
