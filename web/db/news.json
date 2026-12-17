@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b3eb6c042",
+      "type": "anime",
+      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
+      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
+      "ts": 1797541250852,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a9a33edc4",
       "type": "anime",
       "title": "Anime baru: Mahou no Star Magical Emi",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/detail/6615",
       "ts": 1797177658006,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzk4MDFlZmQ0NTY4ZGRkNGE5ZTNjYWUyNzhkZDdiNjYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "05e8165b51",
-      "type": "anime",
-      "title": "Baru tayang: Hotel Inhumans 2nd Season",
-      "body": "Hotel Inhumans 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6625",
-      "ts": 1797177656148,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGU0MmEyZTQwMDhjZDlhY2YyZTU4NDExNmI1NGZiMzcuanBn",
       "tag": "Baru tayang"
     }
   ],
