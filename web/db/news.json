@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "152638664e",
+      "type": "anime",
+      "title": "Anime baru: Kusuriya no Hitorigoto 2nd Season",
+      "body": "Kusuriya no Hitorigoto 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kusuriya-no-hitorigoto-season-2-sub-indo",
+      "ts": 1797539447534,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YzMwZDE4MzlhNTZkNWQ5NWQ0YTQwZjcuanBn&s=8PsyLgzeLSSjjlyhU4WDRzchS89UEE7c",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75e4165fb9",
       "type": "anime",
       "title": "Anime baru: Kingdom 4th Season",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6694",
       "ts": 1797149443085,
       "tag": "Anime baru"
-    },
-    {
-      "id": "f9a7022909",
-      "type": "anime",
-      "title": "Baru tayang: Guangyin Zhi Wai 2",
-      "body": "Guangyin Zhi Wai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6574",
-      "ts": 1797146444661,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
