@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "423c052275",
+      "type": "anime",
+      "title": "Anime baru: Sousou no Frieren 2nd Season",
+      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
+      "ts": 1797505537234,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d679ee23bf",
       "type": "anime",
       "title": "Anime baru: Cheng He Titong 2",
@@ -5086,16 +5096,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570002434-b29us8fk.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "a326e39fa4",
-      "type": "anime",
-      "title": "Baru tayang: Tantei wa Mou, Shindeiru. Season 2",
-      "body": "Tantei wa Mou, Shindeiru. Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6489",
-      "ts": 1796824534347,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNWFlOTQ0MWNjMGEzNWJhZThhNmZlYjhhYTVhMTJhMmIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
