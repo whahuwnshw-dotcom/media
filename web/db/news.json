@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44d439d306",
+      "type": "anime",
+      "title": "Anime baru: Xie Wang Zhui Qi: Shennü Guilai",
+      "body": "Xie Wang Zhui Qi: Shennü Guilai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xie-wang-zhui-qi-shennu-guilai-ona-sub-indo",
+      "ts": 1797533439196,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQ2OTA1ODA0ODg4NjI4NmIxYTFkNWQud2VicA&s=v9AclCurXCeIENLYiy9vHsC5qlpnvo9H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8e33b9eb81",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5062,17 +5072,6 @@
       "ts": 1797009638877,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDg0Ny85OTgxY2E3OC1iZGNmLTRjNDEtYTIwMS05YjkxNTYzZDk4OTkva29taWstcmVpbmNhcm5hdGlvbi1vZi10aGUtZGVtb25pYy1nb2QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "16b1abdcd0",
-      "type": "anime",
-      "title": "Anime baru: kusuriya no hitorigoto season 3",
-      "body": "kusuriya no hitorigoto season 3 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2491",
-      "ts": 1797009343238,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
