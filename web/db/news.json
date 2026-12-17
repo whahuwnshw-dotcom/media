@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d4bc940aa5",
+      "type": "anime",
+      "title": "Anime baru: Tunshi Xingkong 2",
+      "body": "Tunshi Xingkong 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tunshi-xingkong-2-ona-sub-indo",
+      "ts": 1797494744820,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYmE0Zjk1NDViM2Q3YjllNmI3ODQzYmEud2VicA&s=ZpBmT_-xI3yhiABz2CTxXb8jKtZm92To",
+      "tag": "Anime baru"
+    },
+    {
       "id": "93b27f203f",
       "type": "komik",
       "title": "Komik baru: The Swindler Couple of Ardel",
@@ -5091,14 +5101,6 @@
       "body": "23.30 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/2362",
       "ts": 1796747445994
-    },
-    {
-      "id": "8fd28bb49f",
-      "type": "komik",
-      "title": "Komik baru: Turns Out to Be a Third-Generation Chaebol",
-      "body": "23.30 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/turns-out-to-be-a-third-generation-chaebol",
-      "ts": 1796747442052
     }
   ],
   "seen": {
