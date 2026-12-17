@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d0579bf091",
+      "type": "komik",
+      "title": "Komik baru: Divine Beast Kindergarten",
+      "body": "Divine Beast Kindergarten sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/612685-divine-beast-kindergarten",
+      "ts": 1797489048408,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0NjU4MC9jNzMwMGY3MS1kYjg0LTQ3MWUtOTQyMy02ZWQ3MzNjZmI5ZGQva29taWstZGl2aW5lLWJlYXN0LWtpbmRlcmdhcnRlbi0yMzZ4MzA2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "1e92e18829",
       "type": "komik",
       "title": "Komik baru: Baek XX",
@@ -4978,14 +4988,6 @@
       "body": "13.54 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/komik/dr-shin-seonhan-the-doctor-who-sees-the-future",
       "ts": 1796712889245
-    },
-    {
-      "id": "2eab659251",
-      "type": "komik",
-      "title": "Komik baru: DANDADAN",
-      "body": "13.54 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/962548-dandadan",
-      "ts": 1796712887570
     }
   ],
   "seen": {
