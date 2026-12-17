@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "be6d7a0bc9",
+      "type": "anime",
+      "title": "Anime baru: Fresh Precure!",
+      "body": "Fresh Precure! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fresh-precure-sub-indo",
+      "ts": 1797525945017,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmZhNzZhOGJmMTYwNWIxOGQ4YjcyZjQud2VicA&s=XPXOV_sznsnjr7F0nV0vc-6NQzoQoPt_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "969c0937ce",
       "type": "anime",
       "title": "Anime baru: Go! Princess Precure",
@@ -5072,16 +5082,6 @@
       "href": "/anime/welsh-shedar-yqahut",
       "ts": 1796996166764,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg5NS1PZng0RlNLRmE0Q1EuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b4ca6f6714",
-      "type": "anime",
-      "title": "Anime baru: Devils' Crest",
-      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime/devils-crest-nycpn4",
-      "ts": 1796996164988,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
       "tag": "Anime baru"
     }
   ],
