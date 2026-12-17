@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d09a40bead",
+      "type": "komik",
+      "title": "Komik baru: Baby Trouble Maker",
+      "body": "Baby Trouble Maker sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/baby-trouble-maker",
+      "ts": 1797516337797,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstVGhlLUJyYXR0eS1MYWR5LVRocm93cy1hLVRhbnRydW0tMjEyeDMxOS5wbmc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7e8e6a9ce3",
       "type": "komik",
       "title": "Komik baru: Age of Terror",
@@ -5086,16 +5096,6 @@
       "href": "/komik/solo-leveling-ragnarok",
       "ts": 1796851240411,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvS29taWstU29sby1MZXZlbGluZy1SYWduYXJvay0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f41ec04dad",
-      "type": "komik",
-      "title": "Komik baru: Colorist",
-      "body": "Colorist sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/colorist",
-      "ts": 1796851237116,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
