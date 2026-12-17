@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "dbcd7ef41c",
+      "type": "komik",
+      "title": "Komik baru: Mijuku na Futari de Gozaimasu ga",
+      "body": "Mijuku na Futari de Gozaimasu ga Chapter 147 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/mijuku-na-futari-de-gozaimasu-ga?src=komikstation",
+      "ts": 1797481961050,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/11/Mijuku-na-Futari-de-Gozaimasu-ga-Vol-14-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 147"
+    },
+    {
       "id": "4e8241e882",
       "type": "komik",
       "title": "Komik baru: Honzuki no Gekokujou Part 4",
@@ -4838,14 +4849,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-part-2-sub-indo",
       "ts": 1796562253936
-    },
-    {
-      "id": "9274e54bd0",
-      "type": "anime",
-      "title": "Anime baru: Ao Ashi Season 2",
-      "body": "Ketuk untuk membuka.",
-      "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
-      "ts": 1796562252196
     }
   ],
   "seen": {
