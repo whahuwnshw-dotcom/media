@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a61990a133",
+      "type": "komik",
+      "title": "Komik baru: We’re Not a Couple!",
+      "body": "We’re Not a Couple! Chapter 25 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/were-not-a-couple?src=komikstation",
+      "ts": 1797546341083,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Were-Not-a-Couple-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 25"
+    },
+    {
       "id": "e46674dd87",
       "type": "komik",
       "title": "Komik baru: When a Genius Employee Crosses the Line",
@@ -5053,16 +5064,6 @@
       "href": "/anime-indo/detail/6489",
       "ts": 1797429652930,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNWFlOTQ0MWNjMGEzNWJhZThhNmZlYjhhYTVhMTJhMmIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "86e3092569",
-      "type": "anime",
-      "title": "Baru tayang: Sasaki to Pii-chan Season 2",
-      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6495",
-      "ts": 1797427545222,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTQ1ZjcwOGI3ODJjZGQzZGI0Y2IyNWM3ZGY5ZTY1YWMuanBn",
       "tag": "Baru tayang"
     }
   ],
