@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e1ca20c82c",
+      "type": "anime",
+      "title": "Anime baru: Tianming Da Zhuzai",
+      "body": "Tianming Da Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tianming-da-zhuzai-ona-sub-indo",
+      "ts": 1797538238139,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGVkNmMyNjZmYWQ5NTNhYzliZDMxZGUud2VicA&s=HwuPL0jM3ESC3FkYfl3HeTwfaPQBsW8V",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7391f11d09",
       "type": "anime",
       "title": "Anime baru: Boku no Hero Academia 4",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6561",
       "ts": 1797084054213,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWRiNmI3YTMyMmYwZGVlMjYwZWNmOGM4ODdkNWIzNzkuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "5dcf71b3b2",
-      "type": "anime",
-      "title": "Baru tayang: Romelia Senki",
-      "body": "Romelia Senki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6609",
-      "ts": 1797081637208,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzE2YTY4MTg3ZDM2Njg1YjM0ZDYxM2E2NDczNjc5N2IuanBn",
       "tag": "Baru tayang"
     }
   ],
