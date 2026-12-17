@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "172fad3f0b",
+      "type": "drama",
+      "title": "Drama baru: Nine to Six Episode 8",
+      "body": "Nine to Six Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.nine-to-six",
+      "ts": 1797523838634,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795621385-6077-VBXpEO_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "0f6c7d64f4",
       "type": "anime",
       "title": "Anime baru: Tribe Cool Crew",
@@ -5075,16 +5086,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 10"
-    },
-    {
-      "id": "e0b2c9b05d",
-      "type": "anime",
-      "title": "Anime baru: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fx-senshi-kurumi-chan-sub-indo",
-      "ts": 1796911247708,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmMzNGYwMGFiNTE1NGE0YWY2MzZkM2UuanBn&s=VcjlUFHQI1t4zeucsUAC7UPiSUip4Xgw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
