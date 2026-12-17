@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f04429104",
+      "type": "anime",
+      "title": "Anime baru: Kuromajo-san ga Tooru!!",
+      "body": "Kuromajo-san ga Tooru!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuromajo-san-ga-tooru-sub-indo",
+      "ts": 1797515144683,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMTA5YjViZWFmZWE5ZjIxNjcxMDNjYWYud2VicA&s=6oMx4rr-8ole-BrhG4KQrlPsrFhbqF-d",
+      "tag": "Anime baru"
+    },
+    {
       "id": "32f3338046",
       "type": "komik",
       "title": "Komik baru: Morino-san Darugaramu",
@@ -5082,16 +5092,6 @@
       "href": "/komik/colorist",
       "ts": 1796846134993,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e0be378c92",
-      "type": "komik",
-      "title": "Komik baru: The Academy’s Weapon Replicator",
-      "body": "The Academy’s Weapon Replicator sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-academys-weapon-replicator",
-      "ts": 1796845842338,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
