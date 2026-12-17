@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a3f0d23715",
+      "type": "anime",
+      "title": "Anime baru: Junzi Wu Ji",
+      "body": "Junzi Wu Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/junzi-wu-ji-ona-sub-indo",
+      "ts": 1797496838536,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2FkNTYyZDg2NGFkNjkxNTkxNmNhZGMud2VicA&s=SEbDOKv6VsSWbpNd6Cvj0_kSIBHMFepT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7d2fafb10b",
       "type": "anime",
       "title": "Anime baru: Ling Long Part 2",
@@ -5089,16 +5099,6 @@
       "ts": 1796752241945,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNzgwOS1jcFM3Q0F5ak43aVAuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "754027f0aa",
-      "type": "komik",
-      "title": "Komik baru: Turns Out to Be a Third-Generation Chaebol",
-      "body": "Turns Out to Be a Third-Generation Chaebol sudah tersedia, tonton sekarang!",
-      "href": "/komik/turns-out-to-be-a-third-generation-chaebol",
-      "ts": 1796752236624,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVHVybnMtT3V0LXRvLUJlLWEtVGhpcmQtR2VuZXJhdGlvbi1DaGFlYm9sLTIyMHgzMTkuanBn",
-      "tag": "Komik baru"
     }
   ],
   "seen": {
