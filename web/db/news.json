@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8d62cf9afb",
+      "type": "drama",
+      "title": "Drama baru: Idol’s Table Episode 11",
+      "body": "Idol’s Table Episode 11 Episode 11 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.idols-table",
+      "ts": 1797497442245,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792661906-9333-lBvJrL_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 11"
+    },
+    {
       "id": "348dcfdc81",
       "type": "drama",
       "title": "Drama baru: Beast Games Season 3 Episode 1",
@@ -5090,16 +5101,6 @@
       "ts": 1796757636685,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVGhlLUFwb2NhbHlwc2UtTmVlZHMtYS1Qcm8tMjIzeDMxOS5wbmc",
       "tag": "Komik baru"
-    },
-    {
-      "id": "60ecddc880",
-      "type": "anime",
-      "title": "Baru tayang: Dark Machine: The Animation",
-      "body": "Dark Machine: The Animation sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6633",
-      "ts": 1796755236720,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2ZjYmNjOGFjNDcxNGExNzU5ZWRlN2JmNDBmMDUwNzUuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
