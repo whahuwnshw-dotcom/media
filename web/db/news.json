@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e2ed043af",
+      "type": "anime",
+      "title": "Anime baru: Kuruneko",
+      "body": "Kuruneko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuruneko-sub-indo",
+      "ts": 1797525056139,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMGQ4NzZkZTUyMzEzYjljM2NjNGIwMTMud2VicA&s=9fDpCDzpj_jYuYWovQo6cRvAGdXTbRNJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4bc62983b5",
       "type": "anime",
       "title": "Anime baru: Xiao Motou Baolu La!",
@@ -5078,16 +5088,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/07/When-a-Genius-Employee-Crosses-the-Line-231x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 71"
-    },
-    {
-      "id": "9d393d09f0",
-      "type": "komik",
-      "title": "Komik baru: Scoring the Sacred Body of the Ancients from the Get-go",
-      "body": "Scoring the Sacred Body of the Ancients from the Get-go sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/scoring-the-sacred-body-of-the-ancients-from-the-get-go",
-      "ts": 1796996145538,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvS29taWstU2NvcmluZy10aGUtU2FjcmVkLUJvZHktb2YtdGhlLUFuY2llbnRzLWZyb20tdGhlLUdldC1nby0yMzZ4MzE1LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
