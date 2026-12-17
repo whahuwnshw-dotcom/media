@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9652deb185",
+      "type": "komik",
+      "title": "Komik baru: Zero Chronicle of the Nine Cloud Dreams",
+      "body": "Zero Chronicle of the Nine Cloud Dreams sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/zero-chronicle-of-the-nine-cloud-dreams",
+      "ts": 1797517541214,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MDI5My9lZjQ2MzRjMC0wNzMzLTQ5Y2MtYWIyNS0xYTliNGUwZWU3MzAva29taWstemVyby1jaHJvbmljbGUtb2YtdGhlLW5pbmUtY2xvdWQtZHJlYW1zLTIyMXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "db9a277762",
       "type": "komik",
       "title": "Komik baru: Sonna, 14-sai.",
@@ -5082,17 +5092,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/05/The-Perks-of-Being-a-Villainess-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 113"
-    },
-    {
-      "id": "b5ea3014d3",
-      "type": "komik",
-      "title": "Komik baru: Wind Breaker (NII Satoru)",
-      "body": "Wind Breaker (NII Satoru) Chapter 238 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/wind-breaker-nii-satoru?src=komikstation",
-      "ts": 1796865639889,
-      "thumb": "https://komikstation.org/wp-content/uploads/2022/11/Wind-Breaker-NII-Satoru-201x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 238"
     }
   ],
   "seen": {
