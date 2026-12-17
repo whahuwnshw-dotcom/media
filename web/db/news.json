@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c36baeffef",
+      "type": "komik",
+      "title": "Komik baru: Dr. Shin Seonhan: The Doctor Who Sees the Future",
+      "body": "Dr. Shin Seonhan: The Doctor Who Sees the Future sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/dr-shin-seonhan-the-doctor-who-sees-the-future",
+      "ts": 1797527139517,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NDA2NS8zNjU5ZTQ0OS02MWViLTQ3ZGYtOGMzNy00MjU1MjY2MGUwMTAva29taWstZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fe7e3e52c4",
       "type": "komik",
       "title": "Komik baru: Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
@@ -5068,17 +5078,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
       "tag": "Anime baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "b94a5cd0f1",
-      "type": "anime",
-      "title": "Baru tayang: Demons' Crest",
-      "body": "Demons' Crest Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3267",
-      "ts": 1796997648192,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
-      "tag": "Baru tayang",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
