@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a6318cfdcd",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits: Brave",
+      "body": "Battle Spirits: Brave sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battle-spirits-brave-sub-indo",
+      "ts": 1797527147063,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWUyNTlmYmU4YjNkYjBlY2I5NTM4NDkud2VicA&s=bL4SiaiOZzfwaxJzehhytLVh1Ay724Q1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59a695a4ee",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797001250058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "90af039e0d",
-      "type": "anime",
-      "title": "Anime baru: Bad Girl",
-      "body": "Bad Girl sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bad-girl-sub-indo",
-      "ts": 1796998541951,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDI3YzAyZTdiYzhlYzBlMDBlYTU1ZjEuanBn&s=ynWHAd8_P3hv-ScD7PBI_GVHlz4N6oHl",
       "tag": "Anime baru"
     }
   ],
