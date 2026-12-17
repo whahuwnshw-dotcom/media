@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f07b7890ab",
+      "type": "drama",
+      "title": "Drama baru: Dokter jenius tunawisma ajaib",
+      "body": "Dokter jenius tunawisma ajaib Episode 6 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714755533358060551",
+      "ts": 1797490846892,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/978ae96c670a4b47aa6c27140b640807~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2b3cb4d2&x-expires=1797577200&x-signature=H8%2FS3AB5qERyy%2FjduDPZEu3akXc%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 6"
+    },
+    {
       "id": "a72f6d0c91",
       "type": "anime",
       "title": "Anime baru: Koupen-chan",
@@ -5025,14 +5036,6 @@
       "body": "20.30 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/detail/6532",
       "ts": 1796736641365
-    },
-    {
-      "id": "063d348606",
-      "type": "komik",
-      "title": "Komik baru: KAMUDO - Kaze no Kamudo",
-      "body": "20.20 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/kamudo-kaze-no-kamudo",
-      "ts": 1796736041702
     }
   ],
   "seen": {
