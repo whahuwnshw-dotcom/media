@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a7698d65c",
+      "type": "komik",
+      "title": "Komik baru: Hello? Veterinarian",
+      "body": "Hello? Veterinarian sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/hello-veterinarian",
+      "ts": 1797489050276,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMDg0Ni8xMjVlYTI3Mi1mMjM3LTQ5MGEtYWY5OC1lMDkwOTRmNDhlMjYva29taWstaGVsbG8tdmV0ZXJpbmFyaWFuLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d0579bf091",
       "type": "komik",
       "title": "Komik baru: Divine Beast Kindergarten",
@@ -4980,14 +4990,6 @@
       "body": "14.19 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/arifureta-shokugyou-de-sekai-saikyou-season-3-sub-indo",
       "ts": 1796714346207
-    },
-    {
-      "id": "f92198daad",
-      "type": "komik",
-      "title": "Komik baru: Dr. Shin Seonhan: The Doctor Who Sees the Future",
-      "body": "13.54 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/dr-shin-seonhan-the-doctor-who-sees-the-future",
-      "ts": 1796712889245
     }
   ],
   "seen": {
