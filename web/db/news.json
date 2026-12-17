@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "518317de4f",
+      "type": "anime",
+      "title": "Anime baru: Yoru wa Neko to Issho Season 3",
+      "body": "Yoru wa Neko to Issho Season 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yoru-wa-neko-to-issho-season-3-ona-sub-indo",
+      "ts": 1797537937694,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2M3MDA0ZmY1YzUyZDNhZDVjMTVlYzEud2VicA&s=zHKi1WWNuur0xJhaE5uJPwnUbviRGJm4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dc1e6e32cc",
       "type": "anime",
       "title": "Baru tayang: Koori no jouheki season 2",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6544",
       "ts": 1797081630141,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNTg3MmY3ZmVhMjEwOGFiOTNlZDQ5YWM2MzczYTYzMDYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "ddc5639ab2",
-      "type": "anime",
-      "title": "Baru tayang: Detective Conan",
-      "body": "Detective Conan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/1755",
-      "ts": 1797078046362,
-      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZhZmM2NjIxOThkNmM1MGFmMWY2ZTVhNjY5YjI2OGNkLmpwZw",
       "tag": "Baru tayang"
     }
   ],
