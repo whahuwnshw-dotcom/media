@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef62a5dfb7",
+      "type": "anime",
+      "title": "Anime baru: Golden Time",
+      "body": "Golden Time sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-time-sub-indo",
+      "ts": 1797540342495,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODczYWViMzVjZTg4NTdjZjc5M2E0M2YuanBn&s=m1ov0sIkDRnizl8VFkm63Rm8yOLjMnOX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4833f97fee",
       "type": "anime",
       "title": "Anime baru: Hachimitsu to Clover",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6572",
       "ts": 1797172845783,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMGNlNzQyZWUxNzk4MzM0ZDE4NmM5NWNhNTBmM2NiNTYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "9884acb45f",
-      "type": "anime",
-      "title": "Baru tayang: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6103",
-      "ts": 1797169545765,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvODMzZDc1MTEwZmI5NTNjZjg0ZWFkNWEyYzdmNDM5MGUuanBn",
       "tag": "Baru tayang"
     }
   ],
