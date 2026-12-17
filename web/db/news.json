@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1e976a5707",
+      "type": "komik",
+      "title": "Komik baru: Honzuki no Gekokujou Part 4",
+      "body": "Honzuki no Gekokujou Part 4 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/honzuki-no-gekokujou-part-4",
+      "ts": 1797481987119,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvS29taWstSG9uenVraS1uby1HZWtva3Vqb3UtUGFydC00LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "b5a5f71844",
       "type": "komik",
       "title": "Komik baru: I Took Over the Academy With a Single Sashimi Knife",
@@ -4872,14 +4882,6 @@
       "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/komik/who-let-him-cultivate?src=komikstation",
       "ts": 1796611039036
-    },
-    {
-      "id": "06388aa6fd",
-      "type": "komik",
-      "title": "Komik baru: You Get Dumb When You’re in Love · Chapter 34",
-      "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/komik/you-get-dumb-when-youre-in-love?src=komikstation",
-      "ts": 1796611034403
     }
   ],
   "seen": {
