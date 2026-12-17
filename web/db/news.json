@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8cdc81d547",
+      "type": "anime",
+      "title": "Anime baru: Sousou no Frieren 2nd Season",
+      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
+      "ts": 1797519339534,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27ed1245b4",
       "type": "anime",
       "title": "Anime baru: Jewelpet Kira☆Deco!",
@@ -5076,17 +5086,6 @@
       "ts": 1796880038310,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9lNzUzYjY2Zi1mYjQ1LTRhNzMtZmNlZS04OTBjMGQzMTFkZDYud2VicA&s=HVOQ5mp4XiGZ4X1wqPZSBiruQO7Jfit0",
       "tag": "Anime baru"
-    },
-    {
-      "id": "323d374931",
-      "type": "donghua",
-      "title": "Donghua baru: The Guardian of Daxia",
-      "body": "The Guardian of Daxia Ongoing sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/donghua/detail/the-guardian-of-daxia",
-      "ts": 1796877937099,
-      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvVGhlLUd1YXJkaWFuLW9mLURheGlhLndlYnA",
-      "tag": "Donghua · Server 1",
-      "ep": "Ongoing"
     }
   ],
   "seen": {
