@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "e373abf18e",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797550845391,
+      "tag": "Anime baru"
+    },
+    {
       "id": "82878bf89e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5041,17 +5050,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791425403781-zihb3g31.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "0bc370cabd",
-      "type": "anime",
-      "title": "Baru tayang: TETSURYO! meet with Tetsudou Musume",
-      "body": "TETSURYO! meet with Tetsudou Musume Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2819",
-      "ts": 1797481996818,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789911973535-zn42qtz3.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
