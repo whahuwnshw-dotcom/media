@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f888cbc19a",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797539738032,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "40a3b4cc21",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5058,16 +5068,6 @@
       "ts": 1797150943321,
       "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL3Bvc3Rlci8xNzk3MTUwMzc4X2FlYjcxOWViN2UzMi5qcGc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b5fc3bd163",
-      "type": "anime",
-      "title": "Baru tayang: Ao no Hako Season 2",
-      "body": "Ao no Hako Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6486",
-      "ts": 1797150650270,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzI0NWM3OTU4MGViYmYwYjliNzUyMDRiZWM5MGFlM2EuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
