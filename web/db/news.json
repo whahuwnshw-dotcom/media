@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "50f987a403",
+      "type": "drama",
+      "title": "Drama baru: Yunchu’s Vengeance Episode 22",
+      "body": "Yunchu’s Vengeance Episode 22 Episode 22 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.yunchus-vengeance",
+      "ts": 1797514536429,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 22"
+    },
+    {
       "id": "42a1932dff",
       "type": "drama",
       "title": "Drama baru: Yunchu’s Vengeance Episode 20",
@@ -5080,16 +5091,6 @@
       "href": "/komik/the-academys-weapon-replicator",
       "ts": 1796845245675,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a2b698a0e2",
-      "type": "komik",
-      "title": "Komik baru: Genius Hitter Hits Fastball",
-      "body": "Genius Hitter Hits Fastball sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/genius-hitter-hits-fastball",
-      "ts": 1796845243565,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
