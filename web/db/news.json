@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "e5c79ba5e2",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797541535583,
+      "tag": "Anime baru"
+    },
+    {
       "id": "6aa9af1475",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5055,16 +5064,6 @@
       "href": "/anime-indo/detail/6171",
       "ts": 1797180346179,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "51d07a9785",
-      "type": "anime",
-      "title": "Baru tayang: Dragon Ball Super: Beerus",
-      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6494",
-      "ts": 1797178845273,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
       "tag": "Baru tayang"
     }
   ],
