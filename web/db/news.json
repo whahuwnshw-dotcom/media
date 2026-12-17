@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5196856883",
+      "type": "anime",
+      "title": "Anime baru: Dandivine",
+      "body": "Dandivine sudah tersedia, tonton sekarang!",
+      "href": "/anime/dandivine-93d9fv",
+      "ts": 1797481975882,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzA2OC1hRlNlZGtZNWJRNG0ucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d4d18c5230",
       "type": "anime",
       "title": "Anime baru: A Returner's Magic Should be Special Season 2",
@@ -4860,14 +4870,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/komik/who-let-him-cultivate?src=komikstation",
       "ts": 1796587782199
-    },
-    {
-      "id": "45b0153a4e",
-      "type": "komik",
-      "title": "Komik baru: You Get Dumb When You’re in Love",
-      "body": "Ketuk untuk membuka.",
-      "href": "/komik/you-get-dumb-when-youre-in-love?src=komikstation",
-      "ts": 1796587779427
     }
   ],
   "seen": {
