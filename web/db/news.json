@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6aa9af1475",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797541252784,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b3eb6c042",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/detail/6494",
       "ts": 1797178845273,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "93d09f96bb",
-      "type": "anime",
-      "title": "Baru tayang: Tank Chair",
-      "body": "Tank Chair sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6615",
-      "ts": 1797177658006,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzk4MDFlZmQ0NTY4ZGRkNGE5ZTNjYWUyNzhkZDdiNjYuanBn",
       "tag": "Baru tayang"
     }
   ],
