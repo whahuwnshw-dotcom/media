@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5780eed0b1",
+      "type": "anime",
+      "title": "Anime baru: Jungle wa Itsumo Hare nochi Guu",
+      "body": "Jungle wa Itsumo Hare nochi Guu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jungle-wa-itsumo-hare-nochi-guu-sub-indo",
+      "ts": 1797551140485,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODhlMjZiYzQ3ZTBkODlkYjk3N2EzOWEud2VicA&s=1bpavwaPII3hyX1xw8EB5nWZ94eV1k4b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "811eede7e8",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5037,17 +5047,6 @@
       "ts": 1797482135593,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDIwNTRiZmUzZWQ1ZGFhZmVkZGI0ZTIud2VicA&s=FeKM8rAxLS3vTObXtUDlNnuDrr0gzCjM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "59f938371a",
-      "type": "anime",
-      "title": "Baru tayang: Juuou Mujin Dandivine",
-      "body": "Juuou Mujin Dandivine Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2785",
-      "ts": 1797482000409,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
