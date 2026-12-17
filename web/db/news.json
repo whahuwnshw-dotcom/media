@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8545a9dbe4",
+      "type": "komik",
+      "title": "Komik baru: I Took Over the Academy With a Single Sashimi Knife",
+      "body": "I Took Over the Academy With a Single Sashimi Knife sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-took-over-the-academy-with-a-single-sashimi-knife",
+      "ts": 1797481957437,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzk1NC9lOWRkZTgzMi03ODI0LTRjZGYtOTcxOS04Y2VlNWQ4NTFmMGUva29taWstaS10b29rLW92ZXItdGhlLWFjYWRlbXktd2l0aC1hLXNpbmdsZS1zYXNoaW1pLWtuaWZlLTIyMXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f85a0ab4c9",
       "type": "komik",
       "title": "Komik baru: A Disaster-Class Hero Has Returned",
@@ -4834,14 +4844,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/soul-buster-sub-indo",
       "ts": 1796562248819
-    },
-    {
-      "id": "7140db6f50",
-      "type": "admin",
-      "title": "Anime account",
-      "body": "Anime telah tersedia",
-      "href": "/",
-      "ts": 1796192001819
     }
   ],
   "seen": {
