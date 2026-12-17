@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e575ad3f48",
+      "type": "anime",
+      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
+      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
+      "ts": 1797533737013,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "52526a2c01",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5061,16 +5071,6 @@
       "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
       "ts": 1797009936716,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a228948e55",
-      "type": "komik",
-      "title": "Komik baru: Suterareta Moto Kishidanchou no Ossan, Henkyou de Shinguru Maza",
-      "body": "Suterareta Moto Kishidanchou no Ossan, Henkyou de Shinguru Maza sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/suterareta-moto-kishidanchou-no-ossan-henkyou-de-shinguru-maza",
-      "ts": 1797009934953,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0Ni9hZDlmM2FkZS1kZmQwLTQxNDQtOTk1Yy1kZmU0ODM2MDE5OTkva29taWstc3V0ZXJhcmV0YS1tb3RvLWtpc2hpZGFuY2hvdS1uby1vc3Nhbi1oZW5reW91LWRlLXNoaW5ndXJ1LW1hemEtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
