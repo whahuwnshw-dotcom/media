@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "969c0937ce",
+      "type": "anime",
+      "title": "Anime baru: Go! Princess Precure",
+      "body": "Go! Princess Precure sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/go-princess-precure-sub-indo",
+      "ts": 1797525649469,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGY2NDk0ZmU3NzM2NDM0ZTg5MzU5ZjYud2VicA&s=Vch-om-U4Xe3mjPzlvrDgKyujTeUlA3S",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4764af7c7a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5073,17 +5083,6 @@
       "ts": 1796996164988,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "185ffd6e9e",
-      "type": "donghua",
-      "title": "Donghua baru: The Great Ruler Chibi: Kota Kecil Great Qian Episode 41 Subtitle Indonesia",
-      "body": "The Great Ruler Chibi: Kota Kecil Great Qian Episode 41 Subtitle Indonesia Episode 41 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/donghua2/detail/the-great-ruler-chibi-kota-kecil-great-qian-episode-41-subtitle-indonesia",
-      "ts": 1796996162912,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
-      "tag": "Donghua · Server 2",
-      "ep": "Episode 41"
     }
   ],
   "seen": {
