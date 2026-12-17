@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe7e3e52c4",
+      "type": "komik",
+      "title": "Komik baru: Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
+      "body": "Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/gakuen-no-madonna-no-watanabe-san-ga-naze-ka-maishu-yotei-wo-kitekuru",
+      "ts": 1797527136209,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMjY5Mi82NzJiYTAxOC1lOGNmLTRhMzYtYTY1MC00NDc3MmYyNTFkYTEva29taWstZ2FrdWVuLW5vLW1hZG9ubmEtbm8td2F0YW5hYmUtc2FuLWdhLW5hemUta2EtbWFpc2h1LXlvdGVpLXdvLWtpdGVrdXJ1LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "9bbcce4afe",
       "type": "anime",
       "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
@@ -5069,17 +5079,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
       "tag": "Baru tayang",
       "ep": "Episode 6"
-    },
-    {
-      "id": "c9275fc737",
-      "type": "anime",
-      "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
-      "body": "Hyouken no Majutsushi ga Sekai wo Suberu II Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2773",
-      "ts": 1796996189562,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
