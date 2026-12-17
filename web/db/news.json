@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "036ba4fe2a",
+      "type": "anime",
+      "title": "Anime baru: Aikatsu Planet!",
+      "body": "Aikatsu Planet! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aikatsu-planet-sub-indo",
+      "ts": 1797538539747,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTJjMjk0NDg0ODNlYmMyYjBhZWZjNzIucG5n&s=IVtf4D5BnVoBsa9Fg3QSRSBvdfZcqrN9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "778b44d0ab",
       "type": "anime",
       "title": "Anime baru: Baby Steps",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/5090",
       "ts": 1797092146605,
       "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyL2JjZTEzMDI2M2U5NGNmZjFhOTA3ZGIyZWMzOGIzYmE1LmpwZw",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "dc7951cd9e",
-      "type": "anime",
-      "title": "Baru tayang: #Zombie Sagashitemasu",
-      "body": "#Zombie Sagashitemasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6611",
-      "ts": 1797090045543,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWQ4YTRmZjllNzQzZTI1ODMxNTUxYTgwNGQ3NzgzOGYuanBn",
       "tag": "Baru tayang"
     }
   ],
