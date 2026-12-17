@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6e7b5b6862",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797529548040,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "430bca563d",
       "type": "anime",
       "title": "Anime baru: Xie Wang Zhui Qi: Shennü Guilai",
@@ -5065,17 +5075,6 @@
       "ts": 1797006037441,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDY1MC1jQVFPelE4NEx3azgucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6aeff18f6a",
-      "type": "anime",
-      "title": "Baru tayang: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3012",
-      "ts": 1797005746406,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1791605795168-9a3a0xon.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
