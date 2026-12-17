@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "af685ac7f0",
+      "type": "anime",
+      "title": "Anime baru: Cong Hong Yue Kaishi",
+      "body": "Cong Hong Yue Kaishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cong-hong-yue-kaishi-ona-sub-indo",
+      "ts": 1797482135593,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDIwNTRiZmUzZWQ1ZGFhZmVkZGI0ZTIud2VicA&s=FeKM8rAxLS3vTObXtUDlNnuDrr0gzCjM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59f938371a",
       "type": "anime",
       "title": "Baru tayang: Juuou Mujin Dandivine",
@@ -4898,14 +4908,6 @@
       "body": "14.39 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/hametsu-no-oukoku-sub-indo",
       "ts": 1796629175311
-    },
-    {
-      "id": "37263e5b9d",
-      "type": "anime",
-      "title": "Anime baru: Jitsu wa Ore, Saikyou Deshita?",
-      "body": "14.39 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/jitsu-wa-ore-saikyou-deshita-sub-indo",
-      "ts": 1796629173638
     }
   ],
   "seen": {
