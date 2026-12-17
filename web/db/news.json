@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d7cfd0a60",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797503737701,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "669f31f01f",
       "type": "anime",
       "title": "Anime baru: Simoun",
@@ -5087,16 +5097,6 @@
       "href": "/komik/orcsen-oukokushi-yaban-na-orc-no-kuni-wa-ikanishite-heiwa-na-elf-no-kuni-wo-yakiharau-ni-itatta-ka",
       "ts": 1796820041661,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODE4MS8zOTViOWJjZi02M2EyLTQ5NWUtOWIxYy1hMjg5YzdmODBiMTIva29taWstb3Jjc2VuLW91a29rdXNoaS15YWJhbi1uYS1vcmMtbm8ta3VuaS13YS1pa2FuaXNoaXRlLWhlaXdhLW5hLWVsZi1uby1rdW5pLXdvLXlha2loYXJhdS1uaS1pdGF0dGEta2EtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "b52c5efb7b",
-      "type": "komik",
-      "title": "Komik baru: Oshi no Teki ni Natta node",
-      "body": "Oshi no Teki ni Natta node sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/oshi-no-teki-ni-natta-node",
-      "ts": 1796820039926,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5OTcyOS8wODgzOWI0MC1kNmYxLTQ1ODctYmZhZS1iZGU4YmFmZTAwZDcva29taWstb3NoaS1uby10ZWtpLW5pLW5hdHRhLW5vZGUtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
