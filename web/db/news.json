@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d61dae7538",
+      "type": "anime",
+      "title": "Anime baru: Pocket Monsters XY&Z",
+      "body": "Pocket Monsters XY&Z sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pocket-monsters-xy-z-sub-indo",
+      "ts": 1797533738923,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDBiNGQ3OGU2ZTIwZGE4NzgwMzIxMDMud2VicA&s=jeMO3VCoOptX4mN-bzA-Dqsmbm21kIwv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e575ad3f48",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5062,16 +5072,6 @@
       "ts": 1797009938619,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvM2RiNDY0ZjZlYmRmMzA1N2IwYWIyZWZjYzg0NDk5OGYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "3cb733d10a",
-      "type": "komik",
-      "title": "Komik baru: Third-Rate Martial Family Becomes the Best Under Heaven",
-      "body": "Third-Rate Martial Family Becomes the Best Under Heaven sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
-      "ts": 1797009936716,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
