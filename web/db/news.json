@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "348dcfdc81",
+      "type": "drama",
+      "title": "Drama baru: Beast Games Season 3 Episode 1",
+      "body": "Beast Games Season 3 Episode 1 Episode 1 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.beast-games-season-3",
+      "ts": 1797497440319,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497263-6549-MV5BOWFjNjQ3OTEtZjA4Ni00NzMzLWI5NWQtOTkzNjU2NDRjMzY4XkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 1"
+    },
+    {
       "id": "9397cba118",
       "type": "anime",
       "title": "Anime baru: Ban Shen Zhi Jing",
@@ -5089,17 +5100,6 @@
       "ts": 1796755236720,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2ZjYmNjOGFjNDcxNGExNzU5ZWRlN2JmNDBmMDUwNzUuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "1c66c3459f",
-      "type": "anime",
-      "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
-      "body": "Chitose-kun wa Ramune Bin no Naka 2nd Cour Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2732",
-      "ts": 1796754334743,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
