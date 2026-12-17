@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "be8f8cce51",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797540935592,
+      "tag": "Anime baru"
+    },
+    {
       "id": "b435f24ed8",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5056,16 +5065,6 @@
       "href": "/anime-indo/detail/6610",
       "ts": 1797174946659,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNzJmZWJjNzNmMDc0OWJmMzYyNzVmODU2ZTdjMDdlYTAuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b5094455f3",
-      "type": "anime",
-      "title": "Baru tayang: Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "body": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6601",
-      "ts": 1797174646430,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM1ZGMxMDM4MzNkYjk1MTA3N2EwMGE5ZWU0NDVhMjIuanBn",
       "tag": "Baru tayang"
     }
   ],
