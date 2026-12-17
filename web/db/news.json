@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "afeb1a99c3",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797547845748,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0d7294327c",
       "type": "anime",
       "title": "Anime baru: Fight Ippatsu! Juuden-chan!!",
@@ -5049,17 +5059,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
       "tag": "Donghua",
       "ep": "Episode 26"
-    },
-    {
-      "id": "6362ef3c69",
-      "type": "donghua",
-      "title": "Donghua baru: Oriental Martial Academy Episode 23 Subtitle Indonesia",
-      "body": "Oriental Martial Academy Episode 23 Subtitle Indonesia Episode 23 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/oriental-martial-academy-episode-23-subtitle-indonesia",
-      "ts": 1797481967163,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Oriental-Master-Academy.webp",
-      "tag": "Donghua",
-      "ep": "Episode 23"
     }
   ],
   "seen": {
