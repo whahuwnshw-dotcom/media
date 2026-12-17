@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "13db47f113",
+      "type": "anime",
+      "title": "Anime baru: TETSURYO! Meet With Tetsudou Musume",
+      "body": "TETSURYO! Meet With Tetsudou Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime/tetsuryo-meet-with-tetsudou-musume-gg7ywm",
+      "ts": 1797524740090,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTU5NC1tb1lLemxmSUgwM1UuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "db113c1aad",
       "type": "drama",
       "title": "Drama baru: Loveless Heroine Episode 6",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/detail/6543",
       "ts": 1796923247071,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzU0ZWUwZTJkNTM1NThiOTAzZjNmYmZiYzI0NzMyMGYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b0de63c5cd",
-      "type": "anime",
-      "title": "Baru tayang: Kizu darake Seijo yori Houfuku wo Komete Season 2",
-      "body": "Kizu darake Seijo yori Houfuku wo Komete Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6630",
-      "ts": 1796922954641,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzYzMWFkMDdlMWZmZGI4MzcwZDBkMjcyMWEyYjY2YTcuanBn",
       "tag": "Baru tayang"
     }
   ],
