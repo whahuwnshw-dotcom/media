@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a9a33edc4",
+      "type": "anime",
+      "title": "Anime baru: Mahou no Star Magical Emi",
+      "body": "Mahou no Star Magical Emi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahou-no-star-magical-emi-sub-indo",
+      "ts": 1797541247447,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGI3N2EwZjc4NTViMjViNWJlMGE4NDIud2VicA&s=S4QnjPVEiVpeOR3dVIZyEFEmT8ZiLQmL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "801ce80127",
       "type": "anime",
       "title": "Anime baru: Devilman",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/detail/6625",
       "ts": 1797177656148,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGU0MmEyZTQwMDhjZDlhY2YyZTU4NDExNmI1NGZiMzcuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "41f207922e",
-      "type": "anime",
-      "title": "Baru tayang: Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-      "body": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6492",
-      "ts": 1797175850853,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNTlmN2IxN2U5MWJiODVhMjBjN2JjMzYyOGE2NTQwOWMuanBn",
       "tag": "Baru tayang"
     }
   ],
