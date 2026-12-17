@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ce46b69be",
+      "type": "anime",
+      "title": "Anime baru: BONOBONO (2016)",
+      "body": "BONOBONO (2016) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bonobono-2016-sub-indo",
+      "ts": 1797509437495,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjM1YmYwMmIyNGQ3NzY5YmRhNjU0N2Qud2VicA&s=rJ-X4L2c7iZtACcAqxRST1qCqDcsC-Eq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "153bd0c57c",
       "type": "anime",
       "title": "Anime baru: I.CINNAMOROLL Animation",
@@ -5077,16 +5087,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783020127067-zyy8engi.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "aba011fb34",
-      "type": "anime",
-      "title": "Baru tayang: Juuou Mujin Dandivine",
-      "body": "Juuou Mujin Dandivine sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6642",
-      "ts": 1796838037160,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
