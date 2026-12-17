@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4911fec5c6",
+      "type": "anime",
+      "title": "Anime baru: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2776",
+      "ts": 1797516060697,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "de157109af",
       "type": "anime",
       "title": "Anime baru: Shendao Dizun",
@@ -5084,16 +5095,6 @@
       "href": "/komik/genius-hitter-hits-fastball",
       "ts": 1796850939701,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4981c87c57",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1796850937757,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
