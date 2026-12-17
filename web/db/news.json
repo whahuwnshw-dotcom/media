@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8227e532fe",
+      "type": "anime",
+      "title": "Baru tayang: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2776",
+      "ts": 1797516062691,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "4911fec5c6",
       "type": "anime",
       "title": "Anime baru: FX Senshi Kurumi-chan",
@@ -5085,16 +5096,6 @@
       "href": "/komik/the-academys-weapon-replicator",
       "ts": 1796850941571,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "0aee581e99",
-      "type": "komik",
-      "title": "Komik baru: Genius Hitter Hits Fastball",
-      "body": "Genius Hitter Hits Fastball sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/genius-hitter-hits-fastball",
-      "ts": 1796850939701,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
