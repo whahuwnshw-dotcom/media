@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c81e470fb9",
+      "type": "anime",
+      "title": "Anime baru: Tytania",
+      "body": "Tytania sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tytania-sub-indo",
+      "ts": 1797547538484,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ODQ1MTNkYzg3MTdhMWViMzkyZjQ5NTQud2VicA&s=6ndfIOH-pdUB37dBdflddIqoyfK0k6kb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0aeef5933d",
       "type": "anime",
       "title": "Anime baru: Shaonian Ge Xing: Xue Ran Tianqi Pian",
@@ -5052,17 +5062,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/04/Youre-the-Only-One-I-Can-See-207x300.png",
       "tag": "Komik · Server 2",
       "ep": "Chapter 41"
-    },
-    {
-      "id": "dbcd7ef41c",
-      "type": "komik",
-      "title": "Komik baru: Mijuku na Futari de Gozaimasu ga",
-      "body": "Mijuku na Futari de Gozaimasu ga Chapter 147 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/mijuku-na-futari-de-gozaimasu-ga?src=komikstation",
-      "ts": 1797481961050,
-      "thumb": "https://komikstation.org/wp-content/uploads/2018/11/Mijuku-na-Futari-de-Gozaimasu-ga-Vol-14-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 147"
     }
   ],
   "seen": {
