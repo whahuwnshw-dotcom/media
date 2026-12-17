@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e7c0fd1908",
+      "type": "drama",
+      "title": "Drama baru: Pernikahan kedua mantan nyesal",
+      "body": "Pernikahan kedua mantan nyesal Episode 69 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7716963996557087765",
+      "ts": 1797549340647,
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/e972317163e84feabc8e9b4044a84ad3~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=aeee2fc7&x-expires=1797634800&x-signature=L%2B9LssSQu%2BebGiTtTyZkYiRP8LQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 69"
+    },
+    {
       "id": "0c2b6c9dd3",
       "type": "anime",
       "title": "Anime baru: Kyouran Kazoku Nikki",
@@ -5046,16 +5057,6 @@
       "ts": 1797481983758,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE1NzMwOC80ZTlkODFjNi1jYTgyLTQxNWUtODdlYS1lNjM1MjFhZGUwNmEva29taWstYS1kaXNhc3Rlci1jbGFzcy1oZXJvLWhhcy1yZXR1cm5lZC0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "41602365a2",
-      "type": "anime",
-      "title": "Anime baru: Jian Lai 2",
-      "body": "Jian Lai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jian-lai-2-ona-sub-indo",
-      "ts": 1797481981032,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTMyMTc5OGRlZTMwMDM4MzliZWNjNzkud2VicA&s=AuJach7E7qpDG2XhcWnoNNt0Peeozzcs",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
