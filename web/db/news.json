@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b992509516",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797501037401,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d259ae493a",
       "type": "anime",
       "title": "Anime baru: Xin Shen Bang: Nezha Chonsheng",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/detail/6692",
       "ts": 1796795734167,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzcxLzE2MDI5MS53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ac9c617908",
-      "type": "anime",
-      "title": "Anime baru: Himekishi-sama no Himo",
-      "body": "Himekishi-sama no Himo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6691",
-      "ts": 1796795439613,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNzU1LzE2MDM2Mi53ZWJw",
       "tag": "Anime baru"
     }
   ],
