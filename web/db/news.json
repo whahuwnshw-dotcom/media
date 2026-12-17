@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3e319d2d8d",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797502538581,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24c63fa7e6",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5087,16 +5097,6 @@
       "href": "/komik/tsun-na-kanojo-no-futomomo",
       "ts": 1796799335767,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0MzU5NC82MzE1NDg5Ni0xYzg0LTRmNDgtOGNjYS1lODZkY2MwOTMxNzEva29taWstdHN1bi1uYS1rYW5vam8tbm8tZnV0b21vbW8tMjM2eDEzMi5qcGc",
-      "tag": "Komik baru"
-    },
-    {
-      "id": "e4dbd5b664",
-      "type": "komik",
-      "title": "Komik baru: Tsue to Tsurugi no Wistoria",
-      "body": "Tsue to Tsurugi no Wistoria sudah tersedia, tonton sekarang!",
-      "href": "/komik/364752-tsue-to-tsurugi-no-wistoria",
-      "ts": 1796799334003,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzcxMjIzLzFhNGY2ZDNjLWRjNDMtNDE3NS1iMGNmLWY2NzA5NTQ0N2ZiZi9rb21pay10c3VlLXRvLXRzdXJ1Z2ktbm8td2lzdG9yaWEtMjEzeDMxOS5qcGc",
       "tag": "Komik baru"
     }
   ],
