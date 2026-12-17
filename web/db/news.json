@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d7294327c",
+      "type": "anime",
+      "title": "Anime baru: Fight Ippatsu! Juuden-chan!!",
+      "body": "Fight Ippatsu! Juuden-chan!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fight-ippatsu-juuden-chan-sub-indo",
+      "ts": 1797547843813,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmIxNWFlYWIzNmViZDE2NTI5Y2M0NTIuanBn&s=fywqoPBsZvyz9MPX7kBGtc48bdujX9Mq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f560a7bec",
       "type": "anime",
       "title": "Anime baru: Tentai Senshi Sunred",
@@ -5050,17 +5060,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Oriental-Master-Academy.webp",
       "tag": "Donghua",
       "ep": "Episode 23"
-    },
-    {
-      "id": "3c84ba2404",
-      "type": "komik",
-      "title": "Komik baru: The Perks of Being a Villainess",
-      "body": "The Perks of Being a Villainess Chapter 114 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-perks-of-being-a-villainess?src=komikstation",
-      "ts": 1797481965416,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/05/The-Perks-of-Being-a-Villainess-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 114"
     }
   ],
   "seen": {
