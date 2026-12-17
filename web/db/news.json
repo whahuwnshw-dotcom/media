@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a000b87387",
+      "type": "komik",
+      "title": "Komik baru: Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
+      "body": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/though-im-a-homebody-i-found-myself-in-a-dark-captive-genre",
+      "ts": 1797527738971,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzNTg0OS81NDQyNTFkYi0yZWJlLTQyYjItYjkyZC1jNmM4Nzc1ZTA5YmIva29taWstdGhvdWdoLWltLWEtaG9tZWJvZHktaS1mb3VuZC1teXNlbGYtaW4tYS1kYXJrLWNhcHRpdmUtZ2VucmUtMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ac07754586",
       "type": "anime",
       "title": "Anime baru: Kizu darake Seijo yori Houfuku wo Komete Season 2",
@@ -5068,16 +5078,6 @@
       "ts": 1797003637118,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTIxZjVhZDZlYWY4NDc1OWU3NjRhYjk5NDI5OTJlYTIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "d00c0c504a",
-      "type": "anime",
-      "title": "Anime baru: Firefly Wedding",
-      "body": "Firefly Wedding sudah tersedia, tonton sekarang!",
-      "href": "/anime/firefly-wedding-8nay7n",
-      "ts": 1797003047902,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNTkwOS1ETTBmQXpOUXVsb2QuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
