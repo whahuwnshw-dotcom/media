@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63cbf3da35",
+      "type": "komik",
+      "title": "Komik baru: Lookism: Prison Wars",
+      "body": "Lookism: Prison Wars sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/lookism-prison-wars",
+      "ts": 1797493246564,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3MS9jMTM5ODJiMy05NWE1LTRlZjQtOWNhZC1mMjUxODYwNTUzMTgva29taWstbG9va2lzbS1wcmlzb24td2Fycy0yMzZ4MzA2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f3df591766",
       "type": "komik",
       "title": "Komik baru: Futari no Kyori no Hakari kata",
@@ -5067,14 +5077,6 @@
       "body": "22.45 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/komik/a-veteran-player-is-needed-in-the-apocalypse",
       "ts": 1796744736807
-    },
-    {
-      "id": "8272f7af89",
-      "type": "anime",
-      "title": "Anime baru: Magical★Explorer · Episode 11",
-      "body": "22.35 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/x/2955",
-      "ts": 1796744135989
     }
   ],
   "seen": {
