@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ca5c4bd797",
+      "type": "anime",
+      "title": "Anime baru: Aa! Megami-sama!: Chichaitte Koto wa Benri da ne",
+      "body": "Aa! Megami-sama!: Chichaitte Koto wa Benri da ne sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aa-megami-sama-chichaitte-koto-wa-benri-da-ne-sub-indo",
+      "ts": 1797533138459,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYyZDc1YTA4Mjk3ZGIxNTI3MzBhMjIud2VicA&s=2mVDMjpXtvSBxSd68CM5ZcTY_JK55vLD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9512af29be",
       "type": "anime",
       "title": "Anime baru: D.N.Angel",
@@ -5064,17 +5074,6 @@
       "ts": 1797009337888,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjQ4NWIzNzc0ZDgwOGZlOTQwMGE2YjMuanBn&s=pcpbm2-1KrMKh-MEhghk-Z60ljPQT256",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d7f7f11f66",
-      "type": "anime",
-      "title": "Baru tayang: Yasei no Last Boss ga Arawareta! 2nd Season",
-      "body": "Yasei no Last Boss ga Arawareta! 2nd Season Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2774",
-      "ts": 1797008448043,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789573078756-9h26ag29.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
