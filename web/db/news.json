@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "85e5afc891",
+      "type": "anime",
+      "title": "Anime baru: Tetsujin 28-gou (1980)",
+      "body": "Tetsujin 28-gou (1980) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tetsujin-28-gou-1980-sub-indo",
+      "ts": 1797521456471,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2E0ZWMzYmU4ZjllYmE3NzEwOTc4M2Qud2VicA&s=gKcBalJxeRT14iWsrpQ2jf1Y_48T8oEe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a616ffa1f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5076,16 +5086,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
       "tag": "Donghua · Server 2",
       "ep": "Episode 97"
-    },
-    {
-      "id": "4d978d8e20",
-      "type": "anime",
-      "title": "Anime baru: Masamune-kun no Revenge S2 R",
-      "body": "Masamune-kun no Revenge S2 R sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/masamune-kun-no-revenge-s2-r-sub-indo",
-      "ts": 1796895937959,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDcyMjU3NzI2MjAxNjU4ZDQ2YWFlZGQuanBn&s=Pk0zITa9HCR7eU6ERJIyj7FW_7jBOdTh",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
