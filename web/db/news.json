@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c43c348af6",
+      "type": "anime",
+      "title": "Anime baru: Man Huang Xian Jie",
+      "body": "Man Huang Xian Jie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/man-huang-xian-jie-ona-sub-indo",
+      "ts": 1797532537504,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTg1MTk3ZDg3MDc2YWNjNDIzMWMxNmIud2VicA&s=dn1FRA_lxVEb3_ZQpgnKp-TgFoloqhBo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a09ace8f6",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5065,16 +5075,6 @@
       "ts": 1797007843188,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjVhYWExMmVkNDI2YWVmOGMyYmE5ZDEyMzg5YmE4NjAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "844b424f9e",
-      "type": "anime",
-      "title": "Anime baru: Please Excuse My Younger Brothers",
-      "body": "Please Excuse My Younger Brothers sudah tersedia, tonton sekarang!",
-      "href": "/anime/please-excuse-my-younger-brothers-mbrt6h",
-      "ts": 1797007841215,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMzQ5MC1ZUVhpeW1VaURRTkEuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
