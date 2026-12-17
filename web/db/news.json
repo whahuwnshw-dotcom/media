@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9bbcce4afe",
+      "type": "anime",
+      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
+      "body": "Tokyo Revengers: Santen Sensou-hen Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2779",
+      "ts": 1797526855468,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610520993-k7m4ebbr.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "74afbcf52c",
       "type": "anime",
       "title": "Anime baru: Astro Boy Tetsuwan Atom",
@@ -5069,17 +5080,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 10"
-    },
-    {
-      "id": "4e209b2f4a",
-      "type": "donghua",
-      "title": "Baru tayang: Perfect World",
-      "body": "Perfect World Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/329",
-      "ts": 1796996187794,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
