@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "07c186ae63",
+      "type": "anime",
+      "title": "Anime baru: Ao no Miburo",
+      "body": "Ao no Miburo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-miburo-sub-indo",
+      "ts": 1797542142133,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Y2U2MTg0N2U1MTg3MWEwMmNkZWJmMzMuanBn&s=E70fRL0NcMinWEo8l5YxXx7kNAqUbWxO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fb2277c1d8",
       "type": "anime",
       "title": "Anime baru: Akatsuki no Yona",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/detail/6576",
       "ts": 1797181544276,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZGRhNGEyMzkzMzk3ZGQwZTA3ZDBkYTgyY2U3MjEwZGQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "d58bf9b41d",
-      "type": "anime",
-      "title": "Baru tayang: Soul Land 2: The Peerless Tang Clan",
-      "body": "Soul Land 2: The Peerless Tang Clan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6580",
-      "ts": 1797181258335,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWY2YWNlMjg1M2E4MDZiMWM2ZGZjNGEzM2E1ZGU1NDUuanBn",
       "tag": "Baru tayang"
     }
   ],
