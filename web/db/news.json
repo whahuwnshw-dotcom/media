@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "96a3972530",
+      "type": "anime",
+      "title": "Anime baru: Marie & Gali ver. 2.0",
+      "body": "Marie & Gali ver. 2.0 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marie-gali-ver-2-0-sub-indo",
+      "ts": 1797544851151,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTdmYWZkNDk3NDQwOTJmNDRmM2IyNGQud2VicA&s=4YLauWnd_9ibH6tOO6tARdL_jFF_kaU9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "357f32cadb",
       "type": "anime",
       "title": "Anime baru: Arad Senki: Slap Up Party",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/detail/6532",
       "ts": 1797351347981,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMyMjNmNWFiOTM1MzZkYmU0NTM0ZjU4NzZiOGQ3NDguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "1e6b718b0a",
-      "type": "anime",
-      "title": "Baru tayang: Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki",
-      "body": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru k",
-      "href": "/anime-indo/detail/6603",
-      "ts": 1797350456870,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTRlZjQ0YzhiNzg4MWRjYmFkNzVmMmI4MmMzZmYyMzAuanBn",
       "tag": "Baru tayang"
     }
   ],
