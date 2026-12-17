@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "034e7a01b0",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797532838997,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c43c348af6",
       "type": "anime",
       "title": "Anime baru: Man Huang Xian Jie",
@@ -5065,16 +5075,6 @@
       "ts": 1797008134802,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0Ni9hZDlmM2FkZS1kZmQwLTQxNDQtOTk1Yy1kZmU0ODM2MDE5OTkva29taWstc3V0ZXJhcmV0YS1tb3RvLWtpc2hpZGFuY2hvdS1uby1vc3Nhbi1oZW5reW91LWRlLXNoaW5ndXJ1LW1hemEtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "57fde8d966",
-      "type": "anime",
-      "title": "Baru tayang: Uchi no Otouto-domo ga Sumimasen",
-      "body": "Uchi no Otouto-domo ga Sumimasen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6463",
-      "ts": 1797007843188,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjVhYWExMmVkNDI2YWVmOGMyYmE5ZDEyMzg5YmE4NjAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
