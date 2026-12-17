@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "490b40c87b",
+      "type": "anime",
+      "title": "Anime baru: Jewelpet Twinkle☆",
+      "body": "Jewelpet Twinkle☆ sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jewelpet-twinkle-sub-indo",
+      "ts": 1797519038613,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzVjZTI5NmY2MmYxMzcxODJlMDk4OTAud2VicA&s=BEzbVTBMZGkETY7dldh4CCHx3YVVtydY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9e74148278",
       "type": "anime",
       "title": "Anime baru: Jewelpet Sunshine",
@@ -5079,16 +5089,6 @@
       "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvT3JpZW50YWwtTWFydGlhbC1BY2FkZW15LTc2OHgxMTUyLmpwZw",
       "tag": "Donghua · Server 1",
       "ep": "Ongoing"
-    },
-    {
-      "id": "87e75341a5",
-      "type": "komik",
-      "title": "Komik baru: The Academy’s Weapon Replicator",
-      "body": "The Academy’s Weapon Replicator sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-academys-weapon-replicator",
-      "ts": 1796874937712,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
