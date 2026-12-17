@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9512af29be",
+      "type": "anime",
+      "title": "Anime baru: D.N.Angel",
+      "body": "D.N.Angel sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dn-angel-sub-indo",
+      "ts": 1797532842896,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTUzMzlkYWM2NzJiMGZhYjZlMDA3OWQuanBn&s=2tX78LrcZ_jO_sq5UDdI0As1ssp9gw5E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "88c5a28fa3",
       "type": "anime",
       "title": "Anime baru: BONOBONO",
@@ -5065,16 +5075,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789573078756-9h26ag29.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "aa648e1a04",
-      "type": "komik",
-      "title": "Komik baru: Third-Rate Martial Family Becomes the Best Under Heaven",
-      "body": "Third-Rate Martial Family Becomes the Best Under Heaven sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
-      "ts": 1797008138498,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
