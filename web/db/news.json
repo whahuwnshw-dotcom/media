@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "10cdeeba0d",
+      "type": "anime",
+      "title": "Anime baru: Sousou no Frieren 2nd Season",
+      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
+      "ts": 1797519650250,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8cdc81d547",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5076,16 +5086,6 @@
       "ts": 1796882446006,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1af9a50f09",
-      "type": "anime",
-      "title": "Anime baru: To Heart: Remember My Memories Specials",
-      "body": "To Heart: Remember My Memories Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/to-heart-remember-my-memories-specials-sub-indo",
-      "ts": 1796880038310,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9lNzUzYjY2Zi1mYjQ1LTRhNzMtZmNlZS04OTBjMGQzMTFkZDYud2VicA&s=HVOQ5mp4XiGZ4X1wqPZSBiruQO7Jfit0",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
