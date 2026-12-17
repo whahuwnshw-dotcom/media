@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5b034a2a7d",
+      "type": "anime",
+      "title": "Anime baru: Wangu Zhizun: Li Yunxiao Zhuan",
+      "body": "Wangu Zhizun: Li Yunxiao Zhuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wangu-zhizun-li-yunxiao-zhuan-ona-sub-indo",
+      "ts": 1797519652484,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmQxOWNkYTllZjA4MGE2ZGQ4NmZjNjEud2VicA&s=gML7pS6ZvkbdSKRGQbuPuutzpK0_4qg6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10cdeeba0d",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5075,16 +5085,6 @@
       "href": "/komik/solo-leveling-ragnarok",
       "ts": 1796882449435,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvS29taWstU29sby1MZXZlbGluZy1SYWduYXJvay0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "5df58f277f",
-      "type": "komik",
-      "title": "Komik baru: Colorist",
-      "body": "Colorist sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/colorist",
-      "ts": 1796882446006,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
