@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0531af42b0",
+      "type": "komik",
+      "title": "Komik baru: Stage Zero Education: The Boy Who Took the Fall",
+      "body": "Stage Zero Education: The Boy Who Took the Fall sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/stage-zero-education-the-boy-who-took-the-fall",
+      "ts": 1797504935843,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYxMC9hYmUwOTQzZS1hYWMyLTQyZGEtYjA4Mi0xMTYxZjY5YWQ5OGIva29taWstc3RhZ2UtemVyby1lZHVjYXRpb24tdGhlLWJveS13aG8tdG9vay10aGUtZmFsbC0yMTJ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "659c0389ee",
       "type": "anime",
       "title": "Anime baru: Nezha: Zhi Mo Tong Jiang Shi",
@@ -5086,17 +5096,6 @@
       "ts": 1796822137022,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMTc3OC0wTVhLNUhxVkZCWUguanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "85ffb16ac8",
-      "type": "anime",
-      "title": "Baru tayang: DARK MACHINE THE ANIMATION",
-      "body": "DARK MACHINE THE ANIMATION Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2788",
-      "ts": 1796821250932,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
