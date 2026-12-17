@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cdad990817",
+      "type": "anime",
+      "title": "Anime baru: Xin Shen Bang: Nezha Chonsheng",
+      "body": "Xin Shen Bang: Nezha Chonsheng sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-shen-bang-nezha-chonsheng-movie-sub-indo",
+      "ts": 1797543047911,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzU0NzRiOWUzMzY2OTdjYzg2YTUzYTkud2VicA&s=h3e3DFjzukHbT0gJCHai6Q7vOfkXYBK8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "975e22ea1a",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6128",
       "ts": 1797324940148,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "fc4be93062",
-      "type": "anime",
-      "title": "Baru tayang: Mahou no Shimai Lulutto Lilly Part 2",
-      "body": "Mahou no Shimai Lulutto Lilly Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6647",
-      "ts": 1797324344478,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2QyNmUxM2MyMDQ1ZTczMGJjMDVlODBlMGJiMDY5ZTEuanBn",
       "tag": "Baru tayang"
     }
   ],
