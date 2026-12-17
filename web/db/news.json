@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "db113c1aad",
+      "type": "drama",
+      "title": "Drama baru: Loveless Heroine Episode 6",
+      "body": "Loveless Heroine Episode 6 Episode 6 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.loveless-heroine",
+      "ts": 1797524555137,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 6"
+    },
+    {
       "id": "6e738a6180",
       "type": "anime",
       "title": "Anime baru: The Exiled Heavy Knight Knows How to Game the System",
@@ -5076,16 +5087,6 @@
       "href": "/anime-indo/detail/6630",
       "ts": 1796922954641,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzYzMWFkMDdlMWZmZGI4MzcwZDBkMjcyMWEyYjY2YTcuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "2cc8cf6629",
-      "type": "anime",
-      "title": "Baru tayang: Tetsuryou! Meet with Tetsudou Musume",
-      "body": "Tetsuryou! Meet with Tetsudou Musume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6629",
-      "ts": 1796921447045,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzE5MTc3MjA0MjVhNmZlMDNkMjExOGYzYmEyMjQ3MDQuanBn",
       "tag": "Baru tayang"
     }
   ],
