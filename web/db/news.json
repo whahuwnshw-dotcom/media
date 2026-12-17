@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9d62c47e8e",
+      "type": "anime",
+      "title": "Anime baru: Xue Yu Xin",
+      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
+      "ts": 1797493838596,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce0c478630",
       "type": "drama",
       "title": "Drama baru: Ibuku baru menangis setelah aku tiada",
@@ -5078,14 +5088,6 @@
       "body": "22.55 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/komik/a-veteran-player-is-needed-in-the-apocalypse",
       "ts": 1796745334216
-    },
-    {
-      "id": "c774b2197d",
-      "type": "anime",
-      "title": "Baru tayang: Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki",
-      "body": "22.50 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/detail/6603",
-      "ts": 1796745043391
     }
   ],
   "seen": {
