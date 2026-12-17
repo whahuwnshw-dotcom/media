@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1804be0d47",
+      "type": "donghua",
+      "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3456",
+      "ts": 1797492937180,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "fe80930b5a",
       "type": "anime",
       "title": "Anime baru: Sanshiliu Ji",
@@ -5062,14 +5073,6 @@
       "body": "22.35 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/2774",
       "ts": 1796744134208
-    },
-    {
-      "id": "59f431cb6e",
-      "type": "anime",
-      "title": "Baru tayang: Battle Spirits [Re] ZEKKAI NO KU · Episode 9",
-      "body": "22.30 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/x/2975",
-      "ts": 1796743841692
     }
   ],
   "seen": {
