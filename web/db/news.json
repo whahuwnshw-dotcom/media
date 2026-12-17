@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "74afbcf52c",
+      "type": "anime",
+      "title": "Anime baru: Astro Boy Tetsuwan Atom",
+      "body": "Astro Boy Tetsuwan Atom sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/astro-boy-tetsuwan-atom-sub-indo",
+      "ts": 1797526852798,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzQ3MGIxNzIyYjk4ZTNkYzIyMWM2NTYud2VicA&s=99m9aAmg_K2wdZf57IV0xahvS7f-DHpJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6af21a140b",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5070,17 +5080,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
       "tag": "Baru tayang",
       "ep": "Episode 26"
-    },
-    {
-      "id": "3cf46beda8",
-      "type": "anime",
-      "title": "Baru tayang: Koori no jouheki season 2",
-      "body": "Koori no jouheki season 2 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2522",
-      "ts": 1796996185810,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
