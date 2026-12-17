@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0aeef5933d",
+      "type": "anime",
+      "title": "Anime baru: Shaonian Ge Xing: Xue Ran Tianqi Pian",
+      "body": "Shaonian Ge Xing: Xue Ran Tianqi Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaonian-ge-xing-xue-ran-tianqi-pian-ona-sub-indo",
+      "ts": 1797547242433,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGZiN2U4YmM3NWY4MzRlODFiNDk4Zjcud2VicA&s=slPkuYDjnF4AoYIl7KPsem5mNTWmZ4vE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8c7ded8749",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5053,16 +5063,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/11/Mijuku-na-Futari-de-Gozaimasu-ga-Vol-14-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 147"
-    },
-    {
-      "id": "4e8241e882",
-      "type": "komik",
-      "title": "Komik baru: Honzuki no Gekokujou Part 4",
-      "body": "Honzuki no Gekokujou Part 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/honzuki-no-gekokujou-part-4",
-      "ts": 1797481959330,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvS29taWstSG9uenVraS1uby1HZWtva3Vqb3UtUGFydC00LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
