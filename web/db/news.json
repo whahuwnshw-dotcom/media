@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c73f6a5b7",
+      "type": "anime",
+      "title": "Anime baru: GetBackers: Dakkanya",
+      "body": "GetBackers: Dakkanya sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/getbackers-dakkanya-sub-indo",
+      "ts": 1797530736503,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWQ3ZDk4OWM1MDc1ZGYxMTljNWRmMTQud2VicA&s=0oJ-zXKGsmEGNFsN2SJvAGz096vRiDEu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f70d760e8",
       "type": "anime",
       "title": "Anime baru: Animation Kikou: Marco Polo no Bouken",
@@ -5065,16 +5075,6 @@
       "ts": 1797006643945,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0Ni9hZDlmM2FkZS1kZmQwLTQxNDQtOTk1Yy1kZmU0ODM2MDE5OTkva29taWstc3V0ZXJhcmV0YS1tb3RvLWtpc2hpZGFuY2hvdS1uby1vc3Nhbi1oZW5reW91LWRlLXNoaW5ndXJ1LW1hemEtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "89341dfebf",
-      "type": "anime",
-      "title": "Anime baru: Baka to Test to Shoukanjuu",
-      "body": "Baka to Test to Shoukanjuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-sub-indo",
-      "ts": 1797006342043,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGJmNDEwNzVkMzUwMGYxMTY2MzU4NDguanBn&s=itrYhWRIsL7eHmBQZkxo8bx4xDNPkIer",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
