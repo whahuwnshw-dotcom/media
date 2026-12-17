@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc1b14e525",
+      "type": "komik",
+      "title": "Komik baru: Mairimashita! Iruma-kun Mafia AU",
+      "body": "Mairimashita! Iruma-kun Mafia AU sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/mairimashita-iruma-kun-mafia-au",
+      "ts": 1797495344216,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3ODM4Ni83MTA3OGQ4OS1iNjU5LTQ4MDUtODI4YS02M2U3YTU2ZGE3YzMva29taWstbWFpcmltYXNoaXRhLWlydW1hLWt1bi1tYWZpYS1hdS0yMDZ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "4fd7594af0",
       "type": "komik",
       "title": "Komik baru: Boruto: Two Blue Vortex",
@@ -5091,16 +5101,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 9"
-    },
-    {
-      "id": "e6eaa58eae",
-      "type": "anime",
-      "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka Part 2",
-      "body": "Chitose-kun wa Ramune Bin no Naka Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6542",
-      "ts": 1796748638144,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDA5ZmRkMThjYmM3ZTE2N2Q2N2ZhN2E4Y2FkZmMxMjAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
