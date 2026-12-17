@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ee8eec2c2",
+      "type": "anime",
+      "title": "Baru tayang: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6602",
+      "ts": 1797513338935,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjcxNjdjOWE1YTU1MjE4MjcyZGYyMmNjYWIyMmM0NjQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "a05fee4f24",
       "type": "anime",
       "title": "Anime baru: Holo no Graffiti",
@@ -5075,16 +5085,6 @@
       "href": "/komik/923226-reality-quest",
       "ts": 1796843138264,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0NTk0NC8wMjQ3ODI3Ni0yYzIwLTQyZmQtODBmZS0zYTJhODc3OTVlOTUva29taWstcmVhbGl0eS1xdWVzdC0yMjF4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ccdbfcab53",
-      "type": "komik",
-      "title": "Komik baru: Solo Leveling: Ragnarok",
-      "body": "Solo Leveling: Ragnarok sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/solo-leveling-ragnarok",
-      "ts": 1796843136355,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvS29taWstU29sby1MZXZlbGluZy1SYWduYXJvay0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
