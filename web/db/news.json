@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6604a3643a",
+      "type": "anime",
+      "title": "Anime baru: Corrector Yui",
+      "body": "Corrector Yui sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/corrector-yui-sub-indo",
+      "ts": 1797520241592,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzdkMGZlMjk0NWM2YzRjZWZhMTFkYzQud2VicA&s=y4cN9NoURrX2tZmt2m1iP0niBk75Wk2r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "afa839437d",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-season-2-sub-indo",
       "ts": 1796883934025,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWU5MmRjYmNmMTU2ZWRiYmIwNTMxZGMuanBn&s=-4N4I6qXDv3pNYi1CQAklwFqCnNXghyc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e4efa730f9",
-      "type": "anime",
-      "title": "Anime baru: 100-man no Inochi no Ue ni Ore wa Tatteiru",
-      "body": "100-man no Inochi no Ue ni Ore wa Tatteiru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/100-man-no-inochi-no-ue-ni-ore-wa-tatteiru-sub-indo",
-      "ts": 1796882453054,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDJiNmZjZmVlMDljZGJhMTQ1ZTg1N2IuanBn&s=z2IHh9UkvZJzlB71gx3p9w9WFeSIO_4A",
       "tag": "Anime baru"
     }
   ],
