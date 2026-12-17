@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "289bf7b464",
+      "type": "anime",
+      "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
+      "body": "Aoki Denshou: Welsh & Shedar sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aoki-denshou-welsh-shedar-sub-indo",
+      "ts": 1797537337624,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzA1MmEyNzgzZjlmNDI3OWM3MjdjNmMud2VicA&s=hx4QompDv2Z7fQJaLpage-NevnMy7vwb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "08e58439e6",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6632",
       "ts": 1797042943428,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNDZkNTY5NjIzZDIwNTg1ZTZiMTdjNTVkMWYyNWJiYzIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "9ac4502d09",
-      "type": "anime",
-      "title": "Baru tayang: Aoki Denshou Welsh & Shedar",
-      "body": "Aoki Denshou Welsh & Shedar sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6656",
-      "ts": 1797031543490,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1NmU2MjBlZGRkMzc3ZjcxNzgyYWI2OTViOTZlMmQuanBn",
       "tag": "Baru tayang"
     }
   ],
