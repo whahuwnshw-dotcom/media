@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b26f10e23d",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797543049752,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cdad990817",
       "type": "anime",
       "title": "Anime baru: Xin Shen Bang: Nezha Chonsheng",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6068",
       "ts": 1797324942110,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "4b4b6dc805",
-      "type": "anime",
-      "title": "Baru tayang: Lian Qi Shi Wan Nian",
-      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6128",
-      "ts": 1797324940148,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
       "tag": "Baru tayang"
     }
   ],
