@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "9531dade91",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797545742930,
+      "tag": "Anime baru"
+    },
+    {
       "id": "b4114c9657",
       "type": "anime",
       "title": "Anime baru: Ginga Eiyuu Densetsu Gaiden: Rasen Meikyuu",
@@ -5052,16 +5061,6 @@
       "href": "/anime-indo/detail/6633",
       "ts": 1797364245766,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2ZjYmNjOGFjNDcxNGExNzU5ZWRlN2JmNDBmMDUwNzUuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "042ae13065",
-      "type": "anime",
-      "title": "Baru tayang: Sora wa Akai Kawa no Hotori",
-      "body": "Sora wa Akai Kawa no Hotori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6451",
-      "ts": 1797363051389,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGQzMzU2ZmM4OTVlZmYzZjIxZWRkNjg3Y2Q2NTUwYTcuanBn",
       "tag": "Baru tayang"
     }
   ],
