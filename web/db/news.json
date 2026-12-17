@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91ae394fba",
+      "type": "komik",
+      "title": "Komik baru: A Disaster-Class Hero Has Returned",
+      "body": "A Disaster-Class Hero Has Returned sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/733577-a-disaster-class-hero-has-returned",
+      "ts": 1797481983758,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE1NzMwOC80ZTlkODFjNi1jYTgyLTQxNWUtODdlYS1lNjM1MjFhZGUwNmEva29taWstYS1kaXNhc3Rlci1jbGFzcy1oZXJvLWhhcy1yZXR1cm5lZC0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "41602365a2",
       "type": "anime",
       "title": "Anime baru: Jian Lai 2",
@@ -4868,14 +4878,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-season-3-sub-indo",
       "ts": 1796587789056
-    },
-    {
-      "id": "8fbd4fa2ae",
-      "type": "anime",
-      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Ketuk untuk membuka.",
-      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
-      "ts": 1796587787454
     }
   ],
   "seen": {
