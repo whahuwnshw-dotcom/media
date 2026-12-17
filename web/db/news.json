@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51cbcc07e7",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797522939972,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "79490b6ea2",
       "type": "anime",
       "title": "Baru tayang: Koori no Jouheki 2nd Season",
@@ -5074,16 +5084,6 @@
       "href": "/komik/kamudo-kaze-no-kamudo",
       "ts": 1796910041210,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3NS9mYThlMmI2MS0wOWQ2LTQwZjktOWNhYS05ZGRkYjE1OGEzZTgva29taWsta2FtdWRvLWthemUtbm8ta2FtdWRvLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c2c3279241",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start",
-      "ts": 1796910037299,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
