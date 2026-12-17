@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed0e1bf4cf",
+      "type": "anime",
+      "title": "Anime baru: Wu Nao Monü 2",
+      "body": "Wu Nao Monü 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-nao-monu-2-ona-sub-indo",
+      "ts": 1797485735517,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdmYWI3YmE2N2UyNWY5NTk5ODJjNDcud2VicA&s=JHXcbFZp9d8cQwc3__he5Rwq9YxIPX02",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5627b022e6",
       "type": "anime",
       "title": "Anime baru: BORUTO: NARUTO NEXT GENERATIONS",
@@ -4933,14 +4943,6 @@
       "body": "07.34 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/potion-danomi-de-ikinobimasu-sub-indo",
       "ts": 1796690094055
-    },
-    {
-      "id": "d3cad69e52",
-      "type": "anime",
-      "title": "Anime baru: Shiro Seijo to Kuro Bokushi",
-      "body": "07.34 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/shiro-seijo-to-kuro-bokushi-sub-indo",
-      "ts": 1796690092385
     }
   ],
   "seen": {
