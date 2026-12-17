@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ce3c3148f",
+      "type": "anime",
+      "title": "Anime baru: Higepiyo",
+      "body": "Higepiyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/higepiyo-sub-indo",
+      "ts": 1797540338372,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjY3MDRlYmZmZjA1YmY4OWVkNjkzZjQud2VicA&s=NHPGJvfXb0VXGeEixFPPHkL1imB7HwTx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2a371b6486",
       "type": "anime",
       "title": "Anime baru: GOSICK",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6574",
       "ts": 1797168941334,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "dd25ab9e7b",
-      "type": "anime",
-      "title": "Baru tayang: Diamond no Ace: Act II Second Season Part 2",
-      "body": "Diamond no Ace: Act II Second Season Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6614",
-      "ts": 1797154845400,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWZiZjRkZmNiNjMwMDkwZjQ5MzAxMGJlMjBhZjcwZTkuanBn",
       "tag": "Baru tayang"
     }
   ],
