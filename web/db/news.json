@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "1316ab54c7",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797543938196,
+      "tag": "Anime baru"
+    },
+    {
       "id": "c4a4dd7538",
       "type": "anime",
       "title": "Anime baru: Magical Hat",
@@ -5053,16 +5062,6 @@
       "href": "/anime-indo/detail/6598",
       "ts": 1797344744012,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTAxNGI1ZWEzZWYwZWViOTg1N2FlMjBjMzAyMjUzZTEuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "e23868354c",
-      "type": "anime",
-      "title": "Baru tayang: Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Kare",
-      "body": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6570",
-      "ts": 1797340845862,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTBlMDE0NmVlZmUyNGZkZDE1MzIxMzI3NGFlZDdjOGIuanBn",
       "tag": "Baru tayang"
     }
   ],
