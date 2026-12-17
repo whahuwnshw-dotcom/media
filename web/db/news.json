@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4fd7594af0",
+      "type": "komik",
+      "title": "Komik baru: Boruto: Two Blue Vortex",
+      "body": "Boruto: Two Blue Vortex sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/592676-boruto-two-blue-vortex",
+      "ts": 1797495342375,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI2NTc4Mi9hMzZlZTI3MC05YzcwLTRmYTgtODViMS0zNjhhNTk0MDE0OGYva29taWstYm9ydXRvLXR3by1ibHVlLXZvcnRleC0yMDN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c716dc7f64",
       "type": "komik",
       "title": "Komik baru: A Court Magician, Who Was Focused On Supportive Magic Because His Allies Were Too Weak, ",
@@ -5091,16 +5101,6 @@
       "ts": 1796748638144,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDA5ZmRkMThjYmM3ZTE2N2Q2N2ZhN2E4Y2FkZmMxMjAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "7238fb0ef8",
-      "type": "anime",
-      "title": "Anime baru: Chitose Is in the Ramune Bottle 2nd Cour",
-      "body": "Chitose Is in the Ramune Bottle 2nd Cour sudah tersedia, tonton sekarang!",
-      "href": "/anime/chitose-is-in-the-ramune-bottle-2nd-cour-dndaym",
-      "ts": 1796748636286,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5ODcyNy1CTDBKVHBnMEc4dHEuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
