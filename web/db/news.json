@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7391f11d09",
+      "type": "anime",
+      "title": "Anime baru: Boku no Hero Academia 4",
+      "body": "Boku no Hero Academia 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/boku-no-hero-academia-4-sub-indo",
+      "ts": 1797537939601,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjNhYTZhZDM5ZTAwMjE4Mzc1YmIyYjEucG5n&s=Lkca8EnxxUH662mN_Wzca4DF6P8gFWkF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "518317de4f",
       "type": "anime",
       "title": "Anime baru: Yoru wa Neko to Issho Season 3",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6609",
       "ts": 1797081637208,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzE2YTY4MTg3ZDM2Njg1YjM0ZDYxM2E2NDczNjc5N2IuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "53fdb4321f",
-      "type": "anime",
-      "title": "Baru tayang: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "body": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6544",
-      "ts": 1797081630141,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNTg3MmY3ZmVhMjEwOGFiOTNlZDQ5YWM2MzczYTYzMDYuanBn",
       "tag": "Baru tayang"
     }
   ],
