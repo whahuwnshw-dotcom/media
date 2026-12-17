@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "324e45ee11",
+      "type": "anime",
+      "title": "Anime baru: Grappler Baki (TV)",
+      "body": "Grappler Baki (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grappler-baki-tv-sub-indo",
+      "ts": 1797540040931,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMmFiYTlkOWZkYmZjYjRiYmY2OTU4N2UuanBn&s=AP6VtDDOo9zUK6BT_3RSi2ZpPN1q3EAB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8871b1f73",
       "type": "anime",
       "title": "Anime baru: Karasu Tengu Kabuto",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6493",
       "ts": 1797154249254,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDYwOWU0OTQyMTM3MzA5ZjY3MTA4ZDg0YWE3ZDA4MmMuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "026a1fe887",
-      "type": "anime",
-      "title": "Baru tayang: Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-      "body": "Yozakura-san Chi no Daisakusen 2nd Season Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6564",
-      "ts": 1797153044820,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOGFmYTg5Zjc2YjVmZDVmODExOGI1MDI5ZmZmZTFlOTMuanBn",
       "tag": "Baru tayang"
     }
   ],
