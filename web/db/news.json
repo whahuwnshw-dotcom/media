@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b541a93ad",
+      "type": "anime",
+      "title": "Anime baru: Muteki Robo Trider G7",
+      "body": "Muteki Robo Trider G7 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/muteki-robo-trider-g7-sub-indo",
+      "ts": 1797524445506,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZGRhZTIwOGZmYWFiMjFiOTg3NWQyZjMud2VicA&s=01yBF3WcY-9MGksLhWAGtQa-Yw0SVC-9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d881fb1d1f",
       "type": "drama",
       "title": "Drama baru: What a Boss Wants Episode 12 END",
@@ -5074,16 +5084,6 @@
       "href": "/komik/king-account-at-the-start",
       "ts": 1796912258049,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8e1b59c4b3",
-      "type": "komik",
-      "title": "Komik baru: Villain To Kill",
-      "body": "Villain To Kill sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/454733-villain-to-kill",
-      "ts": 1796912150839,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzg1ODE2L2YxOWNlMDM4LTQ0NzUtNDQxZi04NTBhLTEwZmI5Nzc3NjhlMS9rb21pay12aWxsYWluLXRvLWtpbGwtMjM2eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
