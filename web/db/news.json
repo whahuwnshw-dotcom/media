@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4440f8a7e0",
+      "type": "anime",
+      "title": "Anime baru: Inazuma Eleven Go: Galaxy",
+      "body": "Inazuma Eleven Go: Galaxy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inazuma-eleven-go-galaxy-sub-indo",
+      "ts": 1797483337310,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MjJkMDNkNjcxZDhiMmE2NzUyOTBmZmYuanBn&s=zVs4c4eki5ztdfABgVaEPtkwuMGB6SGI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f76eae3fbf",
       "type": "anime",
       "title": "Anime baru: Nian Wushuang",
@@ -4910,14 +4920,6 @@
       "body": "19.52 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/shinmai-maou-no-testament-sub-indo",
       "ts": 1796647964714
-    },
-    {
-      "id": "6df98d7d7d",
-      "type": "anime",
-      "title": "Anime baru: Shinmai Maou no Testament: Toujou Basara no Hard Sweet na Nichijou",
-      "body": "19.52 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/shinmai-maou-no-testament-toujou-basara-no-hard-sweet-na-nichijou-sub-indo",
-      "ts": 1796647963073
     }
   ],
   "seen": {
