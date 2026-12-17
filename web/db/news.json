@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "089a7ad70d",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Z",
+      "body": "Dragon Ball Z sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-ball-z-sub-indo",
+      "ts": 1797507639334,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMGVhYTMwZGVhZDkxOWE5NTM3MTZlYjQud2VicA&s=X3pwEHPWUMbDIgFdldyLMhiK2XMPgBxA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8638c3267",
       "type": "anime",
       "title": "Anime baru: Ahiru no Sora",
@@ -5079,17 +5089,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2024/02/Isekai-Tensei-Slum-Machi-kara-no-Nariagari-Saishuya-Ryou-wo-shite-Gohan-Tabete-Slow-Life-surun-da-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 13"
-    },
-    {
-      "id": "69477605a4",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start Chapter 478 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start?src=komikstation",
-      "ts": 1796835654550,
-      "thumb": "https://komikstation.org/wp-content/uploads/2020/11/King-Account-At-The-Start-225x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 478"
     }
   ],
   "seen": {
