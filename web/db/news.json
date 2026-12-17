@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef136a1828",
+      "type": "anime",
+      "title": "Anime baru: Akage no Anne",
+      "body": "Akage no Anne sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/akage-no-anne-sub-indo",
+      "ts": 1797529542320,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZGRkNzYxZjNjMzc2ZjYyZjcxM2Y4MzQud2VicA&s=lnuViWEzKE4QSh_OoiS3kKH5_FBreuLt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "300f2d1ff3",
       "type": "anime",
       "title": "Baru tayang: Ni Tian Xie Shen",
@@ -5066,16 +5076,6 @@
       "ts": 1797005743931,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDI3YzAyZTdiYzhlYzBlMDBlYTU1ZjEuanBn&s=ynWHAd8_P3hv-ScD7PBI_GVHlz4N6oHl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2211eb50b9",
-      "type": "komik",
-      "title": "Komik baru: Third-Rate Martial Family Becomes the Best Under Heaven",
-      "body": "Third-Rate Martial Family Becomes the Best Under Heaven sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
-      "ts": 1797005741918,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
