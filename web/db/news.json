@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "02965db7d2",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797549644795,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ccd3cdd83a",
       "type": "anime",
       "title": "Anime baru: Muu no Hakugei",
@@ -5046,16 +5056,6 @@
       "href": "/komik/honzuki-no-gekokujou-part-4",
       "ts": 1797481987119,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvS29taWstSG9uenVraS1uby1HZWtva3Vqb3UtUGFydC00LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "b5a5f71844",
-      "type": "komik",
-      "title": "Komik baru: I Took Over the Academy With a Single Sashimi Knife",
-      "body": "I Took Over the Academy With a Single Sashimi Knife sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-took-over-the-academy-with-a-single-sashimi-knife",
-      "ts": 1797481985401,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzk1NC9lOWRkZTgzMi03ODI0LTRjZGYtOTcxOS04Y2VlNWQ4NTFmMGUva29taWstaS10b29rLW92ZXItdGhlLWFjYWRlbXktd2l0aC1hLXNpbmdsZS1zYXNoaW1pLWtuaWZlLTIyMXgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
