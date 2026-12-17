@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "909367edc0",
+      "type": "komik",
+      "title": "Komik baru: Kimi no Kami ga Ki ni Narunda",
+      "body": "Kimi no Kami ga Ki ni Narunda sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kimi-no-kami-ga-ki-ni-narunda",
+      "ts": 1797515739094,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MDQxNy80MGUzNDQ3OC1kYWRkLTQ3MmItOWE3Zi04MDE2ZDQzMjliNzAva29taWsta2ltaS1uby1rYW1pLWdhLWtpLW5pLW5hcnVuZGEtMjM2eDEzMi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8cbf925123",
       "type": "komik",
       "title": "Komik baru: I’m Being Raised by Villains",
@@ -5082,16 +5092,6 @@
       "href": "/komik/genius-hitter-hits-fastball",
       "ts": 1796846448149,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "95453254ff",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1796846445798,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
