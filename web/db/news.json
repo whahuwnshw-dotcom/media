@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e00b7fe1f3",
+      "type": "drama",
+      "title": "Drama baru: Dokter jenius tunawisma ajaib",
+      "body": "Dokter jenius tunawisma ajaib Episode 73 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714755533358060551",
+      "ts": 1797491744718,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/978ae96c670a4b47aa6c27140b640807~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2b3cb4d2&x-expires=1797577200&x-signature=H8%2FS3AB5qERyy%2FjduDPZEu3akXc%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 73"
+    },
+    {
       "id": "90b9151c5a",
       "type": "anime",
       "title": "Anime baru: Wuxian Shijie",
@@ -5043,14 +5054,6 @@
       "body": "22.00 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/2974",
       "ts": 1796742047884
-    },
-    {
-      "id": "fba7560603",
-      "type": "anime",
-      "title": "Anime baru: Kyouran Reijou Nia Liston",
-      "body": "21.50 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
-      "ts": 1796741436145
     }
   ],
   "seen": {
