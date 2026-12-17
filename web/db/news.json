@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "5b7b36ef37",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797535535817,
+      "tag": "Anime baru"
+    },
+    {
       "id": "2afbd3e8e0",
       "type": "anime",
       "title": "Anime baru: Shangri-La Frontier 2nd Season",
@@ -5061,16 +5070,6 @@
       "href": "/anime-indo/n/doupo-cangqiong-movie-shuang-di-zhi-zhan-sub-indo",
       "ts": 1797012056160,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmJjMmU5ZTNhZDUyNzE1OGZhNWNkNmYud2VicA&s=TYMAPdijY6SKzmQQ-N0DrHZkJWiSufnC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d025224ab",
-      "type": "anime",
-      "title": "Anime baru: Kusuriya no Hitorigoto Season 3",
-      "body": "Kusuriya no Hitorigoto Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kusuriya-no-hitorigoto-season-3-sub-indo",
-      "ts": 1797012053981,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTZlMDRhYTk5YzNlZjMwMTVkNDNiNDUuanBn&s=R0rDhtopAzEmxQtlnrKfstOpSGFybSPH",
       "tag": "Anime baru"
     }
   ],
