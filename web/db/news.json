@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ab83ca52c5",
+      "type": "komik",
+      "title": "Komik baru: I Bought the Villains With Money",
+      "body": "I Bought the Villains With Money sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-bought-the-villains-with-money",
+      "ts": 1797527743212,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvSS1Cb3VnaHQtdGhlLVZpbGxhaW5zLVdpdGgtTW9uZXktMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a000b87387",
       "type": "komik",
       "title": "Komik baru: Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
@@ -5068,16 +5078,6 @@
       "ts": 1797003938009,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDg0Ny85OTgxY2E3OC1iZGNmLTRjNDEtYTIwMS05YjkxNTYzZDk4OTkva29taWstcmVpbmNhcm5hdGlvbi1vZi10aGUtZGVtb25pYy1nb2QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2d06314ebd",
-      "type": "anime",
-      "title": "Baru tayang: Hotaru no Yomeiri",
-      "body": "Hotaru no Yomeiri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6540",
-      "ts": 1797003637118,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTIxZjVhZDZlYWY4NDc1OWU3NjRhYjk5NDI5OTJlYTIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
