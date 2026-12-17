@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "669f31f01f",
+      "type": "anime",
+      "title": "Anime baru: Simoun",
+      "body": "Simoun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/simoun-sub-indo",
+      "ts": 1797503735839,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDBkMTUyNjA2MWE5OTRhNDgyMTAyMGYud2VicA&s=lDNFNvpXIW_IMm6eLJTRs9NBpIuNB-jK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d8ae9af1f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5087,16 +5097,6 @@
       "href": "/komik/oshi-no-teki-ni-natta-node",
       "ts": 1796820039926,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5OTcyOS8wODgzOWI0MC1kNmYxLTQ1ODctYmZhZS1iZGU4YmFmZTAwZDcva29taWstb3NoaS1uby10ZWtpLW5pLW5hdHRhLW5vZGUtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a167e6f239",
-      "type": "komik",
-      "title": "Komik baru: The Long Way of the Warrior",
-      "body": "The Long Way of the Warrior sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/828805-the-long-way-of-the-warrior",
-      "ts": 1796820036475,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyMDgzNi9lM2I5NDljYi0wMTI2LTRhMjAtYTQ4NS02NjgzZDZmMDdiOWYva29taWstdGhlLWxvbmctd2F5LW9mLXRoZS13YXJyaW9yLTIyMXgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
