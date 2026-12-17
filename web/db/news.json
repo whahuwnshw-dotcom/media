@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1883986caa",
+      "type": "anime",
+      "title": "Anime baru: FAIRY TAIL (2014)",
+      "body": "FAIRY TAIL (2014) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fairy-tail-2014-sub-indo",
+      "ts": 1797510936116,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmE4Mzk5ZDFlZjFmNWJiYjg4N2FmZDIud2VicA&s=A1GAoubrC6FgIiIul0u1nkH9C5YNwWAc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8bca14ce6c",
       "type": "anime",
       "title": "Anime baru: Chi's Sweet Home: Atarashii Ouchi",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/xing-chen-bian-sub-indo",
       "ts": 1796840440900,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDlmNjI0MjExZDkzNzAyNDcyMzhhMjEuanBn&s=j_P3bSMRI3VwBPq9S1ghR2TNnSn7lGqF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "49488e5044",
-      "type": "anime",
-      "title": "Anime baru: Tensei shitara Ken deshita Season 2",
-      "body": "Tensei shitara Ken deshita Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-shitara-ken-deshita-season-2-sub-indo",
-      "ts": 1796840437241,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWNiNTRkZjFiMDJjNmZmOTA3YjVhNmEuanBn&s=2qFXoXGmxT2xGGa11EcXmKjWGZLkbZ-Z",
       "tag": "Anime baru"
     }
   ],
