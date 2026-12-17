@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "080f83b941",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797519335783,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ab9edb7da5",
       "type": "anime",
       "title": "Anime baru: Beast Saga",
@@ -5077,17 +5087,6 @@
       "ts": 1796876522637,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MDQyNzI3ZjI4ZGZhMzExYjk1NWNlYjUucG5n&s=f_1_3IhtJyjCz4AksPizL4N0IR1yhNeA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5d75d90f2e",
-      "type": "donghua",
-      "title": "Donghua baru: Xi Xing Ji: Asura Season 2",
-      "body": "Xi Xing Ji: Asura Season 2 Completed sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/donghua/detail/xi-xing-ji-asura-season-2",
-      "ts": 1796876520870,
-      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvWGktWGluZy1KaS1Bc3VyYS1TZWFzb24tMi03Njh4MTA3Ny5wbmc",
-      "tag": "Donghua · Server 1",
-      "ep": "Completed"
     }
   ],
   "seen": {
