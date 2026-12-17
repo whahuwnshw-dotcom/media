@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30cf77ee62",
+      "type": "anime",
+      "title": "Anime baru: CLANNAD",
+      "body": "CLANNAD sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/clannad-sub-indo",
+      "ts": 1797542441427,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWNkNDJjZGMzMDBiMWUzMTYwYTk3ZDUuanBn&s=Ct4gfkBGgnXxVw_R7bNgsjFM5La4oU1L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "102ce272a3",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6566",
       "ts": 1797253845964,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1M2QyZGZmNjJjYjNkNzQ0MDU5YmVhMjdlNzlkMDguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b9a52bdf96",
-      "type": "anime",
-      "title": "Baru tayang: Wu Shang Shen Di",
-      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6068",
-      "ts": 1797183645565,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
       "tag": "Baru tayang"
     }
   ],
