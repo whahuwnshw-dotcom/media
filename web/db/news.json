@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b9f9ec62e3",
+      "type": "anime",
+      "title": "Anime baru: Yi Ren Zhi Xia 4",
+      "body": "Yi Ren Zhi Xia 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-ren-zhi-xia-4-ona-sub-indo",
+      "ts": 1797489937928,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjY3Zjc2M2ExMDQyZDdkMzlkMmNiYjQud2VicA&s=dtITa7bBWAbbXddB_ERhe0eVwswGev6g",
+      "tag": "Anime baru"
+    },
+    {
       "id": "754e9ebee4",
       "type": "drama",
       "title": "Drama baru: Maxton Hall – The World Between Us Season 3 Episode 4",
@@ -4998,14 +5008,6 @@
       "body": "18.10 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/detail/6689",
       "ts": 1796728236246
-    },
-    {
-      "id": "c4e9799cc6",
-      "type": "anime",
-      "title": "Anime baru: Kakunaru Ue wa",
-      "body": "18.05 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/detail/6687",
-      "ts": 1796727936664
     }
   ],
   "seen": {
