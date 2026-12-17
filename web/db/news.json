@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1ad48af818",
+      "type": "komik",
+      "title": "Komik baru: Feasting Lord in Another World",
+      "body": "Feasting Lord in Another World sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/feasting-lord-in-another-world",
+      "ts": 1797506445988,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstRmVhc3RpbmctTG9yZC1pbi1Bbm90aGVyLVdvcmxkLTIyMHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "12c5dbe567",
       "type": "komik",
       "title": "Komik baru: All My Alter Egos Are Tycoons",
@@ -5083,17 +5093,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1793773482789-v3avx8zy.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 23"
-    },
-    {
-      "id": "d5d1fdd757",
-      "type": "anime",
-      "title": "Baru tayang: Genso Suikoden",
-      "body": "Genso Suikoden Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2937",
-      "ts": 1796832048666,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
