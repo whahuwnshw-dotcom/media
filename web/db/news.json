@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "371d6e58cb",
+      "type": "anime",
+      "title": "Anime baru: Xi Xing Ji: Kuang Wang",
+      "body": "Xi Xing Ji: Kuang Wang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xi-xing-ji-kuang-wang-ona-sub-indo",
+      "ts": 1797495936609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDM3MjEwZjgwM2I1ZGY1ZjMxN2U1Y2Uud2VicA&s=oCWm1yg4soFufa-P99BgHEMmOCkJzrTn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca7b53aa23",
       "type": "anime",
       "title": "Anime baru: Shiye Mowang",
@@ -5089,16 +5099,6 @@
       "ts": 1796751637189,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVHVybnMtT3V0LXRvLUJlLWEtVGhpcmQtR2VuZXJhdGlvbi1DaGFlYm9sLTIyMHgzMTkuanBn",
       "tag": "Komik baru"
-    },
-    {
-      "id": "548c60275c",
-      "type": "anime",
-      "title": "Anime baru: Gensou Suikoden",
-      "body": "Gensou Suikoden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensou-suikoden-sub-indo",
-      "ts": 1796751041283,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmNlMjE2NDhiZjZkNTZiMGZkN2VkOGMuanBn&s=B8UMi4I6XOFQQnWjzU5O0xm5g_tYkQHc",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
