@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df258192b4",
+      "type": "anime",
+      "title": "Anime baru: The Guardian of Daxia",
+      "body": "The Guardian of Daxia sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-guardian-of-daxia-v6vj23",
+      "ts": 1797481972405,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8591e876f5",
       "type": "donghua",
       "title": "Donghua baru: Against the Gods Episode 68 Subtitle Indonesia",
@@ -4856,14 +4866,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/shinmai-maou-no-testament-sub-indo",
       "ts": 1796577970837
-    },
-    {
-      "id": "3dafc14c0d",
-      "type": "anime",
-      "title": "Anime baru: Strike the Blood IV",
-      "body": "Ketuk untuk membuka.",
-      "href": "/anime-indo/n/strike-the-blood-season-4-sub-indo",
-      "ts": 1796577969153
     }
   ],
   "seen": {
