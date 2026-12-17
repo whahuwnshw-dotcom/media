@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f11454490",
+      "type": "anime",
+      "title": "Anime baru: Marie & Gali",
+      "body": "Marie & Gali sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marie-gali-sub-indo",
+      "ts": 1797538839947,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNTk5YTcxM2NkMDE4M2IwMDU1ZjJmZTAud2VicA&s=xB1N7xullesXFNrsiwbReexynCBqvvdo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ec3068bf3a",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6539",
       "ts": 1797096651109,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTQ0MWMzZTRjNWFhOGEyYWRiNzhmOTY0NjBhMTI2MWIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "c150ef694b",
-      "type": "anime",
-      "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6562",
-      "ts": 1797095746577,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNThlOTgwZmIxNTU4MWE0OTE1MjNlYmY1NWU3NzE0NjEuanBn",
       "tag": "Baru tayang"
     }
   ],
