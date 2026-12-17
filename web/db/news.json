@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c479417d2",
+      "type": "anime",
+      "title": "Anime baru: Yamato yo Towa ni: REBEL3199",
+      "body": "Yamato yo Towa ni: REBEL3199 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yamato-yo-towa-ni-rebel3199-ova-sub-indo",
+      "ts": 1797546937868,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTQ0MTIzNzVmMDE4NTFlNTU0NTdjY2Uud2VicA&s=smtyas8dYvOFhkKnIosP8J5WzWopCTJC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f03c83aa1",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5053,16 +5063,6 @@
       "href": "/komik/i-took-over-the-academy-with-a-single-sashimi-knife",
       "ts": 1797481957437,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzk1NC9lOWRkZTgzMi03ODI0LTRjZGYtOTcxOS04Y2VlNWQ4NTFmMGUva29taWstaS10b29rLW92ZXItdGhlLWFjYWRlbXktd2l0aC1hLXNpbmdsZS1zYXNoaW1pLWtuaWZlLTIyMXgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f85a0ab4c9",
-      "type": "komik",
-      "title": "Komik baru: A Disaster-Class Hero Has Returned",
-      "body": "A Disaster-Class Hero Has Returned sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/733577-a-disaster-class-hero-has-returned",
-      "ts": 1797481955739,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE1NzMwOC80ZTlkODFjNi1jYTgyLTQxNWUtODdlYS1lNjM1MjFhZGUwNmEva29taWstYS1kaXNhc3Rlci1jbGFzcy1oZXJvLWhhcy1yZXR1cm5lZC0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
