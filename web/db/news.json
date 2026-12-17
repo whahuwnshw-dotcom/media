@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "94e188b99e",
+      "type": "anime",
+      "title": "Anime baru: Xie Wang Zhui Qi: Shennü Guilai",
+      "body": "Xie Wang Zhui Qi: Shennü Guilai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xie-wang-zhui-qi-shennu-guilai-ona-sub-indo",
+      "ts": 1797526542613,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQ2OTA1ODA0ODg4NjI4NmIxYTFkNWQud2VicA&s=v9AclCurXCeIENLYiy9vHsC5qlpnvo9H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9037c8209",
       "type": "anime",
       "title": "Baru tayang: Tetsuryou! Meet with Tetsudou Musume",
@@ -5074,17 +5084,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "88f28bd5aa",
-      "type": "anime",
-      "title": "Anime baru: TETSURYO! meet with Tetsudou Musume",
-      "body": "TETSURYO! meet with Tetsudou Musume Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2819",
-      "ts": 1796996178123,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789911973535-zn42qtz3.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
