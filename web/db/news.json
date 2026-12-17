@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa94d59e31",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797523545540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d5a51dcb1",
       "type": "anime",
       "title": "Anime baru: Xiao Motou Baolu La!",
@@ -5074,16 +5084,6 @@
       "href": "/komik/454733-villain-to-kill",
       "ts": 1796910935713,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzg1ODE2L2YxOWNlMDM4LTQ0NzUtNDQxZi04NTBhLTEwZmI5Nzc3NjhlMS9rb21pay12aWxsYWluLXRvLWtpbGwtMjM2eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dee98a13b0",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start",
-      "ts": 1796910338320,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
