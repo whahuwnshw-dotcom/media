@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d2eda0be1",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797517244222,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8741aca9b5",
       "type": "komik",
       "title": "Komik baru: The Illegitimate Son Became a Monster Summoner",
@@ -5082,16 +5092,6 @@
       "href": "/komik/colorist",
       "ts": 1796862036028,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d1a8572306",
-      "type": "komik",
-      "title": "Komik baru: The Academy’s Weapon Replicator",
-      "body": "The Academy’s Weapon Replicator sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-academys-weapon-replicator",
-      "ts": 1796861740810,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
