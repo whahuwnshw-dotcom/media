@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dcbd1730ae",
+      "type": "komik",
+      "title": "Komik baru: 1st in Class Hides Regression",
+      "body": "1st in Class Hides Regression sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/1st-in-class-hides-regression",
+      "ts": 1797516050484,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLVRvcC1TdHVkZW50LUhpZGVzLUhlci1SZWdyZXNzaW9uLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "b944f27aff",
       "type": "drama",
       "title": "Drama baru: Pengantin hewan tolak cinta lama",
@@ -5084,16 +5094,6 @@
       "href": "/komik/solo-leveling-ragnarok",
       "ts": 1796846739970,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvS29taWstU29sby1MZXZlbGluZy1SYWduYXJvay0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8b724fccd1",
-      "type": "komik",
-      "title": "Komik baru: Colorist",
-      "body": "Colorist sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/colorist",
-      "ts": 1796846736202,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
