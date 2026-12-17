@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "74b5e656b2",
+      "type": "anime",
+      "title": "Anime baru: Attack No.1",
+      "body": "Attack No.1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/attack-no-1-sub-indo",
+      "ts": 1797510038134,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTk0NzYzMTk5ZGI3YmRmODcxNzA3MDMud2VicA&s=9K5cHoVUYXSPP8oWJ8zhld5qITN8OSCu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "16ba765211",
       "type": "anime",
       "title": "Anime baru: LINE OFFLINE: Salaryman",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/tensei-shitara-ken-deshita-season-2-sub-indo",
       "ts": 1796840142049,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWNiNTRkZjFiMDJjNmZmOTA3YjVhNmEuanBn&s=2qFXoXGmxT2xGGa11EcXmKjWGZLkbZ-Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "49782537c8",
-      "type": "anime",
-      "title": "Anime baru: Black Clover Season 2",
-      "body": "Black Clover Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/black-clover-season-2-sub-indo",
-      "ts": 1796840138169,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=HVsyT1RPoJ7OttXG2JJ7uJry1RSSjcnv",
       "tag": "Anime baru"
     }
   ],
