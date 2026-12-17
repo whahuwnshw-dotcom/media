@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "471bc4e299",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797484540315,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6773862d68",
       "type": "anime",
       "title": "Anime baru: Quanzhi Gaoshou 3",
@@ -4919,14 +4929,6 @@
       "body": "22.48 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/mairimashita-iruma-kun-3-sub-indo",
       "ts": 1796658510698
-    },
-    {
-      "id": "efebba18af",
-      "type": "komik",
-      "title": "Komik baru: S-Class Hunter Heals with Monsters · Chapter 64",
-      "body": "22.48 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/komik/s-class-hunter-heals-with-monsters?src=komikstation",
-      "ts": 1796658508800
     }
   ],
   "seen": {
