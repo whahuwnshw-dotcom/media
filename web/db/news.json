@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c5f301045",
+      "type": "anime",
+      "title": "Baru tayang: Kizu darake Seijo yori Houfuku wo Komete Season 2",
+      "body": "Kizu darake Seijo yori Houfuku wo Komete Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6630",
+      "ts": 1797526538888,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzYzMWFkMDdlMWZmZGI4MzcwZDBkMjcyMWEyYjY2YTcuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "ed52b4b936",
       "type": "anime",
       "title": "Anime baru: Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru (The Exiled Heavy Knight K",
@@ -5076,16 +5086,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "ac18f6b241",
-      "type": "anime",
-      "title": "Anime baru: Wangu Zhizun: Li Yunxiao Zhuan",
-      "body": "Wangu Zhizun: Li Yunxiao Zhuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wangu-zhizun-li-yunxiao-zhuan-ona-sub-indo",
-      "ts": 1796996174474,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmQxOWNkYTllZjA4MGE2ZGQ4NmZjNjEud2VicA&s=gML7pS6ZvkbdSKRGQbuPuutzpK0_4qg6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
