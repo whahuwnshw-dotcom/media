@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "42a1932dff",
+      "type": "drama",
+      "title": "Drama baru: Yunchu’s Vengeance Episode 20",
+      "body": "Yunchu’s Vengeance Episode 20 Episode 20 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.yunchus-vengeance",
+      "ts": 1797514250118,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 20"
+    },
+    {
       "id": "38b391ebad",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5079,16 +5090,6 @@
       "href": "/komik/genius-hitter-hits-fastball",
       "ts": 1796845243565,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "fc40af2090",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1796845237046,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
