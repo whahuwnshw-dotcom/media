@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0938adf0d4",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797488740821,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "93a6f1861d",
       "type": "komik",
       "title": "Komik baru: Osoraku Kanojo wa Ore no Aniki wo Neratteru",
@@ -4972,14 +4982,6 @@
       "body": "13.42 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/shinmai-maou-no-testament-specials-sub-indo-1",
       "ts": 1796712136290
-    },
-    {
-      "id": "8189f1ef57",
-      "type": "anime",
-      "title": "Anime baru: Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.",
-      "body": "13.42 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/ano-hi-mita-hana-no-namae-wo-bokutachi-wa-mada-shiranai-sub-indo",
-      "ts": 1796712134593
     }
   ],
   "seen": {
