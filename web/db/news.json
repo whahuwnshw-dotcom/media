@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c4a4dd7538",
+      "type": "anime",
+      "title": "Anime baru: Magical Hat",
+      "body": "Magical Hat sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/magical-hat-sub-indo",
+      "ts": 1797543643914,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzExMmE4YmViODUzZGRkNWE4ZWJmNGUud2VicA&s=BGlkTUXxtT8HFgIitv9R5ATOrw3W-lVV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dcc30d4a4e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6570",
       "ts": 1797340845862,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTBlMDE0NmVlZmUyNGZkZDE1MzIxMzI3NGFlZDdjOGIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "7e00af9622",
-      "type": "anime",
-      "title": "Baru tayang: Ni Tian Zhizun",
-      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6584",
-      "ts": 1797325256575,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
       "tag": "Baru tayang"
     }
   ],
