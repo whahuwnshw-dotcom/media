@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "69897d9d2c",
+      "type": "anime",
+      "title": "Anime baru: Kamikaze Kaitou Jeanne",
+      "body": "Kamikaze Kaitou Jeanne sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamikaze-kaitou-jeanne-sub-indo",
+      "ts": 1797535239012,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTYzNDU1MTMxMzIzMGE1Y2RlMzBiYjcud2VicA&s=r8mBbhGbuxzoolvEmbkeNb-AznVpWLPH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "286fda1fee",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5061,16 +5071,6 @@
       "href": "/komik/koushaku-reijou-arialaine-no-tsuihou-the-banishment-of-lady-arialaine",
       "ts": 1797012052104,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MDY3MC8yNzRhNzlhZi0zNjNhLTRlOWMtYTRiOC0yMTcwZDYxYzlkODYva29taWsta291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "82a39c56af",
-      "type": "komik",
-      "title": "Komik baru: Honzuki no Gekokujou Part 5",
-      "body": "Honzuki no Gekokujou Part 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/honzuki-no-gekokujou-part-5",
-      "ts": 1797012049805,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstSG9uenVraS1uby1HZWtva3Vqb3UtU2hpc2hvLW5pLU5hcnUtdGFtZS1uaS13YS1TaHVkYW4tby1FcmFuZGVpcmFyZW1hc2VuRGFpLTUtQnUtVG9kYWV0YS1DaGlzaGlraS1vLVRzdW5hZ2V5b3UtMjI2eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
