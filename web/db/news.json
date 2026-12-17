@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f429b9ae2e",
+      "type": "anime",
+      "title": "Anime baru: Jiang Ziya",
+      "body": "Jiang Ziya sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jiang-ziya-movie-sub-indo",
+      "ts": 1797497138262,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmIwY2I4ZThjOGU2OTYyYjNiYThiODgud2VicA&s=16wTJv2QlWxZt-y6Q6aGEjzqniKwRXiV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a3f0d23715",
       "type": "anime",
       "title": "Anime baru: Junzi Wu Ji",
@@ -5088,16 +5098,6 @@
       "href": "/anime/dark-machine-the-animation-rjreng",
       "ts": 1796753135081,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3OTg3Ni1XZzYyQ0F6cDVXUTEuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "78697a4a2a",
-      "type": "anime",
-      "title": "Anime baru: Red River",
-      "body": "Red River sudah tersedia, tonton sekarang!",
-      "href": "/anime/red-river-nb73wr",
-      "ts": 1796752241945,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNzgwOS1jcFM3Q0F5ak43aVAuanBn",
       "tag": "Anime baru"
     }
   ],
