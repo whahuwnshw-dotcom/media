@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bbf768d076",
+      "type": "komik",
+      "title": "Komik baru: You Get Dumb When You’re in Love",
+      "body": "You Get Dumb When You’re in Love Chapter 35 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/you-get-dumb-when-youre-in-love?src=komikstation",
+      "ts": 1797546337161,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/You-Get-Dumb-When-Youre-in-Love-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 35"
+    },
+    {
       "id": "d211f421cd",
       "type": "anime",
       "title": "Anime baru: Wei Miao Rensheng",
@@ -5051,16 +5062,6 @@
       "href": "/anime-indo/detail/6612",
       "ts": 1797427246513,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjE0NzVmNGQwOGM0NTVlMGMyODJhOGQ2OWU1OWI4ZjguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "d880859bed",
-      "type": "anime",
-      "title": "Baru tayang: Wan Jie Du Zun",
-      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6171",
-      "ts": 1797394245650,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
       "tag": "Baru tayang"
     }
   ],
