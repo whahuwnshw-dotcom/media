@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "32f3338046",
+      "type": "komik",
+      "title": "Komik baru: Morino-san Darugaramu",
+      "body": "Morino-san Darugaramu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/morino-san-darugaramu",
+      "ts": 1797515142996,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0NDQ2Mi81ZmYzOGIzMi0wMDlhLTQ0MmQtYjU0Mi1kZWFjZDQ1NDdjN2Iva29taWstbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LTIyNngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a75a1f9493",
       "type": "komik",
       "title": "Komik baru: Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta ",
@@ -5082,16 +5092,6 @@
       "href": "/komik/the-academys-weapon-replicator",
       "ts": 1796845842338,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUFjYWRlbXlzLVdlYXBvbi1SZXBsaWNhdG9yLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "541bf2caea",
-      "type": "komik",
-      "title": "Komik baru: Genius Hitter Hits Fastball",
-      "body": "Genius Hitter Hits Fastball sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/genius-hitter-hits-fastball",
-      "ts": 1796845840554,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
