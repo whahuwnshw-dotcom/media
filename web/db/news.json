@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f8d74f8d2",
+      "type": "komik",
+      "title": "Komik baru: Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
+      "body": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/umareta-chokugo-ni-suterareta-kedo-zensei-ga-taikensha-datta-node-yoyuu-de-ikitemasu",
+      "ts": 1797506139367,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4NjY0NC85NDY5ZTcwMy0zYmViLTRiOTAtYTZmNy00ZmI3ODAwY2IxNTgva29taWstdW1hcmV0YS1jaG9rdWdvLW5pLXN1dGVyYXJldGEta2Vkby16ZW5zZWktZ2EtdGFpa2Vuc2hhLWRhdHRhLW5vZGUteW95dXUtZGUtaWtpdGVtYXN1LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3424d1ce5d",
       "type": "anime",
       "title": "Anime baru: Mahou no Shimai Lulutto Lilly Part 2",
@@ -5084,16 +5094,6 @@
       "href": "/komik/i-turn-skills-into-broken-ones-with-a-single-word",
       "ts": 1796826649702,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstSS1UdXJuLVNraWxscy1JbnRvLUJyb2tlbi1PbmVzLVdpdGgtYS1TaW5nbGUtV29yZC0yMzZ4MzE1LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "bc943ffc32",
-      "type": "komik",
-      "title": "Komik baru: Kimi to Issho ja Mama Naranai",
-      "body": "Kimi to Issho ja Mama Naranai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kimi-to-issho-ja-mama-naranai",
-      "ts": 1796826647777,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgyMi83MDZkODNkYi1iMmIxLTRlMDQtOGJmMy1mYmUyNjUzMDFjNjkva29taWsta2ltaS10by1pc3Noby1qYS1tYW1hLW5hcmFuYWktMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
