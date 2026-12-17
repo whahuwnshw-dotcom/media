@@ -3,6 +3,33 @@
   "devices": [],
   "log": [
     {
+      "t": 1797477934079,
+      "ip": "44.202.4.72",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/komikstation",
+      "ua": "subs-check",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfm": "cors",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "44.202.4.72"
+      }
+    },
+    {
       "t": 1797477934077,
       "ip": "44.202.4.72",
       "dev": "",
@@ -8087,33 +8114,6 @@
     },
     {
       "t": 1797465334135,
-      "ip": "98.81.125.27",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfm": "cors",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "98.81.125.27"
-      }
-    },
-    {
-      "t": 1797465334181,
       "ip": "98.81.125.27",
       "dev": "",
       "site": "(tanpa asal)",
