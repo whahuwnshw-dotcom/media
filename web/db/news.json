@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e8871b1f73",
+      "type": "anime",
+      "title": "Anime baru: Karasu Tengu Kabuto",
+      "body": "Karasu Tengu Kabuto sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karasu-tengu-kabuto-sub-indo",
+      "ts": 1797540038903,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDdlMzdjYzc5M2VmMmE3ODY5M2NkNjAud2VicA&s=3v9HEM3L6BTZhMRviJrnrg9i0PYjq2CQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c9b54c9ecc",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5057,16 +5067,6 @@
       "ts": 1797153044820,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOGFmYTg5Zjc2YjVmZDVmODExOGI1MDI5ZmZmZTFlOTMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "7c6f3249c1",
-      "type": "anime",
-      "title": "Anime baru: Puchimas!: Petit iDOLM@STER",
-      "body": "Puchimas!: Petit iDOLM@STER sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6696",
-      "ts": 1797152143807,
-      "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL3Bvc3Rlci8xNzk3MTUxODMwXzAxNTUzNjRmNGJhMy5qcGc",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
