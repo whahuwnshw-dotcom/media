@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "007548a516",
+      "type": "anime",
+      "title": "Anime baru: Gankutsuou",
+      "body": "Gankutsuou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gankutsuou-sub-indo",
+      "ts": 1797540640275,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWU5ZTRkYzFjYmM0ZjRhNjBhOTBjZTUucG5n&s=BpjKmYrO8JwP3TXdCqj3FDRy05zJSZoD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed2fb422c7",
       "type": "anime",
       "title": "Anime baru: Full Metal Panic!",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6599",
       "ts": 1797174055825,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMTZmMGY4ZjM4MGYyMGEzM2FmMjUyMWViZTc3NDEyODguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "0f5868367d",
-      "type": "anime",
-      "title": "Baru tayang: Ojisan wa Kawaii Mono ga Osuki.",
-      "body": "Ojisan wa Kawaii Mono ga Osuki. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6626",
-      "ts": 1797173146660,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNDI1Nzk1NDNkYTk3Njg1YjI1MTlkNWM2NzBkYjI0NDkuanBn",
       "tag": "Baru tayang"
     }
   ],
