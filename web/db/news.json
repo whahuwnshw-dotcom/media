@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d81c6dcee",
+      "type": "anime",
+      "title": "Anime baru: Amagami SS",
+      "body": "Amagami SS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amagami-ss-sub-indo",
+      "ts": 1797538544512,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmU5ZjFiMWY2OTExZDVlODBjZjBiMDEucG5n&s=yluhoD0P2FVmafz2IdFl7ClFGCRkeZt_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f09733bc3b",
       "type": "anime",
       "title": "Anime baru: Bai Ri Cheng Wang",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6631",
       "ts": 1797094856039,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjhkYjc1OTk1MTJkZmFkZDZjNDE1Y2IzNmJiYjIxMDcuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "bee3c81f73",
-      "type": "anime",
-      "title": "Baru tayang: Magical★Explorer",
-      "body": "Magical★Explorer sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6597",
-      "ts": 1797094854254,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOGIyZjMyODhhOWIwOTk3MmRkNTNkNmQ1Y2E3YmY5YjMuanBn",
       "tag": "Baru tayang"
     }
   ],
