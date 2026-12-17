@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4114c9657",
+      "type": "anime",
+      "title": "Anime baru: Ginga Eiyuu Densetsu Gaiden: Rasen Meikyuu",
+      "body": "Ginga Eiyuu Densetsu Gaiden: Rasen Meikyuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ginga-eiyuu-densetsu-gaiden-rasen-meikyuu-ova-sub-indo",
+      "ts": 1797545740734,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lN2JmNDA4NzZkMGFhNWUyMGViYjMwYTYud2VicA&s=Mk4IEIt0u_CNUCXiE9x8MFkrvRkcHq_s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f445736792",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/detail/6451",
       "ts": 1797363051389,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGQzMzU2ZmM4OTVlZmYzZjIxZWRkNjg3Y2Q2NTUwYTcuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "7d488d0440",
-      "type": "anime",
-      "title": "Baru tayang: Battle Spirits [Re]: Zekkai no Kuu",
-      "body": "Battle Spirits [Re]: Zekkai no Kuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6641",
-      "ts": 1797353445110,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDU0MGQwYTQzOGRjMzdjNTliZTBhNjhiNjhhZjk0ZjcuanBn",
       "tag": "Baru tayang"
     }
   ],
