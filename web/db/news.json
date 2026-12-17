@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "3a5c7af9a6",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797551735865,
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a8090dae5",
       "type": "anime",
       "title": "Anime baru: Durarara!!",
@@ -5036,16 +5045,6 @@
       "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
       "ts": 1797483038369,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d92e64402",
-      "type": "anime",
-      "title": "Anime baru: Yuan Long 2",
-      "body": "Yuan Long 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuan-long-2-ona-sub-indo",
-      "ts": 1797482738383,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzFmYzEzNmZjZDM4M2U0ZThhODAzODUud2VicA&s=t4Ea2vbTTRnJiUoCPEX3py4EYc-6SLf4",
       "tag": "Anime baru"
     }
   ],
