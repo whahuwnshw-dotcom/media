@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "12c5dbe567",
+      "type": "komik",
+      "title": "Komik baru: All My Alter Egos Are Tycoons",
+      "body": "All My Alter Egos Are Tycoons sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/451484-all-my-alter-egos-are-tycoons",
+      "ts": 1797506444304,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNzM4Mi8xZGYyYjIwNS1kOGQ0LTRmZWQtYjZhNS01YThjN2QzOGU2ZjQva29taWstYWxsLW15LWFsdGVyLWVnb3MtYXJlLXR5Y29vbnMtMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "645e43898b",
       "type": "komik",
       "title": "Komik baru: A Veteran Player Is Needed In The Apocalypse",
@@ -5083,17 +5093,6 @@
       "ts": 1796832048666,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
       "tag": "Baru tayang",
-      "ep": "Episode 10"
-    },
-    {
-      "id": "720b15c8a1",
-      "type": "anime",
-      "title": "Anime baru: Sasaki to Pii-chan Season 2",
-      "body": "Sasaki to Pii-chan Season 2 Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2781",
-      "ts": 1796832046619,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789611324707-57n65rla.jpg",
-      "tag": "Anime baru",
       "ep": "Episode 10"
     }
   ],
