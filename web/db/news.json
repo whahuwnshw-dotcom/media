@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2ea82b33e1",
+      "type": "anime",
+      "title": "Anime baru: Beyblade Burst",
+      "body": "Beyblade Burst sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/beyblade-burst-sub-indo",
+      "ts": 1797524148304,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTg4MDBiYjE2ODVjZmEyMjIzMTZlMDIud2VicA&s=pPehO6TBkUnR1-73EPWCB2E86rXgbb_T",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4264a72c7c",
       "type": "anime",
       "title": "Baru tayang: Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
@@ -5074,17 +5084,6 @@
       "ts": 1796911837755,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "cc7cdbd483",
-      "type": "anime",
-      "title": "Anime baru: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2776",
-      "ts": 1796911534972,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
