@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "80f7986edc",
+      "type": "komik",
+      "title": "Komik baru: I Need to Raise My Sister Properly",
+      "body": "I Need to Raise My Sister Properly sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-need-to-raise-my-sister-properly",
+      "ts": 1797528041010,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstU2lzdGVydmVudGlvbi0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "93a5a3e15a",
       "type": "anime",
       "title": "Anime baru: The Iceblade Sorcerer Shall Rule the World II",
@@ -5067,16 +5077,6 @@
       "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
       "ts": 1797004538253,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d5f7672201",
-      "type": "komik",
-      "title": "Komik baru: Suterareta Moto Kishidanchou no Ossan, Henkyou de Shinguru Maza",
-      "body": "Suterareta Moto Kishidanchou no Ossan, Henkyou de Shinguru Maza sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/suterareta-moto-kishidanchou-no-ossan-henkyou-de-shinguru-maza",
-      "ts": 1797004535116,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0Ni9hZDlmM2FkZS1kZmQwLTQxNDQtOTk1Yy1kZmU0ODM2MDE5OTkva29taWstc3V0ZXJhcmV0YS1tb3RvLWtpc2hpZGFuY2hvdS1uby1vc3Nhbi1oZW5reW91LWRlLXNoaW5ndXJ1LW1hemEtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
