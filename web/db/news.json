@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cfc37d41e5",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797537040457,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da376be8fa",
       "type": "donghua",
       "title": "Donghua baru: Spirit Cage Season 2 Episode 12 Tamat Subtitle Indonesia",
@@ -5058,17 +5068,6 @@
       "ts": 1797026447725,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3e11c590b9",
-      "type": "anime",
-      "title": "Anime baru: Uchi no Otouto-domo ga Sumimasen",
-      "body": "Uchi no Otouto-domo ga Sumimasen Episode 23 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2510",
-      "ts": 1797024036605,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1783170827800-vs8z6xnw.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 23"
     }
   ],
   "seen": {
