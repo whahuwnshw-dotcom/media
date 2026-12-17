@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f21fa6a6c1",
+      "type": "anime",
+      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
+      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
+      "ts": 1797539136605,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f11454490",
       "type": "anime",
       "title": "Anime baru: Marie & Gali",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6644",
       "ts": 1797098744437,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2U1NzRiOWYyYzhkYTQ0OWQ5ZWI2OTEzYTRlZjJmNTQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "bb4b0def14",
-      "type": "anime",
-      "title": "Baru tayang: Ranma ½ (2024) 3rd Season",
-      "body": "Ranma ½ (2024) 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6539",
-      "ts": 1797096651109,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTQ0MWMzZTRjNWFhOGEyYWRiNzhmOTY0NjBhMTI2MWIuanBn",
       "tag": "Baru tayang"
     }
   ],
