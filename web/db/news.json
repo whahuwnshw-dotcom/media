@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7f15854224",
+      "type": "anime",
+      "title": "Anime baru: Sousou no Frieren 2nd Season",
+      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
+      "ts": 1797506451528,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d286223266",
       "type": "anime",
       "title": "Anime baru: Akame ga Kill! Gekijou",
@@ -5081,16 +5091,6 @@
       "ts": 1796834436998,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstR29kLW9mLUFkLUxpYi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c73ae9e176",
-      "type": "anime",
-      "title": "Anime baru: The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-      "body": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match-fsjd9m",
-      "ts": 1796833534692,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTA2OC0yYWZOYXl0bDUwS28ucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
