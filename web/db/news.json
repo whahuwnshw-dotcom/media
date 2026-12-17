@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ebd5997b1",
+      "type": "anime",
+      "title": "Anime baru: Chiikawa",
+      "body": "Chiikawa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chiikawa-sub-indo",
+      "ts": 1797507043208,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTE5MDA4MDFjY2RjZGUwYmE5ZTBiYzIud2VicA&s=O3higxllue_lZBfaxh0rqzxOQjALlcPJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7f15854224",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5080,16 +5090,6 @@
       "href": "/komik/271122-the-heavenly-demon-cant-live-a-normal-life",
       "ts": 1796834440750,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExNTQxMi8zNDUxMzBiMS01YTEwLTQ3NzktYTZmYi02Y2M1OGQzZjhhODMva29taWstdGhlLWhlYXZlbmx5LWRlbW9uLWNhbnQtbGl2ZS1hLW5vcm1hbC1saWZlLTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "897cec9220",
-      "type": "komik",
-      "title": "Komik baru: The God of Improvisation",
-      "body": "The God of Improvisation sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-god-of-improvisation",
-      "ts": 1796834436998,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstR29kLW9mLUFkLUxpYi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
