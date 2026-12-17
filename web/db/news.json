@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8638c3267",
+      "type": "anime",
+      "title": "Anime baru: Ahiru no Sora",
+      "body": "Ahiru no Sora sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ahiru-no-sora-sub-indo",
+      "ts": 1797507339733,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzNhZDc3NzJhYmQ5YWM3NDVhNzhmYzEuanBn&s=iLecxbeli0CYCzUx4u1QTRvM3Fu1s-qD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f63c1bf61",
       "type": "anime",
       "title": "Anime baru: Pocket Monsters XY",
@@ -5080,17 +5090,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2020/11/King-Account-At-The-Start-225x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 478"
-    },
-    {
-      "id": "7157e4202a",
-      "type": "komik",
-      "title": "Komik baru: Jibun wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei",
-      "body": "Jibun wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei Chapter 7 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei?src=komikstation",
-      "ts": 1796835647572,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/02/Jibun-Wo-SSS-Kyuda-to-Omoikondeiru-C-Kyu-Majutsu-Gakusei-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 7"
     }
   ],
   "seen": {
