@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f323fe54b3",
+      "type": "anime",
+      "title": "Anime baru: Xi Xing Ji: Da Yuan Hun",
+      "body": "Xi Xing Ji: Da Yuan Hun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xi-xing-ji-da-yuan-hun-ona-sub-indo",
+      "ts": 1797498638610,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YWIwMDkzZDE5NGEzNzdkNzA0MGQ2ZDEud2VicA&s=mi7YoTLjd0sQQuYTbahW3gq9WnE0sJ6p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97668c23c7",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise",
@@ -5093,16 +5103,6 @@
       "ts": 1796764539491,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTYyNDI2ZGI1ZWVkYWY2YzgyNjJlMzgud2VicA&s=TxzwD68_FcmHS-k2BZulcbpSsZYFASs-",
       "tag": "Anime baru"
-    },
-    {
-      "id": "20bd20f2fd",
-      "type": "komik",
-      "title": "Komik baru: The Strongest Family Has Arrived!",
-      "body": "The Strongest Family Has Arrived! sudah tersedia, tonton sekarang!",
-      "href": "/komik/the-strongest-family-has-arrived",
-      "ts": 1796759142074,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgzNC9kNTYzODc2YS05NzE2LTRiOGYtYjM3Yi1iN2VlNDQ2MjJjY2Eva29taWstdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtMjIzeDMxOS5qcGc",
-      "tag": "Komik baru"
     }
   ],
   "seen": {
