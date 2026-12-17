@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1797525334162,
+      "ip": "44.204.56.253",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfm": "cors",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "mxrt8t5o.b13…(58)",
+        "sesExp": 1797527133852,
+        "akey": "B9ndSR…(44)",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "44.204.56.253"
+      }
+    },
+    {
       "t": 1797525110379,
       "ip": "114.79.5.25",
       "dev": "",
@@ -9908,38 +9941,6 @@
         "cty": "ID",
         "city": "Jakarta",
         "xff": "114.79.6.221"
-      }
-    },
-    {
-      "t": 1797481916911,
-      "ip": "13.57.148.235",
-      "dev": "c23cce465ad24e24c58db5822b94d9e9",
-      "site": "komik2-gh3tpywc3-users-projects-9d6b9767.vercel.app",
-      "path": "/api/auth/handshake",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "POST",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "org": "https://komik2-gh3tpywc3-users-projects-9d6b9767.vercel.app",
-        "ref": "https://komik2-gh3tpywc3-users-projects-9d6b9767.vercel.app/",
-        "ver": "2",
-        "dv": "c23cce46…(32)",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
-        "cty": "US",
-        "city": "San Jose",
-        "xff": "13.57.148.235"
       }
     }
   ],
