@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "de157109af",
+      "type": "anime",
+      "title": "Anime baru: Shendao Dizun",
+      "body": "Shendao Dizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shendao-dizun-ona-sub-indo",
+      "ts": 1797516058733,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzA1MThmMjBjNWZhMjdjMjliZjAwZTkud2VicA&s=DTT6w7ZHodSmGtHw1FeNWSJ6Kg7L5j53",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4ec98475b2",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5085,16 +5095,6 @@
       "ts": 1796850937757,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a824a8090f",
-      "type": "anime",
-      "title": "Anime baru: Xuan Jie Zhi Men",
-      "body": "Xuan Jie Zhi Men sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xuan-jie-zhi-men-ona-sub-indo",
-      "ts": 1796847934605,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlODFlZmNlZjhiYTZjMzM1OGMyYzEud2VicA&s=wtzPKb_kMZURLpkiMzRf0qpyzeJvy7Qd",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
