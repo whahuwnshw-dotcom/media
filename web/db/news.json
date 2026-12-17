@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "367dc5b0fa",
+      "type": "anime",
+      "title": "Anime baru: GARO: Guren no Tsuki",
+      "body": "GARO: Guren no Tsuki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/garo-guren-no-tsuki-sub-indo",
+      "ts": 1797542443516,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZWQ5YTZhZjZkYzZjMzk5NTQ3YTJlNzUucG5n&s=SUInTbC1VRSABTqjQFRZt-qUKJNIq30I",
+      "tag": "Anime baru"
+    },
+    {
       "id": "30cf77ee62",
       "type": "anime",
       "title": "Anime baru: CLANNAD",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6622",
       "ts": 1797254416343,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOThlZjZlZmI2OWVhZDU3NWM2MjMyZThjYzYxZmM5ZWEuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "422d742244",
-      "type": "anime",
-      "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6566",
-      "ts": 1797253845964,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1M2QyZGZmNjJjYjNkNzQ0MDU5YmVhMjdlNzlkMDguanBn",
       "tag": "Baru tayang"
     }
   ],
