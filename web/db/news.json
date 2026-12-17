@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e33b9eb81",
+      "type": "anime",
+      "title": "Anime baru: Sousou no Frieren 2nd Season",
+      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
+      "ts": 1797533142780,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "891dcfb39a",
       "type": "anime",
       "title": "Anime baru: Dennou Coil",
@@ -5063,17 +5073,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "c169e1601f",
-      "type": "anime",
-      "title": "Anime baru: Hotaru no Yomeiri",
-      "body": "Hotaru no Yomeiri Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2791",
-      "ts": 1797009341302,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
