@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "27ed1245b4",
+      "type": "anime",
+      "title": "Anime baru: Jewelpet Kira☆Deco!",
+      "body": "Jewelpet Kira☆Deco! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jewelpet-kira-deco-sub-indo",
+      "ts": 1797519337640,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNmYzZmJmYmJmYTAyZGMzMDE1NmZiNGQud2VicA&s=Vqq2rf-giIELAAU70LHrw1vEd_zyxcaL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "080f83b941",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5077,16 +5087,6 @@
       "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvVGhlLUd1YXJkaWFuLW9mLURheGlhLndlYnA",
       "tag": "Donghua · Server 1",
       "ep": "Ongoing"
-    },
-    {
-      "id": "06c0b8bd51",
-      "type": "anime",
-      "title": "Anime baru: To Heart: Remember My Memories",
-      "body": "To Heart: Remember My Memories sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/to-heart-remember-my-memories-sub-indo",
-      "ts": 1796876522637,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MDQyNzI3ZjI4ZGZhMzExYjk1NWNlYjUucG5n&s=f_1_3IhtJyjCz4AksPizL4N0IR1yhNeA",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
