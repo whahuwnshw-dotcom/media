@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f09733bc3b",
+      "type": "anime",
+      "title": "Anime baru: Bai Ri Cheng Wang",
+      "body": "Bai Ri Cheng Wang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bai-ri-cheng-wang-sub-indo",
+      "ts": 1797538542794,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8xMzUwYWQyZC02NDZhLWRlMzgtMTUzMy1iZGY3MWU2NDE2MDkud2VicA&s=6Vg6hUUJjFt_aDlb1j42BMR6fdQLDwnl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "036ba4fe2a",
       "type": "anime",
       "title": "Anime baru: Aikatsu Planet!",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6597",
       "ts": 1797094854254,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOGIyZjMyODhhOWIwOTk3MmRkNTNkNmQ1Y2E3YmY5YjMuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "1356314dd1",
-      "type": "anime",
-      "title": "Baru tayang: Pokémon (2023)",
-      "body": "Pokémon (2023) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5090",
-      "ts": 1797092146605,
-      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyL2JjZTEzMDI2M2U5NGNmZjFhOTA3ZGIyZWMzOGIzYmE1LmpwZw",
       "tag": "Baru tayang"
     }
   ],
