@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "975e22ea1a",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797543045971,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1598b4e3d0",
       "type": "anime",
       "title": "Anime baru: Cardcaptor Sakura: Clear Card-hen",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6647",
       "ts": 1797324344478,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2QyNmUxM2MyMDQ1ZTczMGJjMDVlODBlMGJiMDY5ZTEuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "6767e74387",
-      "type": "anime",
-      "title": "Baru tayang: Mahou Shoujo Ikusei Keikaku: Restart",
-      "body": "Mahou Shoujo Ikusei Keikaku: Restart sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6569",
-      "ts": 1797272446480,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjhjNGY2OTM0ZjU4M2E1YmMzNjI2NzI4OTQ0MGViZmYuanBn",
       "tag": "Baru tayang"
     }
   ],
