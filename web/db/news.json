@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cccd105b8e",
+      "type": "komik",
+      "title": "Komik baru: Otonari no Onee-san wa ××× Shitai",
+      "body": "Otonari no Onee-san wa ××× Shitai sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/otonari-no-onee-san-wa-xxx-shitai",
+      "ts": 1797504937748,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYwOC8zMTI1ZWFkZS05ZmE2LTQ0ZGMtYmU1OC1lODM2NDlkZGYxMWYva29taWstb3RvbmFyaS1uby1vbmVlLXNhbi13YS14eHgtc2hpdGFpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0531af42b0",
       "type": "komik",
       "title": "Komik baru: Stage Zero Education: The Boy Who Took the Fall",
@@ -5085,16 +5095,6 @@
       "href": "/anime/sasaki-and-peeps-season-2-v2cdck",
       "ts": 1796822138922,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3NjMxNC1scHZjYTZ2am1rZU8uanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2ee3e5a208",
-      "type": "anime",
-      "title": "Anime baru: The World's Strongest Witch",
-      "body": "The World's Strongest Witch sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-world-s-strongest-witch-kdk2uh",
-      "ts": 1796822137022,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMTc3OC0wTVhLNUhxVkZCWUguanBn",
       "tag": "Anime baru"
     }
   ],
