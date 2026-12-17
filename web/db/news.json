@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dcc30d4a4e",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797543640595,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9565d7754e",
       "type": "anime",
       "title": "Anime baru: Ling Long 2",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/detail/6584",
       "ts": 1797325256575,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "3d9d240a7d",
-      "type": "anime",
-      "title": "Baru tayang: Wushen Zhuzai",
-      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5854",
-      "ts": 1797325254719,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
       "tag": "Baru tayang"
     }
   ],
