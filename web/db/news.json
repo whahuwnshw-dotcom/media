@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "35713f50b9",
+      "type": "anime",
+      "title": "Anime baru: Beyblade Burst Chouzetsu",
+      "body": "Beyblade Burst Chouzetsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/beyblade-burst-chouzetsu-sub-indo",
+      "ts": 1797501653856,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYmU3Nzk0MDM3MjUwMGZiNGQwZDJhMTIucG5n&s=teZaYB1KOybzN_VUuttJpFwynHmDpOrv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1adb8ffa61",
       "type": "anime",
       "title": "Anime baru: Cike Wu Liuqi Fanwai",
@@ -5089,17 +5099,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/The-Worlds-Greatest-Jegal-Academy-260x300.jpg",
       "tag": "Komik baru",
       "ep": "Chapter 17"
-    },
-    {
-      "id": "64a2f31cd7",
-      "type": "komik",
-      "title": "Komik baru: Tonikaku Kawaii",
-      "body": "Tonikaku Kawaii Chapter 290 sudah tersedia, tonton sekarang!",
-      "href": "/komik/tonikaku-kawaii?src=komikstation",
-      "ts": 1796797237615,
-      "thumb": "https://komikstation.org/wp-content/uploads/2018/04/Tonikaku-Kawaii-Vol-35-191x300.jpg",
-      "tag": "Komik baru",
-      "ep": "Chapter 290"
     }
   ],
   "seen": {
