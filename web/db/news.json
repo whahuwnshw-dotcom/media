@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0c2b6c9dd3",
+      "type": "anime",
+      "title": "Anime baru: Kyouran Kazoku Nikki",
+      "body": "Kyouran Kazoku Nikki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyouran-kazoku-nikki-sub-indo",
+      "ts": 1797549338771,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjkxMzgzNWNhMmVlM2EzNzM3MTBjZTQud2VicA&s=-UAeY9U05On62NlGSeW6EjkESiTskOFl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91f50539d2",
       "type": "anime",
       "title": "Anime baru: Kyoushoku Soukou Guyver (TV)",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/jian-lai-2-ona-sub-indo",
       "ts": 1797481981032,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTMyMTc5OGRlZTMwMDM4MzliZWNjNzkud2VicA&s=AuJach7E7qpDG2XhcWnoNNt0Peeozzcs",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1091e69972",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797481979356,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
