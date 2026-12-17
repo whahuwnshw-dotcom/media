@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e8241e882",
+      "type": "komik",
+      "title": "Komik baru: Honzuki no Gekokujou Part 4",
+      "body": "Honzuki no Gekokujou Part 4 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/honzuki-no-gekokujou-part-4",
+      "ts": 1797481959330,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDQvS29taWstSG9uenVraS1uby1HZWtva3Vqb3UtUGFydC00LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8545a9dbe4",
       "type": "komik",
       "title": "Komik baru: I Took Over the Academy With a Single Sashimi Knife",
@@ -4836,14 +4846,6 @@
       "body": "Ketuk untuk membuka.",
       "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
       "ts": 1796562252196
-    },
-    {
-      "id": "f240af1a6f",
-      "type": "anime",
-      "title": "Anime baru: Soul Buster",
-      "body": "Ketuk untuk membuka.",
-      "href": "/anime-indo/n/soul-buster-sub-indo",
-      "ts": 1796562248819
     }
   ],
   "seen": {
