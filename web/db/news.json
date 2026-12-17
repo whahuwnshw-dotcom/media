@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb2277c1d8",
+      "type": "anime",
+      "title": "Anime baru: Akatsuki no Yona",
+      "body": "Akatsuki no Yona sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/akatsuki-no-yona-sub-indo",
+      "ts": 1797542140230,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2YyNTY4OGFjMjY5MWFhYzM3NjdlNmIucG5n&s=yPsnK84gnmgqTZtl7ZbNy_0zRUkTofwp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d93a497bf7",
       "type": "anime",
       "title": "Anime baru: Shi Shaoxia Ganjue Hao Gudan",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/detail/6580",
       "ts": 1797181258335,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWY2YWNlMjg1M2E4MDZiMWM2ZGZjNGEzM2E1ZGU1NDUuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "1fc2b9e966",
-      "type": "anime",
-      "title": "Baru tayang: Kanata kara",
-      "body": "Kanata kara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6624",
-      "ts": 1797181256558,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjkxMDg1NDFhYzVlZTA1ZGIxMzZiY2RhNmU5MGE5NTUuanBn",
       "tag": "Baru tayang"
     }
   ],
