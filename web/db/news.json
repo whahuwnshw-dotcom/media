@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b45cc70862",
+      "type": "anime",
+      "title": "Anime baru: Hei Men",
+      "body": "Hei Men sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hei-men-ona-sub-indo",
+      "ts": 1797491137579,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTU5YTM2ZGZkZTI2M2ZmOWQ1OGJkNTMud2VicA&s=SflMbtiSA1n1VDlf67PqpIaU0ddt74sC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f5943088f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5030,14 +5040,6 @@
       "body": "21.00 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/1096",
       "ts": 1796738450298
-    },
-    {
-      "id": "3aaa7e40e6",
-      "type": "anime",
-      "title": "Anime baru: The Cold Sato-san is Only Sweet to Me",
-      "body": "21.00 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime/the-cold-sato-san-is-only-sweet-to-me-4kb5qh",
-      "ts": 1796738446727
     }
   ],
   "seen": {
