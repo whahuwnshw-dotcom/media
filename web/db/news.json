@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d50e0db32",
+      "type": "anime",
+      "title": "Anime baru: Hua Jianghu: Ling Zhu",
+      "body": "Hua Jianghu: Ling Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hua-jianghu-ling-zhu-ona-sub-indo",
+      "ts": 1797537648573,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmViODA1ZGIwZmVjMzI1NjIwNzEzMjMud2VicA&s=QzCe-TBHgb0hLYpPa6rEaCqGWb5UvVio",
+      "tag": "Anime baru"
+    },
+    {
       "id": "289bf7b464",
       "type": "anime",
       "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6634",
       "ts": 1797043242804,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWE4MTM1MDc2MDJlNTlkZDMxZDY5N2YwY2FlMDc1YjQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "e05bdc938f",
-      "type": "anime",
-      "title": "Baru tayang: Keroro Gunsou☆",
-      "body": "Keroro Gunsou☆ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6632",
-      "ts": 1797042943428,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNDZkNTY5NjIzZDIwNTg1ZTZiMTdjNTVkMWYyNWJiYzIuanBn",
       "tag": "Baru tayang"
     }
   ],
