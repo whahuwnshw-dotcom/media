@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2747f39435",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797546645685,
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f3cf02f99",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5054,16 +5063,6 @@
       "href": "/anime-indo/detail/6642",
       "ts": 1797444057717,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "98908d8849",
-      "type": "anime",
-      "title": "Baru tayang: Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "body": "Kikansha no Mahou wa Tokubetsu desu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6491",
-      "ts": 1797442544140,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjY5ZDY0NDJkMDg5YzQxOWZhMDQ4MGQ5MDk2MjRjMDUuanBn",
       "tag": "Baru tayang"
     }
   ],
