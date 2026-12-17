@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75e4165fb9",
+      "type": "anime",
+      "title": "Anime baru: Kingdom 4th Season",
+      "body": "Kingdom 4th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kingdom-4th-season-sub-indo",
+      "ts": 1797539445536,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjBjM2RhNzdiMGQ3ZmE1MWQ2OWJmNDAuanBn&s=UNLF7XQI4v1rJG6y0_YUuFqudWfdaSyq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f77347abfe",
       "type": "anime",
       "title": "Anime baru: Jewelpet Magical Change",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/detail/6574",
       "ts": 1797146444661,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b3711bc6be",
-      "type": "anime",
-      "title": "Baru tayang: Meitantei Precure!",
-      "body": "Meitantei Precure! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6293",
-      "ts": 1797129343012,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzljMDJkOThiODY2OGVkMDRiYzViM2Y5MTNjOGUyMTIuanBn",
       "tag": "Baru tayang"
     }
   ],
