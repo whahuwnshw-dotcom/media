@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f45472bd6e",
+      "type": "komik",
+      "title": "Komik baru: Stage Zero Education: The Boy Who Took the Fall",
+      "body": "Stage Zero Education: The Boy Who Took the Fall sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/stage-zero-education-the-boy-who-took-the-fall",
+      "ts": 1797505841239,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYxMC9hYmUwOTQzZS1hYWMyLTQyZGEtYjA4Mi0xMTYxZjY5YWQ5OGIva29taWstc3RhZ2UtemVyby1lZHVjYXRpb24tdGhlLWJveS13aG8tdG9vay10aGUtZmFsbC0yMTJ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "423c052275",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5085,17 +5095,6 @@
       "ts": 1796826642358,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2e375f0a95",
-      "type": "anime",
-      "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
-      "body": "Sekai Saikyou no Majo, Hajimemashita Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2772",
-      "ts": 1796824537636,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570002434-b29us8fk.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
