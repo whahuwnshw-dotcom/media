@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a05fee4f24",
+      "type": "anime",
+      "title": "Anime baru: Holo no Graffiti",
+      "body": "Holo no Graffiti sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/holo-no-graffiti-ona-sub-indo",
+      "ts": 1797512742323,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmU3MzNmMTBjOWE1NDdkYjc0OWE1YmEud2VicA&s=sggq9jc2tc4oTfbq1qOrg8ZL-A9QsDcm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ccbf91f887",
       "type": "anime",
       "title": "Anime baru: Wuxian Shijie",
@@ -5075,16 +5085,6 @@
       "href": "/komik/solo-leveling-ragnarok",
       "ts": 1796843136355,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvS29taWstU29sby1MZXZlbGluZy1SYWduYXJvay0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9ddda3905f",
-      "type": "komik",
-      "title": "Komik baru: Colorist",
-      "body": "Colorist sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/colorist",
-      "ts": 1796843134619,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NzY4MC8wNDhiYTdmNC00MjcyLTQ5Y2ItOGU4OC02NDkxM2RhMTBlYmMva29taWstY29sb3Jpc3QtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
