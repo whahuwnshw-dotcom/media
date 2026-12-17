@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a352b749e",
+      "type": "anime",
+      "title": "Anime baru: ONE PIECE",
+      "body": "ONE PIECE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-piece-sub-indo",
+      "ts": 1797484840286,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzgyZThiM2IwMTA0NGNmNTVjMDFjMmUuanBn&s=G45VsybBt75vTgQqnBuedCcMmCS-8eOg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a2ec21385",
       "type": "anime",
       "title": "Anime baru: Zhui Xu 2nd Season",
@@ -4925,14 +4935,6 @@
       "body": "07.34 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/komik/touhou-project-niji-sousaku-series-sanae-san-wa-iedechuu?src=komikstation",
       "ts": 1796690086093
-    },
-    {
-      "id": "2df0767cd0",
-      "type": "anime",
-      "title": "Anime baru: Argonavis from BanG Dream!",
-      "body": "22.48 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/argonavis-from-bang-dream-sub-indo",
-      "ts": 1796658514534
     }
   ],
   "seen": {
