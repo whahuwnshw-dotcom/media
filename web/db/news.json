@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eb4b2f0721",
+      "type": "anime",
+      "title": "Anime baru: Baby Steps 2",
+      "body": "Baby Steps 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baby-steps-season-2-sub-indo",
+      "ts": 1797538239906,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjRkODIxODkwM2VjNDY3Y2FiYTc4MDkuanBn&s=0kI5asTqM9AjB0ztN4jAF_ZPJempDOoF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e1ca20c82c",
       "type": "anime",
       "title": "Anime baru: Tianming Da Zhuzai",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/detail/6484",
       "ts": 1797088844975,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjQ3NDM0YzE0YzczMmRkZTVhZTBmNTExNGM4YzlhNzkuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "6b5c3df6a4",
-      "type": "anime",
-      "title": "Baru tayang: Yasei no Last Boss ga Arawareta! 2nd Season",
-      "body": "Yasei no Last Boss ga Arawareta! 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6561",
-      "ts": 1797084054213,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWRiNmI3YTMyMmYwZGVlMjYwZWNmOGM4ODdkNWIzNzkuanBn",
       "tag": "Baru tayang"
     }
   ],
