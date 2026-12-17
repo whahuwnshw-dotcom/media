@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0aeffa908d",
+      "type": "anime",
+      "title": "Anime baru: Juuou Mujin Dandivine",
+      "body": "Juuou Mujin Dandivine Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2785",
+      "ts": 1797481991701,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "5cecae2f45",
       "type": "anime",
       "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
@@ -4880,14 +4891,6 @@
       "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/wz-sub-indo",
       "ts": 1796611045994
-    },
-    {
-      "id": "53c3c9241b",
-      "type": "anime",
-      "title": "Anime baru: Yoru no Yatterman",
-      "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/anime-indo/n/yoru-no-yatterman-sub-indo",
-      "ts": 1796611042853
     }
   ],
   "seen": {
