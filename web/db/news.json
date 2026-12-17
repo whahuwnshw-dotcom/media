@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "62ef7335d2",
+      "type": "anime",
+      "title": "Anime baru: Koori no jouheki season 2",
+      "body": "Koori no jouheki season 2 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2522",
+      "ts": 1797524449196,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "289a9598c1",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5075,16 +5086,6 @@
       "ts": 1796918145368,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjVhZDQxZWZlYTFlZGUwMTY4NGY4MjhkZDI4NTAzM2UuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "366be54be0",
-      "type": "komik",
-      "title": "Komik baru: Villain To Kill",
-      "body": "Villain To Kill sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/454733-villain-to-kill",
-      "ts": 1796912735134,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzg1ODE2L2YxOWNlMDM4LTQ0NzUtNDQxZi04NTBhLTEwZmI5Nzc3NjhlMS9rb21pay12aWxsYWluLXRvLWtpbGwtMjM2eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
