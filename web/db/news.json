@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b876a34ce7",
+      "type": "anime",
+      "title": "Anime baru: Hokuto no Ken 2",
+      "body": "Hokuto no Ken 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hokuto-no-ken-2-sub-indo",
+      "ts": 1797535847981,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmY1ZTM2OGY3YmIwZjk3MjU2NDEwNjUud2VicA&s=Uiebw4wjNcgNNluC1JhkMHpJi0jIGQti",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b2470d66e",
       "type": "donghua",
       "title": "Donghua baru: Spirit Cage Season 2",
@@ -5059,17 +5069,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/09/Rebirth-of-the-Divine-Demon-231x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 65"
-    },
-    {
-      "id": "b7719e56b9",
-      "type": "komik",
-      "title": "Komik baru: Reincarne",
-      "body": "Reincarne Chapter 16.2 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/reincarne?src=komikstation",
-      "ts": 1797012638712,
-      "thumb": "https://komikstation.org/wp-content/uploads/2022/03/Reincarne-Vol-3-211x300.jpg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 16.2"
     }
   ],
   "seen": {
