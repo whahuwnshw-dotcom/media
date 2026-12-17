@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24c63fa7e6",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797502241282,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "35713f50b9",
       "type": "anime",
       "title": "Anime baru: Beyblade Burst Chouzetsu",
@@ -5088,17 +5098,6 @@
       "ts": 1796799334003,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzcxMjIzLzFhNGY2ZDNjLWRjNDMtNDE3NS1iMGNmLWY2NzA5NTQ0N2ZiZi9rb21pay10c3VlLXRvLXRzdXJ1Z2ktbm8td2lzdG9yaWEtMjEzeDMxOS5qcGc",
       "tag": "Komik baru"
-    },
-    {
-      "id": "d5a16c7b66",
-      "type": "komik",
-      "title": "Komik baru: The World’s Greatest Jegal Academy",
-      "body": "The World’s Greatest Jegal Academy Chapter 17 sudah tersedia, tonton sekarang!",
-      "href": "/komik/the-worlds-greatest-jegal-academy?src=komikstation",
-      "ts": 1796797239420,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/The-Worlds-Greatest-Jegal-Academy-260x300.jpg",
-      "tag": "Komik baru",
-      "ep": "Chapter 17"
     }
   ],
   "seen": {
