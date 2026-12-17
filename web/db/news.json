@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4bc62983b5",
+      "type": "anime",
+      "title": "Anime baru: Xiao Motou Baolu La!",
+      "body": "Xiao Motou Baolu La! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiao-motou-baolu-la-ona-sub-indo",
+      "ts": 1797525054152,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzVhNDVhYjY0MGNlMGRiNDNmOTkwMTkud2VicA&s=CRnELA7x5OBrBHXYFh-jCFwM_6jkUkkP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d97fe33b7f",
       "type": "anime",
       "title": "Anime baru: Saint Seiya: THE LOST CANVAS - Meiou Shinwa",
@@ -5077,16 +5087,6 @@
       "href": "/komik/scoring-the-sacred-body-of-the-ancients-from-the-get-go",
       "ts": 1796996145538,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvS29taWstU2NvcmluZy10aGUtU2FjcmVkLUJvZHktb2YtdGhlLUFuY2llbnRzLWZyb20tdGhlLUdldC1nby0yMzZ4MzE1LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a10ec90857",
-      "type": "komik",
-      "title": "Komik baru: I’m Being Raised by Villains",
-      "body": "I’m Being Raised by Villains sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/im-being-raised-by-villains",
-      "ts": 1796996143773,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQmVpbmctUmFpc2VkLWJ5LVZpbGxhaW5zLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
