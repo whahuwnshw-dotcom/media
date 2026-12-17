@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d649285b99",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797520842460,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8643abb6fa",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5075,16 +5085,6 @@
       "ts": 1796892636683,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODc2My85OGJhZjI5MC00ZmU3LTRjMDItOWM1Ni00MDk2NjVkOTA3NTAva29taWstbXktZHJhZ29uLWdpcmxmcmllbmQtaGFzLXJldHVybmVkLTIzNngzMDYuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e14868882d",
-      "type": "anime",
-      "title": "Anime baru: Ayashi no Ceres",
-      "body": "Ayashi no Ceres sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ayashi-no-ceres-sub-indo",
-      "ts": 1796891734343,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGIyMjI1YTI5MWUwOWQyZGU5N2VjMzYucG5n&s=JdSQze4TTc8PUsiH4javv_-qgm1iAmro",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
