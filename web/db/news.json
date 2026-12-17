@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ff1a9ec367",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797530136446,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e799b4b452",
       "type": "anime",
       "title": "Anime baru: Angel Heart",
@@ -5065,16 +5075,6 @@
       "ts": 1797006340097,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzhlMmQ3ZmI4N2VlYjdhYzBmZDk2N2IyZjMzMjJkYTMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "b7811298e8",
-      "type": "komik",
-      "title": "Komik baru: Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken...... demo Ore, T",
-      "body": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken...... demo Ore, Tensei 2-kaime Nanda kedo? sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/nakama-wo-mamotte-shindara-20-nengo-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-2-kaime-nanda-kedo",
-      "ts": 1797006338194,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MDQxMy8zZmFlNzE1Mi1lYzA3LTRhMmEtOGUwMC1lODBjZWRjMTllN2Qva29taWstbmFrYW1hLXdvLW1hbW90dGUtc2hpbmRhcmEtMjAtbmVuZ28tbm8tb25hamktc2VrYWktbmktdW1hcmVrYXdhdHRhLWtlbi1kZW1vLW9yZS10ZW5zZWktMi1rYWltZS1uYW5kYS1rZWRvLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
