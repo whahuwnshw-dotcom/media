@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6195857624",
+      "type": "anime",
+      "title": "Anime baru: Li Xiongmao",
+      "body": "Li Xiongmao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/li-xiongmao-ona-sub-indo",
+      "ts": 1797548135666,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmE5YmQ3MTI2MzE4M2ZkMjM1YjM4ZDMud2VicA&s=ZSL9MovWP5k2ts3JVRBvwSejd-PXZZ6s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "afeb1a99c3",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5048,17 +5058,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/04/Against-the-Gods-Nian-Fan-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 68"
-    },
-    {
-      "id": "ee88c28fc5",
-      "type": "donghua",
-      "title": "Donghua baru: The Guardian of Daxia Episode 26 Subtitle Indonesia",
-      "body": "The Guardian of Daxia Episode 26 Subtitle Indonesia Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-guardian-of-daxia-episode-26-subtitle-indonesia",
-      "ts": 1797481968893,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
