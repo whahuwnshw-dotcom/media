@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "40a3b4cc21",
+      "type": "anime",
+      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
+      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
+      "ts": 1797539736116,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "152638664e",
       "type": "anime",
       "title": "Anime baru: Kusuriya no Hitorigoto 2nd Season",
@@ -5058,15 +5068,6 @@
       "ts": 1797150650270,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzI0NWM3OTU4MGViYmYwYjliNzUyMDRiZWM5MGFlM2EuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "9e88972663",
-      "type": "anime",
-      "title": "Anime baru: Gilgamesh",
-      "body": "Gilgamesh sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6694",
-      "ts": 1797149443085,
-      "tag": "Anime baru"
     }
   ],
   "seen": {
