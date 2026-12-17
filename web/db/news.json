@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0f268963d8",
+      "type": "drama",
+      "title": "Drama baru: Quiztopia",
+      "body": "Quiztopia Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.quiztopia",
+      "ts": 1797525347302,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797525246-9851-MV5BNGQyZTA4ZDktZjA1NC00N2JlLWIwMGItMGEzZjdlMWQ5ZjBiXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "ba25a2f112",
       "type": "anime",
       "title": "Anime baru: Gokinjo Monogatari",
@@ -5075,17 +5086,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Dao-of-the-Bizarre-Immortal-scaled.webp",
       "tag": "Donghua · Server 2",
       "ep": "Episode 04"
-    },
-    {
-      "id": "237b01b5aa",
-      "type": "donghua",
-      "title": "Donghua baru: The Demon Hunter [Chang Yuan Tu]",
-      "body": "The Demon Hunter [Chang Yuan Tu] Ongoing sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/donghua/detail/the-demon-hunter-chang-yuan-tu",
-      "ts": 1796996157082,
-      "thumb": "/api/img/aHR0cHM6Ly9hbmltZXhpbi5kZXYvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDYvQ2FuZy1ZdWFuLVR1LVMzLTc2OHgxMjIxLmpwZw",
-      "tag": "Donghua · Server 1",
-      "ep": "Ongoing"
     }
   ],
   "seen": {
