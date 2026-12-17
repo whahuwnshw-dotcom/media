@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd3b7a2ded",
+      "type": "anime",
+      "title": "Anime baru: Cream Lemon: Lemon Angel",
+      "body": "Cream Lemon: Lemon Angel sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cream-lemon-lemon-angel-sub-indo",
+      "ts": 1797536740772,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGJiYzM1NWE2ZGMxNmRhZGNhYjhjZmYud2VicA&s=IlGUdOgBGy8Hc0bMezPTT7u4MIaNKtA5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "454864967c",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 2",
@@ -5057,16 +5067,6 @@
       "href": "/anime/chibi-godzilla-raids-again-season-4-3zte6y",
       "ts": 1797020436893,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIxODAwOC1wRHJRRFV5ZkFubTYuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f07266aede",
-      "type": "anime",
-      "title": "Anime baru: Hotaru no Yomeiri",
-      "body": "Hotaru no Yomeiri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hotaru-no-yomeiri-sub-indo",
-      "ts": 1797018337762,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTUzNmU4NDc3ZDNjZGYzNWQzMDEzYTMud2VicA&s=tlD5K-xfQIeo273v1JuwAJMOiDrLClSv",
       "tag": "Anime baru"
     }
   ],
