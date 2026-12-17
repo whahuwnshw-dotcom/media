@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f292c5f2cc",
+      "type": "anime",
+      "title": "Anime baru: Renou Xueyuan",
+      "body": "Renou Xueyuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/renou-xueyuan-ona-sub-indo",
+      "ts": 1797492651679,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDRhN2MxYjA2ZGZhZTliYzgwZWQxYjcud2VicA&s=I32ziXwhXs1mBGi4XciLrKF_xV4ja87z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed2163351c",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5056,14 +5066,6 @@
       "body": "22.25 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/2362",
       "ts": 1796743534453
-    },
-    {
-      "id": "582c16b51b",
-      "type": "komik",
-      "title": "Komik baru: Turns Out to Be a Third-Generation Chaebol",
-      "body": "22.20 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/turns-out-to-be-a-third-generation-chaebol",
-      "ts": 1796743236886
     }
   ],
   "seen": {
