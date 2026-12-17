@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d6c18bc1da",
+      "type": "anime",
+      "title": "Anime baru: Aggressive Retsuko",
+      "body": "Aggressive Retsuko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aggressive-retsuko-sub-indo",
+      "ts": 1797508238567,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2Y1NGQ0MTU1NWI3NjFiNWQ1MTlhNmEud2VicA&s=IdL_OMrrlfqKGLEvuRGZRFM2_0sdyMTc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2e46f9c293",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/xian-wu-chuan-sub-indo",
       "ts": 1796835937694,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmQ4Nzk0YzMzM2UwYTQ4YzJmZmQ1YTYucG5n&s=AUjk52CfdacTA16mMBW3Etw7qOjD4AMp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "27cf2be2f1",
-      "type": "anime",
-      "title": "Anime baru: Yi Zhan Cangqiong",
-      "body": "Yi Zhan Cangqiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-zhan-cangqiong-sub-indo",
-      "ts": 1796835935794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTg3YTBjM2ZhNzViMjBjNTY2YThhNzIud2VicA&s=CLMU6SmASkHFofWGuqb8q7lcESBiGmP4",
       "tag": "Anime baru"
     }
   ],
