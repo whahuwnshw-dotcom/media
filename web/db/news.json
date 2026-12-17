@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ee21a51394",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797506447826,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ad48af818",
       "type": "komik",
       "title": "Komik baru: Feasting Lord in Another World",
@@ -5082,17 +5092,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "8867f0813a",
-      "type": "anime",
-      "title": "Baru tayang: Sora wa Akai Kawa no Hotori",
-      "body": "Sora wa Akai Kawa no Hotori Episode 23 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3247",
-      "ts": 1796832051049,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1793773482789-v3avx8zy.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 23"
     }
   ],
   "seen": {
