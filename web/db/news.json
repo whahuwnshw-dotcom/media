@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8bca14ce6c",
+      "type": "anime",
+      "title": "Anime baru: Chi's Sweet Home: Atarashii Ouchi",
+      "body": "Chi's Sweet Home: Atarashii Ouchi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chi-s-sweet-home-atarashii-ouchi-sub-indo",
+      "ts": 1797510643509,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzlmZmMwYWM1Zjk4YWUyYmFlNzNlOWIud2VicA&s=G9bvD3ZCft22OOImAAFAU6hWIVWSeSRC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36c064b1a9",
       "type": "anime",
       "title": "Anime baru: Sousou no Frieren 2nd Season",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/tensei-shitara-ken-deshita-season-2-sub-indo",
       "ts": 1796840437241,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWNiNTRkZjFiMDJjNmZmOTA3YjVhNmEuanBn&s=2qFXoXGmxT2xGGa11EcXmKjWGZLkbZ-Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "00f714e660",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian",
-      "body": "Xingchen Bian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-chen-bian-sub-indo",
-      "ts": 1796840144394,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDlmNjI0MjExZDkzNzAyNDcyMzhhMjEuanBn&s=j_P3bSMRI3VwBPq9S1ghR2TNnSn7lGqF",
       "tag": "Anime baru"
     }
   ],
