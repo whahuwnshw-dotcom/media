@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4ec98475b2",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1797516056689,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7f6e975e5e",
       "type": "komik",
       "title": "Komik baru: Boku no Kokoro no Yabai Yatsu",
@@ -5084,16 +5094,6 @@
       "href": "/anime-indo/n/xuan-jie-zhi-men-ona-sub-indo",
       "ts": 1796847934605,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlODFlZmNlZjhiYTZjMzM1OGMyYzEud2VicA&s=wtzPKb_kMZURLpkiMzRf0qpyzeJvy7Qd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1d46c54a28",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian",
-      "body": "Xingchen Bian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-chen-bian-sub-indo",
-      "ts": 1796846743750,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDlmNjI0MjExZDkzNzAyNDcyMzhhMjEuanBn&s=j_P3bSMRI3VwBPq9S1ghR2TNnSn7lGqF",
       "tag": "Anime baru"
     }
   ],
