@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6f5a81c63a",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits: Sword Eyes",
+      "body": "Battle Spirits: Sword Eyes sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battle-spirits-sword-eyes-sub-indo",
+      "ts": 1797545142379,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYjk4MzVmZWE1MTllNDZkNjQ4MDkwZTQud2VicA&s=ciD8uLyVyZ12sMfrU-BtTK0OUaF1I858",
+      "tag": "Anime baru"
+    },
+    {
       "id": "96a3972530",
       "type": "anime",
       "title": "Anime baru: Marie & Gali ver. 2.0",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/detail/6295",
       "ts": 1797351647314,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjRmZDc5ZTExZTMwNWYxNzcwOTg1OGE1MjcyNTMwODQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "6d8f83073f",
-      "type": "anime",
-      "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
-      "body": "Yi Nian Yong Heng: Wanjie Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6532",
-      "ts": 1797351347981,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMyMjNmNWFiOTM1MzZkYmU0NTM0ZjU4NzZiOGQ3NDguanBn",
       "tag": "Baru tayang"
     }
   ],
