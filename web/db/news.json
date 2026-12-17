@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6549502f36",
+      "type": "komik",
+      "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
+      "body": "Tatsumigahara-san no Ai Kara wa Nigerarenai sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
+      "ts": 1797492646105,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "747412e1f4",
       "type": "komik",
       "title": "Komik baru: Lookism: Prison Wars",
@@ -5050,14 +5060,6 @@
       "body": "22.15 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/detail/6623",
       "ts": 1796742940969
-    },
-    {
-      "id": "3ae51fa3a2",
-      "type": "anime",
-      "title": "Anime baru: Suikoden",
-      "body": "22.15 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/anime/suikoden-rwsdd3",
-      "ts": 1796742937529
     }
   ],
   "seen": {
