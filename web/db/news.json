@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "320f028986",
+      "type": "drama",
+      "title": "Drama baru: Loveless Heroine Episode 5",
+      "body": "Loveless Heroine Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.loveless-heroine",
+      "ts": 1797524451028,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 5"
+    },
+    {
       "id": "62ef7335d2",
       "type": "anime",
       "title": "Anime baru: Koori no jouheki season 2",
@@ -5075,16 +5086,6 @@
       "href": "/anime-indo/detail/6426",
       "ts": 1796920056528,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTU3MzFmMTBkNTM2Njg1MTFkZjBiNjg4MjIwOTM1MmMuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "545b74a797",
-      "type": "anime",
-      "title": "Baru tayang: Koori no Jouheki 2nd Season",
-      "body": "Koori no Jouheki 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6538",
-      "ts": 1796918145368,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjVhZDQxZWZlYTFlZGUwMTY4NGY4MjhkZDI4NTAzM2UuanBn",
       "tag": "Baru tayang"
     }
   ],
