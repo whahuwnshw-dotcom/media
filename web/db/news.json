@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0a616ffa1f",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797521454596,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d44a76d64b",
       "type": "donghua",
       "title": "Donghua baru: Warriors Brisk in Snow Episode 04 Subtitle Indonesia",
@@ -5076,16 +5086,6 @@
       "ts": 1796895937959,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDcyMjU3NzI2MjAxNjU4ZDQ2YWFlZGQuanBn&s=Pk0zITa9HCR7eU6ERJIyj7FW_7jBOdTh",
       "tag": "Anime baru"
-    },
-    {
-      "id": "98e1cb2c1a",
-      "type": "komik",
-      "title": "Komik baru: Sovereign of a Hundred Blades: Heir to the Ultimate Style",
-      "body": "Sovereign of a Hundred Blades: Heir to the Ultimate Style sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/sovereign-of-a-hundred-blades-heir-to-the-ultimate-style",
-      "ts": 1796892643870,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstSHlha3VoYS1uby1IYXNoYS1TYWlreW91LW5vLVJ5dXVoYS1vLVRzdWd1LU1vbm8tMTk5eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
