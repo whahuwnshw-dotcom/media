@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|drama:s3.idols-table",
+    "scope": "last",
+    "key": "drama:s3.idols-table",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/drama/watch/s3.idols-table/1",
+    "updatedAt": 1797497748717
+  },
+  {
+    "userId": "admin-master",
     "id": "last|drama:s4.7715592769976357895",
     "scope": "last",
     "key": "drama:s4.7715592769976357895",
