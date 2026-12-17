@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ce9077db38",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797541841076,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9b3adef25",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/detail/5854",
       "ts": 1797180647199,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "70f638c13c",
-      "type": "anime",
-      "title": "Baru tayang: Mushen Ji",
-      "body": "Mushen Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6207",
-      "ts": 1797180645418,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWI4ZTcyMTg1NDdmM2M3YzIwNzBmZjk5ODBlNTUwOWIuanBn",
       "tag": "Baru tayang"
     }
   ],
