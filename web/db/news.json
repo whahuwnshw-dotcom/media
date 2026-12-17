@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2280643832",
+      "type": "anime",
+      "title": "Anime baru: Inukami!",
+      "body": "Inukami! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inukami-sub-indo",
+      "ts": 1797550535619,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzA5NWEzZTEzZDM0YTlmMWIyNzcyYzMud2VicA&s=lPUQecWq0WA4eCDFoP5PSnbTURDvjnLQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f8deb2cd63",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5043,17 +5053,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783020127067-zyy8engi.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "fb3dac00d6",
-      "type": "anime",
-      "title": "Anime baru: Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "body": "Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2994",
-      "ts": 1797481993437,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791425403781-zihb3g31.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
