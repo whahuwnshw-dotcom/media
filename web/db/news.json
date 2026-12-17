@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "15a6afdf14",
+      "type": "anime",
+      "title": "Anime baru: Feng Ling Yu Xiu 2nd Season: Tebie Pian",
+      "body": "Feng Ling Yu Xiu 2nd Season: Tebie Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/feng-ling-yu-xiu-season-2-tebie-pian-ona-sub-indo",
+      "ts": 1797495347798,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMGRlZTNiY2JmMGNjMjQ5ZTM0NzkyNTMud2VicA&s=FX4OSPw7uIEy9LEWoUmnWzxldhV8ou-F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "490c6c2dc3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5089,17 +5099,6 @@
       "ts": 1796750138033,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVGhlLUFwb2NhbHlwc2UtTmVlZHMtYS1Qcm8tMjIzeDMxOS5wbmc",
       "tag": "Komik baru"
-    },
-    {
-      "id": "5aa895a91f",
-      "type": "anime",
-      "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
-      "body": "Chitose-kun wa Ramune Bin no Naka 2nd Cour Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2732",
-      "ts": 1796749249215,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
