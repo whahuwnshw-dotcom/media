@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38bbb12841",
+      "type": "anime",
+      "title": "Anime baru: Huo Feng Liao Yuan 2",
+      "body": "Huo Feng Liao Yuan 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/huo-feng-liao-yuan-2-ona-sub-indo",
+      "ts": 1797497737207,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTBhNjgyNjZiZjQ0OTFiZjg5M2VmMGYud2VicA&s=ydy7KdPbaZxciaz8NzS86w5i_jR83ay7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4cdd892f4d",
       "type": "drama",
       "title": "Drama baru: Beast Games Season 3 Episode 3",
@@ -5091,16 +5101,6 @@
       "href": "/komik/512178-tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai",
       "ts": 1796759140303,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM3MzUxOC84OGI5NDE0Ni0yOWRjLTQyYzktYjRhYy1jMWViNThkNTE0Zjgva29taWstdGVuc2VpLXNoaXRhLWt1dWthbi1tYWhvdXRzdWthaS13YS1zaG91dGFpLWtha3VzaGl0ZS1tZWRhY2hpdGFpLTIyNHgzMTkuanBn",
-      "tag": "Komik baru"
-    },
-    {
-      "id": "8adb3027c4",
-      "type": "komik",
-      "title": "Komik baru: Starting with a Mythic Talent, I Cut Down Gods!",
-      "body": "Starting with a Mythic Talent, I Cut Down Gods! sudah tersedia, tonton sekarang!",
-      "href": "/komik/starting-with-a-mythic-talent-i-cut-down-gods",
-      "ts": 1796759137000,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstV28tS2FpanUtU2hlbmh1YS1UaWFuZnUtWWktSmlhbi1aaGFuLVNoZW4tMjM2eDMxMi5qcGc",
       "tag": "Komik baru"
     }
   ],
