@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b6bee44f2a",
+      "type": "komik",
+      "title": "Komik baru: Terminally-Ill Genius Dark Knight",
+      "body": "Terminally-Ill Genius Dark Knight sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/720516-terminally-ill-genius-dark-knight",
+      "ts": 1797506143028,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0OTMwNi9iYTRkOTkxMi0zNWE0LTQ0YzgtOTY0ZC02MTlkYjNkOGFjZGYva29taWstdGVybWluYWxseS1pbGwtZ2VuaXVzLWRhcmsta25pZ2h0LTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f3bf3eceb9",
       "type": "komik",
       "title": "Komik baru: Surviving On The Northern Front With Gukbap",
@@ -5084,16 +5094,6 @@
       "href": "/anime/reincarnated-as-a-sword-season-2-qf47ug",
       "ts": 1796831436868,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE1OTA0Mi1HR0Z3bERza2M1dlIucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b5924925ec",
-      "type": "anime",
-      "title": "Anime baru: Magic Knight Rayearth (2026)",
-      "body": "Magic Knight Rayearth (2026) sudah tersedia, tonton sekarang!",
-      "href": "/anime/magic-knight-rayearth-2026-dv3zyz",
-      "ts": 1796830534905,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3ODg2OC1tZnAwSElITkpOQW0uanBn",
       "tag": "Anime baru"
     }
   ],
