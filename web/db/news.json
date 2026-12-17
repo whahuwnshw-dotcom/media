@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3cc6307ed3",
+      "type": "anime",
+      "title": "Anime baru: Wu Chengen Ji Yao Lu",
+      "body": "Wu Chengen Ji Yao Lu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-chengen-ji-yao-lu-ona-sub-indo",
+      "ts": 1797494446925,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDE3YjcyMzM5NTY3ZTQ1NDQ2Zjg3MjYud2VicA&s=01esXDOldHbaqOBX4n8W6EkUZs4aEvuo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4a87485223",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5085,14 +5095,6 @@
       "body": "23.00 WIB, Sel 8 Des · Ketuk untuk membuka",
       "href": "/anime-indo/x/2973",
       "ts": 1796745649648
-    },
-    {
-      "id": "2c1ccf9acc",
-      "type": "komik",
-      "title": "Komik baru: Turns Out to Be a Third-Generation Chaebol",
-      "body": "23.00 WIB, Sel 8 Des · Ketuk untuk membuka",
-      "href": "/komik/turns-out-to-be-a-third-generation-chaebol",
-      "ts": 1796745647764
     }
   ],
   "seen": {
