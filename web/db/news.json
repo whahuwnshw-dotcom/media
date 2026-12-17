@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1adb8ffa61",
+      "type": "anime",
+      "title": "Anime baru: Cike Wu Liuqi Fanwai",
+      "body": "Cike Wu Liuqi Fanwai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cike-wu-liuqi-fanwai-ona-sub-indo",
+      "ts": 1797501651882,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWM1NTI2ZmQyMDQwYjI1ZGRmYjE5YmIud2VicA&s=oy_HWMgxe8SJf_wetsp1fmhL13pEdJK-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d314753fbf",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5090,17 +5100,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/04/Tonikaku-Kawaii-Vol-35-191x300.jpg",
       "tag": "Komik baru",
       "ep": "Chapter 290"
-    },
-    {
-      "id": "0d861189d8",
-      "type": "komik",
-      "title": "Komik baru: Turns Out to Be a Third-Generation Chaebol",
-      "body": "Turns Out to Be a Third-Generation Chaebol Chapter 29 sudah tersedia, tonton sekarang!",
-      "href": "/komik/turns-out-to-be-a-third-generation-chaebol?src=komikstation",
-      "ts": 1796797235835,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Turns-Out-to-Be-a-Third-Generation-Chaebol-207x300.jpg",
-      "tag": "Komik baru",
-      "ep": "Chapter 29"
     }
   ],
   "seen": {
