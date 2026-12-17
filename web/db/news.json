@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2a2e87477a",
+      "type": "drama",
+      "title": "Drama baru: 100 Nights of Hero (2025)",
+      "body": "100 Nights of Hero (2025) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.100-nights-of-hero-2025",
+      "ts": 1797513643688,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797513622-1795-MV5BMjFmNjYxNjEtMGM3My00ZjY1LWEyZDAtZmYyY2NjNTIyZTY2XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "5ebeeedd9f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5075,16 +5086,6 @@
       "href": "/komik/genius-hitter-hits-fastball",
       "ts": 1796844649518,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvS29taWstR2VuaXVzLUhpdHRlci1IaXRzLUZhc3RiYWxsLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8e97c7e5ba",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1796844643601,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
