@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5cecae2f45",
+      "type": "anime",
+      "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
+      "body": "Chitose-kun wa Ramune Bin no Naka 2nd Cour Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2732",
+      "ts": 1797481982706,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "d1c78e425a",
       "type": "komik",
       "title": "Komik baru: Mijuku na Futari de Gozaimasu ga",
@@ -4877,14 +4888,6 @@
       "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
       "href": "/anime-indo/n/yoru-no-yatterman-sub-indo",
       "ts": 1796611042853
-    },
-    {
-      "id": "c5bdaafb81",
-      "type": "komik",
-      "title": "Komik baru: Undead Unluck · Chapter 89",
-      "body": "09.37 WIB, Sen 7 Des · Ketuk untuk membuka",
-      "href": "/komik/undead-unluck?src=komikstation",
-      "ts": 1796611040945
     }
   ],
   "seen": {
