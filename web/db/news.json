@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11c0250c02",
+      "type": "anime",
+      "title": "Anime baru: Lamune",
+      "body": "Lamune sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lamune-sub-indo",
+      "ts": 1797609941194,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOTYwMDg3YjhkZTMxYjM3NzY1MGUzNzkud2VicA&s=rHboQhVzgI6shWF4aVvWcBhi-DLtlM_u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ede1b6a98a",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: Zuizhong Ji",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/dororon-enma-kun-sub-indo",
       "ts": 1797557447636,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGVmMDNiNzU5MGE0MjQ1ZDQyNjQ0YzYud2VicA&s=IZdoM8GKk1iXaHmrDGhLHwKuxRIyDoTU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a1c1bd047c",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797557445724,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
