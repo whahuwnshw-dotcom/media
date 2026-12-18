@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b71323c2cc",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797596743407,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "2c7ca9f0d5",
       "type": "anime",
       "title": "Anime baru: selector infected WIXOSS",
@@ -5030,16 +5041,6 @@
       "href": "/anime-indo/n/shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su-season-2-sub-indo",
       "ts": 1797535242481,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTBmZDY2YjQ4Yjg2MmFhYTNhNThlZDUucG5n&s=NZIXnpU_1q1n6LkZlOsCN8r6nVBH2ltY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "69897d9d2c",
-      "type": "anime",
-      "title": "Anime baru: Kamikaze Kaitou Jeanne",
-      "body": "Kamikaze Kaitou Jeanne sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kamikaze-kaitou-jeanne-sub-indo",
-      "ts": 1797535239012,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTYzNDU1MTMxMzIzMGE1Y2RlMzBiYjcud2VicA&s=r8mBbhGbuxzoolvEmbkeNb-AznVpWLPH",
       "tag": "Anime baru"
     }
   ],
