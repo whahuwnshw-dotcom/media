@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b87eff6678",
+      "type": "anime",
+      "title": "Anime baru: Hu x He Yao Shi Lu",
+      "body": "Hu x He Yao Shi Lu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hu-x-he-yao-shi-lu-ona-sub-indo",
+      "ts": 1797561940486,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTA5NDA0OTk5ODRiODhiOGMzOTA3Y2Eud2VicA&s=yXY7xFhKFlJPbDpznE-GD7an02oI4NZX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5fdf1fa792",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5026,16 +5036,6 @@
       "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
       "ts": 1797492646105,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "747412e1f4",
-      "type": "komik",
-      "title": "Komik baru: Lookism: Prison Wars",
-      "body": "Lookism: Prison Wars sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/lookism-prison-wars",
-      "ts": 1797492344905,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3MS9jMTM5ODJiMy05NWE1LTRlZjQtOWNhZC1mMjUxODYwNTUzMTgva29taWstbG9va2lzbS1wcmlzb24td2Fycy0yMzZ4MzA2LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
