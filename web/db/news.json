@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2eee67a37d",
+      "type": "anime",
+      "title": "Anime baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
+      "ts": 1797632141311,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "baa274363b",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/detail/6704",
       "ts": 1797580535413,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xODk2LzE2MDE0NC53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7d4f399fb7",
-      "type": "anime",
-      "title": "Anime baru: Project BLUE Chikyuu SOS",
-      "body": "Project BLUE Chikyuu SOS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/project-blue-chikyuu-sos-ova-sub-indo",
-      "ts": 1797580242199,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODA1OTY5Mzg5NDI1NjAyZDQ4OGY2NDQud2VicA&s=cJvgvqQKlSmU-tsYFgJftfLcc0RJ6FnG",
       "tag": "Anime baru"
     }
   ],
