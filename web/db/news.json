@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6ae901a974",
+      "type": "donghua",
+      "title": "Donghua baru: Huowang",
+      "body": "Huowang Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3665",
+      "ts": 1797596438812,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "3c8393cd96",
       "type": "anime",
       "title": "Anime baru: HAPPY☆LESSON (TV)",
@@ -5027,16 +5038,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797534337820,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4034010948",
-      "type": "anime",
-      "title": "Anime baru: Densetsu no Yuusha da Garn",
-      "body": "Densetsu no Yuusha da Garn sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/densetsu-no-yuusha-da-garn-sub-indo",
-      "ts": 1797534335825,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDJhNjUzNzYxYTVkNDkxMGU3Y2YyM2Mud2VicA&s=eFogyu21w5jGa8MqtXzGGuafN6c66KQR",
       "tag": "Anime baru"
     }
   ],
