@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b1e47dacec",
+      "type": "anime",
+      "title": "Anime baru: Historie",
+      "body": "Historie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6697",
+      "ts": 1797576942167,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNjU2LzE2MTM3MC53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ca3c437ac",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: Po Tian Mi Ju",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/dragon-ball-kai-2014-sub-indo",
       "ts": 1797513639638,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zM2QwYzY3OGMxYmVlNWIxODg3OTExYmIud2VicA&s=-C4ctPB-dCVrIXIJ3HeEDgIzcfMhvVYK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f9f9459866",
-      "type": "anime",
-      "title": "Anime baru: Mahou no Princess Minky Momo: Yume wo Dakishimete",
-      "body": "Mahou no Princess Minky Momo: Yume wo Dakishimete sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-no-princess-minky-momo-yume-wo-dakishimete-sub-indo",
-      "ts": 1797513341516,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWVmMDgzMGE1MTQxOTY0MDYzZWI0NmYud2VicA&s=96v-pKPYFumV1aTBWOL_EYeSziSJ0cN_",
       "tag": "Anime baru"
     }
   ],
