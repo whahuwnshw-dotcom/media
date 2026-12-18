@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ea7de8656",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797590138310,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ba90c6bfd2",
       "type": "anime",
       "title": "Anime baru: AKB0048 next stage",
@@ -5026,17 +5036,6 @@
       "ts": 1797526237784,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2NTE1OS1hQ0ZDOVNuZzd0NE0ucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bba62214d2",
-      "type": "drama",
-      "title": "Drama baru: Após o divórcio, o herdeiro bilionário insiste em se casar comigo",
-      "body": "Após o divórcio, o herdeiro bilionário insiste em se casar comigo Episode 43 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7717508816413266964",
-      "ts": 1797525948940,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/e1555ec75d5b422cb58e95f02e889ca6~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=8b3fa96b&x-expires=1797609600&x-signature=cB5q5KC190%2BrA8F80MWLG4Qml8I%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 43"
     }
   ],
   "seen": {
