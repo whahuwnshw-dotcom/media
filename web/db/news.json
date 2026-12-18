@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "764a4531f5",
+      "type": "anime",
+      "title": "Anime baru: Awajima Hyakkei",
+      "body": "Awajima Hyakkei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/awajima-hyakkei-sub-indo",
+      "ts": 1797606941428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDcxN2JhYmY0ODBmYWY0OWMyMDBmNjAucG5n&s=Ab_CvpAOjukwZ96I-j2lFpHynzqXx-jQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9765027e64",
       "type": "anime",
       "title": "Anime baru: Firefly Wedding",
@@ -5081,15 +5091,6 @@
       "href": "/anime-indo/n/musashi-gun-dou-sub-indo",
       "ts": 1797548453095,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTRkZWM1MmNhYzNlNTIxZGM4MDg0OWEud2VicA&s=4zIhljMWqxhx9vBCNh_48IdgwJR2cfu4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c8f7c023d",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797548451076,
       "tag": "Anime baru"
     }
   ],
