@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2d6f89cf07",
+      "type": "donghua",
+      "title": "Donghua baru: Wuxian Shaonu 48",
+      "body": "Wuxian Shaonu 48 Episode 7 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3667",
+      "ts": 1797599742684,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 7"
+    },
+    {
       "id": "50ab0f44ce",
       "type": "anime",
       "title": "Anime baru: Flip Flappers",
@@ -5046,16 +5057,6 @@
       "href": "/anime-indo/n/kusuriya-no-hitorigoto-season-2-sub-indo",
       "ts": 1797539447534,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YzMwZDE4MzlhNTZkNWQ5NWQ0YTQwZjcuanBn&s=8PsyLgzeLSSjjlyhU4WDRzchS89UEE7c",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75e4165fb9",
-      "type": "anime",
-      "title": "Anime baru: Kingdom 4th Season",
-      "body": "Kingdom 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kingdom-4th-season-sub-indo",
-      "ts": 1797539445536,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjBjM2RhNzdiMGQ3ZmE1MWQ2OWJmNDAuanBn&s=UNLF7XQI4v1rJG6y0_YUuFqudWfdaSyq",
       "tag": "Anime baru"
     }
   ],
