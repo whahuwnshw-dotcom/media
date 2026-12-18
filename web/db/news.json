@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "52857e9c54",
+      "type": "anime",
+      "title": "Anime baru: Welsh & Shedar",
+      "body": "Welsh & Shedar sudah tersedia, tonton sekarang!",
+      "href": "/anime/welsh-shedar-yqahut",
+      "ts": 1797582935927,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg5NS1PZng0RlNLRmE0Q1EuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c34c4bd8c1",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/beast-saga-sub-indo",
       "ts": 1797519040620,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjcxNWI0MDc3NjI2ZTcwNmQ2MWY0YTYuanBn&s=Cg93W9SKyRbZ53xIYTGvXnUfEPgl02Tb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "490b40c87b",
-      "type": "anime",
-      "title": "Anime baru: Jewelpet Twinkle☆",
-      "body": "Jewelpet Twinkle☆ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jewelpet-twinkle-sub-indo",
-      "ts": 1797519038613,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzVjZTI5NmY2MmYxMzcxODJlMDk4OTAud2VicA&s=BEzbVTBMZGkETY7dldh4CCHx3YVVtydY",
       "tag": "Anime baru"
     }
   ],
