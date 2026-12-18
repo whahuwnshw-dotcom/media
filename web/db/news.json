@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2988093ac7",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 52",
+      "body": "Mission: Mompossible Episode 52 Episode 52 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1797616243479,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 52"
+    },
+    {
       "id": "3ee4a24fbb",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5101,17 +5112,6 @@
       "ts": 1797564340393,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmFkYzAyMWMwMjIzZWQ1OGMxZDU3YWUucG5n&s=FUaLbP2PmQTrcFyLcrrYU_pOlMhRyUpb",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d4436cf15b",
-      "type": "donghua",
-      "title": "Donghua baru: Against the Sky Supreme Episode 576 Subtitle Indonesia",
-      "body": "Against the Sky Supreme Episode 576 Subtitle Indonesia Episode 576 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/against-the-sky-supreme-episode-576-subtitle-indonesia",
-      "ts": 1797564338601,
-      "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
-      "tag": "Donghua",
-      "ep": "Episode 576"
     }
   ],
   "seen": {
