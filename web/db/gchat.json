@@ -448,5 +448,19 @@
       "from": "bot-komik",
       "text": "Maaf, AI-nya sedang tidak bisa dihubungi. Coba lagi sebentar lagi ya. (admin: DeepChat HTT"
     }
+  },
+  {
+    "id": "mxsm7gtzb0wf",
+    "from": "bot-komik",
+    "text": "Hai! Sepertinya kamu suka dengan drama dan film yang menguras emosi. Ada beberapa judul yang mungkin cocok: \n\n1. 5 Centimeters Per Second - Cerita yang menyentuh tentang cinta dan jarak, bikin baper!\n2. Terdampar Bersama Lima Bidadari - Kombinasi romansa dan fantasi yang seru.\n3. Ghost In The Cell - Jika kamu suka sci-fi dengan elemen misteri, ini bisa jadi pilihan yang menarik.\n\nKalau ada genre khusus yang kamu mau, kasih tahu ya!",
+    "at": 1797575780087,
+    "reply": {
+      "id": "mxsm78obdt3o",
+      "from": "admin-master",
+      "text": "Tes"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
