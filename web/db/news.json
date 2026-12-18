@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "414d602d37",
+      "type": "anime",
+      "title": "Anime baru: NIJIYON ANIMATION 2",
+      "body": "NIJIYON ANIMATION 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nijiyon-animation-2-sub-indo",
+      "ts": 1797580851693,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTUyNjAyYzQzNzljOGQxZGE5ZmU2M2Yud2VicA&s=ckxydLDX7p7Az1ZYy4umY9O4rK_sME51",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27b710c3a7",
       "type": "anime",
       "title": "Anime baru: Keroro Gunsou Movie 1",
@@ -5036,16 +5046,6 @@
       "ts": 1797517244222,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8741aca9b5",
-      "type": "komik",
-      "title": "Komik baru: The Illegitimate Son Became a Monster Summoner",
-      "body": "The Illegitimate Son Became a Monster Summoner sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-illegitimate-son-became-a-monster-summoner",
-      "ts": 1797517242463,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mjg3MS83M2QxYjk0Zi1iOTYxLTRkYmMtYjVjNC0yNWU2OTY5YmM5YWMva29taWstdGhlLWlsbGVnaXRpbWF0ZS1zb24tYmVjYW1lLWEtbW9uc3Rlci1zdW1tb25lci0yMzZ4MzA4LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
