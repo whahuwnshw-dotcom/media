@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2fb69bd2b9",
+      "type": "anime",
+      "title": "Anime baru: HAUNTED Junction",
+      "body": "HAUNTED Junction sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haunted-junction-sub-indo",
+      "ts": 1797569735690,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWFjMzhhZTgwZDIwNDFmNjQ3MWVlNGYud2VicA&s=NWSRKsB-J5sHpzXuEXkRZ0irTyWYJqlC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6ccc36c91e",
       "type": "anime",
       "title": "Anime baru: Jigoku Sensei Nube (2025)",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/nezha-zhi-mo-tong-nao-hai-movie-sub-indo",
       "ts": 1797504338242,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTVlNzcxZjk5YTY5MjgwYzgzZjQ3MWMud2VicA&s=okuOXr_yxyjKlBojJSzcT-7Et4DuDXgF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d7cfd0a60",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797503737701,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
