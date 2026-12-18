@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ad29b4b30",
+      "type": "anime",
+      "title": "Anime baru: Circlet Princess",
+      "body": "Circlet Princess sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/circlet-princess-sub-indo-episode-1-12-end",
+      "ts": 1797587143373,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzY5MTI2ODVkYmM5N2E1MTgyNTUxNTkuanBn&s=6udTEqWkfHV1l1WvGJ0BNi-pAJDw9c2T",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d572a09fda",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam GQuuuuuuX",
@@ -5032,16 +5042,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 6"
-    },
-    {
-      "id": "6e738a6180",
-      "type": "anime",
-      "title": "Anime baru: The Exiled Heavy Knight Knows How to Game the System",
-      "body": "The Exiled Heavy Knight Knows How to Game the System sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4",
-      "ts": 1797524553196,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4MDEzNi1ndE1UQ1JsT0Q0T0UuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
