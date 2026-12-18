@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b91d40525c",
+      "type": "anime",
+      "title": "Anime baru: Please Excuse My Younger Brothers",
+      "body": "Please Excuse My Younger Brothers sudah tersedia, tonton sekarang!",
+      "href": "/anime/please-excuse-my-younger-brothers-mbrt6h",
+      "ts": 1797612043868,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMzQ5MC1ZUVhpeW1VaURRTkEuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8a4ea34cd",
       "type": "donghua",
       "title": "Donghua baru: The First Order Season 2 Episode 01 Subtitle Indonesia",
@@ -5103,16 +5113,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
       "tag": "Baru tayang",
       "ep": "Episode 26"
-    },
-    {
-      "id": "4dcad5cce9",
-      "type": "anime",
-      "title": "Anime baru: Hyper Police",
-      "body": "Hyper Police sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hyper-police-sub-indo",
-      "ts": 1797559251972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zN2YwZjhhZDQ0YzY0NGYyMjQzYTlkOTQud2VicA&s=kGEKCKkp9ob7gOkXYfFV9zWB8eK8yj71",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
