@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9225aac501",
+      "type": "anime",
+      "title": "Anime baru: Durarara!!x2 Ten",
+      "body": "Durarara!!x2 Ten sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/durararax2-ten-sub-indo",
+      "ts": 1797615641146,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmFkZDk1NDhiMzUyMjJiZjdmZTQ0NjEucG5n&s=WEa-dpPsQrMHXEwaPmL6CUMIzCsLW4bX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "23f16ced2c",
       "type": "drama",
       "title": "Drama baru: Good Partner Season 2 Episode 9",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/ore-dake-level-up-na-ken-season-2-arise-from-the-shadow-sub-indo",
       "ts": 1797563139274,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDAzZTRjMzhmZjhhODcxZDE2MTc3YTIucG5n&s=59-V67d3dnb9FRa61a-EnN40RagiyLOp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4539b0c42b",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797563137416,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
