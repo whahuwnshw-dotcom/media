@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a722d7fa74",
+      "type": "anime",
+      "title": "Anime baru: Futakoi",
+      "body": "Futakoi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/futakoi-sub-indo",
+      "ts": 1797574838527,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNTA2Yzc1ZDYzYmU2Y2E1YmFhOTcuanBn&s=axu723IVIIo58oCqSbA3rzdJv03jHrIv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61c04549c2",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1797508240378,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d6c18bc1da",
-      "type": "anime",
-      "title": "Anime baru: Aggressive Retsuko",
-      "body": "Aggressive Retsuko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aggressive-retsuko-sub-indo",
-      "ts": 1797508238567,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2Y1NGQ0MTU1NWI3NjFiNWQ1MTlhNmEud2VicA&s=IdL_OMrrlfqKGLEvuRGZRFM2_0sdyMTc",
       "tag": "Anime baru"
     }
   ],
