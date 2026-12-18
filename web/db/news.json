@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a0d410fb18",
+      "type": "anime",
+      "title": "Anime baru: My Melody & Kuromi",
+      "body": "My Melody & Kuromi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/my-melody-kuromi-ona-sub-indo",
+      "ts": 1797622838938,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZGEzYTg5OTIwODc2OTQzM2M4OGZjNmMud2VicA&s=EvaYgPuoYytSkIejtlafmNsbDU8r8hE1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44113e57c9",
       "type": "anime",
       "title": "Anime baru: Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu!",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/ani-ni-tsukeru-kusuri-wa-nai-3-sub-indo",
       "ts": 1797573338551,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTg3NjM3MTRiN2I5YWViNTA1OTk0OGUuanBn&s=KWw5mdxjUZqkfiA7kz_mFnWtnhL2X4Hu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dba1390355",
-      "type": "anime",
-      "title": "Anime baru: Princess Princess",
-      "body": "Princess Princess sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/princess-princess-sub-indo",
-      "ts": 1797573336754,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmNiOTY5ZGM4YWMxMzAzYzIxMjNhZmYud2VicA&s=OAtfF7O5yTQ9_Xtkyjf9_4h0aSrVg97x",
       "tag": "Anime baru"
     }
   ],
