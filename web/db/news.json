@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8c9bd5de57",
+      "type": "drama",
+      "title": "Drama baru: Movie Greta (2019) BluRay",
+      "body": "Movie Greta (2019) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-greta-2019-bluray",
+      "ts": 1797570052567,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797569893-7396-MV5BNGMwYWU0NjctY2E4MS00MzZmLWEyZWEtNWEwOTQxNzc4MDJkXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "c5826b9ac5",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5030,16 +5041,6 @@
       "body": "Otonari no Onee-san wa ××× Shitai sudah tersedia di Server 1, tonton sekarang!",
       "href": "/komik/otonari-no-onee-san-wa-xxx-shitai",
       "ts": 1797505248883,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYwOC8zMTI1ZWFkZS05ZmE2LTQ0ZGMtYmU1OC1lODM2NDlkZGYxMWYva29taWstb3RvbmFyaS1uby1vbmVlLXNhbi13YS14eHgtc2hpdGFpLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "cccd105b8e",
-      "type": "komik",
-      "title": "Komik baru: Otonari no Onee-san wa ××× Shitai",
-      "body": "Otonari no Onee-san wa ××× Shitai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/otonari-no-onee-san-wa-xxx-shitai",
-      "ts": 1797504937748,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYwOC8zMTI1ZWFkZS05ZmE2LTQ0ZGMtYmU1OC1lODM2NDlkZGYxMWYva29taWstb3RvbmFyaS1uby1vbmVlLXNhbi13YS14eHgtc2hpdGFpLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
