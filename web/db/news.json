@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b538d3e9c3",
+      "type": "anime",
+      "title": "Anime baru: Haitai Nanafa 2nd Season",
+      "body": "Haitai Nanafa 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haitai-nanafa-season-2-sub-indo",
+      "ts": 1797597942652,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGMxMDEyMDA4NjJjZmU1NDRhZWIyYzIud2VicA&s=6NUmNI52wfv6X9O9JpwBANCVGPETP8m_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65a85f67ba",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5039,16 +5049,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "74af682d1a",
-      "type": "anime",
-      "title": "Anime baru: DARKER THAN BLACK: Kuro no Keiyakusha",
-      "body": "DARKER THAN BLACK: Kuro no Keiyakusha sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/darker-than-black-kuro-no-keiyakusha-sub-indo",
-      "ts": 1797537650368,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGNiNjQ4YjZkZWNhMWE1YTViNWYzYjkucG5n&s=3AcNuqCrZNQ-49WqY2T1B4IVcwdK5RCS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
