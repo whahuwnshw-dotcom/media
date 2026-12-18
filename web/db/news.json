@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "93efc71adc",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 14 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797598241799,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 14"
+    },
+    {
       "id": "a487817695",
       "type": "anime",
       "title": "Anime baru: Maebashi Witches",
@@ -5038,16 +5049,6 @@
       "href": "/anime-indo/n/baby-steps-season-2-sub-indo",
       "ts": 1797538239906,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjRkODIxODkwM2VjNDY3Y2FiYTc4MDkuanBn&s=0kI5asTqM9AjB0ztN4jAF_ZPJempDOoF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e1ca20c82c",
-      "type": "anime",
-      "title": "Anime baru: Tianming Da Zhuzai",
-      "body": "Tianming Da Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tianming-da-zhuzai-ona-sub-indo",
-      "ts": 1797538238139,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGVkNmMyNjZmYWQ5NTNhYzliZDMxZGUud2VicA&s=HwuPL0jM3ESC3FkYfl3HeTwfaPQBsW8V",
       "tag": "Anime baru"
     }
   ],
