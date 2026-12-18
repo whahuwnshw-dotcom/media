@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "67da93f86a",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 2",
+      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
+      "ts": 1797555935559,
+      "tag": "Anime baru"
+    },
+    {
       "id": "d2ffd47cb6",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5032,16 +5041,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797486937465,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "af35fa36a2",
-      "type": "anime",
-      "title": "Anime baru: Tianbao Fuyao Lu 2",
-      "body": "Tianbao Fuyao Lu 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tianbao-fuyao-lu-2-ona-sub-indo",
-      "ts": 1797486935680,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWFkZWRkMjg0NWNhZmMxODM2YmJkYmEud2VicA&s=vibXBuJS5hBzJxSDhXVFzhFJ3iKcMoxP",
       "tag": "Anime baru"
     }
   ],
