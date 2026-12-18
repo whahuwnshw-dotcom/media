@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5e32e5731c",
+      "type": "donghua",
+      "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
+      "body": "Feng Ling Yu Xiu 2nd Season Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3670",
+      "ts": 1797606342031,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "b94de31370",
       "type": "anime",
       "title": "Anime baru: Jibaku Shounen Hanako-kun 2",
@@ -5078,16 +5089,6 @@
       "href": "/anime-indo/n/fight-ippatsu-juuden-chan-sub-indo",
       "ts": 1797547843813,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmIxNWFlYWIzNmViZDE2NTI5Y2M0NTIuanBn&s=fywqoPBsZvyz9MPX7kBGtc48bdujX9Mq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3f560a7bec",
-      "type": "anime",
-      "title": "Anime baru: Tentai Senshi Sunred",
-      "body": "Tentai Senshi Sunred sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tentai-senshi-sunred-sub-indo",
-      "ts": 1797547842051,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTRkMjY1OWE0NDUwYjY3YTk0ZGNmZmIud2VicA&s=LLMPYpOtOimcjflEtBJabAYhLcgxTa61",
       "tag": "Anime baru"
     }
   ],
