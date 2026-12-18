@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "388f91dc12",
+      "type": "anime",
+      "title": "Anime baru: Android wa Keiken Ninzuu ni Hairimasu ka??",
+      "body": "Android wa Keiken Ninzuu ni Hairimasu ka?? sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/android-wa-keiken-ninzuu-ni-hairimasu-ka-sub-indo",
+      "ts": 1797635740559,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGJmMTliNDY4YmNjMTQxMzJlNjJjZjIuanBn&s=WRQ2DPNsJI69qcebT-6vFx52SGRzF_5e",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4f9385f8af",
       "type": "anime",
       "title": "Anime baru: Hua Jianghu: Buliang Ren 7",
@@ -5081,16 +5091,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/63c427df5f2f4b809b5c83e8a97d2ed1~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=b36fbbde&x-expires=1797667200&x-signature=mHAMBSgdszEMwfiIr3K2qbek2Tk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 53"
-    },
-    {
-      "id": "1709dd9f01",
-      "type": "anime",
-      "title": "Anime baru: Charlotte",
-      "body": "Charlotte sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/charlotte-sub-indo",
-      "ts": 1797582939852,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDUyODA2MDRkM2Q0ODEzNzE0NzE3YjMuanBn&s=OB0ak1BKn9fdzVamLUXXgjX6W6w1H4s6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
