@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70ffcf2819",
+      "type": "anime",
+      "title": "Anime baru: Asu no Yoichi!",
+      "body": "Asu no Yoichi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/asu-no-yoichi-sub-indo",
+      "ts": 1797605140819,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGUxZWU3MTliNDc1OTE5ODlhMWI5ZDcuanBn&s=EDGaQmmIrJd_GCGyNUhyleRmmZKlZp6H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "387e1458ff",
       "type": "anime",
       "title": "Anime baru: Comic Party",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/battle-spirits-sword-eyes-sub-indo",
       "ts": 1797545142379,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYjk4MzVmZWE1MTllNDZkNjQ4MDkwZTQud2VicA&s=ciD8uLyVyZ12sMfrU-BtTK0OUaF1I858",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "96a3972530",
-      "type": "anime",
-      "title": "Anime baru: Marie & Gali ver. 2.0",
-      "body": "Marie & Gali ver. 2.0 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/marie-gali-ver-2-0-sub-indo",
-      "ts": 1797544851151,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTdmYWZkNDk3NDQwOTJmNDRmM2IyNGQud2VicA&s=4YLauWnd_9ibH6tOO6tARdL_jFF_kaU9",
       "tag": "Anime baru"
     }
   ],
