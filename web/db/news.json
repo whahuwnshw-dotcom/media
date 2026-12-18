@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d6e1606d29",
+      "type": "anime",
+      "title": "Anime baru: Da Dao Du Xing: Die Long Bian",
+      "body": "Da Dao Du Xing: Die Long Bian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/da-dao-du-xing-die-long-bian-ona-sub-indo",
+      "ts": 1797577842555,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjUwOGFmMTQwYTU3ZDc4OTI1MWNiYjYud2VicA&s=-cRETVlKTIMIznlxKENlLirZtNlOSg2G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d0d379e395",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5035,17 +5045,6 @@
       "ts": 1797514841138,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "50f987a403",
-      "type": "drama",
-      "title": "Drama baru: Yunchu’s Vengeance Episode 22",
-      "body": "Yunchu’s Vengeance Episode 22 Episode 22 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.yunchus-vengeance",
-      "ts": 1797514536429,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 22"
     }
   ],
   "seen": {
