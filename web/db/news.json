@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b82398d82",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797593448138,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6a0fcaac94",
       "type": "anime",
       "title": "Anime baru: Yozakura-san Chi no Daisakusen 2nd Season",
@@ -5023,16 +5033,6 @@
       "href": "/komik/i-bought-the-villains-with-money",
       "ts": 1797527743212,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvSS1Cb3VnaHQtdGhlLVZpbGxhaW5zLVdpdGgtTW9uZXktMjIzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a000b87387",
-      "type": "komik",
-      "title": "Komik baru: Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
-      "body": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/though-im-a-homebody-i-found-myself-in-a-dark-captive-genre",
-      "ts": 1797527738971,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzNTg0OS81NDQyNTFkYi0yZWJlLTQyYjItYjkyZC1jNmM4Nzc1ZTA5YmIva29taWstdGhvdWdoLWltLWEtaG9tZWJvZHktaS1mb3VuZC1teXNlbGYtaW4tYS1kYXJrLWNhcHRpdmUtZ2VucmUtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
