@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "51af98f734",
+      "type": "film",
+      "title": "Film baru: Penerbangan Terakhir",
+      "body": "Penerbangan Terakhir Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3610",
+      "ts": 1797578447494,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797095577117-wxii3cb9.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "2cfb03fc2b",
       "type": "film",
       "title": "Film baru: Senin Harga Naik",
@@ -5037,16 +5048,6 @@
       "ts": 1797515735549,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7550327fe9",
-      "type": "anime",
-      "title": "Anime baru: Yi Nian Yongheng 3",
-      "body": "Yi Nian Yongheng 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-nian-yongheng-3-ona-sub-indo",
-      "ts": 1797515445416,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGU3OTJkNWZkMzY0ZmI2ZmQ0ZWRlMTYud2VicA&s=jWqeo4fXRa7SJxW72GSjWar28MBBBi-8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
