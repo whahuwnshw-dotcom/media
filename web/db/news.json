@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "43c11f1e92",
+      "type": "anime",
+      "title": "Anime baru: Grimms Notes The Animation",
+      "body": "Grimms Notes The Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grimms-notes-the-animation-sub-indo",
+      "ts": 1797579342225,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWEzZmIzN2JkMTViYWRkOWFmY2E0NWMuanBn&s=luBJSNCLVRnD_lg6Azhn9UvsRfGtkNp7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "22205aef54",
       "type": "anime",
       "title": "Anime baru: Demi-chan wa Kataritai",
@@ -5035,16 +5045,6 @@
       "href": "/komik/black-but-pure-white",
       "ts": 1797516052336,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQmxhY2stYnV0LVB1cmUtV2hpdGUtMjIweDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dcbd1730ae",
-      "type": "komik",
-      "title": "Komik baru: 1st in Class Hides Regression",
-      "body": "1st in Class Hides Regression sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/1st-in-class-hides-regression",
-      "ts": 1797516050484,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLVRvcC1TdHVkZW50LUhpZGVzLUhlci1SZWdyZXNzaW9uLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
