@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e9ca283de",
+      "type": "anime",
+      "title": "Anime baru: Turkey!",
+      "body": "Turkey! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/turkey-sub-indo",
+      "ts": 1797618652455,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTFlNWY4ZTUwOGVhMTI1ZjRiZjgxZjAud2VicA&s=O3kMH7QFIk3ax-zxMW3M0s4X_91O0ERn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fff54aad7e",
       "type": "komik",
       "title": "Komik baru: Tono no Kanri o Shite Miyou",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/battle-spirits-sword-eyes-gekitouden-sub-indo",
       "ts": 1797567038653,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZTY3YWEwOGM5NTc3MDM4MDM1MjcyZGUud2VicA&s=_Eeze5qY_0uLFitjDAKebNxyhGoZHqO2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5ea838c378",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797566572153,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
