@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6acd01554e",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797571537548,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3fb2e01a66",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5036,16 +5046,6 @@
       "ts": 1797506144765,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODY5YzFlNjdlMDg4M2UzZDlhMmEzNjQud2VicA&s=YvvZ_CzrheUIkYP-WYElN8v0pCgiTVX4",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b6bee44f2a",
-      "type": "komik",
-      "title": "Komik baru: Terminally-Ill Genius Dark Knight",
-      "body": "Terminally-Ill Genius Dark Knight sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/720516-terminally-ill-genius-dark-knight",
-      "ts": 1797506143028,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0OTMwNi9iYTRkOTkxMi0zNWE0LTQ0YzgtOTY0ZC02MTlkYjNkOGFjZGYva29taWstdGVybWluYWxseS1pbGwtZ2VuaXVzLWRhcmsta25pZ2h0LTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
