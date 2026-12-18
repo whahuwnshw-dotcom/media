@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57c2b6e85f",
+      "type": "anime",
+      "title": "Anime baru: Osake wa Fuufu ni Natte kara",
+      "body": "Osake wa Fuufu ni Natte kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
+      "ts": 1797630638057,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f9ad945c38",
       "type": "anime",
       "title": "Anime baru: Kabushiki Gaisha Magi Lumiere 2nd Season",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/golden-kamuy-season-3-sub-indo",
       "ts": 1797579642326,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmRlZjc5M2I5ZmQwNjMyNDQ4MDcwOTcucG5n&s=zjg_OOmoKPpZbprdHNoePsHIfx6pjE5V",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9f87774012",
-      "type": "anime",
-      "title": "Anime baru: Concrete Revolutio: Choujin Gensou",
-      "body": "Concrete Revolutio: Choujin Gensou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/concrete-revolutio-choujin-gensou-sub-indo",
-      "ts": 1797579640579,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDVmNWI5MDhmYzkwYmFmNzNjODFlMjkuanBn&s=PCXBhsUw0pPOpsgJ7Sjrr8rRvi81_c30",
       "tag": "Anime baru"
     }
   ],
