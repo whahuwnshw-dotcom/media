@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1334eba2c6",
+      "type": "anime",
+      "title": "Anime baru: Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "body": "Nijusseiki Denki Mokuroku: Eureka Evrika sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nijusseiki-denki-mokuroku-eureka-evrika-sub-indo",
+      "ts": 1797562851014,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmI1ZDJhNTMxZTFkN2E2NDJiYTc2MzgucG5n&s=msO_XA-gR0V8NI4O8sNuELb-BcO1Jb4M",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1345d0ec6e",
       "type": "anime",
       "title": "Anime baru: Gunparade Orchestra",
@@ -5026,17 +5036,6 @@
       "ts": 1797493244890,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3My81ZTlhN2Q5OS0wYzRhLTQ2NzMtYjYyYi1hOTlhMDYxMzJiMTQva29taWstZnV0YXJpLW5vLWt5b3JpLW5vLWhha2FyaS1rYXRhLTIyMngzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1804be0d47",
-      "type": "donghua",
-      "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season Episode 4 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3456",
-      "ts": 1797492937180,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
