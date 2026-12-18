@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5820d29ad2",
+      "type": "anime",
+      "title": "Anime baru: The Fable 2nd Season",
+      "body": "The Fable 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6699",
+      "ts": 1797579337059,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzg0LzE2MDUzNC53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "352852bb9d",
       "type": "anime",
       "title": "Anime baru: Bless",
@@ -5036,17 +5046,6 @@
       "href": "/drama/detail/s3.movie-wildwood-2026-webdl",
       "ts": 1797515744423,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796714973-1611-MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "ff57f21e59",
-      "type": "drama",
-      "title": "Drama baru: Movie Batman: Knightfall Part 2: Knightquest (2026) BluRay",
-      "body": "Movie Batman: Knightfall Part 2: Knightquest (2026) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-batman-knightfall-part-2-knightquest-2026-bluray",
-      "ts": 1797515742650,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154041-5477-MV5BY2JkYzg3OGEtMjE2OS00ZTMwLWIyOTktYTQ5ZTI3ZmVkMTQyXkEyXkFqcGc@._V1_QL75_UY562_CR210380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
