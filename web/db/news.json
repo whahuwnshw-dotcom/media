@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d893644a9",
+      "type": "anime",
+      "title": "Anime baru: Hotaru no Yomeiri",
+      "body": "Hotaru no Yomeiri sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hotaru-no-yomeiri-sub-indo",
+      "ts": 1797621044312,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTUzNmU4NDc3ZDNjZGYzNWQzMDEzYTMud2VicA&s=tlD5K-xfQIeo273v1JuwAJMOiDrLClSv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "beb59b39ea",
       "type": "anime",
       "title": "Anime baru: Gin no Saji",
@@ -5089,17 +5099,6 @@
       "ts": 1797570848885,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d6fea32e74",
-      "type": "drama",
-      "title": "Drama baru: Movie Waterboys (2001) BluRay",
-      "body": "Movie Waterboys (2001) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-waterboys-2001-bluray",
-      "ts": 1797570639974,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797570308-9424-MV5BYzYxNzY5ODEtMGRkNy00YTM3LWE3YWYtNjNlMDk4YzQwNGE3XkEyXkFqcGc@._V1_QL75_UY562_CR100380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
