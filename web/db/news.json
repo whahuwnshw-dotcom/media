@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d43af38074",
+      "type": "anime",
+      "title": "Anime baru: NIGHT HEAD GENESIS",
+      "body": "NIGHT HEAD GENESIS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/night-head-genesis-sub-indo",
+      "ts": 1797561045976,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjgzMWI2Y2M0ZmUwNWI3YWE4NzhlNjYud2VicA&s=ki2SIhBG7tYP0yfQX1NfoOCQlUd-Blx_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "520581d651",
       "type": "anime",
       "title": "Anime baru: Vigilante: Boku no Hero Academia ILLEGALS",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1797491741059,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e5b2a62b85",
-      "type": "anime",
-      "title": "Anime baru: Zuihou De Zhaohuan Shi",
-      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
-      "ts": 1797491738905,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
       "tag": "Anime baru"
     }
   ],
