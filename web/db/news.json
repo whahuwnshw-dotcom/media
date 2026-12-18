@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "78cbba8d13",
+      "type": "anime",
+      "title": "Anime baru: DT Eightron",
+      "body": "DT Eightron sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dt-eightron-sub-indo",
+      "ts": 1797555038018,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDIyMGY4NTUyNjBkZmVjZDkxMWM4ZDkud2VicA&s=C4za9t6-iIICEIixU5qE578ZinCTn7KS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cd0b675985",
       "type": "anime",
       "title": "Anime baru: El Cazador",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/inuyasha-sub-indo-1",
       "ts": 1797486338411,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTQ5YjRmZTIyNjc1NTk2ZDNiYTQ3OGQucG5n&s=-CWqu1fcWF0-Vx7bWjQYv3dQKXcuww26",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8fefa007b",
-      "type": "anime",
-      "title": "Anime baru: Wuxian Shijie",
-      "body": "Wuxian Shijie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
-      "ts": 1797486042787,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
       "tag": "Anime baru"
     }
   ],
