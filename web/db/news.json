@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b031141e7",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797591652989,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8316a5b67f",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5025,17 +5035,6 @@
       "ts": 1797527136209,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMjY5Mi82NzJiYTAxOC1lOGNmLTRhMzYtYTY1MC00NDc3MmYyNTFkYTEva29taWstZ2FrdWVuLW5vLW1hZG9ubmEtbm8td2F0YW5hYmUtc2FuLWdhLW5hemUta2EtbWFpc2h1LXlvdGVpLXdvLWtpdGVrdXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9bbcce4afe",
-      "type": "anime",
-      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
-      "body": "Tokyo Revengers: Santen Sensou-hen Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2779",
-      "ts": 1797526855468,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610520993-k7m4ebbr.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
