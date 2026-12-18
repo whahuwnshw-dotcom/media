@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ee1482c40",
+      "type": "anime",
+      "title": "Anime baru: Kamen no Maid Guy",
+      "body": "Kamen no Maid Guy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamen-no-maid-guy-sub-indo",
+      "ts": 1797630037646,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTBhOTI0NmNiYTM2OTVhNWQzYTBlNWIud2VicA&s=LC1aE0ScimJ6hnagwq46IZjEWfZj41qM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f4fc6b4a43",
       "type": "anime",
       "title": "Anime baru: Osake wa Fuufu ni Natte kara",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/demi-chan-wa-kataritai-sub-indo",
       "ts": 1797579340536,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzdjNjQ4N2MwYjEzYTA1MjQzMzhmNTYuanBn&s=w4L-65meanmrjIqNjp70u6woE9WXqgnr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0fc2bca565",
-      "type": "anime",
-      "title": "Anime baru: Let's Roll, Cinnamoroll!",
-      "body": "Let's Roll, Cinnamoroll! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/let-s-roll-cinnamoroll-ona-sub-indo",
-      "ts": 1797579338792,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2VhNDI4ZjRiYzEwODhjOTk5MDM3NTUud2VicA&s=dzKQwE8Jftg-PnY7e5SGf9e_9A6VN14w",
       "tag": "Anime baru"
     }
   ],
