@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c4ec3b9caa",
+      "type": "komik",
+      "title": "Komik baru: Otherworld Invasion: I’m Busy Collecting Monsters",
+      "body": "Otherworld Invasion: I’m Busy Collecting Monsters sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/otherworld-invasion-im-busy-collecting-monsters",
+      "ts": 1797595839796,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mjc4NS81OWU0N2Q0Zi0xZWJmLTQxYjUtOGMxYS1jYTc3NzhmMTYwYjEva29taWstb3RoZXJ3b3JsZC1pbnZhc2lvbi1pbS1idXN5LWNvbGxlY3RpbmctbW9uc3RlcnMtMjM2eDMxNS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e2c1e920be",
       "type": "komik",
       "title": "Komik baru: The Calamity Prince Desires the Fake Princess",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/bonobono-sub-indo",
       "ts": 1797532840981,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZGRiM2Q1ZjQ5YzZkMDU2Y2FiM2NlNTYud2VicA&s=rBeQdhR9GW45SUo7vNY78m7Qc5nmxHQB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "034e7a01b0",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797532838997,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
