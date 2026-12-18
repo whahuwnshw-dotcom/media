@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f52358c257",
+      "type": "anime",
+      "title": "Anime baru: Arakawa Under the Bridge",
+      "body": "Arakawa Under the Bridge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
+      "ts": 1797585642314,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=IRU6xMPngIPFxGHOuzSTJk5zBUKGnOg5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ebf6a98998",
       "type": "anime",
       "title": "Anime baru: Takahashi Rumiko Gekijou: Ningyo no Mori",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/the-ultraman-sub-indo",
       "ts": 1797523255122,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZjU1ZDUyNWEwYTU5OWU1N2YwMzYyNjAud2VicA&s=Qf8jGmPMzZNvsVFTnDwtt3zPK__CUwsZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "90a62cbe33",
-      "type": "anime",
-      "title": "Anime baru: Chou Mashin Eiyuuden Wataru",
-      "body": "Chou Mashin Eiyuuden Wataru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chou-mashin-eiyuuden-wataru-sub-indo",
-      "ts": 1797522942413,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODI3OTg3MzhiNzk1NDRkYThlNDIwNWUud2VicA&s=Kn-_Rs6j_A0MgZNAnFHUhWuXOwhromVv",
       "tag": "Anime baru"
     }
   ],
