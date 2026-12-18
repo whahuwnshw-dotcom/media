@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f960a8e7c5",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797582037682,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eae6d9ee90",
       "type": "anime",
       "title": "Anime baru: Gokusen",
@@ -5036,16 +5046,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795958177-1178-O8DQPd_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 34"
-    },
-    {
-      "id": "19cb1b19a9",
-      "type": "anime",
-      "title": "Anime baru: Zichuan 2",
-      "body": "Zichuan 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-2-ona-sub-indo",
-      "ts": 1797517545152,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWQwZmRiMGZkNmQ4OWVjZWM0MmFkYzAud2VicA&s=cWNtqu5vYqLxGwVXZFkmt6-BJpqGNjYo",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
