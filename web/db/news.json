@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1f99b997b6",
+      "type": "anime",
+      "title": "Anime baru: Bernard-jou Iwaku.",
+      "body": "Bernard-jou Iwaku. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bernard-jou-iwaku-sub-indo",
+      "ts": 1797620460474,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjYwZjRkOTU5ZjliMzcwYjQ1MTZjNzYuanBn&s=2rk-9uUHqyJFL-xtl_IOWclNJyMvz2Uj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0584e19def",
       "type": "anime",
       "title": "Anime baru: BEASTARS",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797570047315,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "68fee29e73",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797569739157,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
