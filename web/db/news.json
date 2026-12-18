@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "01a28e5499",
+      "type": "anime",
+      "title": "Anime baru: Ibitte Konai Gibo to Gishi",
+      "body": "Ibitte Konai Gibo to Gishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ibitte-konai-gibo-to-gishi-sub-indo",
+      "ts": 1797636646506,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGRkM2QzNTM0ZjhiNTMwNzdhODVjZGQud2VicA&s=3Zh8t8Q3c9M8MdYE5HN7iG56gHwl7AkT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c182957867",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/full-metal-panic-fumoffu-sub-indo",
       "ts": 1797583840074,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZjdhOWIxMzMwOTU4OTcyYWNkY2Y0YzIucG5n&s=zHFlc6smFhSyGk7e1MKSVp1o4iMtrAbw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8ce0cf3b83",
-      "type": "anime",
-      "title": "Anime baru: mono",
-      "body": "mono sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mono-sub-indo",
-      "ts": 1797583542234,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTdjMGUzMTdlOTQwNTY2ODk1MjNiZjIuanBn&s=9JGhFhoOqzbmcZet1V1QKcM4BDBvzdhI",
       "tag": "Anime baru"
     }
   ],
