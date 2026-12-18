@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a953fbf55",
+      "type": "anime",
+      "title": "Anime baru: BURN-UP EXCESS",
+      "body": "BURN-UP EXCESS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/burn-up-excess-sub-indo",
+      "ts": 1797608749013,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOGQ0NWJmNzI2NGJmNWFlNDY0YzNmYmYud2VicA&s=odnqpF5oANZI9AW-dpYM7UmcF7n0DLfw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "197d120d40",
       "type": "anime",
       "title": "Anime baru: A Certain Dark Item",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/fruits-basket-sub-indo",
       "ts": 1797553842985,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjQ2YzU5NTkwNDJmZDhlZGRlZDVjMjkud2VicA&s=R3n8niIK0LRrgUM7r-hBHLxx9ZQiNvnZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e28c734113",
-      "type": "anime",
-      "title": "Anime baru: Hikari to Mizu no Daphne",
-      "body": "Hikari to Mizu no Daphne sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hikari-to-mizu-no-daphne-sub-indo",
-      "ts": 1797553538367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTVjMzE1NjU0MjQ4YmFhMGQ0ZmI1ZmQud2VicA&s=5lHL1PhNOtVq3A4B4m1V88v-Yw-RF1Ui",
       "tag": "Anime baru"
     }
   ],
