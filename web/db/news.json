@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac35636a96",
+      "type": "anime",
+      "title": "Anime baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
+      "ts": 1797626576843,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d276c368ce",
       "type": "anime",
       "title": "Anime baru: Leviathan",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/feng-huo-zhan-ji-ona-sub-indo",
       "ts": 1797577250792,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTU2YzY0YmZlODczYmI0NmU1MGJkNjgud2VicA&s=PAU92OMpsDWwgEGXMliPuVG5SNjMV9Wi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "da13d3f1d2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797577248935,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
