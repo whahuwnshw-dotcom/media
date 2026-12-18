@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f8472282af",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 10",
+      "body": "Liao Zhai Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1797603936484,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "80e0fa1970",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5060,15 +5071,6 @@
       "href": "/anime-indo/n/clannad-sub-indo",
       "ts": 1797542441427,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWNkNDJjZGMzMDBiMWUzMTYwYTk3ZDUuanBn&s=Ct4gfkBGgnXxVw_R7bNgsjFM5La4oU1L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "102ce272a3",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797542439407,
       "tag": "Anime baru"
     }
   ],
