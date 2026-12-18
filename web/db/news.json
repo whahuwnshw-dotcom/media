@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c8592a4ba1",
+      "type": "drama",
+      "title": "Drama baru: Happy Anding Episode 12 END",
+      "body": "Happy Anding Episode 12 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.happy-anding",
+      "ts": 1797580855170,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794501112-6640-MV5BZmZkZDBjMmMtMWNjOC00NzNhLThmMDMtYzc4YzY3MzE0YmMxXkEyXkFqcGc@._V1_QL75_UY562_CR110380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "7a12b66ddb",
       "type": "anime",
       "title": "Anime baru: Gochuumon wa Usagi desu ka?? S2",
@@ -5036,16 +5047,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "9ef82657b7",
-      "type": "anime",
-      "title": "Anime baru: Kira Kira Happy ★ Hirake! Cocotama",
-      "body": "Kira Kira Happy ★ Hirake! Cocotama sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kira-kira-happy-hirake-cocotama-sub-indo",
-      "ts": 1797517246253,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjYzYWFhZWYyYTBhZjBhYTJlMGJhOTYud2VicA&s=RoAEVIOLxVx8mMqFO6GR4IQIIledYNrI",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
