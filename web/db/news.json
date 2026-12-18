@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f421dde923",
+      "type": "komik",
+      "title": "Komik baru: Hell Login",
+      "body": "Hell Login sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/hell-login",
+      "ts": 1797576041376,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstSGVsbC1Mb2dpbi0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6d65ba319a",
       "type": "komik",
       "title": "Komik baru: Kamoku dakedo Mechakucha Norinoii Kuroneko-chan",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/inazuma-eleven-go-sub-indo",
       "ts": 1797511538342,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYWNlNjM3MDY0NmE0Y2U2NTU5NjI2NGQuanBn&s=AUB2UsjRa7SYjyzmuIpih52KfhuWU709",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1883986caa",
-      "type": "anime",
-      "title": "Anime baru: FAIRY TAIL (2014)",
-      "body": "FAIRY TAIL (2014) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fairy-tail-2014-sub-indo",
-      "ts": 1797510936116,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmE4Mzk5ZDFlZjFmNWJiYjg4N2FmZDIud2VicA&s=A1GAoubrC6FgIiIul0u1nkH9C5YNwWAc",
       "tag": "Anime baru"
     }
   ],
