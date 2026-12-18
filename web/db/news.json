@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "aa1687dbb1",
+      "type": "film",
+      "title": "Film baru: Ghost Ship",
+      "body": "Ghost Ship Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3644",
+      "ts": 1797592543170,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797561593753-g41lwgng.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "b1f232fd20",
       "type": "anime",
       "title": "Anime baru: WIND BREAKER Season 2",
@@ -5024,16 +5035,6 @@
       "href": "/anime-indo/n/mao-sub-indo",
       "ts": 1797527148940,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YWQ0MGE0NzE2NWM2ZjZkZTQ5YmE2NWUuanBn&s=NwoThbontYEYjl-Kju9_ceflPSIKuiiR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a6318cfdcd",
-      "type": "anime",
-      "title": "Anime baru: Battle Spirits: Brave",
-      "body": "Battle Spirits: Brave sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/battle-spirits-brave-sub-indo",
-      "ts": 1797527147063,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWUyNTlmYmU4YjNkYjBlY2I5NTM4NDkud2VicA&s=bL4SiaiOZzfwaxJzehhytLVh1Ay724Q1",
       "tag": "Anime baru"
     }
   ],
