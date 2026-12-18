@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "205fbdb5a4",
+      "type": "film",
+      "title": "Film baru: The Parent Trap (1998)",
+      "body": "The Parent Trap (1998) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3648",
+      "ts": 1797563741650,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797563587886-hvcv3g8i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "ba06ff8ed2",
       "type": "anime",
       "title": "Anime baru: Pachislo Kizoku Gin",
@@ -5025,16 +5036,6 @@
       "href": "/anime-indo/n/digimon-tamers-sub-indo",
       "ts": 1797494448703,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWU5MDA3NmNiYjI0ZTM4OTgyODZlMWMuanBn&s=4sig1uHCpKCPEjTgeDdkxCG3Ds44VQ8L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3cc6307ed3",
-      "type": "anime",
-      "title": "Anime baru: Wu Chengen Ji Yao Lu",
-      "body": "Wu Chengen Ji Yao Lu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-chengen-ji-yao-lu-ona-sub-indo",
-      "ts": 1797494446925,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDE3YjcyMzM5NTY3ZTQ1NDQ2Zjg3MjYud2VicA&s=01esXDOldHbaqOBX4n8W6EkUZs4aEvuo",
       "tag": "Anime baru"
     }
   ],
