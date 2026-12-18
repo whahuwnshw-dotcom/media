@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65c11fccca",
+      "type": "anime",
+      "title": "Anime baru: Tenmaku no Jaadugar",
+      "body": "Tenmaku no Jaadugar sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tenmaku-no-jaadugar-sub-indo",
+      "ts": 1797595544690,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTkxOTVjMjRhMjA0YzdmYmZjYWE5NTkuanBn&s=LZpyfzeAgCGT92brSeHQrx2P0CyUHdp-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6e2231d083",
       "type": "anime",
       "title": "Anime baru: I My Me! Strawberry Eggs",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
       "ts": 1797532245905,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e423f82a52",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797532243924,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
