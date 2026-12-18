@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7d5628eb0c",
+      "type": "komik",
+      "title": "Komik baru: The Boy of Death",
+      "body": "The Boy of Death Chapter 360 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-boy-of-death?src=komikstation",
+      "ts": 1797577537823,
+      "thumb": "https://komikstation.org/wp-content/uploads/2019/09/The-Boy-of-Death-1-240x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 360"
+    },
+    {
       "id": "a4f573fc89",
       "type": "komik",
       "title": "Komik baru: Unofficial Campus Couple",
@@ -5036,17 +5047,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797513622-1795-MV5BMjFmNjYxNjEtMGM3My00ZjY1LWEyZDAtZmYyY2NjNTIyZTY2XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "54446d5a36",
-      "type": "anime",
-      "title": "Anime baru: Diamond no Ace act II -Second Season- Cour 2",
-      "body": "Diamond no Ace act II -Second Season- Cour 2 Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3037",
-      "ts": 1797513936035,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791819710217-8rv25us6.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
