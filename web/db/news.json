@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d9073bfe6",
+      "type": "anime",
+      "title": "Anime baru: Jinki:Extend",
+      "body": "Jinki:Extend sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jinki-extend-sub-indo",
+      "ts": 1797600336120,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTFlMTJiNWJjMmM1ZDc1NGJiZTcwM2Qud2VicA&s=f_Qdx2tSfCVjSFl5sWlykC-oBT3WGBO8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ddbbf92101",
       "type": "drama",
       "title": "Drama baru: Tantara Episode 15",
@@ -5051,15 +5061,6 @@
       "href": "/anime-indo/n/karasu-tengu-kabuto-sub-indo",
       "ts": 1797540038903,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDdlMzdjYzc5M2VmMmE3ODY5M2NkNjAud2VicA&s=3v9HEM3L6BTZhMRviJrnrg9i0PYjq2CQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c9b54c9ecc",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797539739962,
       "tag": "Anime baru"
     }
   ],
