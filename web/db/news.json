@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f8adaac7be",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797627343380,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "331c07a9d4",
       "type": "anime",
       "title": "Anime baru: Kore ga Watashi no Goshujin-sama",
@@ -5089,16 +5099,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797096514305-glrgwp9y.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "d6e1606d29",
-      "type": "anime",
-      "title": "Anime baru: Da Dao Du Xing: Die Long Bian",
-      "body": "Da Dao Du Xing: Die Long Bian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-dao-du-xing-die-long-bian-ona-sub-indo",
-      "ts": 1797577842555,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjUwOGFmMTQwYTU3ZDc4OTI1MWNiYjYud2VicA&s=-cRETVlKTIMIznlxKENlLirZtNlOSg2G",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
