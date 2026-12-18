@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d276c368ce",
+      "type": "anime",
+      "title": "Anime baru: Leviathan",
+      "body": "Leviathan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/leviathan-ona-sub-indo",
+      "ts": 1797626441582,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWI1NjdiN2VmYmIyNTBhY2ViMDU5N2Qud2VicA&s=iyMQeWL781PoEBgOOPoaAXL1kceNR6-u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24ebbe8983",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797577248935,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d369309d06",
-      "type": "anime",
-      "title": "Anime baru: Kekkaishi no Ichirinka",
-      "body": "Kekkaishi no Ichirinka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6698",
-      "ts": 1797577247233,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNjA2LzE2MTMwMy53ZWJw",
       "tag": "Anime baru"
     }
   ],
