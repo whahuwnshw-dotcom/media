@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "be95f0a41b",
+      "type": "anime",
+      "title": "Anime baru: Marvel Future Avengers 2nd Season",
+      "body": "Marvel Future Avengers 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marvel-future-avengers-season-2-sub-indo",
+      "ts": 1797588053215,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hY2MzNmQ3MGFiN2RkOWU5YTA0OTcwZWUud2VicA&s=f-Vgui83jNYcLG5CZBeh3HCPy6au9YEg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "85adfd03f6",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5031,17 +5041,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 51"
-    },
-    {
-      "id": "883c905084",
-      "type": "drama",
-      "title": "Drama baru: Family Register Episode 96",
-      "body": "Family Register Episode 96 Episode 96 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.family-register",
-      "ts": 1797525058237,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 96"
     }
   ],
   "seen": {
