@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "51144ea76d",
+      "type": "donghua",
+      "title": "Donghua baru: Feng Ling Yu Xiu",
+      "body": "Feng Ling Yu Xiu Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3669",
+      "ts": 1797605741314,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "ef56964295",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5071,17 +5082,6 @@
       "ts": 1797546342876,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzk1ZjczNTMxN2M1NDE1ZjZjNDRkMTEud2VicA&s=RrueI0Qx4BX9tOAu8-ubaFkgRHggpm1E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a61990a133",
-      "type": "komik",
-      "title": "Komik baru: We’re Not a Couple!",
-      "body": "We’re Not a Couple! Chapter 25 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/were-not-a-couple?src=komikstation",
-      "ts": 1797546341083,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Were-Not-a-Couple-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 25"
     }
   ],
   "seen": {
