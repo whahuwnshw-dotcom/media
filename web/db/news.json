@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "193b2730c7",
+      "type": "anime",
+      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
+      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
+      "ts": 1797558340705,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0ba2de0781",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5031,16 +5041,6 @@
       "href": "/komik/hello-veterinarian",
       "ts": 1797489050276,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMDg0Ni8xMjVlYTI3Mi1mMjM3LTQ5MGEtYWY5OC1lMDkwOTRmNDhlMjYva29taWstaGVsbG8tdmV0ZXJpbmFyaWFuLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d0579bf091",
-      "type": "komik",
-      "title": "Komik baru: Divine Beast Kindergarten",
-      "body": "Divine Beast Kindergarten sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/612685-divine-beast-kindergarten",
-      "ts": 1797489048408,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0NjU4MC9jNzMwMGY3MS1kYjg0LTQ3MWUtOTQyMy02ZWQ3MzNjZmI5ZGQva29taWstZGl2aW5lLWJlYXN0LWtpbmRlcmdhcnRlbi0yMzZ4MzA2LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
