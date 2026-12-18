@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8348c42c00",
+      "type": "anime",
+      "title": "Anime baru: Xue Yu Xin",
+      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
+      "ts": 1797621640790,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a6534b2130",
       "type": "anime",
       "title": "Anime baru: Aru Majo ga Shinu Made",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
       "ts": 1797571537548,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3fb2e01a66",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797571535758,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
