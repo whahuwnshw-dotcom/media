@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "608fc86697",
+      "type": "anime",
+      "title": "Anime baru: Onihei",
+      "body": "Onihei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onihei-sub-indo",
+      "ts": 1797564340393,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmFkYzAyMWMwMjIzZWQ1OGMxZDU3YWUucG5n&s=FUaLbP2PmQTrcFyLcrrYU_pOlMhRyUpb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d4436cf15b",
       "type": "donghua",
       "title": "Donghua baru: Against the Sky Supreme Episode 576 Subtitle Indonesia",
@@ -5029,16 +5039,6 @@
       "ts": 1797495340632,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzEzODIyMy8xYTkzYmI3NS02Y2NlLTRmOWMtYjhlMy03YmExZTkyZTRiMWYva29taWstYS1jb3VydC1tYWdpY2lhbi13aG8td2FzLWZvY3VzZWQtb24tc3VwcG9ydGl2ZS1tYWdpYy1iZWNhdXNlLWhpcy1hbGxpZXMtd2VyZS10b28td2Vhay1haW1zLXRvLWJlY29tZS10aGUtc3Ryb25nZXN0LWFmdGVyLWJlaW5nLWJhbmlzaGVkLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8ebf619e03",
-      "type": "anime",
-      "title": "Anime baru: Digimon Adventure",
-      "body": "Digimon Adventure sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/digimon-adventure-sub-indo",
-      "ts": 1797495039111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9kMTQ4OGM3YS1kM2JiLTBkZmMtN2Q5Zi0wYzlhNzkxNzQ2NDIud2VicA&s=b4ueQzUjIZywJyrbdJksqGd_VCDBsV1-",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
