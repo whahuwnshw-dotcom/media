@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5901e3ee76",
+      "type": "film",
+      "title": "Film baru: The Boondock Saints II: All Saints Day (2009)",
+      "body": "The Boondock Saints II: All Saints Day (2009) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3656",
+      "ts": 1797568539540,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797568360497-11sfwbqw.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "d03dea1615",
       "type": "anime",
       "title": "Anime baru: Honoo no Alpen Rose: Judy & Randy",
@@ -5029,16 +5040,6 @@
       "href": "/anime-indo/n/beyblade-burst-chouzetsu-sub-indo",
       "ts": 1797501653856,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYmU3Nzk0MDM3MjUwMGZiNGQwZDJhMTIucG5n&s=teZaYB1KOybzN_VUuttJpFwynHmDpOrv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1adb8ffa61",
-      "type": "anime",
-      "title": "Anime baru: Cike Wu Liuqi Fanwai",
-      "body": "Cike Wu Liuqi Fanwai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cike-wu-liuqi-fanwai-ona-sub-indo",
-      "ts": 1797501651882,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWM1NTI2ZmQyMDQwYjI1ZGRmYjE5YmIud2VicA&s=oy_HWMgxe8SJf_wetsp1fmhL13pEdJK-",
       "tag": "Anime baru"
     }
   ],
