@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b791398678",
+      "type": "anime",
+      "title": "Anime baru: Dandadan Season 2",
+      "body": "Dandadan Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dandadan-season-2-sub-indo",
+      "ts": 1797617137733,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTYyOTA5YTc4ZWVmN2Q2ZDNhMzIyZDQuanBn&s=GT2Lx6uW8ipexbOqjIeGym-TCNkuUbET",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44e7fb7457",
       "type": "anime",
       "title": "Anime baru: Clevatess: Majuu no Ou to Akago to Kabane no Yuusha",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/marriagetoxin-sub-indo",
       "ts": 1797565242548,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjQzOWFiNTU2NjMxZTI3OGQ2Zjk3MmQuanBn&s=Nq4F93rhSDI9TNZxHgJziCxGpa40oGBQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d67cf29f92",
-      "type": "anime",
-      "title": "Anime baru: Chou Kousoku Galvion",
-      "body": "Chou Kousoku Galvion sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chou-kousoku-galvion-sub-indo",
-      "ts": 1797565240763,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmFjZjU3ZjQ4NDdiOTdkNWJjMDVhODAud2VicA&s=ECDCEuQnxflFfN-lLjVKipJcov6e_B3e",
       "tag": "Anime baru"
     }
   ],
