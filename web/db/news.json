@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef56964295",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797605739644,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ffc472532",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5072,17 +5082,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Were-Not-a-Couple-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 25"
-    },
-    {
-      "id": "e46674dd87",
-      "type": "komik",
-      "title": "Komik baru: When a Genius Employee Crosses the Line",
-      "body": "When a Genius Employee Crosses the Line Chapter 72 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/when-a-genius-employee-crosses-the-line?src=komikstation",
-      "ts": 1797546339019,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/07/When-a-Genius-Employee-Crosses-the-Line-231x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 72"
     }
   ],
   "seen": {
