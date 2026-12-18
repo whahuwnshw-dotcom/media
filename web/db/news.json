@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "59268b573c",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797597644002,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "d6235e2c4a",
       "type": "anime",
       "title": "Anime baru: Nazotoki wa Dinner no Ato de",
@@ -5037,16 +5048,6 @@
       "href": "/anime-indo/n/hua-jianghu-ling-zhu-ona-sub-indo",
       "ts": 1797537648573,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmViODA1ZGIwZmVjMzI1NjIwNzEzMjMud2VicA&s=QzCe-TBHgb0hLYpPa6rEaCqGWb5UvVio",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "289bf7b464",
-      "type": "anime",
-      "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
-      "body": "Aoki Denshou: Welsh & Shedar sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aoki-denshou-welsh-shedar-sub-indo",
-      "ts": 1797537337624,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzA1MmEyNzgzZjlmNDI3OWM3MjdjNmMud2VicA&s=hx4QompDv2Z7fQJaLpage-NevnMy7vwb",
       "tag": "Anime baru"
     }
   ],
