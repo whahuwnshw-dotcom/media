@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "00e2262d5e",
+      "type": "komik",
+      "title": "Komik baru: The Three Genius Siblings Of Wudang",
+      "body": "The Three Genius Siblings Of Wudang sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-three-genius-siblings-of-wudang",
+      "ts": 1797595535445,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTMyMS82NjlkMjNmOS04YmRjLTQxZWEtYWViYy0zYmFmNmJlNzI4ZGUva29taWstdGhlLXRocmVlLWdlbml1cy1zaWJsaW5ncy1vZi13dWRhbmctMjIweDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "77bcd4ad05",
       "type": "komik",
       "title": "Komik baru: The Villainous Duke’s Daughter Hides Her Identity",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797531042733,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4c73f6a5b7",
-      "type": "anime",
-      "title": "Anime baru: GetBackers: Dakkanya",
-      "body": "GetBackers: Dakkanya sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/getbackers-dakkanya-sub-indo",
-      "ts": 1797530736503,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWQ3ZDk4OWM1MDc1ZGYxMTljNWRmMTQud2VicA&s=0oJ-zXKGsmEGNFsN2SJvAGz096vRiDEu",
       "tag": "Anime baru"
     }
   ],
