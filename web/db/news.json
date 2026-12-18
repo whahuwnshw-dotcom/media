@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e55cd93362",
+      "type": "komik",
+      "title": "Komik baru: Rental Hero",
+      "body": "Rental Hero sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/rental-hero",
+      "ts": 1797595255797,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0ODkxOS80ZjZhOTI5ZS05ZmEyLTQ3NTctYjY2ZC1kNDc5NTc3ODAxY2Qva29taWstcmVudGFsLWhlcm8tMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7a84490be7",
       "type": "komik",
       "title": "Komik baru: Shiryou Majutsu no Yougisha",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/animation-kikou-marco-polo-no-bouken-sub-indo",
       "ts": 1797530449116,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85M2RkMWVhNjczNjBlNWYwZGI2ZjI4YTAud2VicA&s=ysQ84wSUoTfjHvVKrqyrnUWAhy9Aor-u",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ff1a9ec367",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797530136446,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
