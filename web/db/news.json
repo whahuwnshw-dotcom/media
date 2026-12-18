@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d65ba319a",
+      "type": "komik",
+      "title": "Komik baru: Kamoku dakedo Mechakucha Norinoii Kuroneko-chan",
+      "body": "Kamoku dakedo Mechakucha Norinoii Kuroneko-chan sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kamoku-dakedo-mechakucha-norinoii-kuroneko-chan",
+      "ts": 1797576039331,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstS2Ftb2t1LWRha2Vkby1NZWNoYWt1Y2hhLU5vcmlub2lpLUt1cm9uZWtvLWNoYW4tMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "4e88630bec",
       "type": "komik",
       "title": "Komik baru: Kurai Anoko to Shitai koto",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/fairy-tail-2014-sub-indo",
       "ts": 1797510936116,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmE4Mzk5ZDFlZjFmNWJiYjg4N2FmZDIud2VicA&s=A1GAoubrC6FgIiIul0u1nkH9C5YNwWAc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8bca14ce6c",
-      "type": "anime",
-      "title": "Anime baru: Chi's Sweet Home: Atarashii Ouchi",
-      "body": "Chi's Sweet Home: Atarashii Ouchi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chi-s-sweet-home-atarashii-ouchi-sub-indo",
-      "ts": 1797510643509,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzlmZmMwYWM1Zjk4YWUyYmFlNzNlOWIud2VicA&s=G9bvD3ZCft22OOImAAFAU6hWIVWSeSRC",
       "tag": "Anime baru"
     }
   ],
