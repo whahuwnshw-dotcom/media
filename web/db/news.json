@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d0d379e395",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797577840829,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "695375317b",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: Po Tian Mi Ju",
@@ -5036,17 +5046,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 22"
-    },
-    {
-      "id": "42a1932dff",
-      "type": "drama",
-      "title": "Drama baru: Yunchu’s Vengeance Episode 20",
-      "body": "Yunchu’s Vengeance Episode 20 Episode 20 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.yunchus-vengeance",
-      "ts": 1797514250118,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
