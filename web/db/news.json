@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f574a1814a",
+      "type": "anime",
+      "title": "Baru tayang: STEEL BALL RUN: Jojo no Kimyou na Bouken",
+      "body": "STEEL BALL RUN: Jojo no Kimyou na Bouken Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/1644",
+      "ts": 1797598852277,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/static/uploads/anime/STEEL_BALL_RUN_Jojo_no_Kimyou_na_Bouken_1773961770296.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "36442c302f",
       "type": "donghua",
       "title": "Donghua baru: Wuxian Shaonu 48",
@@ -5040,16 +5051,6 @@
       "href": "/anime-indo/n/amagami-ss-sub-indo",
       "ts": 1797538544512,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmU5ZjFiMWY2OTExZDVlODBjZjBiMDEucG5n&s=yluhoD0P2FVmafz2IdFl7ClFGCRkeZt_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f09733bc3b",
-      "type": "anime",
-      "title": "Anime baru: Bai Ri Cheng Wang",
-      "body": "Bai Ri Cheng Wang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bai-ri-cheng-wang-sub-indo",
-      "ts": 1797538542794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8xMzUwYWQyZC02NDZhLWRlMzgtMTUzMy1iZGY3MWU2NDE2MDkud2VicA&s=6Vg6hUUJjFt_aDlb1j42BMR6fdQLDwnl",
       "tag": "Anime baru"
     }
   ],
