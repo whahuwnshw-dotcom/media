@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c167fe4838",
+      "type": "anime",
+      "title": "Anime baru: Puchitto Gargantia",
+      "body": "Puchitto Gargantia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/puchitto-gargantia-ona-sub-indo",
+      "ts": 1797585937894,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmI3YjNkZDZhNzhkYjBjMTQxMmYxOTIud2VicA&s=4eFhERm1byDYnqu7ceT9tPUJy1ppNjUg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2480bad869",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/tribe-cool-crew-sub-indo",
       "ts": 1797523547418,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWFjMjdkMTMxMDJjODM1MmUwZmM1MTMud2VicA&s=b1-oe40RlAlILVlHl24xNOYo7QwU34Ak",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aa94d59e31",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797523545540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
