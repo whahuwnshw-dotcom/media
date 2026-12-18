@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "73fe93c6c0",
+      "type": "donghua",
+      "title": "Donghua baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3673",
+      "ts": 1797609342365,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "d1e9a3a0ea",
       "type": "anime",
       "title": "Anime baru: Nurse Witch Komugi-chan R",
@@ -5094,15 +5105,6 @@
       "href": "/anime/xue-zhong-han-dao-x-ng-zgdmxx",
       "ts": 1797556238760,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "67da93f86a",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797555935559,
       "tag": "Anime baru"
     }
   ],
