@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "61c04549c2",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797574537982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d417b87be0",
       "type": "anime",
       "title": "Anime baru: Shenguo Zhi Shang",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/aggressive-retsuko-sub-indo",
       "ts": 1797508238567,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2Y1NGQ0MTU1NWI3NjFiNWQ1MTlhNmEud2VicA&s=IdL_OMrrlfqKGLEvuRGZRFM2_0sdyMTc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e46f9c293",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797507940587,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
     }
   ],
