@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4be8166192",
+      "type": "anime",
+      "title": "Anime baru: Golden Kamuy 2nd Season",
+      "body": "Golden Kamuy 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-kamuy-season-2-sub-indo",
+      "ts": 1797614740190,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YWM0OTQ0Y2EwMDU4MGIxY2I4NWRiYWMucG5n&s=XuP-k6wn8bD8kepbGDPTEi0bCWeZfSHV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a0775cc572",
       "type": "anime",
       "title": "Anime baru: Girlfriend (Kari)",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/grappler-baki-saidai-tournament-hen-sub-indo",
       "ts": 1797562537579,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmJhMTRmYTZiMzBkNTA3YTI4Nzk1MDEud2VicA&s=YG5M374ZjJ_5mEiA2h41uQ-S4IYxMQ3q",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "067d008440",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797562535756,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
