@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "52a03ecad7",
+      "type": "anime",
+      "title": "Anime baru: Hareluya II BOY",
+      "body": "Hareluya II BOY sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hareluya-ii-boy-sub-indo",
+      "ts": 1797576646332,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWU0NTFhYzA1OTA4Yjc0MDU4MTY5YzIud2VicA&s=qrywABStaeYXkC3PIfowEPQx8Zy3ZeXk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a895f18e86",
       "type": "komik",
       "title": "Komik baru: The Demon God",
@@ -5038,16 +5048,6 @@
       "ts": 1797513338935,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjcxNjdjOWE1YTU1MjE4MjcyZGYyMmNjYWIyMmM0NjQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "a05fee4f24",
-      "type": "anime",
-      "title": "Anime baru: Holo no Graffiti",
-      "body": "Holo no Graffiti sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/holo-no-graffiti-ona-sub-indo",
-      "ts": 1797512742323,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmU3MzNmMTBjOWE1NDdkYjc0OWE1YmEud2VicA&s=sggq9jc2tc4oTfbq1qOrg8ZL-A9QsDcm",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
