@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "652b51bdc9",
+      "type": "anime",
+      "title": "Anime baru: ONE PIECE: Gyojin Tou-hen",
+      "body": "ONE PIECE: Gyojin Tou-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-piece-gyojin-tou-hen-sub-indo",
+      "ts": 1797565842009,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGQzMTFkZjhjZjc5ZWYyOWYyYmU1NTYud2VicA&s=7visJJRz_zL_A9hTdiPzsPe-NPMDRScA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5d8f205b82",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5029,16 +5039,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797497140082,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f429b9ae2e",
-      "type": "anime",
-      "title": "Anime baru: Jiang Ziya",
-      "body": "Jiang Ziya sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jiang-ziya-movie-sub-indo",
-      "ts": 1797497138262,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmIwY2I4ZThjOGU2OTYyYjNiYThiODgud2VicA&s=16wTJv2QlWxZt-y6Q6aGEjzqniKwRXiV",
       "tag": "Anime baru"
     }
   ],
