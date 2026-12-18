@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b8d9f0733",
+      "type": "anime",
+      "title": "Anime baru: Inugami-san to Nekoyama-san",
+      "body": "Inugami-san to Nekoyama-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inugami-san-to-nekoyama-san-sub-indo",
+      "ts": 1797633643747,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2IyMmJkOTAxYjZhYTgwZmM3M2RhNTYuanBn&s=HYaHaCJo6msX43hmxSfqXXqp6n6mVw2O",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d48d6e34d",
       "type": "anime",
       "title": "Anime baru: Baki",
@@ -5080,16 +5090,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797581137670,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e539192839",
-      "type": "anime",
-      "title": "Anime baru: Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
-      "body": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6706",
-      "ts": 1797581135872,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzc2LzE2MDQ2Mi53ZWJw",
       "tag": "Anime baru"
     }
   ],
