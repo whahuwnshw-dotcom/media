@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6caa0ec9b7",
+      "type": "komik",
+      "title": "Komik baru: Maou-sama, Retry! R",
+      "body": "Maou-sama, Retry! R sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/maou-sama-retry-r",
+      "ts": 1797620468081,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzkwMzg1LzdkMWE2MDFmLWNmOWUtNDJhYS05YzI4LTQ3MGFmOWU0MmRlNS9rb21pay1tYW91LXNhbWEtcmV0cnktci0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ff7642abfb",
       "type": "komik",
       "title": "Komik baru: Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
@@ -5093,16 +5103,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797569893-7396-MV5BNGMwYWU0NjctY2E4MS00MzZmLWEyZWEtNWEwOTQxNzc4MDJkXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "c5826b9ac5",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797570050682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
