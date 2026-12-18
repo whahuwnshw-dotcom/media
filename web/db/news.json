@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4729b36213",
+      "type": "anime",
+      "title": "Anime baru: Magical Canan",
+      "body": "Magical Canan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/magical-canan-sub-indo",
+      "ts": 1797589535426,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTM1NGU1NDhiZjlkOGJhMmMxNGI0ZDIud2VicA&s=RPBFBTpZpg-wbCJVrxAN-n_LD9ovt4Zx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a4f85b255f",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797525647029,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0e7cd702c4",
-      "type": "anime",
-      "title": "Anime baru: With Vengeance, Sincerely, Your Broken Saintess Season 2",
-      "body": "With Vengeance, Sincerely, Your Broken Saintess Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/with-vengeance-sincerely-your-broken-saintess-season-2-hy9m27",
-      "ts": 1797525645231,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIxMjE0NC05cUpNY0VkeTRYYm8uanBn",
       "tag": "Anime baru"
     }
   ],
