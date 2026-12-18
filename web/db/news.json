@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8a13cf3a1",
+      "type": "anime",
+      "title": "Anime baru: Yi Ren Zhi Xia",
+      "body": "Yi Ren Zhi Xia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
+      "ts": 1797636040879,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "388f91dc12",
       "type": "anime",
       "title": "Anime baru: Android wa Keiken Ninzuu ni Hairimasu ka??",
@@ -5080,17 +5090,6 @@
       "ts": 1797583240269,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "48e1a33593",
-      "type": "drama",
-      "title": "Drama baru: Ibu tiri tangguh istri mafia",
-      "body": "Ibu tiri tangguh istri mafia Episode 53 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7710772751808058386",
-      "ts": 1797582941914,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/63c427df5f2f4b809b5c83e8a97d2ed1~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=b36fbbde&x-expires=1797667200&x-signature=mHAMBSgdszEMwfiIr3K2qbek2Tk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 53"
     }
   ],
   "seen": {
