@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8316a5b67f",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797591651103,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fac2da18ed",
       "type": "anime",
       "title": "Anime baru: Kenkou Zenrakei Suieibu Umishou",
@@ -5026,16 +5036,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610520993-k7m4ebbr.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "74afbcf52c",
-      "type": "anime",
-      "title": "Anime baru: Astro Boy Tetsuwan Atom",
-      "body": "Astro Boy Tetsuwan Atom sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/astro-boy-tetsuwan-atom-sub-indo",
-      "ts": 1797526852798,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzQ3MGIxNzIyYjk4ZTNkYzIyMWM2NTYud2VicA&s=99m9aAmg_K2wdZf57IV0xahvS7f-DHpJ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
