@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c7efc5e37",
+      "type": "anime",
+      "title": "Anime baru: Pan Long",
+      "body": "Pan Long sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pan-long-ona-sub-indo",
+      "ts": 1797567934960,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmVhMzE0YTUwNWM3YmM3MWQ3N2I0N2Qud2VicA&s=fM6hChqZaqStb25_7dkBxKQG70c-m-BN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7bff7f1345",
       "type": "film",
       "title": "Film baru: Paddington 2 (2017)",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/shiguang-dailiren-yingdu-pian-ona-sub-indo",
       "ts": 1797500318845,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTRlNTg5M2RkYWRiMGIxZDA3NTFmZDUud2VicA&s=OGGYr16GRFlgG2IYzFtlvukVvLcO-vVC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d91c567661",
-      "type": "anime",
-      "title": "Anime baru: Da Li Si Rizhi 3rd Season",
-      "body": "Da Li Si Rizhi 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-li-si-rizhi-season-3-ona-sub-indo",
-      "ts": 1797500138341,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTM2NzY4MTExMzk5NGRmMjg3ZTk1ODgud2VicA&s=wdIffeEFHSFJuzlWq3JsuGVchVwLS2Lt",
       "tag": "Anime baru"
     }
   ],
