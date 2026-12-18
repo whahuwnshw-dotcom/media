@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "43eded1e1c",
+      "type": "komik",
+      "title": "Komik baru: Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
+      "body": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
+      "ts": 1797618346920,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTg0MC9jMTE3OTk3ZS04ODMxLTRhNDgtYmE1Zi1lYTEwYWUwNzhmYmUva29taWstcmFrdWRhaS1rZW5qYS1uby1nYWt1aW4tbXVzb3Utbmlkb21lLW5vLXRlbnNlaS1zLXJhbmstY2hlYXQtbWFqdXRzdXNoaS1ib3VrZW5yb2t1LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fc109a6a44",
       "type": "komik",
       "title": "Komik baru: Overgeared",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/lazarus-sub-indo",
       "ts": 1797566452048,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDliZGEyOWYwNzllNTEwZmQ1M2UyZTUucG5n&s=ZrEa67qWqVSHaxsriisPEFyS0aeHolf_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b57bd4527a",
-      "type": "anime",
-      "title": "Anime baru: Kuroshitsuji: Midori no Majo-hen",
-      "body": "Kuroshitsuji: Midori no Majo-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroshitsuji-midori-no-majo-hen-sub-indo",
-      "ts": 1797566450246,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzA2YmQyMjAxOWM0M2VjYzlkNzJjODkuanBn&s=tnTOc0faKM44oiMlnbtse8uqrrfNIpMh",
       "tag": "Anime baru"
     }
   ],
