@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f87774012",
+      "type": "anime",
+      "title": "Anime baru: Concrete Revolutio: Choujin Gensou",
+      "body": "Concrete Revolutio: Choujin Gensou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/concrete-revolutio-choujin-gensou-sub-indo",
+      "ts": 1797579640579,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDVmNWI5MDhmYzkwYmFmNzNjODFlMjkuanBn&s=PCXBhsUw0pPOpsgJ7Sjrr8rRvi81_c30",
+      "tag": "Anime baru"
+    },
+    {
       "id": "43c11f1e92",
       "type": "anime",
       "title": "Anime baru: Grimms Notes The Animation",
@@ -5035,16 +5045,6 @@
       "href": "/komik/boku-no-kokoro-no-yabai-yatsu",
       "ts": 1797516054562,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzU2MTAwLzMyMzQ5NjA3LWVjNjAtNDVmOC04ZDA0LTI0NGExNmQxMWIxYi9rb21pay1ib2t1LW5vLWtva29yby1uby15YWJhaS15YXRzdS0yMDZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2cbb2573de",
-      "type": "komik",
-      "title": "Komik baru: Black but Pure White",
-      "body": "Black but Pure White sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/black-but-pure-white",
-      "ts": 1797516052336,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQmxhY2stYnV0LVB1cmUtV2hpdGUtMjIweDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
