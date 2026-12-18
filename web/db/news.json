@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e5e3c494dd",
+      "type": "komik",
+      "title": "Komik baru: Taihen Yoku Dekimashita",
+      "body": "Taihen Yoku Dekimashita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/taihen-yoku-dekimashita",
+      "ts": 1797594638960,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3My9kZjQ2MGNhYS1hNGI2LTQ0ZWUtOThmYS02NmQyZTQzNWEzMjMva29taWstdGFpaGVuLXlva3UtZGVraW1hc2hpdGEtMjI2eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0cb1ced120",
       "type": "anime",
       "title": "Anime baru: GATE: Jieitai Kanochi nite, Kaku Tatakaeri",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1797528052101,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "27e845b5df",
-      "type": "anime",
-      "title": "Anime baru: Xie Wang Zhui Qi: Shennü Guilai",
-      "body": "Xie Wang Zhui Qi: Shennü Guilai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xie-wang-zhui-qi-shennu-guilai-ona-sub-indo",
-      "ts": 1797528050257,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQ2OTA1ODA0ODg4NjI4NmIxYTFkNWQud2VicA&s=v9AclCurXCeIENLYiy9vHsC5qlpnvo9H",
       "tag": "Anime baru"
     }
   ],
