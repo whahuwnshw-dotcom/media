@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7230cbf87a",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797571843249,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "92d89d82a7",
       "type": "anime",
       "title": "Anime baru: Pankunchi",
@@ -5036,16 +5046,6 @@
       "ts": 1797506442532,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVGhlLUFwb2NhbHlwc2UtTmVlZHMtYS1Qcm8tMjIzeDMxOS5wbmc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "bc7c0c148d",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797506146470,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
