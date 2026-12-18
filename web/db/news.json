@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91ab49714c",
+      "type": "anime",
+      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
+      "body": "Tokyo Revengers: Santen Sensou-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6490",
+      "ts": 1797615336309,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvM2RiNDY0ZjZlYmRmMzA1N2IwYWIyZWZjYzg0NDk5OGYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "0b9fa27388",
       "type": "anime",
       "title": "Anime baru: Hotaru no Yomeiri",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/reincarnation-no-kaben-sub-indo",
       "ts": 1797562852710,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzFmMjM0NWE2ZmNmODU2YzYwZjAwOTcuanBn&s=ay_R282VhaOJ9U_3yc5lg5Z5wmp41Nu6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1334eba2c6",
-      "type": "anime",
-      "title": "Anime baru: Nijusseiki Denki Mokuroku: Eureka Evrika",
-      "body": "Nijusseiki Denki Mokuroku: Eureka Evrika sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nijusseiki-denki-mokuroku-eureka-evrika-sub-indo",
-      "ts": 1797562851014,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmI1ZDJhNTMxZTFkN2E2NDJiYTc2MzgucG5n&s=msO_XA-gR0V8NI4O8sNuELb-BcO1Jb4M",
       "tag": "Anime baru"
     }
   ],
