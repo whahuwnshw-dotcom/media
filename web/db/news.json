@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9f9bd480fa",
+      "type": "donghua",
+      "title": "Donghua baru: Wuxian Shaonu 48",
+      "body": "Wuxian Shaonu 48 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3667",
+      "ts": 1797600337898,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "8d9073bfe6",
       "type": "anime",
       "title": "Anime baru: Jinki:Extend",
@@ -5051,16 +5062,6 @@
       "href": "/anime-indo/n/grappler-baki-tv-sub-indo",
       "ts": 1797540040931,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMmFiYTlkOWZkYmZjYjRiYmY2OTU4N2UuanBn&s=AP6VtDDOo9zUK6BT_3RSi2ZpPN1q3EAB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8871b1f73",
-      "type": "anime",
-      "title": "Anime baru: Karasu Tengu Kabuto",
-      "body": "Karasu Tengu Kabuto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/karasu-tengu-kabuto-sub-indo",
-      "ts": 1797540038903,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDdlMzdjYzc5M2VmMmE3ODY5M2NkNjAud2VicA&s=3v9HEM3L6BTZhMRviJrnrg9i0PYjq2CQ",
       "tag": "Anime baru"
     }
   ],
