@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aaa30f992e",
+      "type": "komik",
+      "title": "Komik baru: The Prince of Joseon: A One-Way Journey to America",
+      "body": "The Prince of Joseon: A One-Way Journey to America sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-prince-of-joseon-a-one-way-journey-to-america",
+      "ts": 1797618937747,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0ODAzOC82NWNiY2IwYi0wOWU5LTQyMWUtOTE5Yy0yNTg1OTQ5OTBlNTgva29taWstdGhlLXByaW5jZS1vZi1qb3Nlb24tYS1vbmUtd2F5LWpvdXJuZXktdG8tYW1lcmljYS0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0c320a5ea2",
       "type": "komik",
       "title": "Komik baru: Riches Can’t Buy Loyalty",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
       "ts": 1797567344959,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1b95dd184d",
-      "type": "anime",
-      "title": "Anime baru: Pokemon Best Wishes! Season 2: Decolora Adventure",
-      "body": "Pokemon Best Wishes! Season 2: Decolora Adventure sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pokemon-best-wishes-season-2-decolora-adventure-sub-indo",
-      "ts": 1797567341652,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTk1YWIzZDA3MzYzMmFjZTA3MDMxOGIud2VicA&s=jT_y5G_VkT0of3E5JZ00Mwu9B1QQiAEj",
       "tag": "Anime baru"
     }
   ],
