@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ddbbf92101",
+      "type": "drama",
+      "title": "Drama baru: Tantara Episode 15",
+      "body": "Tantara Episode 15 Episode 15 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.tantara",
+      "ts": 1797600042250,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 15"
+    },
+    {
       "id": "c797fee13d",
       "type": "donghua",
       "title": "Donghua baru: Wuxian Shaonu 48",
@@ -5049,16 +5060,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797539739962,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f888cbc19a",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797539738032,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
