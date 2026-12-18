@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e88630bec",
+      "type": "komik",
+      "title": "Komik baru: Kurai Anoko to Shitai koto",
+      "body": "Kurai Anoko to Shitai koto sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kurai-anoko-to-shitai-koto",
+      "ts": 1797576037464,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0Nzk2NC9kNWQ1YzNjMS00MDhlLTQ2MWYtOTI0Zi03ZWVjM2I2OTE4MmYva29taWsta3VyYWktYW5va28tdG8tc2hpdGFpLWtvdG8tMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "5bc1aa6457",
       "type": "komik",
       "title": "Komik baru: A Court Magician, Who Was Focused On Supportive Magic Because His Allies Were Too Weak, ",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/chi-s-sweet-home-atarashii-ouchi-sub-indo",
       "ts": 1797510643509,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzlmZmMwYWM1Zjk4YWUyYmFlNzNlOWIud2VicA&s=G9bvD3ZCft22OOImAAFAU6hWIVWSeSRC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36c064b1a9",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797510336507,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
     }
   ],
