@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ff7642abfb",
+      "type": "komik",
+      "title": "Komik baru: Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
+      "body": "Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita",
+      "ts": 1797620462994,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3MS9kZmEwZjAyYS02OGNmLTRmZTEtYTY1ZC1iMDg4ODFiNzc3OWYva29taWstYXJpZ2F0b3UtY2hlYXQtdG9uenVyYS15b3Vqby13YS1teS1wYWNlLW5pLWlzZWthaS1vLXRhbm5vdS1zdXJ1LWtvdG8tbmktc2hpbWFzaGl0YS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "1f99b997b6",
       "type": "anime",
       "title": "Anime baru: Bernard-jou Iwaku.",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797570050682,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2b9b91a20e",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797570047315,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
