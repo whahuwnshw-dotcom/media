@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "903c631937",
+      "type": "anime",
+      "title": "Anime baru: Gyakkyou Burai Kaiji: Ultimate Survivor",
+      "body": "Gyakkyou Burai Kaiji: Ultimate Survivor sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gyakkyou-burai-kaiji-ultimate-survivor-sub-indo",
+      "ts": 1797578735710,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzlmMzMzZmI0ZWZkODA2NTkyNWExZTEuanBn&s=fCg_pZAuJw6Vo_rA7ieagqxVbvz6p66J",
+      "tag": "Anime baru"
+    },
+    {
       "id": "51af98f734",
       "type": "film",
       "title": "Film baru: Penerbangan Terakhir",
@@ -5037,16 +5047,6 @@
       "href": "/komik/im-being-raised-by-villains",
       "ts": 1797515737364,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQmVpbmctUmFpc2VkLWJ5LVZpbGxhaW5zLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dccf76c7f2",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start",
-      "ts": 1797515735549,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
