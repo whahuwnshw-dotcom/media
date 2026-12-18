@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0fc2bca565",
+      "type": "anime",
+      "title": "Anime baru: Let's Roll, Cinnamoroll!",
+      "body": "Let's Roll, Cinnamoroll! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/let-s-roll-cinnamoroll-ona-sub-indo",
+      "ts": 1797579338792,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2VhNDI4ZjRiYzEwODhjOTk5MDM3NTUud2VicA&s=dzKQwE8Jftg-PnY7e5SGf9e_9A6VN14w",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5820d29ad2",
       "type": "anime",
       "title": "Anime baru: The Fable 2nd Season",
@@ -5037,17 +5047,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/47b201b8ef6c425886b57e1695fb32be~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=5b36e962&x-expires=1797598800&x-signature=rNlibz8R%2BiJqiFiysUPzlCPZ6XQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "426c2ff179",
-      "type": "drama",
-      "title": "Drama baru: Movie Wildwood (2026) WEBDL",
-      "body": "Movie Wildwood (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-wildwood-2026-webdl",
-      "ts": 1797515744423,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796714973-1611-MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
