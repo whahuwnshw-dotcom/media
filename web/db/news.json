@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b76e00950",
+      "type": "anime",
+      "title": "Anime baru: Devils' Crest",
+      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime/devils-crest-nycpn4",
+      "ts": 1797595846901,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75460bd032",
       "type": "komik",
       "title": "Komik baru: My Disciples Are All Big Villains",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/aa-megami-sama-chichaitte-koto-wa-benri-da-ne-sub-indo",
       "ts": 1797533138459,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYyZDc1YTA4Mjk3ZGIxNTI3MzBhMjIud2VicA&s=2mVDMjpXtvSBxSd68CM5ZcTY_JK55vLD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9512af29be",
-      "type": "anime",
-      "title": "Anime baru: D.N.Angel",
-      "body": "D.N.Angel sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dn-angel-sub-indo",
-      "ts": 1797532842896,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTUzMzlkYWM2NzJiMGZhYjZlMDA3OWQuanBn&s=2tX78LrcZ_jO_sq5UDdI0As1ssp9gw5E",
       "tag": "Anime baru"
     }
   ],
