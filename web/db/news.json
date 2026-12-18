@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "edd35c0a88",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797612045638,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b91d40525c",
       "type": "anime",
       "title": "Anime baru: Please Excuse My Younger Brothers",
@@ -5102,17 +5112,6 @@
       "ts": 1797559535787,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "001afb1772",
-      "type": "donghua",
-      "title": "Baru tayang: Perfect World",
-      "body": "Perfect World Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/329",
-      "ts": 1797559253836,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
