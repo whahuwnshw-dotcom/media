@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c21a51ecad",
+      "type": "anime",
+      "title": "Anime baru: Arne no Jikenbo",
+      "body": "Arne no Jikenbo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arne-no-jikenbo-sub-indo",
+      "ts": 1797623737740,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80N2FjNTJjNzNiMzM1MWU2ZGNkNWE3MDEuanBn&s=uvda74hZXSsUJEjKEjOnuqXA1Wi1Q5Y1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97b9c48861",
       "type": "anime",
       "title": "Anime baru: Mattaku Saikin no Tantei to Kitara",
@@ -5089,16 +5099,6 @@
       "href": "/anime-indo/n/futakoi-sub-indo",
       "ts": 1797574838527,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNTA2Yzc1ZDYzYmU2Y2E1YmFhOTcuanBn&s=axu723IVIIo58oCqSbA3rzdJv03jHrIv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "61c04549c2",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797574537982,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
