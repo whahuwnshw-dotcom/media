@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3d87b6b55b",
+      "type": "drama",
+      "title": "Drama baru: Dracula 2000 (2000)",
+      "body": "Dracula 2000 (2000) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.dracula-2000-2000",
+      "ts": 1797586248712,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797080382-4871-MV5BYmY1YjVjNDctZDc3NC00YmM0LWE2ZGItZjE1ODk0ZWNiY2E5XkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "89cb6e4802",
       "type": "drama",
       "title": "Drama baru: C.B. Strike Season 7 Episode 5 END",
@@ -5033,16 +5044,6 @@
       "ts": 1797524148304,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTg4MDBiYjE2ODVjZmEyMjIzMTZlMDIud2VicA&s=pPehO6TBkUnR1-73EPWCB2E86rXgbb_T",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4264a72c7c",
-      "type": "anime",
-      "title": "Baru tayang: Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-      "body": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6426",
-      "ts": 1797524146569,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTU3MzFmMTBkNTM2Njg1MTFkZjBiNjg4MjIwOTM1MmMuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
