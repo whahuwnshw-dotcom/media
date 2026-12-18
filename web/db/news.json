@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f2f539cfd",
+      "type": "anime",
+      "title": "Baru tayang: Uchi no Otouto-domo ga Sumimasen",
+      "body": "Uchi no Otouto-domo ga Sumimasen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6463",
+      "ts": 1797612937899,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjVhYWExMmVkNDI2YWVmOGMyYmE5ZDEyMzg5YmE4NjAuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3d3d8276a9",
       "type": "anime",
       "title": "Anime baru: Hulaing Babies",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797560138438,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca241d15ec",
-      "type": "anime",
-      "title": "Anime baru: Uma Musume: Cinderella Gray",
-      "body": "Uma Musume: Cinderella Gray sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uma-musume-cinderella-gray-sub-indo",
-      "ts": 1797559842126,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTQyYWM1NzIxMzAxMTJhNWZlOGQ5OTUuanBn&s=m_RHgoczYwMD9S8S9FZ8S7rnSBruUXQ9",
       "tag": "Anime baru"
     }
   ],
