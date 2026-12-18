@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "777f0f2c58",
+      "type": "donghua",
+      "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
+      "body": "Feng Ling Yu Xiu 2nd Season Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3670",
+      "ts": 1797607246984,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "29f7f969e0",
       "type": "anime",
       "title": "Anime baru: The Apothecary Diaries Season 3",
@@ -5082,17 +5093,6 @@
       "ts": 1797549642901,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2Y2YWIyNmYwOWY1ZTcwODVkNWY1ODkud2VicA&s=SKoBVM8jkK81iS-mVW6HmnTu1NPmmSJ8",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e7c0fd1908",
-      "type": "drama",
-      "title": "Drama baru: Pernikahan kedua mantan nyesal",
-      "body": "Pernikahan kedua mantan nyesal Episode 69 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7716963996557087765",
-      "ts": 1797549340647,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/e972317163e84feabc8e9b4044a84ad3~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=aeee2fc7&x-expires=1797634800&x-signature=L%2B9LssSQu%2BebGiTtTyZkYiRP8LQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 69"
     }
   ],
   "seen": {
