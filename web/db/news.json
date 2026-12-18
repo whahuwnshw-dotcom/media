@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3a956c5c1e",
+      "type": "film",
+      "title": "Film baru: Paddington (2014)",
+      "body": "Paddington (2014) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3653",
+      "ts": 1797567936769,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797567647299-xi6k6plt.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "1c7efc5e37",
       "type": "anime",
       "title": "Anime baru: Pan Long",
@@ -5027,16 +5038,6 @@
       "href": "/anime-indo/n/xin-shen-bang-nezha-chonsheng-movie-sub-indo",
       "ts": 1797500741626,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzU0NzRiOWUzMzY2OTdjYzg2YTUzYTkud2VicA&s=h3e3DFjzukHbT0gJCHai6Q7vOfkXYBK8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ad317315d4",
-      "type": "anime",
-      "title": "Anime baru: Shiguang Dailiren: Yingdu Pian",
-      "body": "Shiguang Dailiren: Yingdu Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiguang-dailiren-yingdu-pian-ona-sub-indo",
-      "ts": 1797500318845,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTRlNTg5M2RkYWRiMGIxZDA3NTFmZDUud2VicA&s=OGGYr16GRFlgG2IYzFtlvukVvLcO-vVC",
       "tag": "Anime baru"
     }
   ],
