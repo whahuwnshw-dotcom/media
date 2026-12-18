@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c60a03a077",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797606643457,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "092fe70ff2",
       "type": "anime",
       "title": "Anime baru: Assassins Pride",
@@ -5079,16 +5089,6 @@
       "href": "/anime-indo/n/li-xiongmao-ona-sub-indo",
       "ts": 1797548135666,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmE5YmQ3MTI2MzE4M2ZkMjM1YjM4ZDMud2VicA&s=ZSL9MovWP5k2ts3JVRBvwSejd-PXZZ6s",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "afeb1a99c3",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797547845748,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
