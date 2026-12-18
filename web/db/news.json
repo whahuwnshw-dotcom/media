@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "22e5ab1039",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797568840438,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e1325e3629",
       "type": "anime",
       "title": "Anime baru: Himawari!",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
       "ts": 1797502538581,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "24c63fa7e6",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797502241282,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
