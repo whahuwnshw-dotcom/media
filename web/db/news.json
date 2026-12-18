@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "29cf07ce4f",
+      "type": "komik",
+      "title": "Komik baru: The Swindler Couple of Ardel",
+      "body": "The Swindler Couple of Ardel sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-swindler-couple-of-ardel",
+      "ts": 1797618645024,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3NS81MDM2ZThhMy00NmRhLTQ2MDQtODRhNy01Yjc4MzY3YTc4YWYva29taWstdGhlLXN3aW5kbGVyLWNvdXBsZS1vZi1hcmRlbC0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "43eded1e1c",
       "type": "komik",
       "title": "Komik baru: Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
@@ -5100,16 +5110,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/92f259e0386d4de69c67abc67192e6d9~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=7d429b21&x-expires=1797652800&x-signature=GATP75K7ACwJVDNkVaVfPGRsYSo%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 52"
-    },
-    {
-      "id": "f1eb723b5c",
-      "type": "anime",
-      "title": "Anime baru: Lazarus",
-      "body": "Lazarus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lazarus-sub-indo",
-      "ts": 1797566452048,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDliZGEyOWYwNzllNTEwZmQ1M2UyZTUucG5n&s=ZrEa67qWqVSHaxsriisPEFyS0aeHolf_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
