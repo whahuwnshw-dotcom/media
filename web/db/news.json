@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1d635efb40",
+      "type": "donghua",
+      "title": "Donghua baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3673",
+      "ts": 1797608754536,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "0f3f069ab3",
       "type": "anime",
       "title": "Anime baru: Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Heal",
@@ -5091,16 +5102,6 @@
       "href": "/anime-indo/n/el-cazador-sub-indo",
       "ts": 1797554438295,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzNlMTE2YjU4Yzc3NWM4MTY5MjQxMWIud2VicA&s=pK4ojjPXb4-lroLcHhzasrCu7esq8WvQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "46479ab3c2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797554140342,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
