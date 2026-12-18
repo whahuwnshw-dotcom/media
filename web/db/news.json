@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2904be2f90",
+      "type": "anime",
+      "title": "Anime baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
+      "ts": 1797630640056,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57c2b6e85f",
       "type": "anime",
       "title": "Anime baru: Osake wa Fuufu ni Natte kara",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/detail/6701",
       "ts": 1797579944851,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTg1LzE2MDIyNy53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7c554841cb",
-      "type": "anime",
-      "title": "Anime baru: Golden Kamuy 3rd Season",
-      "body": "Golden Kamuy 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/golden-kamuy-season-3-sub-indo",
-      "ts": 1797579642326,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmRlZjc5M2I5ZmQwNjMyNDQ4MDcwOTcucG5n&s=zjg_OOmoKPpZbprdHNoePsHIfx6pjE5V",
       "tag": "Anime baru"
     }
   ],
