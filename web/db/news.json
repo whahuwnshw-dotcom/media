@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4ff96a5119",
+      "type": "anime",
+      "title": "Anime baru: Hanamaru Youchien",
+      "body": "Hanamaru Youchien sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanamaru-youchien-sub-indo",
+      "ts": 1797613847278,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjNiMDQyNWEzZTEzMzBjNWI0NjgzMTkucG5n&s=ThyYXEZOJEacjcCD1C26zP-cV2FwMSNU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "06d36266d1",
       "type": "anime",
       "title": "Anime baru: Gift: eternal rainbow",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/night-head-genesis-sub-indo",
       "ts": 1797561045976,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjgzMWI2Y2M0ZmUwNWI3YWE4NzhlNjYud2VicA&s=ki2SIhBG7tYP0yfQX1NfoOCQlUd-Blx_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "520581d651",
-      "type": "anime",
-      "title": "Anime baru: Vigilante: Boku no Hero Academia ILLEGALS",
-      "body": "Vigilante: Boku no Hero Academia ILLEGALS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vigilante-boku-no-hero-academia-illegals-sub-indo",
-      "ts": 1797560739628,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmVjYWIyYmU5MWNlMzc1Mjc5MGFhOTguanBn&s=ohdbsbixspC8hqyX0a45uCnnV9g-4vWx",
       "tag": "Anime baru"
     }
   ],
