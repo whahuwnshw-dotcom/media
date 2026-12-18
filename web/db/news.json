@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf0637f947",
+      "type": "anime",
+      "title": "Anime baru: Osake wa Fuufu ni Natte kara",
+      "body": "Osake wa Fuufu ni Natte kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
+      "ts": 1797629443968,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9cb67d74ee",
       "type": "anime",
       "title": "Anime baru: DEVILMAN crybaby",
@@ -5084,17 +5094,6 @@
       "ts": 1797579335426,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMTIyLzE2MDkxNi53ZWJw",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1cecd0d73e",
-      "type": "film",
-      "title": "Film baru: Kado untuk Ibu",
-      "body": "Kado untuk Ibu Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3614",
-      "ts": 1797578739213,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797096817083-ln946spm.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
