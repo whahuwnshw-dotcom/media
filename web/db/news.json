@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51185ef998",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797564644861,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c1bb87a5f",
       "type": "film",
       "title": "Film baru: Paddington in Peru (2024)",
@@ -5029,16 +5039,6 @@
       "href": "/komik/mairimashita-iruma-kun-mafia-au",
       "ts": 1797495344216,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3ODM4Ni83MTA3OGQ4OS1iNjU5LTQ4MDUtODI4YS02M2U3YTU2ZGE3YzMva29taWstbWFpcmltYXNoaXRhLWlydW1hLWt1bi1tYWZpYS1hdS0yMDZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4fd7594af0",
-      "type": "komik",
-      "title": "Komik baru: Boruto: Two Blue Vortex",
-      "body": "Boruto: Two Blue Vortex sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/592676-boruto-two-blue-vortex",
-      "ts": 1797495342375,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI2NTc4Mi9hMzZlZTI3MC05YzcwLTRmYTgtODViMS0zNjhhNTk0MDE0OGYva29taWstYm9ydXRvLXR3by1ibHVlLXZvcnRleC0yMDN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
