@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a6b3a71539",
+      "type": "donghua",
+      "title": "Donghua baru: Perfect World",
+      "body": "Perfect World Episode 288 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/329",
+      "ts": 1797560143672,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
+      "tag": "Donghua baru",
+      "ep": "Episode 288"
+    },
+    {
       "id": "70386ac483",
       "type": "anime",
       "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -5028,16 +5039,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/978ae96c670a4b47aa6c27140b640807~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2b3cb4d2&x-expires=1797577200&x-signature=H8%2FS3AB5qERyy%2FjduDPZEu3akXc%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 6"
-    },
-    {
-      "id": "a72f6d0c91",
-      "type": "anime",
-      "title": "Anime baru: Koupen-chan",
-      "body": "Koupen-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koupen-chan-sub-indo",
-      "ts": 1797490845089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODhhMGE0YTU0ZDA5NzdhZjFlNDNjN2Mud2VicA&s=VCzeF0X31FsqgspXMLPoQWE7ZdF6n60u",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
