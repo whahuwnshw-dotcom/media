@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d1a3adb9f2",
+      "type": "film",
+      "title": "Film baru: The Parent Trap (1961)",
+      "body": "The Parent Trap (1961) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3647",
+      "ts": 1797563140949,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797562976429-tihj5yen.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "fd85af5152",
       "type": "anime",
       "title": "Anime baru: Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
@@ -5026,16 +5037,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/4c7786ca4fb24ba593f441eb58bced43~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2cf8bb3d&x-expires=1797577200&x-signature=vndKNmXKZEpQmcV8F%2FlWFkLe7YY%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 61"
-    },
-    {
-      "id": "dc6abd38f1",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797493545198,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
