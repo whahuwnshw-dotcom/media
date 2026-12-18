@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "517ef27430",
+      "type": "anime",
+      "title": "Anime baru: R-15",
+      "body": "R-15 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/anime-r-15-sub-indo",
+      "ts": 1797597047753,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YjM0Nzc3YjJkOGMwYzM1NDIwZTcxYTkuanBn&s=j-6nYhViYMfOJGcMdSFXvbm26vxGombD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8eb667925b",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5033,16 +5043,6 @@
       "ts": 1797535844353,
       "thumb": "https://anichin.moe/wp-content/uploads/2023/11/photo_2025-06-13_17-05-28.webp",
       "tag": "Donghua"
-    },
-    {
-      "id": "10036f6794",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797535537766,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
