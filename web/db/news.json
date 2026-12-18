@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "67ad5360f9",
+      "type": "anime",
+      "title": "Anime baru: Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III",
+      "body": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/danmachi-season-3-sub-indo",
+      "ts": 1797615941140,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzlmNTNiOTU4NDcyZjk5YzNiZWFjYmIuanBn&s=mvxw6QFdi-y1TbK6fpNchH92AL68StlC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a6ae1b482",
       "type": "anime",
       "title": "Anime baru: Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria",
@@ -5101,17 +5111,6 @@
       "ts": 1797564039748,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "205fbdb5a4",
-      "type": "film",
-      "title": "Film baru: The Parent Trap (1998)",
-      "body": "The Parent Trap (1998) Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3648",
-      "ts": 1797563741650,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797563587886-hvcv3g8i.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
