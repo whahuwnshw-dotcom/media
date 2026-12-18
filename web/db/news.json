@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7d4f399fb7",
+      "type": "anime",
+      "title": "Anime baru: Project BLUE Chikyuu SOS",
+      "body": "Project BLUE Chikyuu SOS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/project-blue-chikyuu-sos-ova-sub-indo",
+      "ts": 1797580242199,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODA1OTY5Mzg5NDI1NjAyZDQ4OGY2NDQud2VicA&s=cJvgvqQKlSmU-tsYFgJftfLcc0RJ6FnG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a8dba902a9",
       "type": "anime",
       "title": "Anime baru: Murciélago",
@@ -5033,16 +5043,6 @@
       "href": "/komik/adopting-the-male-protagonist-changed-the-genre",
       "ts": 1797516339548,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMDY1Ny9lZjcwY2U3YS1kZDk5LTQxZTctYWY0NS1kODRkYzYwMTdiYTQva29taWstYWRvcHRpbmctdGhlLW1hbGUtcHJvdGFnb25pc3QtY2hhbmdlZC10aGUtZ2VucmUtMjIzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d09a40bead",
-      "type": "komik",
-      "title": "Komik baru: Baby Trouble Maker",
-      "body": "Baby Trouble Maker sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/baby-trouble-maker",
-      "ts": 1797516337797,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstVGhlLUJyYXR0eS1MYWR5LVRocm93cy1hLVRhbnRydW0tMjEyeDMxOS5wbmc",
       "tag": "Komik · Server 1"
     }
   ],
