@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dba1390355",
+      "type": "anime",
+      "title": "Anime baru: Princess Princess",
+      "body": "Princess Princess sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/princess-princess-sub-indo",
+      "ts": 1797573336754,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmNiOTY5ZGM4YWMxMzAzYzIxMjNhZmYud2VicA&s=OAtfF7O5yTQ9_Xtkyjf9_4h0aSrVg97x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a190a764b",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797506451528,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d286223266",
-      "type": "anime",
-      "title": "Anime baru: Akame ga Kill! Gekijou",
-      "body": "Akame ga Kill! Gekijou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akame-ga-kill-gekijou-ona-sub-indo",
-      "ts": 1797506449679,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMTI2NDEyZmUwNDkxMmQ5MzM5NWZjMjEud2VicA&s=68H_F3ex98ek-YjCa2a8iptLg0j6S0vr",
       "tag": "Anime baru"
     }
   ],
