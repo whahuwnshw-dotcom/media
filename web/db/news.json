@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1045050700",
+      "type": "anime",
+      "title": "Anime baru: Baka to Test to Shoukanjuu",
+      "body": "Baka to Test to Shoukanjuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-sub-indo",
+      "ts": 1797585042438,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGJmNDEwNzVkMzUwMGYxMTY2MzU4NDguanBn&s=itrYhWRIsL7eHmBQZkxo8bx4xDNPkIer",
+      "tag": "Anime baru"
+    },
+    {
       "id": "884cf0a5d0",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1797522342834,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0192562fb0",
-      "type": "anime",
-      "title": "Anime baru: Kaze no Youjinbou",
-      "body": "Kaze no Youjinbou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaze-no-youjinbou-sub-indo",
-      "ts": 1797522340903,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MjNkYzNiZGM2ODFhNjJhYTIzNDAwODIud2VicA&s=iKtkMGZSxg0EIAlNbR8BCuyAZJbGt9dc",
       "tag": "Anime baru"
     }
   ],
