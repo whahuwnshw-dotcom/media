@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b19902d6d8",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797570337074,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8c9bd5de57",
       "type": "drama",
       "title": "Drama baru: Movie Greta (2019) BluRay",
@@ -5033,16 +5043,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 98"
-    },
-    {
-      "id": "f8f7d767c1",
-      "type": "komik",
-      "title": "Komik baru: Otonari no Onee-san wa ××× Shitai",
-      "body": "Otonari no Onee-san wa ××× Shitai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/otonari-no-onee-san-wa-xxx-shitai",
-      "ts": 1797505248883,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYwOC8zMTI1ZWFkZS05ZmE2LTQ0ZGMtYmU1OC1lODM2NDlkZGYxMWYva29taWstb3RvbmFyaS1uby1vbmVlLXNhbi13YS14eHgtc2hpdGFpLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
