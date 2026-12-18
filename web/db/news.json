@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4963a0f853",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797597638111,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "79834f6218",
       "type": "donghua",
       "title": "Donghua baru: Wan Ren Zhi Shang",
@@ -5037,17 +5047,6 @@
       "ts": 1797537040457,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "da376be8fa",
-      "type": "donghua",
-      "title": "Donghua baru: Spirit Cage Season 2 Episode 12 Tamat Subtitle Indonesia",
-      "body": "Spirit Cage Season 2 Episode 12 Tamat Subtitle Indonesia Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/spirit-cage-season-2-episode-12-tamat-subtitle-indonesia",
-      "ts": 1797537038476,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/11/photo_2025-06-13_17-05-28.webp",
-      "tag": "Donghua",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
