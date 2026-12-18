@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4f85b255f",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797588940498,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a647a8bb5d",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5028,17 +5038,6 @@
       "ts": 1797525645231,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIxMjE0NC05cUpNY0VkeTRYYm8uanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0f268963d8",
-      "type": "drama",
-      "title": "Drama baru: Quiztopia",
-      "body": "Quiztopia Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.quiztopia",
-      "ts": 1797525347302,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797525246-9851-MV5BNGQyZTA4ZDktZjA1NC00N2JlLWIwMGItMGEzZjdlMWQ5ZjBiXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
