@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a8dba902a9",
+      "type": "anime",
+      "title": "Anime baru: Murciélago",
+      "body": "Murciélago sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6702",
+      "ts": 1797580240383,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMDcwLzE2MTU5NS53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d5db6893fd",
       "type": "anime",
       "title": "Anime baru: Sengoku☆Paradise Kiwami",
@@ -5033,16 +5043,6 @@
       "href": "/komik/baby-trouble-maker",
       "ts": 1797516337797,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstVGhlLUJyYXR0eS1MYWR5LVRocm93cy1hLVRhbnRydW0tMjEyeDMxOS5wbmc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7e8e6a9ce3",
-      "type": "komik",
-      "title": "Komik baru: Age of Terror",
-      "body": "Age of Terror sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/age-of-terror",
-      "ts": 1797516336067,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEzODYzNS9mZDk0YjQ4Yi1mMTNjLTQwODktOTAzMC01NmRlNjhiN2FjM2Mva29taWstYWdlLW9mLXRlcnJvci0yMzZ4MzEyLmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
