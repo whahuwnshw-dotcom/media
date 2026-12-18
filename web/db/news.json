@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ca3c437ac",
+      "type": "anime",
+      "title": "Anime baru: Xingchen Bian: Po Tian Mi Ju",
+      "body": "Xingchen Bian: Po Tian Mi Ju sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
+      "ts": 1797576648216,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "52a03ecad7",
       "type": "anime",
       "title": "Anime baru: Hareluya II BOY",
@@ -5038,16 +5048,6 @@
       "ts": 1797513341516,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWVmMDgzMGE1MTQxOTY0MDYzZWI0NmYud2VicA&s=96v-pKPYFumV1aTBWOL_EYeSziSJ0cN_",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3ee8eec2c2",
-      "type": "anime",
-      "title": "Baru tayang: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6602",
-      "ts": 1797513338935,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjcxNjdjOWE1YTU1MjE4MjcyZGYyMmNjYWIyMmM0NjQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
