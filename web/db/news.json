@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d9c939c4c",
+      "type": "anime",
+      "title": "Anime baru: Yi Ren Zhi Xia",
+      "body": "Yi Ren Zhi Xia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
+      "ts": 1797637543855,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d84c370e7d",
       "type": "anime",
       "title": "Anime baru: Irodorimidori",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/boku-no-hero-academia-sub-indo",
       "ts": 1797584450492,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjc3MDVmNWJkNDZlYThkODgzOWY5MDMuanBn&s=p2yUS1-su0USQKd_6u-nVAPjq48_fMc-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "39aaf23ddb",
-      "type": "anime",
-      "title": "Anime baru: Soukyuu no Fafner: EXODUS 2",
-      "body": "Soukyuu no Fafner: EXODUS 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soukyuu-no-fafner-exodus-2-sub-indo",
-      "ts": 1797584448795,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MjRhNWYyOWNhMzc2ZDkyOGEwZDdkMGEud2VicA&s=8sNZRWd16UWF3r5CJHAcpz82IgEDp3mE",
       "tag": "Anime baru"
     }
   ],
