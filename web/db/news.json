@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6e3f9b2e84",
+      "type": "drama",
+      "title": "Drama baru: Tantara Episode 13",
+      "body": "Tantara Episode 13 Episode 13 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.tantara",
+      "ts": 1797599744456,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 13"
+    },
+    {
       "id": "2d6f89cf07",
       "type": "donghua",
       "title": "Donghua baru: Wuxian Shaonu 48",
@@ -5047,16 +5058,6 @@
       "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
       "ts": 1797539736116,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "152638664e",
-      "type": "anime",
-      "title": "Anime baru: Kusuriya no Hitorigoto 2nd Season",
-      "body": "Kusuriya no Hitorigoto 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kusuriya-no-hitorigoto-season-2-sub-indo",
-      "ts": 1797539447534,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YzMwZDE4MzlhNTZkNWQ5NWQ0YTQwZjcuanBn&s=8PsyLgzeLSSjjlyhU4WDRzchS89UEE7c",
       "tag": "Anime baru"
     }
   ],
