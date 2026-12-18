@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c74d71bcaf",
+      "type": "anime",
+      "title": "Anime baru: Asatte no Houkou",
+      "body": "Asatte no Houkou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/asatte-no-houkou-sub-indo",
+      "ts": 1797632143090,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTdmZTI4MzllN2ViYjE1ZWY4ODJmOTUud2VicA&s=To29q1iv5hb9R4E1UlMAvJ6hEBeY8ZKT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2eee67a37d",
       "type": "anime",
       "title": "Anime baru: Xuwu Bianjing",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/detail/6703",
       "ts": 1797580537613,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xODk0LzE2MTYwNC53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "55d3a30662",
-      "type": "anime",
-      "title": "Anime baru: Dengeki Daisy",
-      "body": "Dengeki Daisy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6704",
-      "ts": 1797580535413,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xODk2LzE2MDE0NC53ZWJw",
       "tag": "Anime baru"
     }
   ],
