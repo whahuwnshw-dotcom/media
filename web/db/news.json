@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a4f573fc89",
+      "type": "komik",
+      "title": "Komik baru: Unofficial Campus Couple",
+      "body": "Unofficial Campus Couple Chapter 44 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/unofficial-campus-couple?src=komikstation",
+      "ts": 1797577535867,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/06/Unofficial-Campus-Couple-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 44"
+    },
+    {
       "id": "cf7fb28510",
       "type": "anime",
       "title": "Anime baru: Feng Huo Zhan Ji",
@@ -5036,17 +5047,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791819710217-8rv25us6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "913c63203d",
-      "type": "drama",
-      "title": "Drama baru: Clean with Passion for Now Episode 8",
-      "body": "Clean with Passion for Now Episode 8 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.clean-with-passion-for-now",
-      "ts": 1797513645814,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797417838-7151-g0NLYq_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
