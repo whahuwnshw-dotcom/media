@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6ad6dc7dd2",
+      "type": "anime",
+      "title": "Anime baru: Honoo no Mirage",
+      "body": "Honoo no Mirage sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/honoo-no-mirage-sub-indo",
+      "ts": 1797594943333,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzI0YjViNTJiMTNiYzE3MDFkNzgxZWYud2VicA&s=Wl33alvTrSLHDmNA7VyqneiFp6_rI5v4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1f8284aa2",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/angel-heart-sub-indo",
       "ts": 1797529847034,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNGUyYjhmZDcxNTRhZTdmNjk1YjIzZGQud2VicA&s=x8bFhN8RgkdR676eFDkbcdwhi6ZO6U84",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "abf27d7c3e",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797529845230,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
     }
   ],
