@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d0d3f1708",
+      "type": "anime",
+      "title": "Anime baru: Hotaru no Yomeiri",
+      "body": "Hotaru no Yomeiri sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hotaru-no-yomeiri-sub-indo",
+      "ts": 1797629139788,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTUzNmU4NDc3ZDNjZGYzNWQzMDEzYTMud2VicA&s=tlD5K-xfQIeo273v1JuwAJMOiDrLClSv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44e04cb4fe",
       "type": "anime",
       "title": "Anime baru: Ketsuekigata-kun! 4",
@@ -5086,16 +5096,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797097360389-8bfjnslf.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "903c631937",
-      "type": "anime",
-      "title": "Anime baru: Gyakkyou Burai Kaiji: Ultimate Survivor",
-      "body": "Gyakkyou Burai Kaiji: Ultimate Survivor sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gyakkyou-burai-kaiji-ultimate-survivor-sub-indo",
-      "ts": 1797578735710,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzlmMzMzZmI0ZWZkODA2NTkyNWExZTEuanBn&s=fCg_pZAuJw6Vo_rA7ieagqxVbvz6p66J",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
