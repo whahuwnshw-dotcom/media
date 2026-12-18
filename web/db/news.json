@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf7067bcf0",
+      "type": "komik",
+      "title": "Komik baru: Roxana",
+      "body": "Roxana sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/roxana",
+      "ts": 1797576343943,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1OTY2NS82MzZjY2UxMC1lYmE4LTRhNmUtYmY1Zi0xMGViYjQ1ZjBhZTgva29taWstcm94YW5hLTIzNngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3c53122251",
       "type": "komik",
       "title": "Komik baru: Isekai NTR",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/wujin-shenyu-ona-sub-indo",
       "ts": 1797511840994,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTk0ZWE3MTMzOGNkMzA5NTA5MmQ2Y2Eud2VicA&s=QPvCHSQmAHwjlU6Qtrp4KyNgfACjB0Yv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a3402321db",
-      "type": "anime",
-      "title": "Anime baru: FX Fighter Kurumi-chan",
-      "body": "FX Fighter Kurumi-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime/fx-fighter-kurumi-chan-rnnzc8",
-      "ts": 1797511839281,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjQwMS04Y0FlYmtJMGk4QkEucG5n",
       "tag": "Anime baru"
     }
   ],
