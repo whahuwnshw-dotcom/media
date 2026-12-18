@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4bcb00fe5",
+      "type": "anime",
+      "title": "Anime baru: Kagihime Monogatari: Eikyuu Alice Rinbukyoku",
+      "body": "Kagihime Monogatari: Eikyuu Alice Rinbukyoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kagihime-monogatari-eikyuu-alice-rinbukyoku-sub-indo",
+      "ts": 1797591343234,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGYyOTU5ZGQ2Y2M2N2M0NmI0YzFjNTYud2VicA&s=fotdgQ-spQPpd8sVtFtGP4grUCqYGJvC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ae52499eb3",
       "type": "donghua",
       "title": "Donghua baru: Huowang",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797526546304,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3bd2b44ccf",
-      "type": "anime",
-      "title": "Anime baru: Xiao Motou Baolu La!",
-      "body": "Xiao Motou Baolu La! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiao-motou-baolu-la-ona-sub-indo",
-      "ts": 1797526544526,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzVhNDVhYjY0MGNlMGRiNDNmOTkwMTkud2VicA&s=CRnELA7x5OBrBHXYFh-jCFwM_6jkUkkP",
       "tag": "Anime baru"
     }
   ],
