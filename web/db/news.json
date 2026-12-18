@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "59f9f87a7b",
+      "type": "anime",
+      "title": "Anime baru: Avenger",
+      "body": "Avenger sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/avenger-sub-indo",
+      "ts": 1797610241196,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDQ4Y2IxMzE2YmMyM2FhMWNlMTZhOTQud2VicA&s=hgRtKmIHYTPgyBNZJgA7TfgdqlA-8oyG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "93fdd86548",
       "type": "donghua",
       "title": "Donghua baru: Xuwu Bianjing",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
       "ts": 1797558040278,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8ee44edc7",
-      "type": "anime",
-      "title": "Anime baru: Punirunes Puni 2",
-      "body": "Punirunes Puni 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/punirunes-puni-2-sub-indo",
-      "ts": 1797557735670,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWI0NDEzZmE3Yjc1MjliMzA1ZGYyMmMud2VicA&s=GS8YgQKC8XRZrtG3LroNMeUUcsEjaaO8",
       "tag": "Anime baru"
     }
   ],
