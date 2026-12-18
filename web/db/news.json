@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "092fe70ff2",
+      "type": "anime",
+      "title": "Anime baru: Assassins Pride",
+      "body": "Assassins Pride sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/assassins-pride-sub-indo",
+      "ts": 1797606640988,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDMwNGE3NDg4N2IzYjJhZmNmZDMxMmYuanBn&s=6wlL-8NsfORdj8t5is-z1QuGSKr7HPrX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5e32e5731c",
       "type": "donghua",
       "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
@@ -5079,16 +5089,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797547845748,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d7294327c",
-      "type": "anime",
-      "title": "Anime baru: Fight Ippatsu! Juuden-chan!!",
-      "body": "Fight Ippatsu! Juuden-chan!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fight-ippatsu-juuden-chan-sub-indo",
-      "ts": 1797547843813,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmIxNWFlYWIzNmViZDE2NTI5Y2M0NTIuanBn&s=fywqoPBsZvyz9MPX7kBGtc48bdujX9Mq",
       "tag": "Anime baru"
     }
   ],
