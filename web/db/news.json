@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d79a5844c6",
+      "type": "anime",
+      "title": "Anime baru: Gun x Sword",
+      "body": "Gun x Sword sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gun-x-sword-sub-indo",
+      "ts": 1797552051811,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTk0YjZjNmQyZjZmYWIyZDdkNjMzNTMud2VicA&s=NDjmewRflqXxQO4Hli3xBXhdmwtxruNT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6820a2f8e4",
       "type": "anime",
       "title": "Anime baru: High School DxD BorN",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/meng-qi-shi-shen-zaijie-liangyuan-ona-sub-indo",
       "ts": 1797483652999,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTAzMjk3YzJjNzA2YzQ2NjExODZkNTYud2VicA&s=dB56QJXBxrL0L4-nZY9Wc3VOLGpUfZsT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4440f8a7e0",
-      "type": "anime",
-      "title": "Anime baru: Inazuma Eleven Go: Galaxy",
-      "body": "Inazuma Eleven Go: Galaxy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/inazuma-eleven-go-galaxy-sub-indo",
-      "ts": 1797483337310,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MjJkMDNkNjcxZDhiMmE2NzUyOTBmZmYuanBn&s=zVs4c4eki5ztdfABgVaEPtkwuMGB6SGI",
       "tag": "Anime baru"
     }
   ],
