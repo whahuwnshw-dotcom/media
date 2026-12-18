@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9572e2413c",
+      "type": "drama",
+      "title": "Drama baru: Frisco King Season 1 Episode 1",
+      "body": "Frisco King Season 1 Episode 1 Episode 1 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.frisco-king-season-1",
+      "ts": 1797605743617,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797605305-8430-MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 1"
+    },
+    {
       "id": "51144ea76d",
       "type": "donghua",
       "title": "Donghua baru: Feng Ling Yu Xiu",
@@ -5071,16 +5082,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797546344775,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "73f075994f",
-      "type": "anime",
-      "title": "Anime baru: Tentai Senshi Sunred 2",
-      "body": "Tentai Senshi Sunred 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tentai-senshi-sunred-2-sub-indo",
-      "ts": 1797546342876,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzk1ZjczNTMxN2M1NDE1ZjZjNDRkMTEud2VicA&s=RrueI0Qx4BX9tOAu8-ubaFkgRHggpm1E",
       "tag": "Anime baru"
     }
   ],
