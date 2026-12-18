@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3336d53797",
+      "type": "anime",
+      "title": "Anime baru: Beyblade Burst God",
+      "body": "Beyblade Burst God sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/beyblade-burst-god-sub-indo",
+      "ts": 1797566570446,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjliNDQ4MWY5NmRiN2NjMTZjMzFjYzYud2VicA&s=6VYQB50PELF4Xg_fumwscYbamZFgaTIl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a0c68b9d08",
       "type": "drama",
       "title": "Drama baru: Pewaris rahasia bos: Anakku baca pikiran",
@@ -5029,16 +5039,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "38bbb12841",
-      "type": "anime",
-      "title": "Anime baru: Huo Feng Liao Yuan 2",
-      "body": "Huo Feng Liao Yuan 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/huo-feng-liao-yuan-2-ona-sub-indo",
-      "ts": 1797497737207,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTBhNjgyNjZiZjQ0OTFiZjg5M2VmMGYud2VicA&s=ydy7KdPbaZxciaz8NzS86w5i_jR83ay7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
