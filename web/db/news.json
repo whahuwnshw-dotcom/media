@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7631404e00",
+      "type": "anime",
+      "title": "Anime baru: Blood Lad",
+      "body": "Blood Lad sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/blood-lad-sub-indo",
+      "ts": 1797627045076,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjRlMzFjMDY2ZmYzODZhNzg4MjQ3NTQuanBn&s=jGTG-08opZM3nzQ4TDfBnUjG3D5MG9MQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a7175dfc03",
       "type": "anime",
       "title": "Anime baru: Tougen Anki: Nikko Kegon no Taki-hen",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
       "ts": 1797577839013,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "570487400d",
-      "type": "anime",
-      "title": "Anime baru: Da Dao Chao Tian",
-      "body": "Da Dao Chao Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-dao-chao-tian-ona-sub-indo",
-      "ts": 1797577541578,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmMwMmNiNTJhMmJmNGI5MmFmMTZmNTAud2VicA&s=UL4t3fysULGmvzFPntglGEQtzhQBupK-",
       "tag": "Anime baru"
     }
   ],
