@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a487817695",
+      "type": "anime",
+      "title": "Anime baru: Maebashi Witches",
+      "body": "Maebashi Witches sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maebashi-witches-sub-indo",
+      "ts": 1797598239894,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDhkYWI0MmU5N2Y0NjhjMWIyZTc5NWUuanBn&s=693UyF3aXGfy4Bj0dUL1PxrWSCxURlUC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ffada4feed",
       "type": "anime",
       "title": "Anime baru: Haitai Nanafa",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/tianming-da-zhuzai-ona-sub-indo",
       "ts": 1797538238139,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGVkNmMyNjZmYWQ5NTNhYzliZDMxZGUud2VicA&s=HwuPL0jM3ESC3FkYfl3HeTwfaPQBsW8V",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7391f11d09",
-      "type": "anime",
-      "title": "Anime baru: Boku no Hero Academia 4",
-      "body": "Boku no Hero Academia 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/boku-no-hero-academia-4-sub-indo",
-      "ts": 1797537939601,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjNhYTZhZDM5ZTAwMjE4Mzc1YmIyYjEucG5n&s=Lkca8EnxxUH662mN_Wzca4DF6P8gFWkF",
       "tag": "Anime baru"
     }
   ],
