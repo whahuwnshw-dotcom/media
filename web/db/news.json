@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ab566aad6",
+      "type": "anime",
+      "title": "Anime baru: Chang Ge Xing",
+      "body": "Chang Ge Xing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chang-ge-xing-ona-sub-indo",
+      "ts": 1797578438428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjIzOGQyNWZhMWQyNzBhN2Q0Mzc4Yjcud2VicA&s=O1HZ42pXcoAKaDmCgxVtPI66ezYQwVCe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ec015bace7",
       "type": "anime",
       "title": "Anime baru: COLORFUL",
@@ -5035,17 +5045,6 @@
       "ts": 1797515138962,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstTXktQXZhdGFyLUlzLUJlY29taW5nLXRoZS1GaW5hbC1Cb3NzLTIyN3gzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "79722dd5ac",
-      "type": "drama",
-      "title": "Drama baru: Yunchu’s Vengeance Episode 24 END",
-      "body": "Yunchu’s Vengeance Episode 24 END Episode 24 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.yunchus-vengeance",
-      "ts": 1797514844771,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796826259-7955-onxlRP_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
