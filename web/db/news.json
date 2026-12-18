@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ea31ca9ffc",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/winning-with-drawings",
+      "ts": 1797576637837,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMi80MjQ1NjQxNy0xODU2LTQ3OTUtOWVjMy1iY2NhODQzZDJmZjEva29taWstd2lubmluZy13aXRoLWRyYXdpbmdzLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "9bdb6a3d94",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty Episode 100 Subtitle Indonesia",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/hime-chan-no-ribbon-sub-indo",
       "ts": 1797512447872,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80M2MxNGI4ODNhM2VhMTI1ODY5YmEwNzkud2VicA&s=Vad1V7xbT4QnJIcE15DO7cuQxbefnvz9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c5f1b3a283",
-      "type": "anime",
-      "title": "Anime baru: Chibi☆Devi!",
-      "body": "Chibi☆Devi! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chibi-devi-sub-indo",
-      "ts": 1797512135979,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZWY2ZmYxNGNmMDMzN2JiYWQ5MmUxNTEud2VicA&s=R6023mmy8MGdkKdHoXLt_0OzL66tIKCC",
       "tag": "Anime baru"
     }
   ],
