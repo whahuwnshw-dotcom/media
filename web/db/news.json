@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac3ef36be0",
+      "type": "anime",
+      "title": "Anime baru: Lime-iro Senkitan",
+      "body": "Lime-iro Senkitan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lime-iro-senkitan-sub-indo",
+      "ts": 1797589848486,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmFlOWZhMTlhZDE0ZTY5MTc3YjQ1MTgud2VicA&s=W8aaOnIYuLMK-BzSAXbvrhiATt9AmtNi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24b7e99e0c",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/fresh-precure-sub-indo",
       "ts": 1797525945017,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmZhNzZhOGJmMTYwNWIxOGQ4YjcyZjQud2VicA&s=XPXOV_sznsnjr7F0nV0vc-6NQzoQoPt_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "969c0937ce",
-      "type": "anime",
-      "title": "Anime baru: Go! Princess Precure",
-      "body": "Go! Princess Precure sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/go-princess-precure-sub-indo",
-      "ts": 1797525649469,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGY2NDk0ZmU3NzM2NDM0ZTg5MzU5ZjYud2VicA&s=Vch-om-U4Xe3mjPzlvrDgKyujTeUlA3S",
       "tag": "Anime baru"
     }
   ],
