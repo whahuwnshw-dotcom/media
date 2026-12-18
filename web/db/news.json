@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9c6cffa1be",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797624638749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3aeb3cc55",
       "type": "komik",
       "title": "Komik baru: Tono no Kanri o Shite Miyou",
@@ -5092,16 +5102,6 @@
       "ts": 1797575805116,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIzMDg4Ni9iOWUxYWE2ZS1jYTg1LTQ0OGMtOTY5Yy03ZjU2OTAxMGJlYTUva29taWstbG9va2lzbS0yMzZ4MzA2LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f5437c8ac3",
-      "type": "anime",
-      "title": "Anime baru: Mo Tian Ji",
-      "body": "Mo Tian Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mo-tian-ji-ona-sub-indo",
-      "ts": 1797575748086,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzgyY2MyMWE1YWRjYzFiMzYzM2Y3YTIud2VicA&s=69_yh5s3arbbCXE0Cg3K-iXxtZLtskkS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
