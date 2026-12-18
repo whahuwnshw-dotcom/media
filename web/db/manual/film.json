@@ -1,6 +1,31 @@
 [
   {
     "title": "Judul Film Manual",
+    "slug": "manual-tes1",
+    "description": "Sinopsis film...",
+    "cover": "",
+    "banner": "",
+    "year": "2025",
+    "quality": "HD",
+    "rating": "7.5",
+    "duration": "1j 45m",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "servers": [
+      {
+        "name": "Dubbindo",
+        "url": "https://player.abyssplayer.com/_HBNdO_KCz",
+        "direct": false
+      }
+    ],
+    "downloads": [],
+    "createdAt": 1797574513104,
+    "updatedAt": 1797574513104
+  },
+  {
+    "title": "Judul Film Manual",
     "slug": "manual-judul-film-manual",
     "description": "Sinopsis film...",
     "cover": "",
