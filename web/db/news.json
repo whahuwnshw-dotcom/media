@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4d34575b8",
+      "type": "anime",
+      "title": "Anime baru: Ajin 2",
+      "body": "Ajin 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ajin-2-sub-indo",
+      "ts": 1797589850354,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWFiMjUyYzY2YWZlZWUyMGU4NTZmZjUuanBn&s=DF31AEOm33knaSrPsTVXAj3yGIaEdFv5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ac3ef36be0",
       "type": "anime",
       "title": "Anime baru: Lime-iro Senkitan",
@@ -5028,16 +5038,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797525246-9851-MV5BNGQyZTA4ZDktZjA1NC00N2JlLWIwMGItMGEzZjdlMWQ5ZjBiXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "be6d7a0bc9",
-      "type": "anime",
-      "title": "Anime baru: Fresh Precure!",
-      "body": "Fresh Precure! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fresh-precure-sub-indo",
-      "ts": 1797525945017,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmZhNzZhOGJmMTYwNWIxOGQ4YjcyZjQud2VicA&s=XPXOV_sznsnjr7F0nV0vc-6NQzoQoPt_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
