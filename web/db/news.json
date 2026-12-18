@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5fdf1fa792",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797561938354,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a463ae821",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon 2nd Season",
@@ -5026,16 +5036,6 @@
       "href": "/komik/lookism-prison-wars",
       "ts": 1797492344905,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3MS9jMTM5ODJiMy05NWE1LTRlZjQtOWNhZC1mMjUxODYwNTUzMTgva29taWstbG9va2lzbS1wcmlzb24td2Fycy0yMzZ4MzA2LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8285282708",
-      "type": "komik",
-      "title": "Komik baru: Futari no Kyori no Hakari kata",
-      "body": "Futari no Kyori no Hakari kata sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/futari-no-kyori-no-hakari-kata",
-      "ts": 1797492343047,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3My81ZTlhN2Q5OS0wYzRhLTQ2NzMtYjYyYi1hOTlhMDYxMzJiMTQva29taWstZnV0YXJpLW5vLWt5b3JpLW5vLWhha2FyaS1rYXRhLTIyMngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
