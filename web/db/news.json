@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e2ac3d7f96",
+      "type": "donghua",
+      "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season Special",
+      "body": "Feng Ling Yu Xiu 2nd Season Special Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3671",
+      "ts": 1797607851751,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603895671-375nzfs9.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "f37c6513ff",
       "type": "anime",
       "title": "Anime baru: CLASSIC★STARS",
@@ -5083,16 +5094,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797550845391,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "82878bf89e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797550843566,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
