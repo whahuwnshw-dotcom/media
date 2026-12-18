@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a6534b2130",
+      "type": "anime",
+      "title": "Anime baru: Aru Majo ga Shinu Made",
+      "body": "Aru Majo ga Shinu Made sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aru-majo-ga-shinu-made-sub-indo",
+      "ts": 1797621638886,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjQ1NGViZjA5MGNlOGViNTRjYWE2MzguanBn&s=OCnH5Tla20HmYYuUDPp_oGhuwIL2y4R1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f520b6d61",
       "type": "anime",
       "title": "Anime baru: Darwin's Game",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797571535758,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "352a75cfc0",
-      "type": "anime",
-      "title": "Anime baru: Himegoto",
-      "body": "Himegoto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/himegoto-sub-indo",
-      "ts": 1797571239117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTVlNGJiZDI4ZTE1NjQwYzlkNDYxOTIuanBn&s=H6_ueZdl6c_6Xah5jlMDhKGDU9ia-kN5",
       "tag": "Anime baru"
     }
   ],
