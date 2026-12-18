@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9a5c9facc0",
+      "type": "anime",
+      "title": "Anime baru: TETSURYO! meet with Tetsudou Musume",
+      "body": "TETSURYO! meet with Tetsudou Musume Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2819",
+      "ts": 1797621045999,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789911973535-zn42qtz3.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "0d893644a9",
       "type": "anime",
       "title": "Anime baru: Hotaru no Yomeiri",
@@ -5089,16 +5100,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797568193480-7ad4tj6i.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "40c5c40b89",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797570848885,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
