@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a895f18e86",
+      "type": "komik",
+      "title": "Komik baru: The Demon God",
+      "body": "The Demon God sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-demon-god",
+      "ts": 1797576644555,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDEvS29taWstVGhlLURlbW9uLUdvZC0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "90c830175a",
       "type": "komik",
       "title": "Komik baru: The Genius Decided to Live an Ordinary Life",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/holo-no-graffiti-ona-sub-indo",
       "ts": 1797512742323,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmU3MzNmMTBjOWE1NDdkYjc0OWE1YmEud2VicA&s=sggq9jc2tc4oTfbq1qOrg8ZL-A9QsDcm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ccbf91f887",
-      "type": "anime",
-      "title": "Anime baru: Wuxian Shijie",
-      "body": "Wuxian Shijie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
-      "ts": 1797512449722,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
       "tag": "Anime baru"
     }
   ],
