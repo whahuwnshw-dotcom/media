@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d60539f200",
+      "type": "anime",
+      "title": "Baru tayang: Tougen Anki: Nikko Kegon no Taki-hen",
+      "body": "Tougen Anki: Nikko Kegon no Taki-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6541",
+      "ts": 1797611450071,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzhlMmQ3ZmI4N2VlYjdhYzBmZDk2N2IyZjMzMjJkYTMuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "5ae1f9944f",
       "type": "anime",
       "title": "Anime baru: Xue Zhong Han Dao Xíng",
@@ -5102,16 +5112,6 @@
       "href": "/anime-indo/n/shunkashuutou-daikousha-haru-no-mai-sub-indo",
       "ts": 1797558937708,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTkzOGYzNmJiNDcwM2EyOWFlOTQyOTkuanBn&s=SoIalmLEaZySacm431JVEcKUfmEY0P5x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f5e0dee34b",
-      "type": "anime",
-      "title": "Anime baru: Koori no Jouheki",
-      "body": "Koori no Jouheki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koori-no-jouheki-sub-indo",
-      "ts": 1797558935846,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMGJkMzQ1YzYxNDY1MTU4YjhjNTJmOTcuanBn&s=NDH1wED5lYmKqJGPL0O81CpZO2v7e4ra",
       "tag": "Anime baru"
     }
   ],
