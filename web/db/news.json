@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4d8e9430b0",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797567040441,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d222040a91",
       "type": "anime",
       "title": "Anime baru: Battle Spirits: Sword Eyes Gekitouden",
@@ -5028,16 +5038,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 2"
-    },
-    {
-      "id": "6af2390d60",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797498641801,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
