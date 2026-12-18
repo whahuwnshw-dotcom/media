@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "01d0a83f82",
+      "type": "anime",
+      "title": "Anime baru: Ling Yu 2",
+      "body": "Ling Yu 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ling-yu-season-2-sub-indo",
+      "ts": 1797628238039,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzVhNjk1NWU4M2ZjZDJlZDE3MTkzMDcuanBn&s=gKFtxRy69bnkZBD9s2moLUr_DlYYAIi0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3074fccc0",
       "type": "anime",
       "title": "Anime baru: Tokyo Revengers Season 4",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/chang-ge-xing-ona-sub-indo",
       "ts": 1797578438428,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjIzOGQyNWZhMWQyNzBhN2Q0Mzc4Yjcud2VicA&s=O1HZ42pXcoAKaDmCgxVtPI66ezYQwVCe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ec015bace7",
-      "type": "anime",
-      "title": "Anime baru: COLORFUL",
-      "body": "COLORFUL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/colorful-sub-indo",
-      "ts": 1797578138668,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTNkZWZmN2ZhMWFhMmRhNmIyODBhY2Eud2VicA&s=yhMI_G0zxrSzL1mjGsTf1_vDuu2agrWU",
       "tag": "Anime baru"
     }
   ],
