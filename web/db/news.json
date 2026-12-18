@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4065ebb7d9",
+      "type": "anime",
+      "title": "Anime baru: TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "body": "TOUGEN ANKI: Nikko Kegon Falls Arc sudah tersedia, tonton sekarang!",
+      "href": "/anime/tougen-anki-nikko-kegon-falls-arc-teszw5",
+      "ts": 1797610539870,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDY1MC1jQVFPelE4NEx3azgucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a54ef02035",
       "type": "donghua",
       "title": "Donghua baru: Xuwu Bianjing",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
       "ts": 1797558340705,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ba2de0781",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797558338510,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
