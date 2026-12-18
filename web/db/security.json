@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1797628595925,
+      "ip": "13.57.148.235",
+      "dev": "fe4b26ee9c5632e8fb953996847b4d4a",
+      "site": "komik2-f12ek78q7-users-projects-9d6b9767.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-f12ek78q7-users-projects-9d6b9767.vercel.app",
+        "ref": "https://komik2-f12ek78q7-users-projects-9d6b9767.vercel.app/",
+        "ver": "2",
+        "dv": "fe4b26ee…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "13.57.148.235"
+      }
+    },
+    {
       "t": 1797628537944,
       "ip": "3.90.112.131",
       "dev": "",
@@ -9875,39 +9907,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "32.202.155.116"
-      }
-    },
-    {
-      "t": 1797592236931,
-      "ip": "32.202.244.205",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "subs-check",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": true,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (kunci API)",
-        "sfm": "cors",
-        "org": "https://komik2-ten.vercel.app",
-        "ref": "https://komik2-ten.vercel.app/",
-        "ver": "3",
-        "ses": "mxsx2rmb.257…(58)",
-        "sesExp": 1797594036563,
-        "akey": "B9ndSR…(44)",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "32.202.244.205"
       }
     }
   ],
