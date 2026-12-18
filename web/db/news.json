@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2391872a69",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797595548565,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "710c4b38b8",
       "type": "anime",
       "title": "Anime baru: GATE: Jieitai Kanochi nite, Kaku Tatakaeri Part 2",
@@ -5024,16 +5035,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797532535759,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2adeb1d42b",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797532247919,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
