@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ca7a51981d",
+      "type": "anime",
+      "title": "Anime baru: Tongari Boushi no Memole",
+      "body": "Tongari Boushi no Memole sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tongari-boushi-no-memole-sub-indo",
+      "ts": 1797618941180,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjM3ZGJjOGIzYTg5N2RiZGYwNWM4MzYud2VicA&s=Ii3N6WvRIuCPF5r7M4fgpgYHHMQTFU68",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dbe14e49c0",
       "type": "komik",
       "title": "Komik baru: The Ordinary Lawyer’s Subspace",
@@ -5098,17 +5108,6 @@
       "ts": 1797567641787,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3fa0cb66d8",
-      "type": "donghua",
-      "title": "Donghua baru: Lingwu Continent Episode 242 Subtitle Indonesia",
-      "body": "Lingwu Continent Episode 242 Subtitle Indonesia Episode 242 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/lingwu-continent-episode-242-subtitle-indonesia",
-      "ts": 1797567640148,
-      "thumb": "https://anichin.moe/wp-content/uploads/2024/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
-      "tag": "Donghua",
-      "ep": "Episode 242"
     }
   ],
   "seen": {
