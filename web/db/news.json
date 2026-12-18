@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ac457a4da",
+      "type": "anime",
+      "title": "Anime baru: HeatGuy J",
+      "body": "HeatGuy J sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/heatguy-j-sub-indo",
+      "ts": 1797559539413,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWVhODE5NjNlZWZlM2FhMTdhNGQ3MGMud2VicA&s=IjzYIGXxMA496gpn9EN2tBB0EWGwi520",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a4e618d072",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5027,17 +5037,6 @@
       "href": "/drama/detail/s3.movie-confessions-of-a-shaman-2026-webdl",
       "ts": 1797490242202,
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797489760-2132-MV5BZTQ4NjVmYWItOWJiOC00ZjdlLWIxYjYtNDRiZDc3ZjA4NWMxXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "a79e36bc34",
-      "type": "drama",
-      "title": "Drama baru: Movie Give Me Some Sugah (2026) WEBDL",
-      "body": "Movie Give Me Some Sugah (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-give-me-some-sugah-2026-webdl",
-      "ts": 1797490240508,
-      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
