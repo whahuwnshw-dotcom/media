@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b8c96a0874",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797581137670,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e539192839",
       "type": "anime",
       "title": "Anime baru: Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
@@ -5035,16 +5045,6 @@
       "href": "/komik/sonna-14-sai",
       "ts": 1797517539138,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTIyNS8xZjE2NjY2Ni04Njk5LTQ4NDQtYmJjMS1hNzU2NWQ3YTQwMzgva29taWstc29ubmEtMTQtc2FpLTIwM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "21bab34d94",
-      "type": "komik",
-      "title": "Komik baru: Saijaku Maou no Shinimodori Saiseitan",
-      "body": "Saijaku Maou no Shinimodori Saiseitan sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/saijaku-maou-no-shinimodori-saiseitan",
-      "ts": 1797517536908,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMC85ZGY0ZTFmMy1jMjYzLTQ3ODAtOTlhNS1lMTlhN2U4ZTQ3ZGYva29taWstc2FpamFrdS1tYW91LW5vLXNoaW5pbW9kb3JpLXNhaXNlaXRhbi0yMzZ4MTI0LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
