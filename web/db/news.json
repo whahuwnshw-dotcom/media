@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c37bdbaf84",
+      "type": "anime",
+      "title": "Anime baru: Monster Strike: Kieyuku Uchuu-hen",
+      "body": "Monster Strike: Kieyuku Uchuu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/monster-strike-kieyuku-uchuu-hen-ona-sub-indo",
+      "ts": 1797588638851,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODRjNTBlOGVkNjEzMmVkODkxZDk5NWQud2VicA&s=aN6yTtphBNGkdARdq6DmRhmYiIrEmDDf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb026a6b7d",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5029,17 +5039,6 @@
       "ts": 1797525342969,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2bd91d6fb5",
-      "type": "drama",
-      "title": "Drama baru: Scarlet Heart Ullavee Episode 13",
-      "body": "Scarlet Heart Ullavee Episode 13 Episode 13 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.scarlet-heart-ullavee",
-      "ts": 1797525062334,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793816994-2453-MV5BYjcyZTRiYjQtMjE1YS00MTc1LWEyMDMtYzNmYjgzOGQ2YjlmXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
