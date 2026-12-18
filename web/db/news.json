@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9fafb4b897",
+      "type": "anime",
+      "title": "Anime baru: Fugou Keiji: Balance:UNLIMITED",
+      "body": "Fugou Keiji: Balance:UNLIMITED sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fugou-keiji-balanceunlimited-sub-indo",
+      "ts": 1797625536124,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDRhMmI1ZTE2YzNiNmE3YjE2MWZiZTkucG5n&s=Ty8WF0Tv3qcoqlRNsXiHThZOACjC0Ib5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b09261b673",
       "type": "anime",
       "title": "Anime baru: Mahoutsukai Precure!! MIRAI DAYS",
@@ -5092,16 +5102,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 100"
-    },
-    {
-      "id": "cf7067bcf0",
-      "type": "komik",
-      "title": "Komik baru: Roxana",
-      "body": "Roxana sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/roxana",
-      "ts": 1797576343943,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1OTY2NS82MzZjY2UxMC1lYmE4LTRhNmUtYmY1Zi0xMGViYjQ1ZjBhZTgva29taWstcm94YW5hLTIzNngzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
