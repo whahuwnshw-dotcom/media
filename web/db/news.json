@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ae1f9944f",
+      "type": "anime",
+      "title": "Anime baru: Xue Zhong Han Dao Xíng",
+      "body": "Xue Zhong Han Dao Xíng sudah tersedia, tonton sekarang!",
+      "href": "/anime/xue-zhong-han-dao-x-ng-zgdmxx",
+      "ts": 1797611448008,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfc4e311a5",
       "type": "anime",
       "title": "Anime baru: Dorei-ku The Animation",
@@ -5102,16 +5112,6 @@
       "href": "/anime-indo/n/koori-no-jouheki-sub-indo",
       "ts": 1797558935846,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMGJkMzQ1YzYxNDY1MTU4YjhjNTJmOTcuanBn&s=NDH1wED5lYmKqJGPL0O81CpZO2v7e4ra",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5c9e39935f",
-      "type": "anime",
-      "title": "Anime baru: Aishen Qiaokeli-ing",
-      "body": "Aishen Qiaokeli-ing sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aishen-qiaokeli-ing-sub-indo",
-      "ts": 1797558641702,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzA3ZjJlODhhNzhlOTM1NDMwYTU0N2MuanBn&s=Pj7tvHS1jkNq3gBQQy05qSH4L7I7X8O-",
       "tag": "Anime baru"
     }
   ],
