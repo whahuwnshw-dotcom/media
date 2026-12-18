@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c146b173ee",
+      "type": "komik",
+      "title": "Komik baru: The Villain Protects the Lady",
+      "body": "The Villain Protects the Lady sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-villain-protects-the-lady",
+      "ts": 1797594642375,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "81e362b8e6",
       "type": "komik",
       "title": "Komik baru: Kanchigai No Atelier Master",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797528943178,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a57384435d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797528054024,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
