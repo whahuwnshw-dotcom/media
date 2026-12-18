@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ac2f1f02d",
+      "type": "komik",
+      "title": "Komik baru: The Villain Protects the Lady",
+      "body": "The Villain Protects the Lady sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-villain-protects-the-lady",
+      "ts": 1797594935652,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "519dc6b981",
       "type": "donghua",
       "title": "Donghua baru: Huowang",
@@ -5025,16 +5035,6 @@
       "ts": 1797529542320,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZGRkNzYxZjNjMzc2ZjYyZjcxM2Y4MzQud2VicA&s=lnuViWEzKE4QSh_OoiS3kKH5_FBreuLt",
       "tag": "Anime baru"
-    },
-    {
-      "id": "300f2d1ff3",
-      "type": "anime",
-      "title": "Baru tayang: Ni Tian Xie Shen",
-      "body": "Ni Tian Xie Shen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6141",
-      "ts": 1797529538249,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTI1ZWVmNTc3MjhhOGM5MWYxYzljNTJkNjI1MTdiNzMuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
