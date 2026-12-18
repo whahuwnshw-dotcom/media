@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "35a4435d8c",
+      "type": "anime",
+      "title": "Anime baru: Isshiki-san wa Koi wo Shiritai.",
+      "body": "Isshiki-san wa Koi wo Shiritai. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6701",
+      "ts": 1797579944851,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTg1LzE2MDIyNy53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c554841cb",
       "type": "anime",
       "title": "Anime baru: Golden Kamuy 3rd Season",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/shendao-dizun-ona-sub-indo",
       "ts": 1797516058733,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzA1MThmMjBjNWZhMjdjMjliZjAwZTkud2VicA&s=DTT6w7ZHodSmGtHw1FeNWSJ6Kg7L5j53",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4ec98475b2",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797516056689,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
