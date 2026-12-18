@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44e04cb4fe",
+      "type": "anime",
+      "title": "Anime baru: Ketsuekigata-kun! 4",
+      "body": "Ketsuekigata-kun! 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ketsuekigata-kun-4-sub-indo",
+      "ts": 1797629136317,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzNlMWVmNDRiODY3Yjk3ZTljZDI1YjMud2VicA&s=ST2WW-H5rsOA8oJnUz8N-_7EBP3c93uE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "083f4dbbd8",
       "type": "anime",
       "title": "Anime baru: Kannazuki no Miko",
@@ -5086,17 +5096,6 @@
       "ts": 1797578735710,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzlmMzMzZmI0ZWZkODA2NTkyNWExZTEuanBn&s=fCg_pZAuJw6Vo_rA7ieagqxVbvz6p66J",
       "tag": "Anime baru"
-    },
-    {
-      "id": "51af98f734",
-      "type": "film",
-      "title": "Film baru: Penerbangan Terakhir",
-      "body": "Penerbangan Terakhir Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3610",
-      "ts": 1797578447494,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797095577117-wxii3cb9.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
