@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f37c6513ff",
+      "type": "anime",
+      "title": "Anime baru: CLASSIC★STARS",
+      "body": "CLASSIC★STARS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/classic-stars-sub-indo",
+      "ts": 1797607849847,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjg3ZThmMDg3MzQwNjNkYzRjZmY2OWMud2VicA&s=wsHDfNDEvEvFAUxtoWeTiJL0sMm8SDSE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "868fdf067a",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797550843566,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2280643832",
-      "type": "anime",
-      "title": "Anime baru: Inukami!",
-      "body": "Inukami! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/inukami-sub-indo",
-      "ts": 1797550535619,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzA5NWEzZTEzZDM0YTlmMWIyNzcyYzMud2VicA&s=lPUQecWq0WA4eCDFoP5PSnbTURDvjnLQ",
       "tag": "Anime baru"
     }
   ],
