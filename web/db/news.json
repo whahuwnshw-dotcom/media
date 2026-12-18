@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "452ac826dc",
+      "type": "anime",
+      "title": "Anime baru: 9 Rulers Crown",
+      "body": "9 Rulers Crown sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/9-rulers-crown-sub-indo",
+      "ts": 1797592124765,
+      "tag": "Anime baru"
+    },
+    {
       "id": "f7cc06cc2e",
       "type": "anime",
       "title": "Anime baru: Komatta Jii-san",
@@ -5026,16 +5035,6 @@
       "ts": 1797527145160,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "73203e5318",
-      "type": "komik",
-      "title": "Komik baru: Bungou Stray Dogs",
-      "body": "Bungou Stray Dogs sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/bungou-stray-dogs",
-      "ts": 1797527143375,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTIvS29taWstQnVuZ291LVN0cmF5LURvZ3MtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
