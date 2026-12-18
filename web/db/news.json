@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b1319bc9ae",
+      "type": "anime",
+      "title": "Anime baru: SAKAMOTO DAYS Part 2",
+      "body": "SAKAMOTO DAYS Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sakamoto-days-part-2-sub-indo",
+      "ts": 1797624643983,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOGUzNTUwZGQyNGE0YThmNTYyYjVhZDMuanBn&s=AqjWBNRFICynlTO_NBe24Kz62KBzTtMb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "18f47acef6",
       "type": "anime",
       "title": "Anime baru: Masuda Kousuke Gekijou Gag Manga Biyori 3",
@@ -5091,16 +5101,6 @@
       "href": "/komik/kurai-anoko-to-shitai-koto",
       "ts": 1797576037464,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0Nzk2NC9kNWQ1YzNjMS00MDhlLTQ2MWYtOTI0Zi03ZWVjM2I2OTE4MmYva29taWsta3VyYWktYW5va28tdG8tc2hpdGFpLWtvdG8tMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "5bc1aa6457",
-      "type": "komik",
-      "title": "Komik baru: A Court Magician, Who Was Focused On Supportive Magic Because His Allies Were Too Weak, ",
-      "body": "A Court Magician, Who Was Focused On Supportive Magic Because His Allies Were Too Weak, Aims To Become The Strongest After Being Banished sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/a-court-magician-who-was-focused-on-supportive-magic-because-his-allies-were-too-weak-aims-to-become-the-strongest-after-being-banished",
-      "ts": 1797575806869,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzEzODIyMy8xYTkzYmI3NS02Y2NlLTRmOWMtYjhlMy03YmExZTkyZTRiMWYva29taWstYS1jb3VydC1tYWdpY2lhbi13aG8td2FzLWZvY3VzZWQtb24tc3VwcG9ydGl2ZS1tYWdpYy1iZWNhdXNlLWhpcy1hbGxpZXMtd2VyZS10b28td2Vhay1haW1zLXRvLWJlY29tZS10aGUtc3Ryb25nZXN0LWFmdGVyLWJlaW5nLWJhbmlzaGVkLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
