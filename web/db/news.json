@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "915929ae50",
+      "type": "anime",
+      "title": "Anime baru: Hi Score Girl II",
+      "body": "Hi Score Girl II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/high-score-girl-season-2-sub-indo",
+      "ts": 1797633941453,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2M0MWQ3ZDA2NTIyYWUwOGQzMmVhYmIuanBn&s=elsn3iZkcLmts8BJ5oiBWcNKcv4qYw7r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "00a2f00efc",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5080,16 +5090,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797581439035,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f9a08f5933",
-      "type": "anime",
-      "title": "Anime baru: Minna Atsumare! Falcom Gakuen",
-      "body": "Minna Atsumare! Falcom Gakuen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minna-atsumare-falcom-gakuen-sub-indo",
-      "ts": 1797581139481,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzgyNmZiOTIzYjVhZTJlNmI5NDhjMjIud2VicA&s=o_oH_fAWGV574tZHO-qCKRj1Za7y86Ji",
       "tag": "Anime baru"
     }
   ],
