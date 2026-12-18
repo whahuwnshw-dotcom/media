@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5437c8ac3",
+      "type": "anime",
+      "title": "Anime baru: Mo Tian Ji",
+      "body": "Mo Tian Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mo-tian-ji-ona-sub-indo",
+      "ts": 1797575748086,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzgyY2MyMWE1YWRjYzFiMzYzM2Y3YTIud2VicA&s=69_yh5s3arbbCXE0Cg3K-iXxtZLtskkS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0f3b291a0",
       "type": "anime",
       "title": "Anime baru: Shiotaiou no Satou-san ga Ore ni dake Amai",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/line-offline-salaryman-sub-indo",
       "ts": 1797509742916,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNTFmN2E0ZDUwZTJjMDdkMWFmODA2NDAud2VicA&s=Rk7gG0j-UAiQ-MExT-sxYpe_w2lvqxa-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ce46b69be",
-      "type": "anime",
-      "title": "Anime baru: BONOBONO (2016)",
-      "body": "BONOBONO (2016) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bonobono-2016-sub-indo",
-      "ts": 1797509437495,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjM1YmYwMmIyNGQ3NzY5YmRhNjU0N2Qud2VicA&s=rJ-X4L2c7iZtACcAqxRST1qCqDcsC-Eq",
       "tag": "Anime baru"
     }
   ],
