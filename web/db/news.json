@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8dcfb10609",
+      "type": "anime",
+      "title": "Anime baru: Baka to Test to Shoukanjuu Ni!",
+      "body": "Baka to Test to Shoukanjuu Ni! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-ni-sub-indo",
+      "ts": 1797585044199,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmYwM2UyYmQ0YzE0OGU3MDkwM2JjOTYuanBn&s=D8qCmjHoagaiU9_l2_1C_APFkNEVwKzG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1045050700",
       "type": "anime",
       "title": "Anime baru: Baka to Test to Shoukanjuu",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797522344713,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bba8afbf85",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797522342834,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
