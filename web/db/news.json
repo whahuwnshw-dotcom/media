@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c456d2282",
+      "type": "anime",
+      "title": "Anime baru: Fractale",
+      "body": "Fractale sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fractale-sub-indo",
+      "ts": 1797625850254,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDU1MDNkMzJlZGYwY2NlNDcyN2Q4ZWUucG5n&s=T0hF9vR7wYloEFkzoaJXqqVRkRkj-xtX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4cca36129f",
       "type": "anime",
       "title": "Anime baru: Battery",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
       "ts": 1797576648216,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "52a03ecad7",
-      "type": "anime",
-      "title": "Anime baru: Hareluya II BOY",
-      "body": "Hareluya II BOY sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hareluya-ii-boy-sub-indo",
-      "ts": 1797576646332,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWU0NTFhYzA1OTA4Yjc0MDU4MTY5YzIud2VicA&s=qrywABStaeYXkC3PIfowEPQx8Zy3ZeXk",
       "tag": "Anime baru"
     }
   ],
