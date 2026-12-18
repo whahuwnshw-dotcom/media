@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0584e19def",
+      "type": "anime",
+      "title": "Anime baru: BEASTARS",
+      "body": "BEASTARS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/beastars-sub-indo",
+      "ts": 1797620458496,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmIwZTYwOWI1YjA1YWFhN2ZmODc4YzAucG5n&s=duI4e8doN5Efu-vh9AT0eCf7JsneNAOW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "755984533e",
       "type": "anime",
       "title": "Anime baru: Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
       "ts": 1797569739157,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "67edf5eda1",
-      "type": "anime",
-      "title": "Anime baru: Jingai Kyoushitsu no Ningengirai Kyoushi",
-      "body": "Jingai Kyoushitsu no Ningengirai Kyoushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jingai-kyoushitsu-no-ningengirai-kyoushi-sub-indo",
-      "ts": 1797569737404,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWMyMDMwNTU3NTQxNjc1N2JlNmVmMzEuanBn&s=eMhH_7VlFlNx51L5fciR_wR0kqm3GQa6",
       "tag": "Anime baru"
     }
   ],
