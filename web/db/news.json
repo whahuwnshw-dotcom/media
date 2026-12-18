@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c04b4398e6",
+      "type": "komik",
+      "title": "Komik baru: Hakushaku-ke no Gonan desuga, Mukoiri Shite Koushaku ni Narimashita. Zense Chishiki de R",
+      "body": "Hakushaku-ke no Gonan desuga, Mukoiri Shite Koushaku ni Narimashita. Zense Chishiki de Ryouchi o Fukkou Shite Yome ya Kashin to Shiawase ni Narimasu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/hakushaku-ke-no-gonan-desuga-mukoiri-shite-koushaku-ni-narimashita-zense-chishiki-de-ryouchi-o-fukkou-shite-yome-ya-kashin-to-shiawase-ni-narimasu",
+      "ts": 1797608442865,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NTU4OS8yMjAwZmY5Yy02NTJlLTQ0ZDQtYTJkZS03NjZmZjMyMmY0MTgva29taWstaGFrdXNoYWt1LWtlLW5vLWdvbmFuLWRlc3VnYS1tdWtvaXJpLXNoaXRlLWtvdXNoYWt1LW5pLW5hcmltYXNoaXRhLXplbnNlLWNoaXNoaWtpLWRlLXJ5b3VjaGktby1mdWtrb3Utc2hpdGUteW9tZS15YS1rYXNoaW4tdG8tc2hpYXdhc2UtbmktbmFyaW1hc3UtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fb8d16050d",
       "type": "komik",
       "title": "Komik baru: Fushi Tantei: Reidou Momiji",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/high-school-dxd-born-sub-indo",
       "ts": 1797552048193,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjY4ZDBjMWU3Y2QyMWVmNzIxMGZlMjQuanBn&s=BlDxjBapTmz-tGmVeKh9bHOu57nx9Obr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "041ccbcdfa",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797551740076,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
       "tag": "Anime baru"
     }
   ],
