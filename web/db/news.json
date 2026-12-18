@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c07f80bc3",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797559535787,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "001afb1772",
       "type": "donghua",
       "title": "Baru tayang: Perfect World",
@@ -5031,17 +5041,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788449702-5632-g03gZo_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 18"
-    },
-    {
-      "id": "7493feb297",
-      "type": "drama",
-      "title": "Drama baru: Confessions of a Shaman (2026)",
-      "body": "Confessions of a Shaman (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.confessions-of-a-shaman-2026",
-      "ts": 1797489941911,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797489760-2132-MV5BZTQ4NjVmYWItOWJiOC00ZjdlLWIxYjYtNDRiZDc3ZjA4NWMxXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
