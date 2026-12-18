@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "82595ca182",
+      "type": "anime",
+      "title": "Anime baru: Bishoujo Senshi Sailor Moon",
+      "body": "Bishoujo Senshi Sailor Moon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bishoujo-senshi-sailor-moon-sub-indo",
+      "ts": 1797558342417,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDRhODUzMjJjNmZhMzZkYzRkNjJhNmEud2VicA&s=o9vdeJkyo3nc30g7d97EHmybKBy6nJKc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "193b2730c7",
       "type": "anime",
       "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
@@ -5032,16 +5042,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/12/Warriors-Brisk-in-Snow-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 03"
-    },
-    {
-      "id": "3a7698d65c",
-      "type": "komik",
-      "title": "Komik baru: Hello? Veterinarian",
-      "body": "Hello? Veterinarian sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/hello-veterinarian",
-      "ts": 1797489050276,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMDg0Ni8xMjVlYTI3Mi1mMjM3LTQ5MGEtYWY5OC1lMDkwOTRmNDhlMjYva29taWstaGVsbG8tdmV0ZXJpbmFyaWFuLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
