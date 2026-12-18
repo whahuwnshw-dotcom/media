@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6dbd24d56b",
+      "type": "komik",
+      "title": "Komik baru: Touhou Project: Hana no Moto Nite",
+      "body": "Touhou Project: Hana no Moto Nite Chapter 2 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/touhou-project-hana-no-moto-nite?src=komikstation",
+      "ts": 1797624336083,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Touhou-Project-Hana-no-Moto-Nite-216x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 2"
+    },
+    {
       "id": "e531956fe6",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5089,17 +5100,6 @@
       "ts": 1797575742998,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a2d0fee95c",
-      "type": "drama",
-      "title": "Drama baru: Tak lagi menjadi istrim yang buta",
-      "body": "Tak lagi menjadi istrim yang buta Episode 40 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7715992708195718152",
-      "ts": 1797575443589,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/14e2370d4bb24aa2808bdc84d2d998ce~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a5955656&x-expires=1797660000&x-signature=4zIMasvaJYkze7Qt858HcmvsFFs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 40"
     }
   ],
   "seen": {
