@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "db28937330",
+      "type": "anime",
+      "title": "Anime baru: Xue Yu Xin",
+      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
+      "ts": 1797626579132,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ac35636a96",
       "type": "anime",
       "title": "Anime baru: Xuwu Bianjing",
@@ -5091,16 +5101,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/06/Unofficial-Campus-Couple-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 44"
-    },
-    {
-      "id": "cf7fb28510",
-      "type": "anime",
-      "title": "Anime baru: Feng Huo Zhan Ji",
-      "body": "Feng Huo Zhan Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/feng-huo-zhan-ji-ona-sub-indo",
-      "ts": 1797577250792,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTU2YzY0YmZlODczYmI0NmU1MGJkNjgud2VicA&s=PAU92OMpsDWwgEGXMliPuVG5SNjMV9Wi",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
