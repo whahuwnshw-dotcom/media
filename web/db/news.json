@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c9bb14dd4",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797597342116,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c723c2b497",
       "type": "donghua",
       "title": "Donghua baru: Dao of the Bizarre Immortal Episode 05 Subtitle Indonesia",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
       "ts": 1797536442726,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7545ce9413",
-      "type": "anime",
-      "title": "Anime baru: Bishoujo Senshi Sailor Moon R",
-      "body": "Bishoujo Senshi Sailor Moon R sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bishoujo-senshi-sailor-moon-r-sub-indo",
-      "ts": 1797536440950,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTI1NGI4YjE2YmU5OGY1ODYzMjAxNjYud2VicA&s=CROQ9B_xA_o-BfSBAaQeihNfGcrgOfk_",
       "tag": "Anime baru"
     }
   ],
