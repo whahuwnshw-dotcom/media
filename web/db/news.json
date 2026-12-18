@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ce0cf3b83",
+      "type": "anime",
+      "title": "Anime baru: mono",
+      "body": "mono sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mono-sub-indo",
+      "ts": 1797583542234,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTdjMGUzMTdlOTQwNTY2ODk1MjNiZjIuanBn&s=9JGhFhoOqzbmcZet1V1QKcM4BDBvzdhI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58d5810875",
       "type": "anime",
       "title": "Anime baru: Cardfight!! Vanguard: Divinez - Genma Seisen-hen",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797520244126,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6604a3643a",
-      "type": "anime",
-      "title": "Anime baru: Corrector Yui",
-      "body": "Corrector Yui sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/corrector-yui-sub-indo",
-      "ts": 1797520241592,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzdkMGZlMjk0NWM2YzRjZWZhMTFkYzQud2VicA&s=y4cN9NoURrX2tZmt2m1iP0niBk75Wk2r",
       "tag": "Anime baru"
     }
   ],
