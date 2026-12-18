@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "927a483548",
+      "type": "anime",
+      "title": "Anime baru: Mashin Souzouden Wataru",
+      "body": "Mashin Souzouden Wataru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mashin-souzouden-wataru-sub-indo",
+      "ts": 1797561640054,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzk5ODMyOTc1MDYxZWMyOTM2MzA2N2Qud2VicA&s=iWvC0VUWmVqX9VVScwso-1rr7CSR-xTE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1571e3fd77",
       "type": "anime",
       "title": "Anime baru: Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary",
@@ -5028,16 +5038,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/978ae96c670a4b47aa6c27140b640807~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2b3cb4d2&x-expires=1797577200&x-signature=H8%2FS3AB5qERyy%2FjduDPZEu3akXc%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 73"
-    },
-    {
-      "id": "90b9151c5a",
-      "type": "anime",
-      "title": "Anime baru: Wuxian Shijie",
-      "body": "Wuxian Shijie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
-      "ts": 1797491742862,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
