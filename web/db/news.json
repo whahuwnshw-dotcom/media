@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65076147f6",
+      "type": "anime",
+      "title": "Anime baru: JoJo no Kimyou na Bouken: Adventure",
+      "body": "JoJo no Kimyou na Bouken: Adventure sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-adventure-sub-indo",
+      "ts": 1797586842436,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjZhOWNhYzJlNWM3OWFhY2RjYzc1NTIuanBn&s=bcI6xbG6WzrcvMhpPtW1hrriiBhBdBA3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a23abba64",
       "type": "anime",
       "title": "Anime baru: Crystal Blaze",
@@ -5034,16 +5044,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "289a9598c1",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797524447397,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
