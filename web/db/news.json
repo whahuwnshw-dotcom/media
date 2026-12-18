@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "226aa8fc3b",
+      "type": "anime",
+      "title": "Anime baru: Reincarnation no Kaben",
+      "body": "Reincarnation no Kaben sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/reincarnation-no-kaben-sub-indo",
+      "ts": 1797562852710,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzFmMjM0NWE2ZmNmODU2YzYwZjAwOTcuanBn&s=ay_R282VhaOJ9U_3yc5lg5Z5wmp41Nu6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1334eba2c6",
       "type": "anime",
       "title": "Anime baru: Nijusseiki Denki Mokuroku: Eureka Evrika",
@@ -5025,16 +5035,6 @@
       "href": "/komik/lookism-prison-wars",
       "ts": 1797493246564,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3MS9jMTM5ODJiMy05NWE1LTRlZjQtOWNhZC1mMjUxODYwNTUzMTgva29taWstbG9va2lzbS1wcmlzb24td2Fycy0yMzZ4MzA2LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f3df591766",
-      "type": "komik",
-      "title": "Komik baru: Futari no Kyori no Hakari kata",
-      "body": "Futari no Kyori no Hakari kata sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/futari-no-kyori-no-hakari-kata",
-      "ts": 1797493244890,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3My81ZTlhN2Q5OS0wYzRhLTQ2NzMtYjYyYi1hOTlhMDYxMzJiMTQva29taWstZnV0YXJpLW5vLWt5b3JpLW5vLWhha2FyaS1rYXRhLTIyMngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
