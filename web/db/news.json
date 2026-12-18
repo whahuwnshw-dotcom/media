@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fb655c5509",
+      "type": "anime",
+      "title": "Baru tayang: Demons' Crest",
+      "body": "Demons' Crest Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3267",
+      "ts": 1797602456688,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
+      "tag": "Baru tayang",
+      "ep": "Episode 8"
+    },
+    {
       "id": "d9d88e8664",
       "type": "anime",
       "title": "Anime baru: Demons' Crest",
@@ -5056,16 +5067,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797541252784,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b3eb6c042",
-      "type": "anime",
-      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
-      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
-      "ts": 1797541250852,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
       "tag": "Anime baru"
     }
   ],
