@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cffc83f540",
+      "type": "komik",
+      "title": "Komik baru: It All Starts With Trillions Of Nether Currency",
+      "body": "It All Starts With Trillions Of Nether Currency sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/it-all-starts-with-trillions-of-nether-currency",
+      "ts": 1797608136120,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyODQxNi9lZjQyYWZiYy0wZmI1LTRkYzYtYTc3Ny1kMTRkMTRiMWM1Mjcva29taWstaXQtYWxsLXN0YXJ0cy13aXRoLXRyaWxsaW9ucy1vZi1uZXRoZXItY3VycmVuY3ktMjM2eDE0Ny5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e2ac3d7f96",
       "type": "donghua",
       "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season Special",
@@ -5085,15 +5095,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797551138655,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e373abf18e",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797550845391,
       "tag": "Anime baru"
     }
   ],
