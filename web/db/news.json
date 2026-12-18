@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4ba54f5cc6",
+      "type": "drama",
+      "title": "Drama baru: Ditemukan oleh anak raja alfa",
+      "body": "Ditemukan oleh anak raja alfa Episode 57 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719182934989968402",
+      "ts": 1797636046176,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=658cf8b9&x-expires=1797721200&x-signature=Vt%2BDevMvEqGswOEAAWrLSx6Qc9w%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 57"
+    },
+    {
       "id": "94f08ccd7b",
       "type": "drama",
       "title": "Drama baru: Curi pesonaku, berubah jadi monyet",
@@ -5080,16 +5091,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797583538438,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a317384291",
-      "type": "anime",
-      "title": "Anime baru: Busu ni Hanataba wo.",
-      "body": "Busu ni Hanataba wo. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/busu-ni-hanataba-wo-sub-indo",
-      "ts": 1797583243924,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTYwMmE2NTgzYTZlMzYxOTE4MjA4NmYucG5n&s=4XIvtBptR0wwxDia89gR0XGY0SReIlV1",
       "tag": "Anime baru"
     }
   ],
