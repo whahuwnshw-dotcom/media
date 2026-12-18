@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4404101028",
+      "type": "film",
+      "title": "Film baru: Flat Girls (2025)",
+      "body": "Flat Girls (2025) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3643",
+      "ts": 1797603342637,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797561458601-9r12t5wm.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "3ad1f2ea73",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5058,16 +5069,6 @@
       "href": "/anime-indo/n/shi-shaoxia-ganjue-hao-gudan-ona-sub-indo",
       "ts": 1797542138368,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMTFiZWVhMGY5OTRhNmE4ZGY2ZDE2ZDIud2VicA&s=bLCllMO8aL6cqatdjtvOdZ-YyNX5zThn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fce3c00290",
-      "type": "anime",
-      "title": "Anime baru: Dragon Drive",
-      "body": "Dragon Drive sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dragon-drive-sub-indo",
-      "ts": 1797541843104,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWUyOWU4OTkyYWM2YmIxYTgxM2I5NTUud2VicA&s=ZxLXrVISh7C2WULlapy5a6JXnn8B0qUs",
       "tag": "Anime baru"
     }
   ],
