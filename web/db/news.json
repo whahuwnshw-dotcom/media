@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9bdb6a3d94",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty Episode 100 Subtitle Indonesia",
+      "body": "Jade Dynasty Episode 100 Subtitle Indonesia Episode 100 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/jade-dynasty-episode-100-subtitle-indonesia",
+      "ts": 1797576345689,
+      "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 100"
+    },
+    {
       "id": "cf7067bcf0",
       "type": "komik",
       "title": "Komik baru: Roxana",
@@ -5036,16 +5047,6 @@
       "href": "/anime-indo/n/chibi-devi-sub-indo",
       "ts": 1797512135979,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZWY2ZmYxNGNmMDMzN2JiYWQ5MmUxNTEud2VicA&s=R6023mmy8MGdkKdHoXLt_0OzL66tIKCC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dc4dc100ba",
-      "type": "anime",
-      "title": "Anime baru: Wujin Shenyu",
-      "body": "Wujin Shenyu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wujin-shenyu-ona-sub-indo",
-      "ts": 1797511840994,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTk0ZWE3MTMzOGNkMzA5NTA5MmQ2Y2Eud2VicA&s=QPvCHSQmAHwjlU6Qtrp4KyNgfACjB0Yv",
       "tag": "Anime baru"
     }
   ],
