@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eb21cda890",
+      "type": "anime",
+      "title": "Anime baru: Starship Operators",
+      "body": "Starship Operators sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/starship-operators-sub-indo",
+      "ts": 1797584735646,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2E5MmRhOTBjMmQ2YmQ0NjJlOThhZDIud2VicA&s=WBG8jE3WMFjqjvgZYlneD7orx1hYJCO8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5519ec4999",
       "type": "anime",
       "title": "Anime baru: Fate/stay night: Unlimited Blade Works",
@@ -5034,16 +5044,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1780914208004-jv3dy60x.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 24"
-    },
-    {
-      "id": "85e5afc891",
-      "type": "anime",
-      "title": "Anime baru: Tetsujin 28-gou (1980)",
-      "body": "Tetsujin 28-gou (1980) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tetsujin-28-gou-1980-sub-indo",
-      "ts": 1797521456471,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2E0ZWMzYmU4ZjllYmE3NzEwOTc4M2Qud2VicA&s=gKcBalJxeRT14iWsrpQ2jf1Y_48T8oEe",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
