@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "257c79dbf7",
+      "type": "drama",
+      "title": "Drama baru: Family Matters Season 2 Episode 1",
+      "body": "Family Matters Season 2 Episode 1 Episode 1 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.family-matters-season-2",
+      "ts": 1797604543784,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797604296-2649-PenWk0_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 1"
+    },
+    {
       "id": "5dd9feefff",
       "type": "donghua",
       "title": "Donghua baru: Feng Ling Yu Xiu",
@@ -5064,16 +5075,6 @@
       "href": "/anime-indo/n/magical-hat-sub-indo",
       "ts": 1797543643914,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzExMmE4YmViODUzZGRkNWE4ZWJmNGUud2VicA&s=BGlkTUXxtT8HFgIitv9R5ATOrw3W-lVV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dcc30d4a4e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797543640595,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
