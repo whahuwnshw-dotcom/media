@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b11bfd0785",
+      "type": "anime",
+      "title": "Anime baru: Medalist",
+      "body": "Medalist sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/medalist-sub-indo",
+      "ts": 1797564939512,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MjQ0MGY1MmY2YTg4MzZhZjcwYTI4NWMuanBn&s=mu4DVt0_MeiFgEdV7lun9hBM-Ui_Qf1b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "116dfbbaf1",
       "type": "anime",
       "title": "Anime baru: Honto ni Atta! Reibai Sensei",
@@ -5029,16 +5039,6 @@
       "href": "/anime-indo/n/xi-xing-ji-kuang-wang-ona-sub-indo",
       "ts": 1797495936609,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDM3MjEwZjgwM2I1ZGY1ZjMxN2U1Y2Uud2VicA&s=oCWm1yg4soFufa-P99BgHEMmOCkJzrTn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca7b53aa23",
-      "type": "anime",
-      "title": "Anime baru: Shiye Mowang",
-      "body": "Shiye Mowang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiye-mowang-ona-sub-indo",
-      "ts": 1797495638481,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yY2U4YjU1N2I3MGJjZmFiYjJkOGU2NDQud2VicA&s=nHMEjponEbeoYtk4paqUJ6BX48vBEVhT",
       "tag": "Anime baru"
     }
   ],
