@@ -3,6 +3,41 @@
   "devices": [],
   "log": [
     {
+      "t": 1797574430270,
+      "ip": "114.79.0.139",
+      "dev": "96097ebbc30eede01893a82028751a85",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/maintenance",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "valid",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/settings",
+        "ver": "3",
+        "ses": "mxsmelkw.991…(58)",
+        "sesExp": 1797576112832,
+        "dv": "96097ebb…(32)",
+        "auth": "eyJpZC…(212)",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36",
+        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.0.139"
+      }
+    },
+    {
       "t": 1797574373464,
       "ip": "114.79.6.247",
       "dev": "96097ebbc30eede01893a82028751a85",
@@ -9907,36 +9942,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "3.239.59.238"
-      }
-    },
-    {
-      "t": 1797528659188,
-      "ip": "114.79.5.25",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo2",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (rute)",
-        "sfs": "same-origin",
-        "sfm": "no-cors",
-        "sfd": "video",
-        "ref": "https://komik2-ten.vercel.app/film/x/3086/37038",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36",
-        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.5.25"
       }
     }
   ],
