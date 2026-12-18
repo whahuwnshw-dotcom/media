@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "36659e8d0f",
+      "type": "anime",
+      "title": "Anime baru: Teogonia",
+      "body": "Teogonia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/teogonia-sub-indo",
+      "ts": 1797595856385,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjhhNmY0MDQwMGMyOWE2YjI2MjU4NWUuanBn&s=QtpKelTlUwL-CMv8vnn_bk2hkeNGtknm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "854278f960",
       "type": "anime",
       "title": "Anime baru: Happy Happy Clover",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797533142780,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "891dcfb39a",
-      "type": "anime",
-      "title": "Anime baru: Dennou Coil",
-      "body": "Dennou Coil sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dennou-coil-sub-indo",
-      "ts": 1797533140859,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNWEwNjJlMWE0Njk4MzFiYzI2NGY0OTMucG5n&s=fgW7iP9H6px1tBVJoiVsdaipWbXnu1nE",
       "tag": "Anime baru"
     }
   ],
