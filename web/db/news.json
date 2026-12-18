@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d3aeb3cc55",
+      "type": "komik",
+      "title": "Komik baru: Tono no Kanri o Shite Miyou",
+      "body": "Tono no Kanri o Shite Miyou Chapter 100 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/tono-no-kanri-o-shite-miyou?src=komikstation",
+      "ts": 1797624339699,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/05/Tono-no-Kanri-o-Shite-Miyou-Vol-19-211x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 100"
+    },
+    {
       "id": "38262722dc",
       "type": "komik",
       "title": "Komik baru: Tougen Anki",
@@ -5090,16 +5101,6 @@
       "href": "/anime-indo/n/mo-tian-ji-ona-sub-indo",
       "ts": 1797575748086,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzgyY2MyMWE1YWRjYzFiMzYzM2Y3YTIud2VicA&s=69_yh5s3arbbCXE0Cg3K-iXxtZLtskkS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f0f3b291a0",
-      "type": "anime",
-      "title": "Anime baru: Shiotaiou no Satou-san ga Ore ni dake Amai",
-      "body": "Shiotaiou no Satou-san ga Ore ni dake Amai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiotaiou-no-satou-san-ga-ore-ni-dake-amai-sub-indo",
-      "ts": 1797575744655,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjljYTM1YWU2MjM2YWJkNTAzMzUwYzEud2VicA&s=jsLrRZ2JiuBbBLrMGgdkjZWEQrsu2Mkp",
       "tag": "Anime baru"
     }
   ],
