@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e539192839",
+      "type": "anime",
+      "title": "Anime baru: Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "body": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6706",
+      "ts": 1797581135872,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzc2LzE2MDQ2Mi53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c8592a4ba1",
       "type": "drama",
       "title": "Drama baru: Happy Anding Episode 12 END",
@@ -5036,17 +5046,6 @@
       "ts": 1797517536908,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMC85ZGY0ZTFmMy1jMjYzLTQ3ODAtOTlhNS1lMTlhN2U4ZTQ3ZGYva29taWstc2FpamFrdS1tYW91LW5vLXNoaW5pbW9kb3JpLXNhaXNlaXRhbi0yMzZ4MTI0LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "861a0b9cf1",
-      "type": "drama",
-      "title": "Drama baru: Liao Zhai Episode 8",
-      "body": "Liao Zhai Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.liao-zhai",
-      "ts": 1797517248366,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
