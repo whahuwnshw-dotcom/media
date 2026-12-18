@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fdfa7837ca",
+      "type": "anime",
+      "title": "Anime baru: kusuriya no hitorigoto season 3",
+      "body": "kusuriya no hitorigoto season 3 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2491",
+      "ts": 1797615646854,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "6e0926a2f8",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5099,17 +5110,6 @@
       "ts": 1797563442232,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e0b52561cc",
-      "type": "donghua",
-      "title": "Donghua baru: Azure Legacy Episode 108 Subtitle Indonesia",
-      "body": "Azure Legacy Episode 108 Subtitle Indonesia Episode 108 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/azure-legacy-episode-108-subtitle-indonesia",
-      "ts": 1797563440455,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Azure-Legacy-Season-3-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 108"
     }
   ],
   "seen": {
