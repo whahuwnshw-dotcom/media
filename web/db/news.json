@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ec59f7463",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797579946545,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "35a4435d8c",
       "type": "anime",
       "title": "Anime baru: Isshiki-san wa Koi wo Shiritai.",
@@ -5036,16 +5046,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "de157109af",
-      "type": "anime",
-      "title": "Anime baru: Shendao Dizun",
-      "body": "Shendao Dizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shendao-dizun-ona-sub-indo",
-      "ts": 1797516058733,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzA1MThmMjBjNWZhMjdjMjliZjAwZTkud2VicA&s=DTT6w7ZHodSmGtHw1FeNWSJ6Kg7L5j53",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
