@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9e0324fdae",
+      "type": "film",
+      "title": "Film baru: The Boondock Saints (1999)",
+      "body": "The Boondock Saints (1999) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3655",
+      "ts": 1797570850691,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797568193480-7ad4tj6i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "40c5c40b89",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5035,16 +5046,6 @@
       "ts": 1797506139367,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4NjY0NC85NDY5ZTcwMy0zYmViLTRiOTAtYTZmNy00ZmI3ODAwY2IxNTgva29taWstdW1hcmV0YS1jaG9rdWdvLW5pLXN1dGVyYXJldGEta2Vkby16ZW5zZWktZ2EtdGFpa2Vuc2hhLWRhdHRhLW5vZGUteW95dXUtZGUtaWtpdGVtYXN1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3424d1ce5d",
-      "type": "anime",
-      "title": "Anime baru: Mahou no Shimai Lulutto Lilly Part 2",
-      "body": "Mahou no Shimai Lulutto Lilly Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-no-shimai-lulutto-lilly-part-2-sub-indo",
-      "ts": 1797505843312,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmE4ZGI2ODFhYTZkNDA2MjY5ZTA0NTgud2VicA&s=8tZGhub42bfq-7VTNrAiihkLUyUEkpQU",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
