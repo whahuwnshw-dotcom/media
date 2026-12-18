@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8d9293266",
+      "type": "anime",
+      "title": "Anime baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
+      "ts": 1797633337873,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ff73faab9",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/gochuumon-wa-usagi-desu-ka-s2-sub-indo",
       "ts": 1797580853468,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjU1OTYzNjM3OTVjZWM3NDljODc0NzkuanBn&s=sDalyPqKgTzCW5pdzHERfJPBEw9mHG4E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "414d602d37",
-      "type": "anime",
-      "title": "Anime baru: NIJIYON ANIMATION 2",
-      "body": "NIJIYON ANIMATION 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nijiyon-animation-2-sub-indo",
-      "ts": 1797580851693,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTUyNjAyYzQzNzljOGQxZGE5ZmU2M2Yud2VicA&s=ckxydLDX7p7Az1ZYy4umY9O4rK_sME51",
       "tag": "Anime baru"
     }
   ],
