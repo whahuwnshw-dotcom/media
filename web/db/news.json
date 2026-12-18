@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d84c370e7d",
+      "type": "anime",
+      "title": "Anime baru: Irodorimidori",
+      "body": "Irodorimidori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/irodorimidori-sub-indo",
+      "ts": 1797637541940,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWRmMjQxZGYzOWNmMWNkOGJjOGMwYmQuanBn&s=-rytbxob_OJpSPeOy7mCHMORCUNof15o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "239c2b0b90",
       "type": "anime",
       "title": "Anime baru: GUILTY GEAR STRIVE: DUAL RULERS",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/soukyuu-no-fafner-exodus-2-sub-indo",
       "ts": 1797584448795,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MjRhNWYyOWNhMzc2ZDkyOGEwZDdkMGEud2VicA&s=8sNZRWd16UWF3r5CJHAcpz82IgEDp3mE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3db8876740",
-      "type": "anime",
-      "title": "Anime baru: Kaitou Joker",
-      "body": "Kaitou Joker sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaitou-joker-sub-indo",
-      "ts": 1797584140107,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YzYyMzVhMDFmNjExNDMyM2JhZTAxOWYud2VicA&s=FcZvg7MH2Pw2CW0S2v1kYzukYEvZDARC",
       "tag": "Anime baru"
     }
   ],
