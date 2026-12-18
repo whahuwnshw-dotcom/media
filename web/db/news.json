@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7853da396a",
+      "type": "anime",
+      "title": "Anime baru: Gokujo.",
+      "body": "Gokujo. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gokujo-sub-indo",
+      "ts": 1797606336096,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjMyNjI2OGU1YzMxMGU3MjY4ZjczYjEud2VicA&s=OzPUcnbQpBfwe5BM_9Vodm_7ztP69259",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8d4727b46a",
       "type": "drama",
       "title": "Drama baru: Frisco King Season 1 Episode 2",
@@ -5078,15 +5088,6 @@
       "href": "/anime-indo/n/shaonian-ge-xing-xue-ran-tianqi-pian-ona-sub-indo",
       "ts": 1797547242433,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGZiN2U4YmM3NWY4MzRlODFiNDk4Zjcud2VicA&s=slPkuYDjnF4AoYIl7KPsem5mNTWmZ4vE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c7ded8749",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797547240568,
       "tag": "Anime baru"
     }
   ],
