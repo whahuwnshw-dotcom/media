@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a0fcaac94",
+      "type": "anime",
+      "title": "Anime baru: Yozakura-san Chi no Daisakusen 2nd Season",
+      "body": "Yozakura-san Chi no Daisakusen 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-sub-indo",
+      "ts": 1797593446238,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjI3MDZjMGMxYWNiNTlmZjEzZGU2OTkuanBn&s=2ze7zUaKL7E2o6Q3S3pNe-AzeCu99m9B",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91e43acfe3",
       "type": "anime",
       "title": "Anime baru: Jun Lin Chengxia",
@@ -5024,17 +5034,6 @@
       "ts": 1797527738971,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzNTg0OS81NDQyNTFkYi0yZWJlLTQyYjItYjkyZC1jNmM4Nzc1ZTA5YmIva29taWstdGhvdWdoLWltLWEtaG9tZWJvZHktaS1mb3VuZC1teXNlbGYtaW4tYS1kYXJrLWNhcHRpdmUtZ2VucmUtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ac07754586",
-      "type": "anime",
-      "title": "Anime baru: Kizu darake Seijo yori Houfuku wo Komete Season 2",
-      "body": "Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2911",
-      "ts": 1797527451401,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1790898519935-qot7ryl6.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
