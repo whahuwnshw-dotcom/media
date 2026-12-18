@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "854278f960",
+      "type": "anime",
+      "title": "Anime baru: Happy Happy Clover",
+      "body": "Happy Happy Clover sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/happy-happy-clover-sub-indo",
+      "ts": 1797595848832,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lN2NlN2Y4NTFhZTM1NWMzZTg3ZGRjYjEud2VicA&s=ZRGHdOkpCcMWjWZWUwQhh4eQVrbDoKlK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b76e00950",
       "type": "anime",
       "title": "Anime baru: Devils' Crest",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/dennou-coil-sub-indo",
       "ts": 1797533140859,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNWEwNjJlMWE0Njk4MzFiYzI2NGY0OTMucG5n&s=fgW7iP9H6px1tBVJoiVsdaipWbXnu1nE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca5c4bd797",
-      "type": "anime",
-      "title": "Anime baru: Aa! Megami-sama!: Chichaitte Koto wa Benri da ne",
-      "body": "Aa! Megami-sama!: Chichaitte Koto wa Benri da ne sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aa-megami-sama-chichaitte-koto-wa-benri-da-ne-sub-indo",
-      "ts": 1797533138459,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYyZDc1YTA4Mjk3ZGIxNTI3MzBhMjIud2VicA&s=2mVDMjpXtvSBxSd68CM5ZcTY_JK55vLD",
       "tag": "Anime baru"
     }
   ],
