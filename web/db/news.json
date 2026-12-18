@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "22b061e816",
+      "type": "film",
+      "title": "Film baru: Tunggu Aku Sukses Nanti",
+      "body": "Tunggu Aku Sukses Nanti Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3613",
+      "ts": 1797577844242,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797096514305-glrgwp9y.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "d6e1606d29",
       "type": "anime",
       "title": "Anime baru: Da Dao Du Xing: Die Long Bian",
@@ -5034,16 +5045,6 @@
       "href": "/anime-indo/n/hare-tokidoki-buta-sub-indo",
       "ts": 1797514842876,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmQzYTE4Zjk1MWYyMzJiNTk1N2M1MzUud2VicA&s=cHNEmDfU_e2xlTLwSdVrnCumcb_D7dV7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c7b471f3d2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797514841138,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
