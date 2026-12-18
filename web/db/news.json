@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "28488993a2",
+      "type": "anime",
+      "title": "Anime baru: Golden Kamuy",
+      "body": "Golden Kamuy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-kamuy-sub-indo",
+      "ts": 1797594645886,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2Y2MzM0NzYzYTA1ZTQyMjk3YjNjMzQuanBn&s=1RbVlfEm05utkbkfycUA4zz_b_jlW1E7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dce2c83858",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797528946707,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c20b3717e4",
-      "type": "anime",
-      "title": "Anime baru: Araiguma Rascal",
-      "body": "Araiguma Rascal sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/araiguma-rascal-sub-indo",
-      "ts": 1797528944891,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2YzMmVjMDJiZTczYTAwN2E5ZGQ1MDMud2VicA&s=Hgn_KopbxeCOIAgnLfUFAIiP2tP6FDKM",
       "tag": "Anime baru"
     }
   ],
