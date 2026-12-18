@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4d48d6e34d",
+      "type": "anime",
+      "title": "Anime baru: Baki",
+      "body": "Baki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baki-sub-indo",
+      "ts": 1797633641890,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmViYzQwMWJmZGM3YjIzNzE3Nzk4NmEuanBn&s=wOUwukc_slo7zqhc2tmIED1r1SLs2JO1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "879bbd60d9",
       "type": "anime",
       "title": "Anime baru: Aoshi Dan Shen",
@@ -5081,17 +5091,6 @@
       "ts": 1797581135872,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMzc2LzE2MDQ2Mi53ZWJw",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c8592a4ba1",
-      "type": "drama",
-      "title": "Drama baru: Happy Anding Episode 12 END",
-      "body": "Happy Anding Episode 12 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.happy-anding",
-      "ts": 1797580855170,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794501112-6640-MV5BZmZkZDBjMmMtMWNjOC00NzNhLThmMDMtYzc4YzY3MzE0YmMxXkEyXkFqcGc@._V1_QL75_UY562_CR110380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
