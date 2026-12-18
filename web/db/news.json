@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b3f9afc656",
+      "type": "anime",
+      "title": "Anime baru: Grand Blue Season 2",
+      "body": "Grand Blue Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grand-blue-season-2-sub-indo",
+      "ts": 1797614443757,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZmUyN2IxNDllNjIwNDUxMTJjZDE4ZGEuanBn&s=CNWcTqh-snQL19rvswCUj8MD0sx32u6q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b94b07979",
       "type": "anime",
       "title": "Anime baru: Gorilla no Kami kara Kago sareta Reijou wa Ouritsu Kishidan de Kawaigarareru",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/hu-x-he-yao-shi-lu-ona-sub-indo",
       "ts": 1797561940486,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTA5NDA0OTk5ODRiODhiOGMzOTA3Y2Eud2VicA&s=yXY7xFhKFlJPbDpznE-GD7an02oI4NZX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5fdf1fa792",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797561938354,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
