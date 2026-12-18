@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2cfb03fc2b",
+      "type": "film",
+      "title": "Film baru: Senin Harga Naik",
+      "body": "Senin Harga Naik Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3611",
+      "ts": 1797578445605,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797095976094-ripcwbnj.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "4b705bfce8",
       "type": "film",
       "title": "Film baru: Semua Akan Baik-Baik Saja",
@@ -5035,16 +5046,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-3-ona-sub-indo",
       "ts": 1797515445416,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGU3OTJkNWZkMzY0ZmI2ZmQ0ZWRlMTYud2VicA&s=jWqeo4fXRa7SJxW72GSjWar28MBBBi-8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8f04429104",
-      "type": "anime",
-      "title": "Anime baru: Kuromajo-san ga Tooru!!",
-      "body": "Kuromajo-san ga Tooru!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuromajo-san-ga-tooru-sub-indo",
-      "ts": 1797515144683,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMTA5YjViZWFmZWE5ZjIxNjcxMDNjYWYud2VicA&s=6oMx4rr-8ole-BrhG4KQrlPsrFhbqF-d",
       "tag": "Anime baru"
     }
   ],
