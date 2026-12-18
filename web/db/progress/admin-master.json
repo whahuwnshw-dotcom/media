@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-arne-no-jikenbo-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-arne-no-jikenbo-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/arne-no-jikenbo-sub-indo/1",
+    "updatedAt": 1797628218357
+  },
+  {
+    "userId": "admin-master",
     "id": "video|drama:s5.41000118017|1",
     "scope": "video",
     "key": "drama:s5.41000118017",
