@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f637dba0f",
+      "type": "anime",
+      "title": "Anime baru: Pikaia!!",
+      "body": "Pikaia!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pikaia-sub-indo",
+      "ts": 1797570638312,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNGYyODg3MDcwMDY5MWFmMjljOTQ0ODUud2VicA&s=V334Vmhq_SLOYao4HMz9FOmjDK_LEbvP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cfa88ce2ae",
       "type": "drama",
       "title": "Drama baru: The Yakuza Boss’s Beloved Season 2 Episode 1",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
       "ts": 1797505537234,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d679ee23bf",
-      "type": "anime",
-      "title": "Anime baru: Cheng He Titong 2",
-      "body": "Cheng He Titong 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cheng-he-titong-2-ona-sub-indo",
-      "ts": 1797505535367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YWFhMWZlZGE4YmE1MGFiNTRhZTNlZTgud2VicA&s=p5Zr7KTbKKdHr5KX7khZMoV7HtGd011b",
       "tag": "Anime baru"
     }
   ],
