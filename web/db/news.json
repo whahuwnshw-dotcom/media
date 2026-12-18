@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4539b0c42b",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797563137416,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "750f3c25d9",
       "type": "anime",
       "title": "Anime baru: Ginga Eiyuu Densetsu Gaiden: Senoku no Hoshi, Senoku no Hikari",
@@ -5026,16 +5036,6 @@
       "ts": 1797493543271,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNTgwMDAyNDI3ZDNhNjM4MGVmMjY3NWYud2VicA&s=ri12eY-fBeZsQgqpUWxjbWCHoKUxy9aP",
       "tag": "Anime baru"
-    },
-    {
-      "id": "de037a8dd7",
-      "type": "komik",
-      "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
-      "body": "Tatsumigahara-san no Ai Kara wa Nigerarenai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
-      "ts": 1797493541403,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
