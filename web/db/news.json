@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5a5f075042",
+      "type": "anime",
+      "title": "Anime baru: Kanan-sama wa Akumade Choroi",
+      "body": "Kanan-sama wa Akumade Choroi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanan-sama-wa-akumade-choroi-sub-indo",
+      "ts": 1797604248710,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmFkMDgyMzJjZGY5MTIzNjFjNDIxNWQuanBn&s=kc5SG148bxPbESc-6qqt2uCgGH3-bezJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d3e1b2813",
       "type": "anime",
       "title": "Anime baru: SoniAni: SUPER SONICO THE ANIMATION",
@@ -5061,16 +5071,6 @@
       "href": "/anime-indo/n/uchuu-senshi-baldios-sub-indo",
       "ts": 1797542735633,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDdiZTM5MzIxNjNlMWJkMThhMGYzMzQud2VicA&s=tA2xrk3EuZCXsdqh5CLiANLeRUhUKzv7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "367dc5b0fa",
-      "type": "anime",
-      "title": "Anime baru: GARO: Guren no Tsuki",
-      "body": "GARO: Guren no Tsuki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/garo-guren-no-tsuki-sub-indo",
-      "ts": 1797542443516,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZWQ5YTZhZjZkYzZjMzk5NTQ3YTJlNzUucG5n&s=SUInTbC1VRSABTqjQFRZt-qUKJNIq30I",
       "tag": "Anime baru"
     }
   ],
