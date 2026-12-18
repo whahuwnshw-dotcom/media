@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4feedc5706",
+      "type": "komik",
+      "title": "Komik baru: Executioner",
+      "body": "Executioner sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/784750-executioner",
+      "ts": 1797594937773,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwMDk4My84NDcwMWZlZC1iZGQ0LTQ3MzItOTU2MC02NjVjY2IzODk1MzAva29taWstZXhlY3V0aW9uZXItMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3ac2f1f02d",
       "type": "komik",
       "title": "Komik baru: The Villain Protects the Lady",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/xie-wang-zhui-qi-shennu-guilai-ona-sub-indo",
       "ts": 1797529544406,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQ2OTA1ODA0ODg4NjI4NmIxYTFkNWQud2VicA&s=v9AclCurXCeIENLYiy9vHsC5qlpnvo9H",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ef136a1828",
-      "type": "anime",
-      "title": "Anime baru: Akage no Anne",
-      "body": "Akage no Anne sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akage-no-anne-sub-indo",
-      "ts": 1797529542320,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZGRkNzYxZjNjMzc2ZjYyZjcxM2Y4MzQud2VicA&s=lnuViWEzKE4QSh_OoiS3kKH5_FBreuLt",
       "tag": "Anime baru"
     }
   ],
