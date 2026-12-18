@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f2a4365416",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797554138596,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "09e6fa3b79",
       "type": "anime",
       "title": "Anime baru: Fruits Basket",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/tennis-no-ouji-sama-sub-indo",
       "ts": 1797485737484,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMGUzY2Q4ZDUxZDdkODQyYjNiMTk2NmUucG5n&s=9eOGs34tRfPkVzdSI2BT18XEoZmFU3Dd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed0e1bf4cf",
-      "type": "anime",
-      "title": "Anime baru: Wu Nao Monü 2",
-      "body": "Wu Nao Monü 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-nao-monu-2-ona-sub-indo",
-      "ts": 1797485735517,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdmYWI3YmE2N2UyNWY5NTk5ODJjNDcud2VicA&s=JHXcbFZp9d8cQwc3__he5Rwq9YxIPX02",
       "tag": "Anime baru"
     }
   ],
