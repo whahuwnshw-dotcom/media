@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "db8712b6e1",
+      "type": "anime",
+      "title": "Anime baru: D.Gray-man HALLOW",
+      "body": "D.Gray-man HALLOW sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/d-gray-man-hallow-sub-indo",
+      "ts": 1797604842644,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmY2ZmNlMzA4MzI0NjM5NGRjNDViZDUud2VicA&s=bkI0HPIJMa77v2cQDIh5YnKloJ7ywARM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3bd359ea72",
       "type": "anime",
       "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
@@ -5066,15 +5076,6 @@
       "href": "/anime-indo/n/wanjie-zhuzai-ona-sub-indo",
       "ts": 1797543940424,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTdmZjcwNjBhNmM0Y2JjMWY2Yzc5MjIud2VicA&s=145W35GBO05qgWxVSdE_SjjKTnUUjpGU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1316ab54c7",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797543938196,
       "tag": "Anime baru"
     }
   ],
