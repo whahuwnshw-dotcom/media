@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "29f7f969e0",
+      "type": "anime",
+      "title": "Anime baru: The Apothecary Diaries Season 3",
+      "body": "The Apothecary Diaries Season 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-apothecary-diaries-season-3-nkpfux",
+      "ts": 1797607245183,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTUxNi1NSnBVWmxPYmVycUguanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2a1d503122",
       "type": "donghua",
       "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
@@ -5083,16 +5093,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/e972317163e84feabc8e9b4044a84ad3~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=aeee2fc7&x-expires=1797634800&x-signature=L%2B9LssSQu%2BebGiTtTyZkYiRP8LQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 69"
-    },
-    {
-      "id": "0c2b6c9dd3",
-      "type": "anime",
-      "title": "Anime baru: Kyouran Kazoku Nikki",
-      "body": "Kyouran Kazoku Nikki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyouran-kazoku-nikki-sub-indo",
-      "ts": 1797549338771,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjkxMzgzNWNhMmVlM2EzNzM3MTBjZTQud2VicA&s=-UAeY9U05On62NlGSeW6EjkESiTskOFl",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
