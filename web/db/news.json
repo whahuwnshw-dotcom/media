@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "189ec215de",
+      "type": "anime",
+      "title": "Anime baru: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
+      "ts": 1797616855676,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6608cbc51e",
       "type": "anime",
       "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/medalist-sub-indo",
       "ts": 1797564939512,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MjQ0MGY1MmY2YTg4MzZhZjcwYTI4NWMuanBn&s=mu4DVt0_MeiFgEdV7lun9hBM-Ui_Qf1b",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "116dfbbaf1",
-      "type": "anime",
-      "title": "Anime baru: Honto ni Atta! Reibai Sensei",
-      "body": "Honto ni Atta! Reibai Sensei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/honto-ni-atta-reibai-sensei-sub-indo",
-      "ts": 1797564937473,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTA1YzE0YWI3ZDZmOTA2OGEwNzYzMTUud2VicA&s=LInpSe-6_3Qod6cM1hc_9EoRy_GN9A-V",
       "tag": "Anime baru"
     }
   ],
