@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ff97976d27",
+      "type": "anime",
+      "title": "Anime baru: Star Wars: Visions Volume 3",
+      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
+      "ts": 1797562539280,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0d5438f2c8",
       "type": "anime",
       "title": "Anime baru: Grappler Baki: Saidai Tournament-hen",
@@ -5026,16 +5036,6 @@
       "href": "/anime-indo/n/sanshiliu-ji-ona-sub-indo",
       "ts": 1797492935494,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMWI1ZTk0OGRmZDAyNWZkZDZiZmJmZjcud2VicA&s=uTt2ZtlXhDCV64kau1120wkmJHprpmtE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e7009e43a2",
-      "type": "anime",
-      "title": "Anime baru: Digimon Adventure (2020)",
-      "body": "Digimon Adventure (2020) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/digimon-adventure-2020-sub-indo",
-      "ts": 1797492653461,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Mjk3M2U0OTg1MGU3ODlhYjkxMWJhYWIuanBn&s=9rwwEU6N4onq_ze1-qKt25wx6TaB5TsE",
       "tag": "Anime baru"
     }
   ],
