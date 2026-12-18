@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7d698c7ca9",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797596147212,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "8ffebe5be6",
       "type": "anime",
       "title": "Anime baru: Slime Taoshite 300-nen, Shiranai Uchi ni Level MAX ni Nattemashita: Sono ni S2",
@@ -5026,16 +5037,6 @@
       "href": "/anime-indo/n/karate-baka-ichidai-sub-indo",
       "ts": 1797534047609,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTkwNzFlMWQyMDlhMzIyNGZkMjdlYjgud2VicA&s=CGgCDoiq61fNoNSqnFyZJ8QF6GyDTEPZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d61dae7538",
-      "type": "anime",
-      "title": "Anime baru: Pocket Monsters XY&Z",
-      "body": "Pocket Monsters XY&Z sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pocket-monsters-xy-z-sub-indo",
-      "ts": 1797533738923,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDBiNGQ3OGU2ZTIwZGE4NzgwMzIxMDMud2VicA&s=jeMO3VCoOptX4mN-bzA-Dqsmbm21kIwv",
       "tag": "Anime baru"
     }
   ],
