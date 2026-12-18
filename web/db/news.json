@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5a3a6639c1",
+      "type": "anime",
+      "title": "Anime baru: BULLET/BULLET",
+      "body": "BULLET/BULLET sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bullet-bullet-sub-indo",
+      "ts": 1797618656191,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGNjYzVkZTVmYzUwM2ExNzkyZDVjMDcuanBn&s=6qPrnbqIj65PVmTGZPNuT7IGsP3KK2r7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bdcf30f1d7",
       "type": "anime",
       "title": "Anime baru: Busamen Gachi Fighter",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/kimi-ga-shinu-made-koi-wo-shitai-sub-indo",
       "ts": 1797567042132,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Mzg2MGEyMjk5ZTU5OWQ2OWM5ZDcxNGIuanBn&s=IY86rbPCnE6m2qok1PIgTq6QBQV0Loin",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4d8e9430b0",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797567040441,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
