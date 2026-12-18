@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b9b91a20e",
+      "type": "anime",
+      "title": "Anime baru: Xing Yuan Zhi Zhu",
+      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
+      "ts": 1797570047315,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "68fee29e73",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5032,16 +5042,6 @@
       "ts": 1797504935843,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYxMC9hYmUwOTQzZS1hYWMyLTQyZGEtYjA4Mi0xMTYxZjY5YWQ5OGIva29taWstc3RhZ2UtemVyby1lZHVjYXRpb24tdGhlLWJveS13aG8tdG9vay10aGUtZmFsbC0yMTJ4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "659c0389ee",
-      "type": "anime",
-      "title": "Anime baru: Nezha: Zhi Mo Tong Jiang Shi",
-      "body": "Nezha: Zhi Mo Tong Jiang Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nezha-zhi-mo-tong-jiang-shi-movie-sub-indo",
-      "ts": 1797504639474,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmY4NTBjYTM4MGRiY2E4MDk2MTAwMjcud2VicA&s=18eVVObZVx0JHtDfECSjXWwBFmmnl1bK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
