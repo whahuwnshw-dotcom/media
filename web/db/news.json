@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a0239d7a6",
+      "type": "anime",
+      "title": "Anime baru: Osake wa Fuufu ni Natte kara",
+      "body": "Osake wa Fuufu ni Natte kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
+      "ts": 1797632440610,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7e1cd211bc",
       "type": "anime",
       "title": "Anime baru: Jigoku Youchien",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
       "ts": 1797580541248,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8db4ca020d",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797580539563,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
