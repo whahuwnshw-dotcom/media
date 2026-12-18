@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4cca36129f",
+      "type": "anime",
+      "title": "Anime baru: Battery",
+      "body": "Battery sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battery-sub-indo",
+      "ts": 1797625848293,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTE2YWJiMjk3NWM3NDFhYzA2N2RmMDkucG5n&s=XWS7Jd-aqnPjNdEmuQoDAVPvMtAs0bSV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75cd64f02f",
       "type": "anime",
       "title": "Anime baru: Kun Tun Tianxia Zhi Zhang Men Guilai",
@@ -5091,16 +5101,6 @@
       "ts": 1797576646332,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWU0NTFhYzA1OTA4Yjc0MDU4MTY5YzIud2VicA&s=qrywABStaeYXkC3PIfowEPQx8Zy3ZeXk",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a895f18e86",
-      "type": "komik",
-      "title": "Komik baru: The Demon God",
-      "body": "The Demon God sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-demon-god",
-      "ts": 1797576644555,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDEvS29taWstVGhlLURlbW9uLUdvZC0yMjB4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
