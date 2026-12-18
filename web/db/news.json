@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1e20e60d17",
+      "type": "anime",
+      "title": "Anime baru: Akane-banashi",
+      "body": "Akane-banashi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/akane-banashi-sub-indo",
+      "ts": 1797624941097,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzM0NzM2ZTQ4ODIyOTc0MTY3YzY4MjguanBn&s=bHd0p49VNPsb_6B8K6zOvPflQUwC5cmZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38e5a0f1fb",
       "type": "anime",
       "title": "Anime baru: Omae Gotoki ga Maou ni Kateru to Omou na to Yuusha Party wo Tsuihou Sareta node, Outo de",
@@ -5091,16 +5101,6 @@
       "href": "/komik/hell-login",
       "ts": 1797576041376,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstSGVsbC1Mb2dpbi0yMjB4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "6d65ba319a",
-      "type": "komik",
-      "title": "Komik baru: Kamoku dakedo Mechakucha Norinoii Kuroneko-chan",
-      "body": "Kamoku dakedo Mechakucha Norinoii Kuroneko-chan sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kamoku-dakedo-mechakucha-norinoii-kuroneko-chan",
-      "ts": 1797576039331,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstS2Ftb2t1LWRha2Vkby1NZWNoYWt1Y2hhLU5vcmlub2lpLUt1cm9uZWtvLWNoYW4tMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
