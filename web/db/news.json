@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88f8754f29",
+      "type": "komik",
+      "title": "Komik baru: I Am a Max-level Priestess in Another World",
+      "body": "I Am a Max-level Priestess in Another World sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-am-a-max-level-priestess-in-another-world",
+      "ts": 1797608137936,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNzMzOC81ZmYzNmVmNC00ZDFhLTQxYTYtOTlkMy1mYmI3ZGYxZTFjZDMva29taWstaS1hbS1hLW1heC1sZXZlbC1wcmllc3Rlc3MtaW4tYW5vdGhlci13b3JsZC0yMzZ4MzE2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "cffc83f540",
       "type": "komik",
       "title": "Komik baru: It All Starts With Trillions Of Nether Currency",
@@ -5086,15 +5096,6 @@
       "href": "/anime-indo/n/jungle-wa-itsumo-hare-nochi-guu-sub-indo",
       "ts": 1797551140485,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODhlMjZiYzQ3ZTBkODlkYjk3N2EzOWEud2VicA&s=1bpavwaPII3hyX1xw8EB5nWZ94eV1k4b",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "811eede7e8",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797551138655,
       "tag": "Anime baru"
     }
   ],
