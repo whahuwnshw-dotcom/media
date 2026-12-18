@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "352852bb9d",
+      "type": "anime",
+      "title": "Anime baru: Bless",
+      "body": "Bless sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6700",
+      "ts": 1797579335426,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMTIyLzE2MDkxNi53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1cecd0d73e",
       "type": "film",
       "title": "Film baru: Kado untuk Ibu",
@@ -5037,17 +5047,6 @@
       "href": "/drama/detail/s3.movie-batman-knightfall-part-2-knightquest-2026-bluray",
       "ts": 1797515742650,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154041-5477-MV5BY2JkYzg3OGEtMjE2OS00ZTMwLWIyOTktYTQ5ZTI3ZmVkMTQyXkEyXkFqcGc@._V1_QL75_UY562_CR210380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "719e61505b",
-      "type": "drama",
-      "title": "Drama baru: Movie To Your Island (2026) HC WEBDL",
-      "body": "Movie To Your Island (2026) HC WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-to-your-island-2026-hc-webdl",
-      "ts": 1797515740853,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154453-7839-MV5BYTRlMDBhMWYtODFiZS00NDdhLWIyYTktOTQwZTBhN2Y0YTJjXkEyXkFqcGc@._V1_QL75_UY562_CR90380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
