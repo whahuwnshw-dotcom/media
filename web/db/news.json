@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eeb7ec6384",
+      "type": "anime",
+      "title": "Anime baru: GR: Giant Robo",
+      "body": "GR: Giant Robo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gr-giant-robo-sub-indo",
+      "ts": 1797598848599,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZDQxMGJlZTVjNDNiMmRiNTIzMTQ3NDAud2VicA&s=5x1hhhUTryebxHyKNK85byJvjpWFeoeM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ccea41350",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/aikatsu-planet-sub-indo",
       "ts": 1797538539747,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTJjMjk0NDg0ODNlYmMyYjBhZWZjNzIucG5n&s=IVtf4D5BnVoBsa9Fg3QSRSBvdfZcqrN9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "778b44d0ab",
-      "type": "anime",
-      "title": "Anime baru: Baby Steps",
-      "body": "Baby Steps sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baby-steps-sub-indo",
-      "ts": 1797538241652,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGUxZGFjYzk1MmYwNzk5YTFkMWFkYjEuanBn&s=fbcHFZ-7azURX5Tse-l4R2G8HC23vV0o",
       "tag": "Anime baru"
     }
   ],
