@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "197d120d40",
+      "type": "anime",
+      "title": "Anime baru: A Certain Dark Item",
+      "body": "A Certain Dark Item sudah tersedia, tonton sekarang!",
+      "href": "/anime/a-certain-dark-item-3nmwpg",
+      "ts": 1797608747094,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4Njc0Mi12N3lmYmVmYzhmdU8ucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6ba2425204",
       "type": "komik",
       "title": "Komik baru: Dark and Light Martial Emperor",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/hikari-to-mizu-no-daphne-sub-indo",
       "ts": 1797553538367,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTVjMzE1NjU0MjQ4YmFhMGQ0ZmI1ZmQud2VicA&s=5lHL1PhNOtVq3A4B4m1V88v-Yw-RF1Ui",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b94fcec68",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797553536691,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
