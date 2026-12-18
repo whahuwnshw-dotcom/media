@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2c1e920be",
+      "type": "komik",
+      "title": "Komik baru: The Calamity Prince Desires the Fake Princess",
+      "body": "The Calamity Prince Desires the Fake Princess sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-calamity-prince-desires-the-fake-princess",
+      "ts": 1797595837827,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstWWFrdXNhaS1uby1PdWppLXdhLU5pc2Vtb25vLUtvdWpvLXdvLUdvc2hvbW91LWRlc3UtMjI2eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fbd2f5c478",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797532838997,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c43c348af6",
-      "type": "anime",
-      "title": "Anime baru: Man Huang Xian Jie",
-      "body": "Man Huang Xian Jie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/man-huang-xian-jie-ona-sub-indo",
-      "ts": 1797532537504,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTg1MTk3ZDg3MDc2YWNjNDIzMWMxNmIud2VicA&s=dn1FRA_lxVEb3_ZQpgnKp-TgFoloqhBo",
       "tag": "Anime baru"
     }
   ],
