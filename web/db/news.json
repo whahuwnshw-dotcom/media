@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b4e0660e6",
+      "type": "anime",
+      "title": "Anime baru: Kimi ga Shinu made Koi wo Shitai",
+      "body": "Kimi ga Shinu made Koi wo Shitai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-ga-shinu-made-koi-wo-shitai-sub-indo",
+      "ts": 1797567042132,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Mzg2MGEyMjk5ZTU5OWQ2OWM5ZDcxNGIuanBn&s=IY86rbPCnE6m2qok1PIgTq6QBQV0Loin",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d8e9430b0",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5027,17 +5037,6 @@
       "ts": 1797498939099,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmVhYmEzMDI0ZTY1MTU3MDFjZGE2MmEud2VicA&s=AnmjSWKNV9V6px2etsqaaRjIXMnuQ-cC",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5bc063f4b7",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 2",
-      "body": "True Love in Disguise Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1797498643806,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
