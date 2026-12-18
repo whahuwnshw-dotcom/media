@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "839405e306",
+      "type": "anime",
+      "title": "Anime baru: Gunjou no Magmell",
+      "body": "Gunjou no Magmell sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gunjou-no-magmell-sub-indo",
+      "ts": 1797574247764,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODUzMjgwZGYxMGJiMGFhNDUwMGEzZjcuanBn&s=5yrqdcXhomAyzNcrhTtmgc3naPqHkRwW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c813ece28",
       "type": "anime",
       "title": "Anime baru: Barom One",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/inazuma-eleven-orion-no-kokuin-sub-indo",
       "ts": 1797507938719,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjMyZWRhOGJlYTMyZjk1MzhiMDU3OGEuanBn&s=j_o0GA8v9jCaAzRS7KK8qAEL1MyBF4cx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "089a7ad70d",
-      "type": "anime",
-      "title": "Anime baru: Dragon Ball Z",
-      "body": "Dragon Ball Z sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dragon-ball-z-sub-indo",
-      "ts": 1797507639334,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMGVhYTMwZGVhZDkxOWE5NTM3MTZlYjQud2VicA&s=X3pwEHPWUMbDIgFdldyLMhiK2XMPgBxA",
       "tag": "Anime baru"
     }
   ],
