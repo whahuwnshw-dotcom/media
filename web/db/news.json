@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24ebbe8983",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797626137831,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11349c3e4b",
       "type": "anime",
       "title": "Anime baru: Utagoe wa Mille-Feuille",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/detail/6698",
       "ts": 1797577247233,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNjA2LzE2MTMwMy53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b1e47dacec",
-      "type": "anime",
-      "title": "Anime baru: Historie",
-      "body": "Historie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6697",
-      "ts": 1797576942167,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNjU2LzE2MTM3MC53ZWJw",
       "tag": "Anime baru"
     }
   ],
