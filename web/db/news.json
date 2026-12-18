@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "45c95254f7",
+      "type": "donghua",
+      "title": "Donghua baru: Jinshan Cheng Cai Qiu Hua Hui Yi Shi",
+      "body": "Jinshan Cheng Cai Qiu Hua Hui Yi Shi Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3672",
+      "ts": 1797608145473,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603933516-gv5zsfbn.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "26f4536254",
       "type": "anime",
       "title": "Anime baru: Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
@@ -5087,15 +5098,6 @@
       "href": "/anime-indo/n/caishen-dou-zhanlong-ona-sub-indo",
       "ts": 1797551738095,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGJiYWMwMTcxNjBlNWExOGRhMWIxNTQud2VicA&s=8UEPG-CDso8NOWvE4svcinr6MD7S6u0U",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3a5c7af9a6",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797551735865,
       "tag": "Anime baru"
     }
   ],
