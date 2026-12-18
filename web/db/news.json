@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c5826b9ac5",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797570050682,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b9b91a20e",
       "type": "anime",
       "title": "Anime baru: Xing Yuan Zhi Zhu",
@@ -5031,16 +5041,6 @@
       "href": "/komik/otonari-no-onee-san-wa-xxx-shitai",
       "ts": 1797504937748,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYwOC8zMTI1ZWFkZS05ZmE2LTQ0ZGMtYmU1OC1lODM2NDlkZGYxMWYva29taWstb3RvbmFyaS1uby1vbmVlLXNhbi13YS14eHgtc2hpdGFpLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "0531af42b0",
-      "type": "komik",
-      "title": "Komik baru: Stage Zero Education: The Boy Who Took the Fall",
-      "body": "Stage Zero Education: The Boy Who Took the Fall sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/stage-zero-education-the-boy-who-took-the-fall",
-      "ts": 1797504935843,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTYxMC9hYmUwOTQzZS1hYWMyLTQyZGEtYjA4Mi0xMTYxZjY5YWQ5OGIva29taWstc3RhZ2UtemVyby1lZHVjYXRpb24tdGhlLWJveS13aG8tdG9vay10aGUtZmFsbC0yMTJ4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
