@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3cfa8b1e97",
+      "type": "anime",
+      "title": "Anime baru: Durarara!!x2 Ketsu",
+      "body": "Durarara!!x2 Ketsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/durararax2-ketsu-sub-indo",
+      "ts": 1797596737724,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2I1MDQ1YjM5NzZjN2Y2MjM5YjYzN2MucG5n&s=I6T3vC2s2ISncICnTBIVw5H5NQ6cxw8e",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c95ba5644f",
       "type": "anime",
       "title": "Baru tayang: Demons' Crest",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/wuxian-shijie-ona-sub-indo",
       "ts": 1797534941211,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDc5OGMwMmM5Y2E1Y2U5N2JkZDIyZTUud2VicA&s=skS2TqimLtr9CQNXPjlckWWuwJ1_e7Mt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fe9e5cc0f5",
-      "type": "anime",
-      "title": "Anime baru: Xiehou Ta De Shaonu Shidai",
-      "body": "Xiehou Ta De Shaonu Shidai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
-      "ts": 1797534939054,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
       "tag": "Anime baru"
     }
   ],
