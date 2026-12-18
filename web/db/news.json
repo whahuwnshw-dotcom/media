@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f49a33653e",
+      "type": "komik",
+      "title": "Komik baru: Taihen Yoku Dekimashita",
+      "body": "Taihen Yoku Dekimashita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/taihen-yoku-dekimashita",
+      "ts": 1797594340103,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3My9kZjQ2MGNhYS1hNGI2LTQ0ZWUtOThmYS02NmQyZTQzNWEzMjMva29taWstdGFpaGVuLXlva3UtZGVraW1hc2hpdGEtMjI2eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "2e2ef2616a",
       "type": "komik",
       "title": "Komik baru: The Witch of Dawn",
@@ -5024,16 +5034,6 @@
       "ts": 1797528048496,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzU0ZWUwZTJkNTM1NThiOTAzZjNmYmZiYzI0NzMyMGYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "2f5189d18a",
-      "type": "komik",
-      "title": "Komik baru: The Investor Who Sees The Future",
-      "body": "The Investor Who Sees The Future sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/247116-the-investor-who-sees-the-future",
-      "ts": 1797528046501,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMzMTI1My9iMjI3N2VhYS0zM2RiLTRmMGMtOGE0Zi03OTJkMmUyYThmOGQva29taWstdGhlLWludmVzdG9yLXdoby1zZWVzLXRoZS1mdXR1cmUtMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
