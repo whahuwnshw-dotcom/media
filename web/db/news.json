@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf7fb28510",
+      "type": "anime",
+      "title": "Anime baru: Feng Huo Zhan Ji",
+      "body": "Feng Huo Zhan Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/feng-huo-zhan-ji-ona-sub-indo",
+      "ts": 1797577250792,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTU2YzY0YmZlODczYmI0NmU1MGJkNjgud2VicA&s=PAU92OMpsDWwgEGXMliPuVG5SNjMV9Wi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da13d3f1d2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5035,17 +5045,6 @@
       "href": "/drama/detail/s3.clean-with-passion-for-now",
       "ts": 1797513645814,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797417838-7151-g0NLYq_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "2a2e87477a",
-      "type": "drama",
-      "title": "Drama baru: 100 Nights of Hero (2025)",
-      "body": "100 Nights of Hero (2025) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.100-nights-of-hero-2025",
-      "ts": 1797513643688,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797513622-1795-MV5BMjFmNjYxNjEtMGM3My00ZjY1LWEyZDAtZmYyY2NjNTIyZTY2XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
