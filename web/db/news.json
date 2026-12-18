@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ca241d15ec",
+      "type": "anime",
+      "title": "Anime baru: Uma Musume: Cinderella Gray",
+      "body": "Uma Musume: Cinderella Gray sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uma-musume-cinderella-gray-sub-indo",
+      "ts": 1797559842126,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTQyYWM1NzIxMzAxMTJhNWZlOGQ5OTUuanBn&s=m_RHgoczYwMD9S8S9FZ8S7rnSBruUXQ9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c653aa806",
       "type": "anime",
       "title": "Anime baru: Hajime no Ippo: Rising",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/akazukin-chacha-sub-indo",
       "ts": 1797490544745,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZjRjY2E3OGM2NTNhYzlkYTBiOTQ1N2YuanBn&s=bH0-fWLMjUaoi3_BEqVeYxbP9gaRTiL_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "351f2dded7",
-      "type": "anime",
-      "title": "Anime baru: Meng Qi Shi Shen: Huanxi Zhui Hun",
-      "body": "Meng Qi Shi Shen: Huanxi Zhui Hun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meng-qi-shi-shen-huanxi-zhui-hun-ona-sub-indo",
-      "ts": 1797490542698,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zN2IzNmI0MTkxYmQzNTYwYzhkMGE1ZjQud2VicA&s=1yWesAoRUUBdCZrrznq8rwt1UysOO0sl",
       "tag": "Anime baru"
     }
   ],
