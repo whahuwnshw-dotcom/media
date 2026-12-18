@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8c6dd47612",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797608448209,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ae13523922",
       "type": "anime",
       "title": "Baru tayang: Hotaru no Yomeiri",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797552339352,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "210ae13707",
-      "type": "anime",
-      "title": "Anime baru: Harukanaru Toki no Naka de: Hachiyou Shou",
-      "body": "Harukanaru Toki no Naka de: Hachiyou Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/harukanaru-toki-no-naka-de-hachiyou-shou-sub-indo",
-      "ts": 1797552337556,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWFkNjVjZWNiZTMxNjg4MWVkNzE3Zjkud2VicA&s=fEoyQpmmn8Xmq3Pfoye2Iyl5Wn5qVwwx",
       "tag": "Anime baru"
     }
   ],
