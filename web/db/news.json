@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ad09c186ae",
+      "type": "anime",
+      "title": "Anime baru: Mori Shuguang",
+      "body": "Mori Shuguang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mori-shuguang-ona-sub-indo",
+      "ts": 1797568243970,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDcyNWI0YmUzOGY5OGZmMmM3ODIzYjAud2VicA&s=pVsAcsUI3Y1Kaaz7rAmYlexpQIBFgxD4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a956c5c1e",
       "type": "film",
       "title": "Film baru: Paddington (2014)",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1797501037401,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d259ae493a",
-      "type": "anime",
-      "title": "Anime baru: Xin Shen Bang: Nezha Chonsheng",
-      "body": "Xin Shen Bang: Nezha Chonsheng sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xin-shen-bang-nezha-chonsheng-movie-sub-indo",
-      "ts": 1797500741626,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzU0NzRiOWUzMzY2OTdjYzg2YTUzYTkud2VicA&s=h3e3DFjzukHbT0gJCHai6Q7vOfkXYBK8",
       "tag": "Anime baru"
     }
   ],
