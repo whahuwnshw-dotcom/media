@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38e5a0f1fb",
+      "type": "anime",
+      "title": "Anime baru: Omae Gotoki ga Maou ni Kateru to Omou na to Yuusha Party wo Tsuihou Sareta node, Outo de",
+      "body": "Omae Gotoki ga Maou ni Kateru to Omou na to Yuusha Party wo Tsuihou Sareta node, Outo de Kimama ni Kurashitai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/omae-gotoki-ga-maou-ni-kateru-to-omouna-to-yuusha-party-wo-tsuihou-sareta-node-outo-de-kimama-ni-kurashitai-sub-indo",
+      "ts": 1797624938825,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzcxODM0ZjUwM2FjY2Q3MmEwMzY2MGYucG5n&s=tl9q7vxldS9PnaFji94xubnf6rPz800G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b1319bc9ae",
       "type": "anime",
       "title": "Anime baru: SAKAMOTO DAYS Part 2",
@@ -5091,16 +5101,6 @@
       "href": "/komik/kamoku-dakedo-mechakucha-norinoii-kuroneko-chan",
       "ts": 1797576039331,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstS2Ftb2t1LWRha2Vkby1NZWNoYWt1Y2hhLU5vcmlub2lpLUt1cm9uZWtvLWNoYW4tMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4e88630bec",
-      "type": "komik",
-      "title": "Komik baru: Kurai Anoko to Shitai koto",
-      "body": "Kurai Anoko to Shitai koto sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kurai-anoko-to-shitai-koto",
-      "ts": 1797576037464,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0Nzk2NC9kNWQ1YzNjMS00MDhlLTQ2MWYtOTI0Zi03ZWVjM2I2OTE4MmYva29taWsta3VyYWktYW5va28tdG8tc2hpdGFpLWtvdG8tMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
