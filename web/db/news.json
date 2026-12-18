@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ee4a24fbb",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797616241633,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "021c965303",
       "type": "drama",
       "title": "Drama baru: Tulsa King Season 4 Episode 10 END",
@@ -5102,17 +5112,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
       "tag": "Donghua",
       "ep": "Episode 576"
-    },
-    {
-      "id": "ce387afcca",
-      "type": "film",
-      "title": "Film baru: Matilda (1996)",
-      "body": "Matilda (1996) Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3649",
-      "ts": 1797564043187,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797563882661-lmc31y13.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
