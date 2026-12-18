@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "beb59b39ea",
+      "type": "anime",
+      "title": "Anime baru: Gin no Saji",
+      "body": "Gin no Saji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gin-no-saji-sub-indo",
+      "ts": 1797621042514,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2ZkMWYyNDhkYjBmMDg4Mjg1YmQ0ZGYucG5n&s=tAXhnZDoENifh12ww6cae_eVB7rJHmgA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24098539a7",
       "type": "anime",
       "title": "Anime baru: Sayonara Zetsubou Sensei",
@@ -5090,16 +5100,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797570308-9424-MV5BYzYxNzY5ODEtMGRkNy00YTM3LWE3YWYtNjNlMDk4YzQwNGE3XkEyXkFqcGc@._V1_QL75_UY562_CR100380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "4f637dba0f",
-      "type": "anime",
-      "title": "Anime baru: Pikaia!!",
-      "body": "Pikaia!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pikaia-sub-indo",
-      "ts": 1797570638312,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNGYyODg3MDcwMDY5MWFmMjljOTQ0ODUud2VicA&s=V334Vmhq_SLOYao4HMz9FOmjDK_LEbvP",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
