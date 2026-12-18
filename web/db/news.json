@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c554841cb",
+      "type": "anime",
+      "title": "Anime baru: Golden Kamuy 3rd Season",
+      "body": "Golden Kamuy 3rd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-kamuy-season-3-sub-indo",
+      "ts": 1797579642326,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmRlZjc5M2I5ZmQwNjMyNDQ4MDcwOTcucG5n&s=zjg_OOmoKPpZbprdHNoePsHIfx6pjE5V",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f87774012",
       "type": "anime",
       "title": "Anime baru: Concrete Revolutio: Choujin Gensou",
@@ -5036,16 +5046,6 @@
       "ts": 1797516056689,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7f6e975e5e",
-      "type": "komik",
-      "title": "Komik baru: Boku no Kokoro no Yabai Yatsu",
-      "body": "Boku no Kokoro no Yabai Yatsu sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/boku-no-kokoro-no-yabai-yatsu",
-      "ts": 1797516054562,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzU2MTAwLzMyMzQ5NjA3LWVjNjAtNDVmOC04ZDA0LTI0NGExNmQxMWIxYi9rb21pay1ib2t1LW5vLWtva29yby1uby15YWJhaS15YXRzdS0yMDZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
