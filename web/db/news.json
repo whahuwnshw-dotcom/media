@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb026a6b7d",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797588335919,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be95f0a41b",
       "type": "anime",
       "title": "Anime baru: Marvel Future Avengers 2nd Season",
@@ -5030,17 +5040,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793816994-2453-MV5BYjcyZTRiYjQtMjE1YS00MTc1LWEyMDMtYzNmYjgzOGQ2YjlmXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 13"
-    },
-    {
-      "id": "5afd907292",
-      "type": "drama",
-      "title": "Drama baru: Mission: Mompossible Episode 51",
-      "body": "Mission: Mompossible Episode 51 Episode 51 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mission-mompossible",
-      "ts": 1797525060375,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 51"
     }
   ],
   "seen": {
