@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4dcad5cce9",
+      "type": "anime",
+      "title": "Anime baru: Hyper Police",
+      "body": "Hyper Police sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hyper-police-sub-indo",
+      "ts": 1797559251972,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zN2YwZjhhZDQ0YzY0NGYyMjQzYTlkOTQud2VicA&s=kGEKCKkp9ob7gOkXYfFV9zWB8eK8yj71",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15370b2a70",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/diamond-no-ace-sub-indo-1",
       "ts": 1797489940067,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzljYWRkYWFlYzQ4MDE5YWEyZjFhM2QuanBn&s=1rAaeoS5OXPb6HoKr9He74JgkMm8MEky",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b9f9ec62e3",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia 4",
-      "body": "Yi Ren Zhi Xia 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-4-ona-sub-indo",
-      "ts": 1797489937928,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjY3Zjc2M2ExMDQyZDdkMzlkMmNiYjQud2VicA&s=dtITa7bBWAbbXddB_ERhe0eVwswGev6g",
       "tag": "Anime baru"
     }
   ],
