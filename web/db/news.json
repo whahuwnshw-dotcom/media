@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bfc4e311a5",
+      "type": "anime",
+      "title": "Anime baru: Dorei-ku The Animation",
+      "body": "Dorei-ku The Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dorei-ku-the-animation-sub-indo",
+      "ts": 1797611136231,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MDNlNDcyNzg0OGQxY2VjNzUwMWFkNWIud2VicA&s=nBY-80Ohp06PbTaFpNJnvkXfZFG4qfBJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "71e9b81d18",
       "type": "anime",
       "title": "Baru tayang: Toaru Anbu no Item",
@@ -5102,16 +5112,6 @@
       "href": "/anime-indo/n/aishen-qiaokeli-ing-sub-indo",
       "ts": 1797558641702,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzA3ZjJlODhhNzhlOTM1NDMwYTU0N2MuanBn&s=Pj7tvHS1jkNq3gBQQy05qSH4L7I7X8O-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7bbdc6c862",
-      "type": "anime",
-      "title": "Anime baru: Mama wa Shougaku 4 Nensei",
-      "body": "Mama wa Shougaku 4 Nensei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mama-wa-shougaku-4-nensei-sub-indo",
-      "ts": 1797558639807,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWZjYmRmNzY5ZDFkZjRiOTUwMjBhZTgud2VicA&s=E1Xm8Zhn3NNbFe4RZ0lu-u3Ot7YC3gfZ",
       "tag": "Anime baru"
     }
   ],
