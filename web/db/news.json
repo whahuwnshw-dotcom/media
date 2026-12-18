@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "42946a8d81",
+      "type": "drama",
+      "title": "Drama baru: 12 12 12 Season 1 Episode 7",
+      "body": "12 12 12 Season 1 Episode 7 Episode 7 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.12-12-12-season-1",
+      "ts": 1797605445249,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794560972-9692-MV5BYTVlNjU3NTYtNjVmNi00OTA3LTk3NGQtNGI3ZGI2OTdlNzEwXkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 7"
+    },
+    {
       "id": "2e05254cbd",
       "type": "drama",
       "title": "Drama baru: Frisco King Season 1",
@@ -5072,15 +5083,6 @@
       "href": "/anime-indo/n/wei-miao-rensheng-ona-sub-indo",
       "ts": 1797546040293,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODE4MWI4NDBmMzQ3NTJlNGFlNmFjMjQud2VicA&s=jLr7mW7Ofc5CKJ3YH_Mj6MsmHD2ocm9P",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9531dade91",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 2",
-      "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
-      "ts": 1797545742930,
       "tag": "Anime baru"
     }
   ],
