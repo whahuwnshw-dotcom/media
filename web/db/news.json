@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91e43acfe3",
+      "type": "anime",
+      "title": "Anime baru: Jun Lin Chengxia",
+      "body": "Jun Lin Chengxia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jun-lin-chengxia-ona-sub-indo",
+      "ts": 1797593443020,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzZjNDdiN2IwMjczNTIwM2IwZDNjN2Mud2VicA&s=G8aMST1GRt5IuTvlWRhfZ2vrF9dE6HRN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aa0dfe9aba",
       "type": "anime",
       "title": "Anime baru: Blade",
@@ -5025,16 +5035,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1790898519935-qot7ryl6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "6e3c3976a5",
-      "type": "anime",
-      "title": "Anime baru: Ashita no Nadja",
-      "body": "Ashita no Nadja sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ashita-no-nadja-sub-indo",
-      "ts": 1797527448804,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOGY1MWJhMGExMGE1Njk3MzQ2YjI2Mzkud2VicA&s=HFakzlVLi127Z6-BTCeBn5R_0Hl0ldVN",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
