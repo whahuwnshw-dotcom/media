@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0c320a5ea2",
+      "type": "komik",
+      "title": "Komik baru: Riches Can’t Buy Loyalty",
+      "body": "Riches Can’t Buy Loyalty sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/riches-cant-buy-loyalty",
+      "ts": 1797618936012,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0OTIzOC8yYjU2NGMwZi1kMjY4LTRjNjYtOTE5Zi01MzhkYzEyODBkZjcva29taWstcmljaGVzLWNhbnQtYnV5LWxveWFsdHktMjM2eDMxMi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "5a3a6639c1",
       "type": "anime",
       "title": "Anime baru: BULLET/BULLET",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/pokemon-best-wishes-season-2-decolora-adventure-sub-indo",
       "ts": 1797567341652,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTk1YWIzZDA3MzYzMmFjZTA3MDMxOGIud2VicA&s=jT_y5G_VkT0of3E5JZ00Mwu9B1QQiAEj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7b4e0660e6",
-      "type": "anime",
-      "title": "Anime baru: Kimi ga Shinu made Koi wo Shitai",
-      "body": "Kimi ga Shinu made Koi wo Shitai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-ga-shinu-made-koi-wo-shitai-sub-indo",
-      "ts": 1797567042132,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Mzg2MGEyMjk5ZTU5OWQ2OWM5ZDcxNGIuanBn&s=IY86rbPCnE6m2qok1PIgTq6QBQV0Loin",
       "tag": "Anime baru"
     }
   ],
