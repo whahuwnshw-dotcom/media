@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1cecd0d73e",
+      "type": "film",
+      "title": "Film baru: Kado untuk Ibu",
+      "body": "Kado untuk Ibu Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3614",
+      "ts": 1797578739213,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797096817083-ln946spm.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "845584ec05",
       "type": "film",
       "title": "Film baru: Ayah, Ini Arahnya Ke Mana, Ya?",
@@ -5039,16 +5050,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154453-7839-MV5BYTRlMDBhMWYtODFiZS00NDdhLWIyYTktOTQwZTBhN2Y0YTJjXkEyXkFqcGc@._V1_QL75_UY562_CR90380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "909367edc0",
-      "type": "komik",
-      "title": "Komik baru: Kimi no Kami ga Ki ni Narunda",
-      "body": "Kimi no Kami ga Ki ni Narunda sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kimi-no-kami-ga-ki-ni-narunda",
-      "ts": 1797515739094,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MDQxNy80MGUzNDQ3OC1kYWRkLTQ3MmItOWE3Zi04MDE2ZDQzMjliNzAva29taWsta2ltaS1uby1rYW1pLWdhLWtpLW5pLW5hcnVuZGEtMjM2eDEzMi5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
