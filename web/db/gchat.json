@@ -550,5 +550,25 @@
     "from": "admin-master",
     "text": ".play lemon three",
     "at": 1797628059159
+  },
+  {
+    "id": "mxthc0fgby9z",
+    "from": "bot-komik",
+    "text": "🎵 Fools Garden - Lemon Tree (Official HD Video)",
+    "at": 1797628060204,
+    "reply": {
+      "id": "mxthbzmf21vd",
+      "from": "admin-master",
+      "text": ".play lemon three"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "wCQfkEkePx8",
+      "title": "Fools Garden - Lemon Tree (Official HD Video)",
+      "author": "Fools Garden",
+      "dur": 192
+    }
   }
 ]
