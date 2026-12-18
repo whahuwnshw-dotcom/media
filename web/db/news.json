@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "352a75cfc0",
+      "type": "anime",
+      "title": "Anime baru: Himegoto",
+      "body": "Himegoto sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/himegoto-sub-indo",
+      "ts": 1797571239117,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTVlNGJiZDI4ZTE1NjQwYzlkNDYxOTIuanBn&s=H6_ueZdl6c_6Xah5jlMDhKGDU9ia-kN5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9e0324fdae",
       "type": "film",
       "title": "Film baru: The Boondock Saints (1999)",
@@ -5035,16 +5045,6 @@
       "href": "/komik/surviving-on-the-northern-front-with-gukbap",
       "ts": 1797506141198,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgzMC82NTIzNTA5OS02YmY5LTRmZmEtYmM4Zi02N2Q2NzI1Zjc4MjUva29taWstc3Vydml2aW5nLW9uLXRoZS1ub3J0aGVybi1mcm9udC13aXRoLWd1a2JhcC0yMzZ4MzA3LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8f8d74f8d2",
-      "type": "komik",
-      "title": "Komik baru: Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
-      "body": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/umareta-chokugo-ni-suterareta-kedo-zensei-ga-taikensha-datta-node-yoyuu-de-ikitemasu",
-      "ts": 1797506139367,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4NjY0NC85NDY5ZTcwMy0zYmViLTRiOTAtYTZmNy00ZmI3ODAwY2IxNTgva29taWstdW1hcmV0YS1jaG9rdWdvLW5pLXN1dGVyYXJldGEta2Vkby16ZW5zZWktZ2EtdGFpa2Vuc2hhLWRhdHRhLW5vZGUteW95dXUtZGUtaWtpdGVtYXN1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
