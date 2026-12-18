@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b09261b673",
+      "type": "anime",
+      "title": "Anime baru: Mahoutsukai Precure!! MIRAI DAYS",
+      "body": "Mahoutsukai Precure!! MIRAI DAYS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoutsukai-precure-mirai-days-sub-indo",
+      "ts": 1797625242586,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjdjOWVhYmNmM2YyZGMyNTJkNmM5ZDcud2VicA&s=Hkqn-oqSBrNupdAaZbdLiOMB-CvX0Ack",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e712fe072f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5091,16 +5101,6 @@
       "href": "/komik/roxana",
       "ts": 1797576343943,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1OTY2NS82MzZjY2UxMC1lYmE4LTRhNmUtYmY1Zi0xMGViYjQ1ZjBhZTgva29taWstcm94YW5hLTIzNngzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3c53122251",
-      "type": "komik",
-      "title": "Komik baru: Isekai NTR",
-      "body": "Isekai NTR sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/isekai-ntr",
-      "ts": 1797576342219,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzcxMjI5L2ZkYjliZmMyLWE2MDAtNDIyMi1iODJkLTU2NDgyOWYxZDYzOS9rb21pay1pc2VrYWktbnRyLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
