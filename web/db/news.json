@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6834863c8e",
+      "type": "komik",
+      "title": "Komik baru: Maou-sama, Retry! R",
+      "body": "Maou-sama, Retry! R sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/maou-sama-retry-r",
+      "ts": 1797620452746,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzkwMzg1LzdkMWE2MDFmLWNmOWUtNDJhYS05YzI4LTQ3MGFmOWU0MmRlNS9rb21pay1tYW91LXNhbWEtcmV0cnktci0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "132dd9b91d",
       "type": "komik",
       "title": "Komik baru: Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/jigoku-sensei-nube-2025-sub-indo",
       "ts": 1797569439120,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2JjMjJjN2E1MmIzZDBlZjhmYmUxYTQucG5n&s=2VjuQ1saLcuKF94RXSr1mC4TZ_LPGY53",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f493763a86",
-      "type": "anime",
-      "title": "Anime baru: Hikari no Densetsu",
-      "body": "Hikari no Densetsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hikari-no-densetsu-sub-indo",
-      "ts": 1797569437461,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2IxNmU3Y2ExMDQ4OTBkMjQ4NjQxMGEud2VicA&s=iaaaeYGvPmeinJNeMHMUCNF-mopajYIq",
       "tag": "Anime baru"
     }
   ],
