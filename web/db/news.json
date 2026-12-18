@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a647a8bb5d",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797588938730,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2904fffe08",
       "type": "anime",
       "title": "Anime baru: Haiyore! Nyaruko-san",
@@ -5029,16 +5039,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797525246-9851-MV5BNGQyZTA4ZDktZjA1NC00N2JlLWIwMGItMGEzZjdlMWQ5ZjBiXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "ba25a2f112",
-      "type": "anime",
-      "title": "Anime baru: Gokinjo Monogatari",
-      "body": "Gokinjo Monogatari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gokinjo-monogatari-sub-indo",
-      "ts": 1797525344943,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWM2MjUyOWMzNDNmZmExMTIyODJmYzEud2VicA&s=y2UpBdVOuEh_HDz-OsZrKxvUDOBlRhsx",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
