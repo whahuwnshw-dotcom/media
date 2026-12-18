@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7bff7f1345",
+      "type": "film",
+      "title": "Film baru: Paddington 2 (2017)",
+      "body": "Paddington 2 (2017) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3652",
+      "ts": 1797567644866,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797567430650-c07shvld.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "fd3522e20f",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions Volume 3",
@@ -5026,16 +5037,6 @@
       "href": "/anime-indo/n/da-li-si-rizhi-season-3-ona-sub-indo",
       "ts": 1797500138341,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTM2NzY4MTExMzk5NGRmMjg3ZTk1ODgud2VicA&s=wdIffeEFHSFJuzlWq3JsuGVchVwLS2Lt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "08d123b538",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797500136432,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
