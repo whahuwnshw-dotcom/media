@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0892c2785d",
+      "type": "anime",
+      "title": "Anime baru: Night Wizard The ANIMATION",
+      "body": "Night Wizard The ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/night-wizard-the-animation-sub-indo",
+      "ts": 1797586838914,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTg5MzllYmNkZjcyM2MxZWRlNmY3OGEud2VicA&s=HBv7obGrI3y-3H9bQ9Bej1_fNaDRmOmR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "72baecc264",
       "type": "drama",
       "title": "Drama baru: Movie Life-Size (2000) WEBDL",
@@ -5034,17 +5044,6 @@
       "ts": 1797524445506,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZGRhZTIwOGZmYWFiMjFiOTg3NWQyZjMud2VicA&s=01yBF3WcY-9MGksLhWAGtQa-Yw0SVC-9",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d881fb1d1f",
-      "type": "drama",
-      "title": "Drama baru: What a Boss Wants Episode 12 END",
-      "body": "What a Boss Wants Episode 12 END Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.what-a-boss-wants",
-      "ts": 1797524150308,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794411103-1510-YAYy1B_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
