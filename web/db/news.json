@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75c512f61e",
+      "type": "anime",
+      "title": "Anime baru: Hisone to Maso-tan",
+      "body": "Hisone to Maso-tan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hisone-to-maso-tan-sub-indo",
+      "ts": 1797612346114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMjU3ODJjOGY5YjE3MmM4ODlmYjZjNjIuanBn&s=8B1BvePx2wlJaLSr8orCcGc5dPEa_I0n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a4caf43252",
       "type": "anime",
       "title": "Anime baru: Daomu Biji: Qinling Shen Shu",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/hajime-no-ippo-rising-sub-indo",
       "ts": 1797559840453,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDVjNTYwNWU4YWVhNDcxMmUzZWFjNmYud2VicA&s=6y7Cb6EuwwDwkEXi2jY9JaRxeVbxzI0C",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9ac457a4da",
-      "type": "anime",
-      "title": "Anime baru: HeatGuy J",
-      "body": "HeatGuy J sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/heatguy-j-sub-indo",
-      "ts": 1797559539413,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWVhODE5NjNlZWZlM2FhMTdhNGQ3MGMud2VicA&s=IjzYIGXxMA496gpn9EN2tBB0EWGwi520",
       "tag": "Anime baru"
     }
   ],
