@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7f581d7de9",
+      "type": "anime",
+      "title": "Anime baru: Inugami-san to Nekoyama-san",
+      "body": "Inugami-san to Nekoyama-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inugami-san-to-nekoyama-san-sub-indo",
+      "ts": 1797635135977,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2IyMmJkOTAxYjZhYTgwZmM3M2RhNTYuanBn&s=HYaHaCJo6msX43hmxSfqXXqp6n6mVw2O",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3caa6992a0",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5080,16 +5090,6 @@
       "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
       "ts": 1797582647586,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "63ee7523a2",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: Zuizhong Ji",
-      "body": "Xingchen Bian: Zuizhong Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-zuizhong-ji-ona-sub-indo",
-      "ts": 1797582645831,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjZkYjVhN2JmOGJjYjc5MGNkNWUwMzAud2VicA&s=GnISzweEoOzHP1jywgWs_XGbMzU_C_xs",
       "tag": "Anime baru"
     }
   ],
