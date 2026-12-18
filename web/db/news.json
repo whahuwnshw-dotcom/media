@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d9d88e8664",
+      "type": "anime",
+      "title": "Anime baru: Demons' Crest",
+      "body": "Demons' Crest Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3267",
+      "ts": 1797602454546,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
+      "tag": "Anime baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "f5d09bacc2",
       "type": "anime",
       "title": "Anime baru: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 2",
@@ -5055,16 +5066,6 @@
       "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
       "ts": 1797541250852,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1a9a33edc4",
-      "type": "anime",
-      "title": "Anime baru: Mahou no Star Magical Emi",
-      "body": "Mahou no Star Magical Emi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-no-star-magical-emi-sub-indo",
-      "ts": 1797541247447,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGI3N2EwZjc4NTViMjViNWJlMGE4NDIud2VicA&s=S4QnjPVEiVpeOR3dVIZyEFEmT8ZiLQmL",
       "tag": "Anime baru"
     }
   ],
