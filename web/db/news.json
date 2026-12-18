@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "36442c302f",
+      "type": "donghua",
+      "title": "Donghua baru: Wuxian Shaonu 48",
+      "body": "Wuxian Shaonu 48 Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3667",
+      "ts": 1797598850345,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "eeb7ec6384",
       "type": "anime",
       "title": "Anime baru: GR: Giant Robo",
@@ -5039,16 +5050,6 @@
       "href": "/anime-indo/n/bai-ri-cheng-wang-sub-indo",
       "ts": 1797538542794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8xMzUwYWQyZC02NDZhLWRlMzgtMTUzMy1iZGY3MWU2NDE2MDkud2VicA&s=6Vg6hUUJjFt_aDlb1j42BMR6fdQLDwnl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "036ba4fe2a",
-      "type": "anime",
-      "title": "Anime baru: Aikatsu Planet!",
-      "body": "Aikatsu Planet! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aikatsu-planet-sub-indo",
-      "ts": 1797538539747,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTJjMjk0NDg0ODNlYmMyYjBhZWZjNzIucG5n&s=IVtf4D5BnVoBsa9Fg3QSRSBvdfZcqrN9",
       "tag": "Anime baru"
     }
   ],
