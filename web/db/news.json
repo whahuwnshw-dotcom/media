@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2904fffe08",
+      "type": "anime",
+      "title": "Anime baru: Haiyore! Nyaruko-san",
+      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
+      "ts": 1797588641990,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c37bdbaf84",
       "type": "anime",
       "title": "Anime baru: Monster Strike: Kieyuku Uchuu-hen",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/gokinjo-monogatari-sub-indo",
       "ts": 1797525344943,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWM2MjUyOWMzNDNmZmExMTIyODJmYzEud2VicA&s=y2UpBdVOuEh_HDz-OsZrKxvUDOBlRhsx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "053204b030",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797525342969,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
     }
   ],
