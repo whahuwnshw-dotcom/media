@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "20718bae9c",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797592838038,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aa1687dbb1",
       "type": "film",
       "title": "Film baru: Ghost Ship",
@@ -5026,16 +5036,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1790898519935-qot7ryl6.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "43fa4da268",
-      "type": "anime",
-      "title": "Anime baru: MAO",
-      "body": "MAO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mao-sub-indo",
-      "ts": 1797527148940,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YWQ0MGE0NzE2NWM2ZjZkZTQ5YmE2NWUuanBn&s=NwoThbontYEYjl-Kju9_ceflPSIKuiiR",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
