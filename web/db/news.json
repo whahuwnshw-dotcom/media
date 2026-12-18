@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1e645bb77b",
+      "type": "anime",
+      "title": "Baru tayang: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6571",
+      "ts": 1797609044491,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "1d635efb40",
       "type": "donghua",
       "title": "Donghua baru: Xuwu Bianjing",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/dt-eightron-sub-indo",
       "ts": 1797555038018,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDIyMGY4NTUyNjBkZmVjZDkxMWM4ZDkud2VicA&s=C4za9t6-iIICEIixU5qE578ZinCTn7KS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd0b675985",
-      "type": "anime",
-      "title": "Anime baru: El Cazador",
-      "body": "El Cazador sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/el-cazador-sub-indo",
-      "ts": 1797554438295,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzNlMTE2YjU4Yzc3NWM4MTY5MjQxMWIud2VicA&s=pK4ojjPXb4-lroLcHhzasrCu7esq8WvQ",
       "tag": "Anime baru"
     }
   ],
