@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b20058f27e",
+      "type": "anime",
+      "title": "Anime baru: Chuunibyou demo Koi ga Shitai!",
+      "body": "Chuunibyou demo Koi ga Shitai! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chuunibyou-sub-indo",
+      "ts": 1797587739310,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmYzMTFmMGU3MzNjN2VjMTgyNzZhYTcuanBn&s=i8IBsW8a4aLwZ-pfS0h7kLapN1ebDYVQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d53c7802bc",
       "type": "anime",
       "title": "Anime baru: Binbou Shimai Monogatari",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/saint-seiya-the-lost-canvas-meiou-shinwa-sub-indo",
       "ts": 1797525051862,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjViODU2YTUzZjU2NmViMWE2OWQ5NDAucG5n&s=ThbNpNMU3hp4gdjIcJNf0NfCCjFYEZ0r",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ac72039f9e",
-      "type": "anime",
-      "title": "Anime baru: Samurai 7",
-      "body": "Samurai 7 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/samurai-7-sub-indo",
-      "ts": 1797524748044,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZWQ4YTgzYjVhZTA5ZDJhMTY1OWFhNDIuanBn&s=2RDhhqQ-NBhaIugdAqozosxoLZX33bxi",
       "tag": "Anime baru"
     }
   ],
