@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f249471e9",
+      "type": "anime",
+      "title": "Anime baru: Arakawa Under the Bridge × Bridge",
+      "body": "Arakawa Under the Bridge × Bridge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arakawa-under-the-bridge-x-bridge-sub-indo",
+      "ts": 1797585644000,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTFlMTVhNDBjYmU3NjNlZTQ1ODAyN2QucG5n&s=n08_eRAbLZI-Eke_P9k40u9zULSAiqIG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f52358c257",
       "type": "anime",
       "title": "Anime baru: Arakawa Under the Bridge",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/xiao-motou-baolu-la-ona-sub-indo",
       "ts": 1797523543265,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzVhNDVhYjY0MGNlMGRiNDNmOTkwMTkud2VicA&s=CRnELA7x5OBrBHXYFh-jCFwM_6jkUkkP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "234fbf8697",
-      "type": "anime",
-      "title": "Anime baru: The☆Ultraman",
-      "body": "The☆Ultraman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-ultraman-sub-indo",
-      "ts": 1797523255122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZjU1ZDUyNWEwYTU5OWU1N2YwMzYyNjAud2VicA&s=Qf8jGmPMzZNvsVFTnDwtt3zPK__CUwsZ",
       "tag": "Anime baru"
     }
   ],
