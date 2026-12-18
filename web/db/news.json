@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "baefbd323f",
+      "type": "anime",
+      "title": "Anime baru: The Snack World",
+      "body": "The Snack World sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-snack-world-sub-indo",
+      "ts": 1797572136744,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDhlODFkZmI5OThjMzgyYjJiNjcxNDIud2VicA&s=5jFDS95LIkeMC09_8RiuP9LZtrs8JYrb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3b91f463d4",
       "type": "anime",
       "title": "Anime baru: Long Zhong Ren",
@@ -5035,16 +5045,6 @@
       "href": "/komik/feasting-lord-in-another-world",
       "ts": 1797506445988,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstRmVhc3RpbmctTG9yZC1pbi1Bbm90aGVyLVdvcmxkLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "12c5dbe567",
-      "type": "komik",
-      "title": "Komik baru: All My Alter Egos Are Tycoons",
-      "body": "All My Alter Egos Are Tycoons sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/451484-all-my-alter-egos-are-tycoons",
-      "ts": 1797506444304,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNzM4Mi8xZGYyYjIwNS1kOGQ0LTRmZWQtYjZhNS01YThjN2QzOGU2ZjQva29taWstYWxsLW15LWFsdGVyLWVnb3MtYXJlLXR5Y29vbnMtMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
