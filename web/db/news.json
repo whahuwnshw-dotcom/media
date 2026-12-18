@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d0fb83a7b6",
+      "type": "anime",
+      "title": "Anime baru: Inugami-san to Nekoyama-san",
+      "body": "Inugami-san to Nekoyama-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inugami-san-to-nekoyama-san-sub-indo",
+      "ts": 1797634240356,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2IyMmJkOTAxYjZhYTgwZmM3M2RhNTYuanBn&s=HYaHaCJo6msX43hmxSfqXXqp6n6mVw2O",
+      "tag": "Anime baru"
+    },
+    {
       "id": "95d059585e",
       "type": "anime",
       "title": "Anime baru: Inugami-san to Nekoyama-san",
@@ -5080,16 +5090,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797582037682,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "eae6d9ee90",
-      "type": "anime",
-      "title": "Anime baru: Gokusen",
-      "body": "Gokusen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gokusen-sub-indo",
-      "ts": 1797581743172,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMWE3OTJmZGEzNTVkNjc5MjY1ZTAyNjIud2VicA&s=MHstyk1XZedKZLZMqz9gMxlAfavvMLAs",
       "tag": "Anime baru"
     }
   ],
