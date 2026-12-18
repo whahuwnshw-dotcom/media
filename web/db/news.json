@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4ff83f41ea",
+      "type": "anime",
+      "title": "Anime baru: Shikabane Hime: Aka",
+      "body": "Shikabane Hime: Aka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shikabane-hime-aka-sub-indo",
+      "ts": 1797561942457,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODMxODk5YzdiYWU1N2U4MzZkZjcxYmEuanBn&s=TpQoC_TvAQuj7W5XIOFuo1daW8GIe_uE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b87eff6678",
       "type": "anime",
       "title": "Anime baru: Hu x He Yao Shi Lu",
@@ -5026,16 +5036,6 @@
       "href": "/komik/the-swindler-couple-of-ardel",
       "ts": 1797492648094,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3NS81MDM2ZThhMy00NmRhLTQ2MDQtODRhNy01Yjc4MzY3YTc4YWYva29taWstdGhlLXN3aW5kbGVyLWNvdXBsZS1vZi1hcmRlbC0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "6549502f36",
-      "type": "komik",
-      "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
-      "body": "Tatsumigahara-san no Ai Kara wa Nigerarenai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
-      "ts": 1797492646105,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
