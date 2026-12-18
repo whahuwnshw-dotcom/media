@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "67b6aced23",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797597944433,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "b538d3e9c3",
       "type": "anime",
       "title": "Anime baru: Haitai Nanafa 2nd Season",
@@ -5038,17 +5049,6 @@
       "ts": 1797537937694,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2M3MDA0ZmY1YzUyZDNhZDVjMTVlYzEud2VicA&s=zHKi1WWNuur0xJhaE5uJPwnUbviRGJm4",
       "tag": "Anime baru"
-    },
-    {
-      "id": "dc1e6e32cc",
-      "type": "anime",
-      "title": "Baru tayang: Koori no jouheki season 2",
-      "body": "Koori no jouheki season 2 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2522",
-      "ts": 1797537652168,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
