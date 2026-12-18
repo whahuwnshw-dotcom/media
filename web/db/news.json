@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4db918598f",
+      "type": "anime",
+      "title": "Anime baru: Emiya-san Chi no Kyou no Gohan",
+      "body": "Emiya-san Chi no Kyou no Gohan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/emiya-san-chi-no-kyou-no-gohan-ona-sub-indo",
+      "ts": 1797602736094,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjFmODRmZTQyMDU3ZmFiZmE0MGQ2ZTEud2VicA&s=_x7MxcYSCyIHKBN6qpy1b_ab1p-Iz0ZR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fb655c5509",
       "type": "anime",
       "title": "Baru tayang: Demons' Crest",
@@ -5057,16 +5067,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797541535583,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6aa9af1475",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797541252784,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
