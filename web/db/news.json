@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d3d8276a9",
+      "type": "anime",
+      "title": "Anime baru: Hulaing Babies",
+      "body": "Hulaing Babies sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hulaing-babies-sub-indo",
+      "ts": 1797612348194,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzc1NGYwODYxMjM2NmU0ZjlhNzMwNTQucG5n&s=JrU87h8QQ7bcd130EHwMR_TS-2Ejn7jR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75c512f61e",
       "type": "anime",
       "title": "Anime baru: Hisone to Maso-tan",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/uma-musume-cinderella-gray-sub-indo",
       "ts": 1797559842126,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTQyYWM1NzIxMzAxMTJhNWZlOGQ5OTUuanBn&s=m_RHgoczYwMD9S8S9FZ8S7rnSBruUXQ9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2c653aa806",
-      "type": "anime",
-      "title": "Anime baru: Hajime no Ippo: Rising",
-      "body": "Hajime no Ippo: Rising sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hajime-no-ippo-rising-sub-indo",
-      "ts": 1797559840453,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDVjNTYwNWU4YWVhNDcxMmUzZWFjNmYud2VicA&s=6y7Cb6EuwwDwkEXi2jY9JaRxeVbxzI0C",
       "tag": "Anime baru"
     }
   ],
