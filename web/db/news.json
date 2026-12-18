@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "132dd9b91d",
+      "type": "komik",
+      "title": "Komik baru: Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
+      "body": "Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita",
+      "ts": 1797620448058,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3MS9kZmEwZjAyYS02OGNmLTRmZTEtYTY1ZC1iMDg4ODFiNzc3OWYva29taWstYXJpZ2F0b3UtY2hlYXQtdG9uenVyYS15b3Vqby13YS1teS1wYWNlLW5pLWlzZWthaS1vLXRhbm5vdS1zdXJ1LWtvdG8tbmktc2hpbWFzaGl0YS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d4858101ec",
       "type": "anime",
       "title": "Anime baru: UniteUp!: Uni:Birth",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/hikari-no-densetsu-sub-indo",
       "ts": 1797569437461,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2IxNmU3Y2ExMDQ4OTBkMjQ4NjQxMGEud2VicA&s=iaaaeYGvPmeinJNeMHMUCNF-mopajYIq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9d9badf33b",
-      "type": "anime",
-      "title": "Anime baru: Star Wars: Visions Volume 3",
-      "body": "Star Wars: Visions Volume 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-wars-visions-volume-3-sub-indo",
-      "ts": 1797569138708,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTcwMWNlMTdkYjVlM2Q0OGI1MDk0NTguanBn&s=IEbVKlxDATp1G6IQTRDWV4bE9e7rMcJv",
       "tag": "Anime baru"
     }
   ],
