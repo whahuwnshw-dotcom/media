@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f1eb723b5c",
+      "type": "anime",
+      "title": "Anime baru: Lazarus",
+      "body": "Lazarus sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lazarus-sub-indo",
+      "ts": 1797566452048,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDliZGEyOWYwNzllNTEwZmQ1M2UyZTUucG5n&s=ZrEa67qWqVSHaxsriisPEFyS0aeHolf_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b57bd4527a",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji: Midori no Majo-hen",
@@ -5029,16 +5039,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497263-6549-MV5BOWFjNjQ3OTEtZjA4Ni00NzMzLWI5NWQtOTkzNjU2NDRjMzY4XkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 3"
-    },
-    {
-      "id": "6d62ac6127",
-      "type": "anime",
-      "title": "Anime baru: Diamond no Ace act II",
-      "body": "Diamond no Ace act II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/diamond-no-ace-act-ii-sub-indo-1",
-      "ts": 1797497717126,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZGU1NzkxZmE5NTExYmZhZWQ4YjNjNjMuanBn&s=cslfMOY-Nj67JSK3D2bG2tcollZ96ZOt",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
