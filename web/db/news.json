@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "94f08ccd7b",
+      "type": "drama",
+      "title": "Drama baru: Curi pesonaku, berubah jadi monyet",
+      "body": "Curi pesonaku, berubah jadi monyet Episode 57 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7718067877702620168",
+      "ts": 1797636044405,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/75e9532797cc40a88d3b3b28a17c9c73~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=6ab0634a&x-expires=1797721200&x-signature=Kc7bXOtXronoNRHt86b0TmXkQeU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 57"
+    },
+    {
       "id": "16ddb8773f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5079,16 +5090,6 @@
       "href": "/anime-indo/n/busu-ni-hanataba-wo-sub-indo",
       "ts": 1797583243924,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTYwMmE2NTgzYTZlMzYxOTE4MjA4NmYucG5n&s=4XIvtBptR0wwxDia89gR0XGY0SReIlV1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "576486e4bc",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797583242088,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
