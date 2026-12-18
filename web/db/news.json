@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5567c1796d",
+      "type": "anime",
+      "title": "Anime baru: Manyuu Hikenchou",
+      "body": "Manyuu Hikenchou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/manyuu-hikenchou-sub-indo",
+      "ts": 1797599440138,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2QxODViYjNkZTBhODRmZmQwZmI5ZjkuanBn&s=ftZmCM617Zds-7cmYRsIXL18plWi6ram",
+      "tag": "Anime baru"
+    },
+    {
       "id": "373a3b964a",
       "type": "drama",
       "title": "Drama baru: Tantara Episode 9",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/xiehou-ta-de-shaonu-shidai-ona-sub-indo",
       "ts": 1797539136605,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDcyODQ5NTBhNmQwOTFhN2Y5M2IxYTEud2VicA&s=dHCff0cOYhFnMMXCrzUXoYIQWCsW_x9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2f11454490",
-      "type": "anime",
-      "title": "Anime baru: Marie & Gali",
-      "body": "Marie & Gali sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/marie-gali-sub-indo",
-      "ts": 1797538839947,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNTk5YTcxM2NkMDE4M2IwMDU1ZjJmZTAud2VicA&s=xB1N7xullesXFNrsiwbReexynCBqvvdo",
       "tag": "Anime baru"
     }
   ],
