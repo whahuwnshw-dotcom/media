@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "083f4dbbd8",
+      "type": "anime",
+      "title": "Anime baru: Kannazuki no Miko",
+      "body": "Kannazuki no Miko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kannazuki-no-miko-sub-indo",
+      "ts": 1797628838774,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGJlNzc0MjRlZWYyMjAyY2VmNmRkMjIud2VicA&s=ZAntQ7PLVw6xqQhgh5dP-MCsbZH7zBTQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4ccab3aeff",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5085,17 +5095,6 @@
       "href": "/film/x/3610",
       "ts": 1797578447494,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797095577117-wxii3cb9.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
-    },
-    {
-      "id": "2cfb03fc2b",
-      "type": "film",
-      "title": "Film baru: Senin Harga Naik",
-      "body": "Senin Harga Naik Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3611",
-      "ts": 1797578445605,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797095976094-ripcwbnj.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
     }
