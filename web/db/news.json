@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65a85f67ba",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797597940845,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59268b573c",
       "type": "donghua",
       "title": "Donghua baru: Wan Ren Zhi Shang",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/darker-than-black-kuro-no-keiyakusha-sub-indo",
       "ts": 1797537650368,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGNiNjQ4YjZkZWNhMWE1YTViNWYzYjkucG5n&s=3AcNuqCrZNQ-49WqY2T1B4IVcwdK5RCS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d50e0db32",
-      "type": "anime",
-      "title": "Anime baru: Hua Jianghu: Ling Zhu",
-      "body": "Hua Jianghu: Ling Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hua-jianghu-ling-zhu-ona-sub-indo",
-      "ts": 1797537648573,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmViODA1ZGIwZmVjMzI1NjIwNzEzMjMud2VicA&s=QzCe-TBHgb0hLYpPa6rEaCqGWb5UvVio",
       "tag": "Anime baru"
     }
   ],
