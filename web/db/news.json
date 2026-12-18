@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75460bd032",
+      "type": "komik",
+      "title": "Komik baru: My Disciples Are All Big Villains",
+      "body": "My Disciples Are All Big Villains sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/my-disciples-are-all-big-villains",
+      "ts": 1797595841665,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMzYwMi82Mjg2NDNhZC0wMTA4LTQ2NjItOGRmNS01YjBhMjg2MGQ0ZjYva29taWstbXktZGlzY2lwbGVzLWFyZS1hbGwtYmlnLXZpbGxhaW5zLTIzNngzMTYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c4ec3b9caa",
       "type": "komik",
       "title": "Komik baru: Otherworld Invasion: I’m Busy Collecting Monsters",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/dn-angel-sub-indo",
       "ts": 1797532842896,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTUzMzlkYWM2NzJiMGZhYjZlMDA3OWQuanBn&s=2tX78LrcZ_jO_sq5UDdI0As1ssp9gw5E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "88c5a28fa3",
-      "type": "anime",
-      "title": "Anime baru: BONOBONO",
-      "body": "BONOBONO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bonobono-sub-indo",
-      "ts": 1797532840981,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZGRiM2Q1ZjQ5YzZkMDU2Y2FiM2NlNTYud2VicA&s=rBeQdhR9GW45SUo7vNY78m7Qc5nmxHQB",
       "tag": "Anime baru"
     }
   ],
