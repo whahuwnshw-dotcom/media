@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "abdbe9287f",
+      "type": "anime",
+      "title": "Anime baru: Bungou Stray Dogs 3rd Season",
+      "body": "Bungou Stray Dogs 3rd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bungou-stray-dogs-3rd-season-sub-indo",
+      "ts": 1797618944788,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjU4YzcyYmQzZTQwOGM4NjIyOGZjM2IuanBn&s=38riy6BDLOyrLQ2j1RCl3bnXXpLHvdJB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "233fcc5c3f",
       "type": "anime",
       "title": "Anime baru: Bungou Stray Dogs",
@@ -5097,17 +5107,6 @@
       "ts": 1797567934960,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmVhMzE0YTUwNWM3YmM3MWQ3N2I0N2Qud2VicA&s=fM6hChqZaqStb25_7dkBxKQG70c-m-BN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7bff7f1345",
-      "type": "film",
-      "title": "Film baru: Paddington 2 (2017)",
-      "body": "Paddington 2 (2017) Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3652",
-      "ts": 1797567644866,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797567430650-c07shvld.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
