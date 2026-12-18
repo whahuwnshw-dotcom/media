@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "77bcd4ad05",
+      "type": "komik",
+      "title": "Komik baru: The Villainous Duke’s Daughter Hides Her Identity",
+      "body": "The Villainous Duke’s Daughter Hides Her Identity sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-villainous-dukes-daughter-hides-her-identity",
+      "ts": 1797595257687,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQWtkYW5nLUdvbmdueWVvbmltaS1KZW9uZ2NoZXJldWwtU3VtZ2ltLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e55cd93362",
       "type": "komik",
       "title": "Komik baru: Rental Hero",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/getbackers-dakkanya-sub-indo",
       "ts": 1797530736503,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWQ3ZDk4OWM1MDc1ZGYxMTljNWRmMTQud2VicA&s=0oJ-zXKGsmEGNFsN2SJvAGz096vRiDEu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5f70d760e8",
-      "type": "anime",
-      "title": "Anime baru: Animation Kikou: Marco Polo no Bouken",
-      "body": "Animation Kikou: Marco Polo no Bouken sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/animation-kikou-marco-polo-no-bouken-sub-indo",
-      "ts": 1797530449116,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85M2RkMWVhNjczNjBlNWYwZGI2ZjI4YTAud2VicA&s=ysQ84wSUoTfjHvVKrqyrnUWAhy9Aor-u",
       "tag": "Anime baru"
     }
   ],
