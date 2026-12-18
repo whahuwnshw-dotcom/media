@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2f677c380f",
+      "type": "donghua",
+      "title": "Donghua baru: Wuxian Shaonu 48",
+      "body": "Wuxian Shaonu 48 Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3667",
+      "ts": 1797599136047,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "f574a1814a",
       "type": "anime",
       "title": "Baru tayang: STEEL BALL RUN: Jojo no Kimyou na Bouken",
@@ -5041,16 +5052,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797538838157,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3d81c6dcee",
-      "type": "anime",
-      "title": "Anime baru: Amagami SS",
-      "body": "Amagami SS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/amagami-ss-sub-indo",
-      "ts": 1797538544512,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmU5ZjFiMWY2OTExZDVlODBjZjBiMDEucG5n&s=yluhoD0P2FVmafz2IdFl7ClFGCRkeZt_",
       "tag": "Anime baru"
     }
   ],
