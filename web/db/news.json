@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a84490be7",
+      "type": "komik",
+      "title": "Komik baru: Shiryou Majutsu no Yougisha",
+      "body": "Shiryou Majutsu no Yougisha sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/shiryou-majutsu-no-yougisha",
+      "ts": 1797595253817,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0NC8wYTkzMDZkZi1kNjJhLTQ5NzEtOGQwOS02YmI2ODViZDk5Nzgva29taWstc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6ad6dc7dd2",
       "type": "anime",
       "title": "Anime baru: Honoo no Mirage",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797530136446,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e799b4b452",
-      "type": "anime",
-      "title": "Anime baru: Angel Heart",
-      "body": "Angel Heart sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/angel-heart-sub-indo",
-      "ts": 1797529847034,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNGUyYjhmZDcxNTRhZTdmNjk1YjIzZGQud2VicA&s=x8bFhN8RgkdR676eFDkbcdwhi6ZO6U84",
       "tag": "Anime baru"
     }
   ],
