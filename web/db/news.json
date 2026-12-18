@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0e21392ba",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797619542965,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2e4891524e",
       "type": "anime",
       "title": "Anime baru: Thunder 3",
@@ -5096,16 +5106,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797567917176-l9f78kqc.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "ad09c186ae",
-      "type": "anime",
-      "title": "Anime baru: Mori Shuguang",
-      "body": "Mori Shuguang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mori-shuguang-ona-sub-indo",
-      "ts": 1797568243970,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDcyNWI0YmUzOGY5OGZmMmM3ODIzYjAud2VicA&s=pVsAcsUI3Y1Kaaz7rAmYlexpQIBFgxD4",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
