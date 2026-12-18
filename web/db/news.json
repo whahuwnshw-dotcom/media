@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c8393cd96",
+      "type": "anime",
+      "title": "Anime baru: HAPPY☆LESSON (TV)",
+      "body": "HAPPY☆LESSON (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/happy-lesson-tv-sub-indo",
+      "ts": 1797596437041,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMWY1Yzg2ZWM0ZDI2ZTMwNTZmMGI0MDQud2VicA&s=bg11BRiQg1gU_VKXao9uPDZBqSzCMiRc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7d698c7ca9",
       "type": "donghua",
       "title": "Donghua baru: Wan Ren Zhi Shang",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/densetsu-no-yuusha-da-garn-sub-indo",
       "ts": 1797534335825,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDJhNjUzNzYxYTVkNDkxMGU3Y2YyM2Mud2VicA&s=eFogyu21w5jGa8MqtXzGGuafN6c66KQR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "31de455fa1",
-      "type": "anime",
-      "title": "Anime baru: Karate Baka Ichidai",
-      "body": "Karate Baka Ichidai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/karate-baka-ichidai-sub-indo",
-      "ts": 1797534047609,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTkwNzFlMWQyMDlhMzIyNGZkMjdlYjgud2VicA&s=CGgCDoiq61fNoNSqnFyZJ8QF6GyDTEPZ",
       "tag": "Anime baru"
     }
   ],
