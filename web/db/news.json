@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "26f4536254",
+      "type": "anime",
+      "title": "Anime baru: Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "body": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jishou-akuyaku-reijou-na-konyakusha-no-kansatsu-kiroku-sub-indo",
+      "ts": 1797608143713,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2FiOWMyNDQ4NDZjYWE1NGQyNzBkYzIuanBn&s=nKIuvJ3NUg6RD1CTPBRJAQzPNDt8Dpxx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "43dbb78595",
       "type": "anime",
       "title": "Anime baru: ISLAND",
@@ -5086,16 +5096,6 @@
       "body": "Star Wars: Visions Volume 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/star-wars-visions-volume-2-sub-indo",
       "ts": 1797551735865,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0a8090dae5",
-      "type": "anime",
-      "title": "Anime baru: Durarara!!",
-      "body": "Durarara!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/durarara-sub-indo",
-      "ts": 1797551445440,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGFkMTA2YWIwM2EwNGI2NjdmNmVjZTMucG5n&s=QLoeNKZ7q6d4RFYAl4VFoo3q4wd3pelG",
       "tag": "Anime baru"
     }
   ],
