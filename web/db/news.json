@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "519dc6b981",
+      "type": "donghua",
+      "title": "Donghua baru: Huowang",
+      "body": "Huowang Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3665",
+      "ts": 1797594647747,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "28488993a2",
       "type": "anime",
       "title": "Anime baru: Golden Kamuy",
@@ -5024,16 +5035,6 @@
       "ts": 1797529538249,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTI1ZWVmNTc3MjhhOGM5MWYxYzljNTJkNjI1MTdiNzMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "68e9033fa3",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797528946707,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
