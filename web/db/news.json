@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "79834f6218",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797597347981,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "b61ba719b8",
       "type": "anime",
       "title": "Anime baru: Otome Kaijuu Caraméliser",
@@ -5037,16 +5048,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/11/photo_2025-06-13_17-05-28.webp",
       "tag": "Donghua",
       "ep": "Episode 12"
-    },
-    {
-      "id": "bd3b7a2ded",
-      "type": "anime",
-      "title": "Anime baru: Cream Lemon: Lemon Angel",
-      "body": "Cream Lemon: Lemon Angel sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cream-lemon-lemon-angel-sub-indo",
-      "ts": 1797536740772,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGJiYzM1NWE2ZGMxNmRhZGNhYjhjZmYud2VicA&s=IlGUdOgBGy8Hc0bMezPTT7u4MIaNKtA5",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
