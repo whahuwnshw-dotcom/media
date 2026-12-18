@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d227033c1",
+      "type": "anime",
+      "title": "Anime baru: Durarara!!x2 Shou",
+      "body": "Durarara!!x2 Shou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/durararax2-shou-sub-indo",
+      "ts": 1797584739286,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYmM0MTlkNGVjNDQ5YTg5MWNmNzNhZmMucG5n&s=HxJq-RPArJwsx0rj74_AS9lK6wsmiDb0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c750ba9553",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5032,16 +5042,6 @@
       "href": "/anime/the-ramparts-of-ice-season-2-6sa7xt",
       "ts": 1797522338685,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzgwNS1Ob2t1aTN1V2xJbHcucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5085ba3b33",
-      "type": "anime",
-      "title": "Anime baru: Himitsu no AiPri",
-      "body": "Himitsu no AiPri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/himitsu-no-aipri-sub-indo",
-      "ts": 1797521736460,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDk1NzhmZTNkYTIzMTc0Njk4YjE2MzIud2VicA&s=9FXzV2NEKQlMzIG4QCQxVLhF4JlVnJPR",
       "tag": "Anime baru"
     }
   ],
