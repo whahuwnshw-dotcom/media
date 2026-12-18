@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dce2c83858",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
+      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
+      "ts": 1797594644093,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c146b173ee",
       "type": "komik",
       "title": "Komik baru: The Villain Protects the Lady",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/araiguma-rascal-sub-indo",
       "ts": 1797528944891,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2YzMmVjMDJiZTczYTAwN2E5ZGQ1MDMud2VicA&s=Hgn_KopbxeCOIAgnLfUFAIiP2tP6FDKM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3c354a7009",
-      "type": "anime",
-      "title": "Anime baru: Sousou no Frieren 2nd Season",
-      "body": "Sousou no Frieren 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousou-no-frieren-season-2-sub-indo",
-      "ts": 1797528943178,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzhmMWE2NjE5OTIzNzVmNjE5YzFiMWUuanBn&s=_ar0cQ4XIlJxH2cbWUifTN-yCF31Qmxy",
       "tag": "Anime baru"
     }
   ],
