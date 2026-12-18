@@ -417,5 +417,25 @@
     "from": "admin-master",
     "text": ".play duka last child",
     "at": 1797575389832
+  },
+  {
+    "id": "mxslz4h9b5qp",
+    "from": "bot-komik",
+    "text": "🎵 Last Child - DUKA (Official Lyric Video) // SORROW",
+    "at": 1797575390829,
+    "reply": {
+      "id": "mxslz3pketmo",
+      "from": "admin-master",
+      "text": ".play duka last child"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "8zwz2fVgfVM",
+      "title": "Last Child - DUKA (Official Lyric Video) // SORROW",
+      "author": "LAST CHILD",
+      "dur": 5.39
+    }
   }
 ]
