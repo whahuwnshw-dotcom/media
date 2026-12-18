@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c09047de20",
+      "type": "komik",
+      "title": "Komik baru: Return of the High-Ranking Civil Servant",
+      "body": "Return of the High-Ranking Civil Servant sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/455620-return-of-the-high-ranking-civil-servant",
+      "ts": 1797619539293,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMzMzYxNy8yMjRmZWE3MC04MzkxLTQzMDYtOGM0OS0zMWRhNDEwZThlMzIva29taWstcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "abdbe9287f",
       "type": "anime",
       "title": "Anime baru: Bungou Stray Dogs 3rd Season",
@@ -5097,16 +5107,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797567647299-xi6k6plt.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "1c7efc5e37",
-      "type": "anime",
-      "title": "Anime baru: Pan Long",
-      "body": "Pan Long sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pan-long-ona-sub-indo",
-      "ts": 1797567934960,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmVhMzE0YTUwNWM3YmM3MWQ3N2I0N2Qud2VicA&s=fM6hChqZaqStb25_7dkBxKQG70c-m-BN",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
