@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f056dff57c",
+      "type": "donghua",
+      "title": "Donghua baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3666",
+      "ts": 1797595862907,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "6f8973f153",
       "type": "anime",
       "title": "Anime baru: Shoushimin Series 2nd Season",
@@ -5025,16 +5036,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797533441005,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44d439d306",
-      "type": "anime",
-      "title": "Anime baru: Xie Wang Zhui Qi: Shennü Guilai",
-      "body": "Xie Wang Zhui Qi: Shennü Guilai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xie-wang-zhui-qi-shennu-guilai-ona-sub-indo",
-      "ts": 1797533439196,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQ2OTA1ODA0ODg4NjI4NmIxYTFkNWQud2VicA&s=v9AclCurXCeIENLYiy9vHsC5qlpnvo9H",
       "tag": "Anime baru"
     }
   ],
