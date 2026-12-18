@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "912573d744",
+      "type": "komik",
+      "title": "Komik baru: Sea of Blood Mountain of Bones",
+      "body": "Sea of Blood Mountain of Bones sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/sea-of-blood-mountain-of-bones",
+      "ts": 1797620454720,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5MjE3Ni9iNDk0YjJjYy1kYmYxLTRiOWQtYTQxMi0wZDFiNWE2ODUxZjEva29taWstc2VhLW9mLWJsb29kLW1vdW50YWluLW9mLWJvbmVzLTIzNngzMTYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6834863c8e",
       "type": "komik",
       "title": "Komik baru: Maou-sama, Retry! R",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/haunted-junction-sub-indo",
       "ts": 1797569735690,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWFjMzhhZTgwZDIwNDFmNjQ3MWVlNGYud2VicA&s=NWSRKsB-J5sHpzXuEXkRZ0irTyWYJqlC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6ccc36c91e",
-      "type": "anime",
-      "title": "Anime baru: Jigoku Sensei Nube (2025)",
-      "body": "Jigoku Sensei Nube (2025) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jigoku-sensei-nube-2025-sub-indo",
-      "ts": 1797569439120,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2JjMjJjN2E1MmIzZDBlZjhmYmUxYTQucG5n&s=2VjuQ1saLcuKF94RXSr1mC4TZ_LPGY53",
       "tag": "Anime baru"
     }
   ],
