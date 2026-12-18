@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fff54aad7e",
+      "type": "komik",
+      "title": "Komik baru: Tono no Kanri o Shite Miyou",
+      "body": "Tono no Kanri o Shite Miyou sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/tono-no-kanri-o-shite-miyou",
+      "ts": 1797618650527,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzU5MTY4L2NkZjg1MjJkLWIwYmUtNDZmYi05ZDUwLTA0NDUxMWJiMjJiNy9rb21pay10b25vLW5vLWthbnJpLW8tc2hpdGUtbWl5b3UtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "9727199148",
       "type": "komik",
       "title": "Komik baru: The Villain's Household Is a Dream Workplace",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797566572153,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3336d53797",
-      "type": "anime",
-      "title": "Anime baru: Beyblade Burst God",
-      "body": "Beyblade Burst God sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/beyblade-burst-god-sub-indo",
-      "ts": 1797566570446,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjliNDQ4MWY5NmRiN2NjMTZjMzFjYzYud2VicA&s=6VYQB50PELF4Xg_fumwscYbamZFgaTIl",
       "tag": "Anime baru"
     }
   ],
