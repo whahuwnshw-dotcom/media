@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c090a5572f",
+      "type": "anime",
+      "title": "Anime baru: Xue Yu Xin",
+      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
+      "ts": 1797624049647,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c89b460c3c",
       "type": "anime",
       "title": "Anime baru: Masuda Kousuke Gekijou Gag Manga Biyori GO",
@@ -5089,16 +5099,6 @@
       "href": "/anime-indo/n/xingchen-bian-po-tian-mi-ju-ona-sub-indo",
       "ts": 1797575139621,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjMyYzJiM2JmOTRjNGJhZjU5MDE5N2Iud2VicA&s=9ir7SGFSsJQbPIHDtHMhPMJFe0sjiKtW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "68080ca25f",
-      "type": "anime",
-      "title": "Anime baru: Futakoi Alternative",
-      "body": "Futakoi Alternative sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/futakoi-alternative-sub-indo",
-      "ts": 1797575137602,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjYxYjBjNzliOTJmYzE2YzY2ZmNjZmYuanBn&s=2QeGlu1VMKvmCGFRPrC4iNthPTAOYa9K",
       "tag": "Anime baru"
     }
   ],
