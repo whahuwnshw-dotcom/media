@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a2107d14ba",
+      "type": "anime",
+      "title": "Anime baru: #Zombie Sagashitemasu",
+      "body": "#Zombie Sagashitemasu Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2944",
+      "ts": 1797702050089,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "ff30b6ccc2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5070,16 +5081,6 @@
       "href": "/anime-indo/n/sakamoto-days-part-2-sub-indo",
       "ts": 1797624643983,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOGUzNTUwZGQyNGE0YThmNTYyYjVhZDMuanBn&s=AqjWBNRFICynlTO_NBe24Kz62KBzTtMb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18f47acef6",
-      "type": "anime",
-      "title": "Anime baru: Masuda Kousuke Gekijou Gag Manga Biyori 3",
-      "body": "Masuda Kousuke Gekijou Gag Manga Biyori 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/masuda-kousuke-gekijou-gag-manga-biyori-3-sub-indo",
-      "ts": 1797624642215,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYTA2YTZjYzRjMDkzYzFjODA5MWQ1MGIud2VicA&s=IEeyVkesVHnUTVf8RDawUr13Cb08CoQQ",
       "tag": "Anime baru"
     }
   ],
