@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "aec88a0e09",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 14 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797719136697,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 14"
+    },
+    {
       "id": "a1b9a9dca9",
       "type": "donghua",
       "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
@@ -5099,16 +5110,6 @@
       "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
       "ts": 1797645938026,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "52d72dff5a",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs Wan! 2",
-      "body": "Bungou Stray Dogs Wan! 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-wan-2-sub-indo",
-      "ts": 1797645936225,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWUyZTgxMzI3MTQ2MTRjN2VkMmZlZGMud2VicA&s=0uR18jahrozZsE6xGZcuZhgByRn8uPXr",
       "tag": "Anime baru"
     }
   ],
