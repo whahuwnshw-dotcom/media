@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fdce5ce993",
+      "type": "komik",
+      "title": "Komik baru: The Flawed Knight Returns with the Power of the Phoenix",
+      "body": "The Flawed Knight Returns with the Power of the Phoenix Chapter 15 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-flawed-knight-returns-with-the-power-of-the-phoenix?src=komikstation",
+      "ts": 1797652242570,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Flawed-Knight-Returns-with-the-Power-of-the-Phoenix-200x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 15"
+    },
+    {
       "id": "075f6b07cf",
       "type": "komik",
       "title": "Komik baru: Winning With Drawings",
@@ -5079,16 +5090,6 @@
       "href": "/anime-indo/n/kanamemo-sub-indo",
       "ts": 1797593139094,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTIyNTcwMTI0MGIxYWFiZGM1ODhlMzIud2VicA&s=-CpEjo-CjC4u6CnUjd3E3aJCHLUIAWoT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a53d4563f4",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797593137190,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
