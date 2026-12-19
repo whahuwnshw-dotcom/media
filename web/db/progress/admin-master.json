@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "video|drama:s5.41000110318|1",
+    "scope": "video",
+    "key": "drama:s5.41000110318",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "time": 11,
+    "duration": 73,
+    "label": "",
+    "href": "",
+    "updatedAt": 1797680921706
+  },
+  {
+    "userId": "admin-master",
     "id": "last|drama:s5.42000021322",
     "scope": "last",
     "key": "drama:s5.42000021322",
@@ -54,20 +68,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1797679807475
-  },
-  {
-    "userId": "admin-master",
-    "id": "video|drama:s5.41000110318|1",
-    "scope": "video",
-    "key": "drama:s5.41000110318",
-    "ep": "1",
-    "chapter": "",
-    "page": 0,
-    "time": 0,
-    "duration": 73,
-    "label": "",
-    "href": "",
-    "updatedAt": 1797679776260
   },
   {
     "userId": "admin-master",
