@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a26b01dd5e",
+      "type": "anime",
+      "title": "Anime baru: Hime Chen! Otogi Chikku Idol Lilpri",
+      "body": "Hime Chen! Otogi Chikku Idol Lilpri sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hime-chen-otogi-chikku-idol-lilpri-sub-indo",
+      "ts": 1797667838099,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNGE5ZmNiMmZkMzM3Y2YzZWFkZTk0NTcud2VicA&s=2H_JtGt_VcHrJUo8reL-taVOKuNy4zF8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "22b8ec1008",
       "type": "anime",
       "title": "Anime baru: Star Wars: Visions - Kyuuninme no Jedi",
@@ -5078,17 +5088,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 13"
-    },
-    {
-      "id": "2d6f89cf07",
-      "type": "donghua",
-      "title": "Donghua baru: Wuxian Shaonu 48",
-      "body": "Wuxian Shaonu 48 Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3667",
-      "ts": 1797599742684,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
