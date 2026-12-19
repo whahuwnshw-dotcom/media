@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4441924dc",
+      "type": "komik",
+      "title": "Komik baru: Tsuki no Joou no Nekashitsukekata",
+      "body": "Tsuki no Joou no Nekashitsukekata sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/745753-tsuki-no-joou-no-nekashitsukekata",
+      "ts": 1797687339218,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMTEwNy9kMGMwYTliNC01OWM2LTRiOWMtYmU1ZS01ODIzNjBjMDRiYmYva29taWstdHN1a2ktbm8tam9vdS1uby1uZWthc2hpdHN1a2VrYXRhLTIzNngxMzIuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "aa8631d41d",
       "type": "komik",
       "title": "Komik baru: Trash of the Count’s Family",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797612047568,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "edd35c0a88",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797612045638,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
