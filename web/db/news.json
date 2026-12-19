@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "77af07941a",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797699040689,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "cc993163f8",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5061,16 +5072,6 @@
       "href": "/anime-indo/n/bernard-jou-iwaku-sub-indo",
       "ts": 1797620460474,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjYwZjRkOTU5ZjliMzcwYjQ1MTZjNzYuanBn&s=2rk-9uUHqyJFL-xtl_IOWclNJyMvz2Uj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0584e19def",
-      "type": "anime",
-      "title": "Anime baru: BEASTARS",
-      "body": "BEASTARS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/beastars-sub-indo",
-      "ts": 1797620458496,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmIwZTYwOWI1YjA1YWFhN2ZmODc4YzAucG5n&s=duI4e8doN5Efu-vh9AT0eCf7JsneNAOW",
       "tag": "Anime baru"
     }
   ],
