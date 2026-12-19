@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a74c1ef8af",
+      "type": "komik",
+      "title": "Komik baru: Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rash",
+      "body": "Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rashii sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/gakkou-de-yuumei-na-sandai-bishoujo-no-akogare-wa-ninki-model-no-josou-shita-ore-rashii",
+      "ts": 1797702043391,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAwOC8yOGI1N2YzNC0wNzRkLTRhOGMtODAyOC1jMzg5OGY0OWMxNzkva29taWstZ2Fra291LWRlLXl1dW1laS1uYS1zYW5kYWktYmlzaG91am8tbm8tYWtvZ2FyZS13YS1uaW5raS1tb2RlbC1uby1qb3NvdS1zaGl0YS1vcmUtcmFzaGlpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8a31323285",
       "type": "anime",
       "title": "Anime baru: Tokimeki Memorial",
@@ -5073,17 +5083,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/01/Tougen-Anki-Vol-31-194x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 263"
-    },
-    {
-      "id": "6dbd24d56b",
-      "type": "komik",
-      "title": "Komik baru: Touhou Project: Hana no Moto Nite",
-      "body": "Touhou Project: Hana no Moto Nite Chapter 2 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/touhou-project-hana-no-moto-nite?src=komikstation",
-      "ts": 1797624336083,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Touhou-Project-Hana-no-Moto-Nite-216x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 2"
     }
   ],
   "seen": {
