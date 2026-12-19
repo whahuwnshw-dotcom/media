@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c5b82c6ef",
+      "type": "anime",
+      "title": "Anime baru: The First Order 2",
+      "body": "The First Order 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-first-order-2-br4xyx",
+      "ts": 1797669046603,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI4My1wdmFPN2gxQ1l6cHIuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0fedf9392d",
       "type": "anime",
       "title": "Anime baru: TOUGEN ANKI ~Nikko Kegon no Taki-hen~",
@@ -5076,16 +5086,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795958177-1178-O8DQPd_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 37"
-    },
-    {
-      "id": "d92bea67ce",
-      "type": "anime",
-      "title": "Anime baru: Figure 17: Tsubasa & Hikaru",
-      "body": "Figure 17: Tsubasa & Hikaru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/figure-17-tsubasa-hikaru-sub-indo",
-      "ts": 1797600644326,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk1ZDIyNDIyMjhmNzcxOTUzMTNlNDUud2VicA&s=vq-A_u2TtHc6ofddytR6M95IEBLJ-QMr",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
