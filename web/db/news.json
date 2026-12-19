@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc748ef213",
+      "type": "anime",
+      "title": "Anime baru: Coyote Ragtime Show",
+      "body": "Coyote Ragtime Show sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/coyote-ragtime-show-sub-indo",
+      "ts": 1797644139018,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NGZhZWEyMTBiYmM0NTc2MzYxYTZkZDIud2VicA&s=FONyn20OjwDQ7_DuGG9qG_V9f41YE9P9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c821afe199",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia 4",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/binbou-shimai-monogatari-sub-indo",
       "ts": 1797587737487,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWUzYzUzNWQxZTg5NGIxNjExM2QxNmMucG5n&s=nw6IYKXsMtBZ_P2Mem-EC_UXAebo8l2g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9cbe5174c0",
-      "type": "anime",
-      "title": "Anime baru: New PANTY & STOCKING with GARTERBELT",
-      "body": "New PANTY & STOCKING with GARTERBELT sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/new-panty-stocking-with-garterbelt-sub-indo",
-      "ts": 1797587735682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NWFiYWRkODA5M2M2YmFjZjlmMmRiYzQud2VicA&s=0Nv2flsHf911-OOdaS8O7FSNOVYjQLru",
       "tag": "Anime baru"
     }
   ],
