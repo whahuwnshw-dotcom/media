@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "191755207a",
+      "type": "komik",
+      "title": "Komik baru: I Start With 13 Hidden Traits",
+      "body": "I Start With 13 Hidden Traits sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-start-with-13-hidden-traits",
+      "ts": 1797698137796,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4OTA2NC80ZjkxZDFjMS1jMzBlLTQ0YTEtODFiMy1mYjc4MzgyODE1ZTQva29taWstaS1zdGFydC13aXRoLTEzLWhpZGRlbi10cmFpdHMtMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "81b131dd88",
       "type": "komik",
       "title": "Komik baru: From Goblin to Goblin God",
@@ -5059,16 +5069,6 @@
       "ts": 1797619539293,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMzMzYxNy8yMjRmZWE3MC04MzkxLTQzMDYtOGM0OS0zMWRhNDEwZThlMzIva29taWstcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "abdbe9287f",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs 3rd Season",
-      "body": "Bungou Stray Dogs 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-3rd-season-sub-indo",
-      "ts": 1797618944788,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjU4YzcyYmQzZTQwOGM4NjIyOGZjM2IuanBn&s=38riy6BDLOyrLQ2j1RCl3bnXXpLHvdJB",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
