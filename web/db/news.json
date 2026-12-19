@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5dbbff837b",
+      "type": "anime",
+      "title": "Anime baru: Ishii Hisaichi no Nanda Kanda Gekijou",
+      "body": "Ishii Hisaichi no Nanda Kanda Gekijou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ishii-hisaichi-no-nanda-kanda-gekijou-ova-sub-indo",
+      "ts": 1797713141320,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjNhYjZkOWRhNTg3OTBjODA4NDAyZTcud2VicA&s=UoSS1tOadFixZU5L4-VdWKZaHgKuY6zI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "94aa0f61e5",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5082,16 +5092,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/75e9532797cc40a88d3b3b28a17c9c73~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=6ab0634a&x-expires=1797721200&x-signature=Kc7bXOtXronoNRHt86b0TmXkQeU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 57"
-    },
-    {
-      "id": "16ddb8773f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797636042606,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
