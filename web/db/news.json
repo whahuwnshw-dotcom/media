@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "96f6c28ecd",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 20 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797711640001,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 20"
+    },
+    {
       "id": "129ff93f9e",
       "type": "anime",
       "title": "Anime baru: Kikou Heidan J-PHOENIX: PF Lips Shoutai",
@@ -5076,16 +5087,6 @@
       "href": "/anime-indo/n/ameiro-cocoa-in-hawaii-sub-indo",
       "ts": 1797634535788,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGNkOWEyZjlhMGNlYTYxOGRjZTBmZjgud2VicA&s=pVWbYz8OB4aYfT_1onODXHUZQBukwJK1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "96bc45c4a5",
-      "type": "anime",
-      "title": "Anime baru: Innocent Venus",
-      "body": "Innocent Venus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/innocent-venus-sub-indo",
-      "ts": 1797634242171,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDYzMzRmNDAzODc3MzU1OGUzZGUxYjEud2VicA&s=EOucUQjxZqWK9xK6XHrzLynqwt7lOx4o",
       "tag": "Anime baru"
     }
   ],
