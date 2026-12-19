@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "966a6e0931",
+      "type": "anime",
+      "title": "Anime baru: Mugyutto! Black Clover",
+      "body": "Mugyutto! Black Clover sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mugyutto-black-clover-ona-sub-indo",
+      "ts": 1797723043685,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ODE1YmI1NTNmNzY3ODI5NWRjZTM0NDUud2VicA&s=rCXc9rKeHS0oKni0ak4JszUpX18p3c2x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "76cd7845f3",
       "type": "anime",
       "title": "Anime baru: B.B BURNING BLOOD",
@@ -5109,17 +5119,6 @@
       "ts": 1797652246521,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGUwMzQ5ZjBhZjcxNTVmNTRjODYxNjEuanBn&s=VId1xu5m5QrVArl2xdqUXyTB4Icc2iOi",
       "tag": "Anime baru"
-    },
-    {
-      "id": "503c99cba5",
-      "type": "komik",
-      "title": "Komik baru: Zero-Stage Education: The Boy Framed for a Crime",
-      "body": "Zero-Stage Education: The Boy Framed for a Crime Chapter 14 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zero-stage-education-the-boy-framed-for-a-crime?src=komikstation",
-      "ts": 1797652244345,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Zero-Stage-Education-The-Boy-Framed-for-a-Crime-200x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 14"
     }
   ],
   "seen": {
