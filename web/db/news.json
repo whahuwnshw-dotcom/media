@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d42edde4f9",
+      "type": "anime",
+      "title": "Baru tayang: VERTEX FORCE",
+      "body": "VERTEX FORCE Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2789",
+      "ts": 1797721250696,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623180425-7u844tzz.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "06c9090344",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5106,16 +5117,6 @@
       "href": "/anime-indo/n/bartender-sub-indo",
       "ts": 1797649540431,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2EwZDNkYTY1NTY3YTFhOTFlOTM5NTUud2VicA&s=mov8MPZMoegB_PVB5vZYDcT-6Tv2icNm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9c6c3eae14",
-      "type": "anime",
-      "title": "Anime baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
-      "ts": 1797649538658,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
       "tag": "Anime baru"
     }
   ],
