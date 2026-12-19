@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8b9802e440",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797644738561,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "644fb2ba30",
       "type": "anime",
       "title": "Anime baru: Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Toiteshimau kara.",
@@ -5079,17 +5089,6 @@
       "ts": 1797588049620,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8cb8dc0e04",
-      "type": "donghua",
-      "title": "Donghua baru: The First Order Episode 16 [END] Subtitle Indonesia",
-      "body": "The First Order Episode 16 [END] Subtitle Indonesia Episode 16 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-first-order-episode-16-end-subtitle-indonesia",
-      "ts": 1797588047853,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/The-First-Order-Season-2-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 16"
     }
   ],
   "seen": {
