@@ -7,9 +7,9 @@
     "donghua": false,
     "komik": false,
     "komiknsfw": false,
-    "drama": false,
+    "drama": true,
     "film": false
   },
-  "updatedAt": "2026-12-02T06:05:56.037Z",
+  "updatedAt": "2026-12-19T20:25:18.602Z",
   "updatedBy": "branpediaid.com"
 }
