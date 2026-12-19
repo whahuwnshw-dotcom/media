@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2a13b3863",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797681650727,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d9cfba3541",
       "type": "anime",
       "title": "Anime baru: Legend of Regios",
@@ -5062,16 +5072,6 @@
       "href": "/anime-indo/n/crayon-shin-chan-gaiden-alien-vs-shinnosuke-ona-sub-indo",
       "ts": 1797607541658,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTM2MzQ4Y2M1ZDFiZGRkOTY5Y2YzMTUud2VicA&s=faCAFF_9_kg35y17NfELR9zTJlU4r2TA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "984b909ea4",
-      "type": "anime",
-      "title": "Anime baru: Enen no Shouboutai: San no Shou",
-      "body": "Enen no Shouboutai: San no Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/enen-no-shouboutai-san-no-shou-sub-indo",
-      "ts": 1797607539865,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmUxM2FkNjVjNGVmNmFkMjU3NzdmMDkuanBn&s=QmE4TyhHcrn0nsSBq1UZcVtq8azcSue8",
       "tag": "Anime baru"
     }
   ],
