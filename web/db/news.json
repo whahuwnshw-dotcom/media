@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bf8a3d5740",
+      "type": "donghua",
+      "title": "Donghua baru: Tian Guan Cifu Special",
+      "body": "Tian Guan Cifu Special Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3684",
+      "ts": 1797654645062,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651092941-uwhdtb2o.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "4156c5b7e0",
       "type": "anime",
       "title": "Anime baru: Armitage III",
@@ -5090,16 +5101,6 @@
       "href": "/komik/the-villainous-dukes-daughter-hides-her-identity",
       "ts": 1797595257687,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQWtkYW5nLUdvbmdueWVvbmltaS1KZW9uZ2NoZXJldWwtU3VtZ2ltLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e55cd93362",
-      "type": "komik",
-      "title": "Komik baru: Rental Hero",
-      "body": "Rental Hero sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/rental-hero",
-      "ts": 1797595255797,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0ODkxOS80ZjZhOTI5ZS05ZmEyLTQ3NTctYjY2ZC1kNDc5NTc3ODAxY2Qva29taWstcmVudGFsLWhlcm8tMjIxeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
