@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9bad24b8ce",
+      "type": "anime",
+      "title": "Anime baru: Baldr Force Exe Resolution",
+      "body": "Baldr Force Exe Resolution sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baldr-force-exe-resolution-ova-sub-indo",
+      "ts": 1797680913320,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NDlhYjMyYmY5NzMwZWNhYWRiNGI3ODMud2VicA&s=26rs_5YVm8wB0JlzitlCUBAB9zG2d7I6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ddd7205ac6",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5063,17 +5073,6 @@
       "ts": 1797607536022,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZGM2NGM1OWU0ZWNlM2QwZmIwYjM4NzNhZjU4NjBmZTUuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "777f0f2c58",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
-      "body": "Feng Ling Yu Xiu 2nd Season Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3670",
-      "ts": 1797607246984,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
