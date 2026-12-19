@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "942b692789",
+      "type": "anime",
+      "title": "Anime baru: Karakuri Kengou Den Musashi Lord",
+      "body": "Karakuri Kengou Den Musashi Lord sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karakuri-kengou-den-musashi-lord-sub-indo",
+      "ts": 1797674135695,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTQzZGQ2ZmY0NGU2NTYyNDMyMzFmZDIud2VicA&s=H5aMKZYNa8H3oTw_V9bXX1yfTUn-lB3W",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9b2599c6ed",
       "type": "anime",
       "title": "Anime baru: Hajikechau! Dokidoki Trouble Freezing",
@@ -5073,17 +5083,6 @@
       "ts": 1797604536396,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNWEyM2M0OTkxNGY0MDJhMzhjNDlhYWIuanBn&s=Zds3U4jzC14hB-ejUPxV7WhtFOGUeU2e",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f03b274f81",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 6",
-      "body": "True Love in Disguise Episode 6 Episode 6 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1797604254587,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
