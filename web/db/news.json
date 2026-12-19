@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70b62f5986",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797665735252,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a2c8f5ae3",
       "type": "anime",
       "title": "Anime baru: FAIRY TAIL OVA",
@@ -5083,17 +5093,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/static/uploads/anime/STEEL_BALL_RUN_Jojo_no_Kimyou_na_Bouken_1773961770296.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "36442c302f",
-      "type": "donghua",
-      "title": "Donghua baru: Wuxian Shaonu 48",
-      "body": "Wuxian Shaonu 48 Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3667",
-      "ts": 1797598850345,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
