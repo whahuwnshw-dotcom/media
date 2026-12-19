@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24b3db20ec",
+      "type": "anime",
+      "title": "Anime baru: Tsurezure PoPiPa",
+      "body": "Tsurezure PoPiPa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsurezure-popipa-ona-sub-indo",
+      "ts": 1797645336541,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Mzg1Y2JlNmNmNDI4YWQ4MmQ5ZGFhOWUud2VicA&s=1-sObre473Cy3jTP1i9NDAd0eUPHieCN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3559f126aa",
       "type": "anime",
       "title": "Baru tayang: Keroro Gunsou☆",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/marvel-future-avengers-season-2-sub-indo",
       "ts": 1797588053215,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hY2MzNmQ3MGFiN2RkOWU5YTA0OTcwZWUud2VicA&s=f-Vgui83jNYcLG5CZBeh3HCPy6au9YEg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "85adfd03f6",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797588051459,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
