@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a2c8f5ae3",
+      "type": "anime",
+      "title": "Anime baru: FAIRY TAIL OVA",
+      "body": "FAIRY TAIL OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fairy-tail-ova-sub-indo",
+      "ts": 1797665442829,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmRmOTlkMDNhNDA2ZjYwY2ViZjE3ZTUud2VicA&s=skW5Koq-0DhCdHak-sHhpgGOf3CUEY4k",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9479e7c23b",
       "type": "anime",
       "title": "Anime baru: Lychee DE Hikari Club",
@@ -5084,16 +5094,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "eeb7ec6384",
-      "type": "anime",
-      "title": "Anime baru: GR: Giant Robo",
-      "body": "GR: Giant Robo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gr-giant-robo-sub-indo",
-      "ts": 1797598848599,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZDQxMGJlZTVjNDNiMmRiNTIzMTQ3NDAud2VicA&s=5x1hhhUTryebxHyKNK85byJvjpWFeoeM",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
