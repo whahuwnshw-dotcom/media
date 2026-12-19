@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6cf80dbc1b",
+      "type": "anime",
+      "title": "Anime baru: Amagami SS OVA",
+      "body": "Amagami SS OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amagami-ss-ova-sub-indo",
+      "ts": 1797720639389,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDM4MDVjMDg5ODAwMjFkNDg4NGUxZGEud2VicA&s=AK5dKw_OlTKgK7rEnZOYyKSIdfuMacD3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f33df5faf",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5104,16 +5114,6 @@
       "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
       "ts": 1797648338830,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "200bf775b7",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797647735785,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
