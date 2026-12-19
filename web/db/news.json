@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ce09d7b4c2",
+      "type": "komik",
+      "title": "Komik baru: Return of the Mad Demon",
+      "body": "Return of the Mad Demon sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/522341-return-of-the-mad-demon",
+      "ts": 1797663938884,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyMzYzMy9lZDA5ZWQ5OS03NzFjLTRkNWEtYTgyZi0yOTQ2OTViMjdmZTMva29taWstcmV0dXJuLW9mLXRoZS1tYWQtZGVtb24tMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a7faf76f56",
       "type": "komik",
       "title": "Komik baru: Sangeki",
@@ -5087,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "d6235e2c4a",
-      "type": "anime",
-      "title": "Anime baru: Nazotoki wa Dinner no Ato de",
-      "body": "Nazotoki wa Dinner no Ato de sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nazotoki-wa-dinner-no-ato-de-sub-indo",
-      "ts": 1797597641907,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDk1Njg0NDA1MjQ3OGExYTdiY2RkYWUuanBn&s=Fdyyhn1kt8jJVqRhC68v_xYSWL91DFQI",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
