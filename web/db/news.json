@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11efeca039",
+      "type": "anime",
+      "title": "Anime baru: Trinity Seven",
+      "body": "Trinity Seven sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/trinity-seven-sub-indo",
+      "ts": 1797674137410,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjhhNDU5OGU5ZTg1NDE3NzU3ZWIwMjcucG5n&s=L4f09VlrXoEnU89A8HNXxbovgpQc2YMj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "942b692789",
       "type": "anime",
       "title": "Anime baru: Karakuri Kengou Den Musashi Lord",
@@ -5072,16 +5082,6 @@
       "href": "/anime-indo/n/tokunana-sub-indo",
       "ts": 1797604538216,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTZiMDg3Mjk4ZWEwNzIxMGFhOWUzNjkuanBn&s=ZwB1P1XZ2G8H7tFwVeEKEcqxvYHq9o0J",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "38a0a2c25c",
-      "type": "anime",
-      "title": "Anime baru: Kamitachi ni Hirowareta Otoko",
-      "body": "Kamitachi ni Hirowareta Otoko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kami-tachi-ni-hirowareta-otoko-sub-indo",
-      "ts": 1797604536396,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNWEyM2M0OTkxNGY0MDJhMzhjNDlhYWIuanBn&s=Zds3U4jzC14hB-ejUPxV7WhtFOGUeU2e",
       "tag": "Anime baru"
     }
   ],
