@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d92db332ba",
+      "type": "komik",
+      "title": "Komik baru: Tonari no Kurokawa-san",
+      "body": "Tonari no Kurokawa-san sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/tonari-no-kurokawa-san",
+      "ts": 1797687335790,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMTIxNi9jN2FlN2Q3Zi1jMDJhLTRhNDEtYTVmMC0yNTczYmFjOWE5ZTUva29taWstdG9uYXJpLW5vLWt1cm9rYXdhLXNhbi0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e31c711688",
       "type": "anime",
       "title": "Baru tayang: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
@@ -5060,17 +5070,6 @@
       "ts": 1797612043868,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMzQ5MC1ZUVhpeW1VaURRTkEuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d8a4ea34cd",
-      "type": "donghua",
-      "title": "Donghua baru: The First Order Season 2 Episode 01 Subtitle Indonesia",
-      "body": "The First Order Season 2 Episode 01 Subtitle Indonesia Episode 01 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-first-order-season-2-episode-01-subtitle-indonesia",
-      "ts": 1797612042069,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/The-First-Order-Season-2-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 01"
     }
   ],
   "seen": {
