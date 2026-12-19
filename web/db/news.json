@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ddd7205ac6",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797680449536,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b314fe3fd",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5064,16 +5074,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "29f7f969e0",
-      "type": "anime",
-      "title": "Anime baru: The Apothecary Diaries Season 3",
-      "body": "The Apothecary Diaries Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-apothecary-diaries-season-3-nkpfux",
-      "ts": 1797607245183,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTUxNi1NSnBVWmxPYmVycUguanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
