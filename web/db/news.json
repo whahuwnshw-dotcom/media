@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "db1550e12a",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797663036710,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "00b8eb92c2",
       "type": "anime",
       "title": "Anime baru: Toaru Anbu no Item",
@@ -5091,17 +5101,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797561879074-jg4iveaq.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "6272816956",
-      "type": "donghua",
-      "title": "Donghua baru: Wan Ren Zhi Shang",
-      "body": "Wan Ren Zhi Shang Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3666",
-      "ts": 1797597049776,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
