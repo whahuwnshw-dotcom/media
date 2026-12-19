@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2fe8379027",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797659142600,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "47658b6d19",
       "type": "anime",
       "title": "Anime baru: Gebaude=Baude",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/slime-taoshite-300-nen-shiranai-uchi-ni-level-max-ni-nattemashita-sono-ni-s2-sub-indo",
       "ts": 1797596145357,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTA5NjhlNjM3YjMyNjZlNWY2MzAyYmMuanBn&s=Cu1bqd769zRP7XYVZ9fF-If6laNynDRq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1e0737b9a8",
-      "type": "anime",
-      "title": "Anime baru: Shiunji-ke no Kodomotachi",
-      "body": "Shiunji-ke no Kodomotachi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiunji-ke-no-kodomotachi-sub-indo",
-      "ts": 1797596143574,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGQ1NzJiMTVmMjY3MTgxMmQyYWI1MjAuanBn&s=K7IhtSUmADaWkFCfYGUgJ7Bt6RBcBLj5",
       "tag": "Anime baru"
     }
   ],
