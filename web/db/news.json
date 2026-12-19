@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0befd5a7ac",
+      "type": "anime",
+      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
+      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
+      "ts": 1797707447456,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "460241ff1d",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam MS IGLOO 2: Juuryoku Sensen",
@@ -5072,16 +5082,6 @@
       "href": "/anime-indo/n/date-a-live-ii-sub-indo",
       "ts": 1797630041154,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzk1MzI1ZTZlN2U1YzU5ZTdiZDQyMDMuanBn&s=L8PfRLqKdl3WoxSgevQvL3cgWQ-tPn-l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3ee1482c40",
-      "type": "anime",
-      "title": "Anime baru: Kamen no Maid Guy",
-      "body": "Kamen no Maid Guy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kamen-no-maid-guy-sub-indo",
-      "ts": 1797630037646,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTBhOTI0NmNiYTM2OTVhNWQzYTBlNWIud2VicA&s=LC1aE0ScimJ6hnagwq46IZjEWfZj41qM",
       "tag": "Anime baru"
     }
   ],
