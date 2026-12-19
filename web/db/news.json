@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "45bda84950",
+      "type": "anime",
+      "title": "Anime baru: Genshiken OVA",
+      "body": "Genshiken OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/genshiken-ova-sub-indo",
+      "ts": 1797718239113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MThkOTg3NTJlMTczZTk1MGY4MTMzOWQud2VicA&s=H6uX1km81D0tDXZOZWSjC_CZaTYDwgjX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e6ca7f9592",
       "type": "anime",
       "title": "Anime baru: Yong Sheng",
@@ -5099,16 +5109,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/A-Good-Day-to-Ascend-Sampul.webp",
       "tag": "Donghua",
       "ep": "Episode 25"
-    },
-    {
-      "id": "cc748ef213",
-      "type": "anime",
-      "title": "Anime baru: Coyote Ragtime Show",
-      "body": "Coyote Ragtime Show sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/coyote-ragtime-show-sub-indo",
-      "ts": 1797644139018,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NGZhZWEyMTBiYmM0NTc2MzYxYTZkZDIud2VicA&s=FONyn20OjwDQ7_DuGG9qG_V9f41YE9P9",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
