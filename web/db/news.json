@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ae01e5bb2",
+      "type": "anime",
+      "title": "Anime baru: Final Fantasy",
+      "body": "Final Fantasy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/final-fantasy-ova-sub-indo",
+      "ts": 1797719445675,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU4Nzg0YWNmMTk0NDM4YmIzYTgzYjYud2VicA&s=rGGSJbWu1hu4FT2zA5oAI5AbkyVCUTlG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a9e2fb09cf",
       "type": "anime",
       "title": "Anime baru: Yuan Long",
@@ -5100,16 +5110,6 @@
       "href": "/anime/spare-me-great-lord-3-erfqy8",
       "ts": 1797646545291,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTM1My1TMmpjekhqQ1dIR0wucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "61ebf1b4f5",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797645940029,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
