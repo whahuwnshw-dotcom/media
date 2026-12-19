@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4c1c9d96b",
+      "type": "anime",
+      "title": "Anime baru: Majuu Senshi Luna Varga",
+      "body": "Majuu Senshi Luna Varga sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majuu-senshi-luna-varga-ova-sub-indo",
+      "ts": 1797687340848,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjVlYzUyMmNmY2Y2MGNiYjJkYjYyNzcud2VicA&s=FEc_P07mfbK7tXlHKhUnm169vCCKNwVJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a4441924dc",
       "type": "komik",
       "title": "Komik baru: Tsuki no Joou no Nekashitsukekata",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/daomu-biji-qinling-shen-shu-ona-sub-indo",
       "ts": 1797612344240,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTRkZTMwOTU0ZmZiMzE2ODdhYmZkNWEud2VicA&s=YNgMTGUMKfONDsx7tGFIfTwF2OCGjZ_l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2b7e4a096b",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797612047568,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
