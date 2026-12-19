@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b09c2a03e9",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797696643026,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7eb5fdb665",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5057,16 +5067,6 @@
       "href": "/komik/the-swindler-couple-of-ardel",
       "ts": 1797618645024,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3NS81MDM2ZThhMy00NmRhLTQ2MDQtODRhNy01Yjc4MzY3YTc4YWYva29taWstdGhlLXN3aW5kbGVyLWNvdXBsZS1vZi1hcmRlbC0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "43eded1e1c",
-      "type": "komik",
-      "title": "Komik baru: Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
-      "body": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
-      "ts": 1797618346920,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTg0MC9jMTE3OTk3ZS04ODMxLTRhNDgtYmE1Zi1lYTEwYWUwNzhmYmUva29taWstcmFrdWRhaS1rZW5qYS1uby1nYWt1aW4tbXVzb3Utbmlkb21lLW5vLXRlbnNlaS1zLXJhbmstY2hlYXQtbWFqdXRzdXNoaS1ib3VrZW5yb2t1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
