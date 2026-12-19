@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "94aa0f61e5",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun 2nd Season",
+      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
+      "ts": 1797713139489,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8c5baa3c0",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797636042606,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c8a13cf3a1",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia",
-      "body": "Yi Ren Zhi Xia sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
-      "ts": 1797636040879,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
       "tag": "Anime baru"
     }
   ],
