@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8a31323285",
+      "type": "anime",
+      "title": "Anime baru: Tokimeki Memorial",
+      "body": "Tokimeki Memorial sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokimeki-memorial-ova-sub-indo",
+      "ts": 1797701743374,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTAwNGRkZTQxMDUzZWM0OTkyNGUzNDEud2VicA&s=N0GMvQKE_kcfyQQ3BwLKqUa-u_nPd0MW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6a26e79a56",
       "type": "komik",
       "title": "Komik baru: Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rash",
@@ -5074,16 +5084,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Touhou-Project-Hana-no-Moto-Nite-216x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 2"
-    },
-    {
-      "id": "e531956fe6",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797624051443,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
