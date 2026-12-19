@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c810c0f781",
+      "type": "anime",
+      "title": "Anime baru: HANA-Doll*: Reinterpretation of Flowering",
+      "body": "HANA-Doll*: Reinterpretation of Flowering sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hana-doll-reinterpretation-of-flowering-sub-indo",
+      "ts": 1797668138063,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWQ0MjZmMTIzNjRiZDcxNWUyMmVlNzYud2VicA&s=bnbR2gcvta0cJ7kflm_yVKMXtpH98e12",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c2940427b",
       "type": "anime",
       "title": "Anime baru: Uchi no Otouto-domo ga Sumimasen",
@@ -5077,17 +5087,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 15"
-    },
-    {
-      "id": "c797fee13d",
-      "type": "donghua",
-      "title": "Donghua baru: Wuxian Shaonu 48",
-      "body": "Wuxian Shaonu 48 Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3667",
-      "ts": 1797600040260,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
