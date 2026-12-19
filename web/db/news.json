@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d818663bb",
+      "type": "anime",
+      "title": "Anime baru: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
+      "ts": 1797653137481,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "efd1d9abd7",
       "type": "anime",
       "title": "Anime baru: Nanatsu no Bitoku",
@@ -5084,16 +5094,6 @@
       "href": "/komik/taihen-yoku-dekimashita",
       "ts": 1797594340103,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3My9kZjQ2MGNhYS1hNGI2LTQ0ZWUtOThmYS02NmQyZTQzNWEzMjMva29taWstdGFpaGVuLXlva3UtZGVraW1hc2hpdGEtMjI2eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2e2ef2616a",
-      "type": "komik",
-      "title": "Komik baru: The Witch of Dawn",
-      "body": "The Witch of Dawn sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-witch-of-dawn",
-      "ts": 1797594338305,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3NS9lMDNjY2M1YS05ODkwLTRkODYtOGFkMy1jNzFlZWZhYmY1YWQva29taWstdGhlLXdpdGNoLW9mLWRhd24tMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
