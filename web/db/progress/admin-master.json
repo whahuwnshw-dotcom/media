@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|drama:s5.42000021322",
+    "scope": "last",
+    "key": "drama:s5.42000021322",
+    "ep": "7",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 7",
+    "href": "/drama/watch/s5.42000021322/7",
+    "updatedAt": 1797681819902
+  },
+  {
+    "userId": "admin-master",
     "id": "video|drama:s5.42000021322|6",
     "scope": "video",
     "key": "drama:s5.42000021322",
@@ -12,20 +26,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1797681789923
-  },
-  {
-    "userId": "admin-master",
-    "id": "last|drama:s5.42000021322",
-    "scope": "last",
-    "key": "drama:s5.42000021322",
-    "ep": "6",
-    "chapter": "",
-    "page": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Episode 6",
-    "href": "/drama/watch/s5.42000021322/6",
-    "updatedAt": 1797681693589
   },
   {
     "userId": "admin-master",
