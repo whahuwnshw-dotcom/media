@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d8c5baa3c0",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 21 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797712838107,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 21"
+    },
+    {
       "id": "0c8e67893b",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5080,16 +5091,6 @@
       "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
       "ts": 1797636040879,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "388f91dc12",
-      "type": "anime",
-      "title": "Anime baru: Android wa Keiken Ninzuu ni Hairimasu ka??",
-      "body": "Android wa Keiken Ninzuu ni Hairimasu ka?? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/android-wa-keiken-ninzuu-ni-hairimasu-ka-sub-indo",
-      "ts": 1797635740559,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGJmMTliNDY4YmNjMTQxMzJlNjJjZjIuanBn&s=WRQ2DPNsJI69qcebT-6vFx52SGRzF_5e",
       "tag": "Anime baru"
     }
   ],
