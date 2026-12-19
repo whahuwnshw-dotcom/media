@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1043f27183",
+      "type": "donghua",
+      "title": "Donghua baru: Xin Yichang Shengwu Jianwen Lu: Xu",
+      "body": "Xin Yichang Shengwu Jianwen Lu: Xu Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3701",
+      "ts": 1797714638175,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797710725456-tz6su9pn.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "448fed9f51",
       "type": "donghua",
       "title": "Donghua baru: Xin Yichang Shengwu Jianwen Lu: Xu",
@@ -5083,16 +5094,6 @@
       "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
       "ts": 1797637543855,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d84c370e7d",
-      "type": "anime",
-      "title": "Anime baru: Irodorimidori",
-      "body": "Irodorimidori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/irodorimidori-sub-indo",
-      "ts": 1797637541940,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWRmMjQxZGYzOWNmMWNkOGJjOGMwYmQuanBn&s=-rytbxob_OJpSPeOy7mCHMORCUNof15o",
       "tag": "Anime baru"
     }
   ],
