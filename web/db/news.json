@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e90d019882",
+      "type": "anime",
+      "title": "Anime baru: HORROR COLLECTOR",
+      "body": "HORROR COLLECTOR sudah tersedia, tonton sekarang!",
+      "href": "/anime/horror-collector-95zpuj",
+      "ts": 1797701142973,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzQ3My1wenlhcVY0MzJRa28uanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "268449e500",
       "type": "anime",
       "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
@@ -5072,16 +5082,6 @@
       "href": "/anime-indo/n/29-sai-dokushin-chuuken-boukensha-no-nichijou-sub-indo",
       "ts": 1797623142911,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjU1OTQ3ODdkMWZmNThkMjZkN2MzMzMuanBn&s=2IWS6jKlbNbX5TFtgiJzmkfT3BH1ziO9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "81afc564d1",
-      "type": "anime",
-      "title": "Anime baru: Aishiteru Game wo Owarasetai",
-      "body": "Aishiteru Game wo Owarasetai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aishiteru-game-wo-owarasetai-sub-indo",
-      "ts": 1797623141004,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWVmNTg0Nzc5MWI3MTI1OTMxZmIxNTIuanBn&s=ychbfXB_yKhci-jViuuVBsZ-QXLWeZQ1",
       "tag": "Anime baru"
     }
   ],
