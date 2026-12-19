@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "62521ecdfa",
+      "type": "anime",
+      "title": "Anime baru: Ameiro Cocoa: Rainy color e Youkoso!",
+      "body": "Ameiro Cocoa: Rainy color e Youkoso! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ameiro-cocoa-rainy-color-e-youkoso-sub-indo",
+      "ts": 1797650740207,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYzg2NTY0ZTRlODJjYmQ1MjFhNDFjMjYud2VicA&s=oVG4d6ODncz5TAjqQ069U9h22v4mYgSF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ffde9cbc77",
       "type": "anime",
       "title": "Anime baru: High School DxD HERO",
@@ -5080,16 +5090,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Soul-Land-2-The-Unrivaled-Tang-Sect-1.webp",
       "tag": "Donghua",
       "ep": "Episode 184"
-    },
-    {
-      "id": "6b031141e7",
-      "type": "anime",
-      "title": "Anime baru: Xing Yuan Zhi Zhu",
-      "body": "Xing Yuan Zhi Zhu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
-      "ts": 1797591652989,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
