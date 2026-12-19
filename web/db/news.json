@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8370297c52",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797642337711,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "134c6c3456",
       "type": "anime",
       "title": "Anime baru: Koitabi: True Tours Nanto",
@@ -5078,17 +5088,6 @@
       "href": "/drama/detail/s3.movie-life-size-2000-webdl",
       "ts": 1797586250580,
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796899586-5918-MV5BY2VmZGI2MmYtMzVlOS00MTA4LTk3MTAtOGViYWM4NzdiYjhlXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "3d87b6b55b",
-      "type": "drama",
-      "title": "Drama baru: Dracula 2000 (2000)",
-      "body": "Dracula 2000 (2000) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dracula-2000-2000",
-      "ts": 1797586248712,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797080382-4871-MV5BYmY1YjVjNDctZDc3NC00YmM0LWE2ZGItZjE1ODk0ZWNiY2E5XkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
