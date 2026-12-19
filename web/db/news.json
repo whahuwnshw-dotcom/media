@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0683c2b78d",
+      "type": "anime",
+      "title": "Anime baru: The Vermilion Mask",
+      "body": "The Vermilion Mask sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-vermilion-mask-5577y8",
+      "ts": 1797673239764,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99c7b923c6",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/kanan-sama-wa-akumade-choroi-sub-indo",
       "ts": 1797604248710,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmFkMDgyMzJjZGY5MTIzNjFjNDIxNWQuanBn&s=kc5SG148bxPbESc-6qqt2uCgGH3-bezJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4d3e1b2813",
-      "type": "anime",
-      "title": "Anime baru: SoniAni: SUPER SONICO THE ANIMATION",
-      "body": "SoniAni: SUPER SONICO THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soniani-super-sonico-the-animation-sub-indo",
-      "ts": 1797604246798,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODQ1NmI3YzY1MDVkM2UyNmMyNzdhNmMud2VicA&s=NKWO6Jar5R4Qnuv3epc0vripb_173syh",
       "tag": "Anime baru"
     }
   ],
