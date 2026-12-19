@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6e9c1f53bc",
+      "type": "komik",
+      "title": "Komik baru: The Baby Dragon Only Wants To Live Alone With The Princess",
+      "body": "The Baby Dragon Only Wants To Live Alone With The Princess sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-baby-dragon-only-wants-to-live-alone-with-the-princess",
+      "ts": 1797686140291,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODAwNi8wMjM1ZjA2YS1kNmRkLTRhYjktODJlYi0xMTlkMzAwYTYzYjcva29taWstdGhlLWJhYnktZHJhZ29uLW9ubHktd2FudHMtdG8tbGl2ZS1hbG9uZS13aXRoLXRoZS1wcmluY2Vzcy0yMjF4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d1eda7a293",
       "type": "komik",
       "title": "Komik baru: Global Job Change: Starting With the Hidden Class Necromancer Lord",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/lamune-sub-indo",
       "ts": 1797609941194,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOTYwMDg3YjhkZTMxYjM3NzY1MGUzNzkud2VicA&s=rHboQhVzgI6shWF4aVvWcBhi-DLtlM_u",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ede1b6a98a",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: Zuizhong Ji",
-      "body": "Xingchen Bian: Zuizhong Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-zuizhong-ji-ona-sub-indo",
-      "ts": 1797609939360,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjZkYjVhN2JmOGJjYjc5MGNkNWUwMzAud2VicA&s=GnISzweEoOzHP1jywgWs_XGbMzU_C_xs",
       "tag": "Anime baru"
     }
   ],
