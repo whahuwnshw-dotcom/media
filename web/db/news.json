@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c5918d5d1b",
+      "type": "komik",
+      "title": "Komik baru: Mechanic: Slayer",
+      "body": "Mechanic: Slayer sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/mechanic-slayer",
+      "ts": 1797663339929,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MjQ5My83OTEyZGVhZS03NzM0LTRmNDYtYjE2OS1lZmUzMTZmZTVhNTcva29taWstbWVjaGFuaWMtc2xheWVyLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8bc0a88f65",
       "type": "komik",
       "title": "Komik baru: Starting The Villainess Life With 0 Gold",
@@ -5088,17 +5098,6 @@
       "ts": 1797597342116,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c723c2b497",
-      "type": "donghua",
-      "title": "Donghua baru: Dao of the Bizarre Immortal Episode 05 Subtitle Indonesia",
-      "body": "Dao of the Bizarre Immortal Episode 05 Subtitle Indonesia Episode 05 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/dao-of-the-bizarre-immortal-episode-05-subtitle-indonesia",
-      "ts": 1797597340361,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Dao-of-the-Bizarre-Immortal-scaled.webp",
-      "tag": "Donghua",
-      "ep": "Episode 05"
     }
   ],
   "seen": {
