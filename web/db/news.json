@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7adb219200",
+      "type": "donghua",
+      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
+      "body": "Ze Tian Ji (Way of Choices) Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2632",
+      "ts": 1797684942003,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "7808c2e409",
       "type": "anime",
       "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo! 3: BONUS STAGE",
@@ -5063,16 +5074,6 @@
       "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
       "ts": 1797608750812,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7a953fbf55",
-      "type": "anime",
-      "title": "Anime baru: BURN-UP EXCESS",
-      "body": "BURN-UP EXCESS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/burn-up-excess-sub-indo",
-      "ts": 1797608749013,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOGQ0NWJmNzI2NGJmNWFlNDY0YzNmYmYud2VicA&s=odnqpF5oANZI9AW-dpYM7UmcF7n0DLfw",
       "tag": "Anime baru"
     }
   ],
