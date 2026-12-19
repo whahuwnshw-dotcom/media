@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8bc0a88f65",
+      "type": "komik",
+      "title": "Komik baru: Starting The Villainess Life With 0 Gold",
+      "body": "Starting The Villainess Life With 0 Gold sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/starting-the-villainess-life-with-0-gold",
+      "ts": 1797663338287,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MTQyMi9hZjY1YmVhMi00ODdlLTRjODAtODBkYi1hNjlmZWM5MGM2YjYva29taWstc3RhcnRpbmctdGhlLXZpbGxhaW5lc3MtbGlmZS13aXRoLTAtZ29sZC0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "2df362adca",
       "type": "anime",
       "title": "Anime baru: Akiba-chan",
@@ -5089,17 +5099,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Dao-of-the-Bizarre-Immortal-scaled.webp",
       "tag": "Donghua",
       "ep": "Episode 05"
-    },
-    {
-      "id": "80a357c52b",
-      "type": "anime",
-      "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
-      "body": "Hyouken no Majutsushi ga Sekai wo Suberu II Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2773",
-      "ts": 1797597053862,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
