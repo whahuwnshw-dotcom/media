@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6dc519f910",
+      "type": "anime",
+      "title": "Anime baru: Yuan Zun",
+      "body": "Yuan Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-zun-ona-sub-indo",
+      "ts": 1797724239061,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGZkMDRjZGM1YTgxNWFlYWI1OGI3N2Eud2VicA&s=B4P2jR1WYD9xELREA8ZIR3eJG6GWn_gN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f7be7a9caa",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5109,17 +5119,6 @@
       "ts": 1797653135687,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGEyNjU2MmEzNjAyZjY1ODQ4YzVkOGMud2VicA&s=YsQP7F3x_l9xKp5PFP9z1wSDTgtgEIn8",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ac113d05a3",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu",
-      "body": "Tian Guan Cifu Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3682",
-      "ts": 1797652854219,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651037808-qs9cejvw.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
