@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "83baa5806e",
+      "type": "anime",
+      "title": "Anime baru: 4-ju Aein",
+      "body": "4-ju Aein sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/4-ju-aein-ona-sub-indo",
+      "ts": 1797652535165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2IwYmZiZDIxZWI2YzFkM2ViYTEyM2Uud2VicA&s=mq0ciTMIM7vAb8G0DY_EJH56CHx_CKWD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "39573ee36a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/tsuihousha-shokudou-e-youkoso-sub-indo",
       "ts": 1797593735860,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MWYxM2M4M2UzZDBiMzk4N2I0N2RkYjEuanBn&s=OOYX7LvGzg2P0PnxQyjSPcrq6_41mKsi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b82398d82",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797593448138,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
