@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eb71b97ef1",
+      "type": "anime",
+      "title": "Anime baru: Cuticle Tantei Inaba",
+      "body": "Cuticle Tantei Inaba sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cuticle-tantei-inaba-sub-indo",
+      "ts": 1797643539457,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWJjOTVlN2I5NjQxNzUzY2NhOWNiYmMud2VicA&s=xZxlgjV-bj0cluFzO1zc26h95gfO9CqT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca9ab6c9b1",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/circlet-princess-sub-indo-episode-1-12-end",
       "ts": 1797587143373,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzY5MTI2ODVkYmM5N2E1MTgyNTUxNTkuanBn&s=6udTEqWkfHV1l1WvGJ0BNi-pAJDw9c2T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d572a09fda",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam GQuuuuuuX",
-      "body": "Kidou Senshi Gundam GQuuuuuuX sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-gquuuuuux-sub-indo",
-      "ts": 1797587141550,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzFhYTljMDFjMGFiMDViNGJkNjIxNDMuanBn&s=otxZl12ssWd5rRqmjQryqhctog-qZ_dQ",
       "tag": "Anime baru"
     }
   ],
