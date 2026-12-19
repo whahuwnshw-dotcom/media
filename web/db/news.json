@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f74c03379e",
+      "type": "donghua",
+      "title": "Donghua baru: Shanhe Jian Xin",
+      "body": "Shanhe Jian Xin Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3702",
+      "ts": 1797722146548,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "5d2bd63ff6",
       "type": "anime",
       "title": "Anime baru: Yuan Zun",
@@ -5109,16 +5120,6 @@
       "href": "/anime-indo/n/kimi-wo-aisuru-ki-wa-nai-to-itta-jiki-koushaku-sama-ga-naze-ka-dekiai-shitekimasu-sub-indo",
       "ts": 1797651938058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2M5OThkZTNlNGNjYmU4YmZjNTMyMTgud2VicA&s=BHIxHPFXRM1wPcEH60AW3YQq-FRZFYiZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "38fcca2263",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797651338617,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
     }
   ],
