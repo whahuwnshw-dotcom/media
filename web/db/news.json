@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bafc763eed",
+      "type": "anime",
+      "title": "Anime baru: Yasuke",
+      "body": "Yasuke sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yasuke-sub-indo",
+      "ts": 1797651336878,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwNWY0NDA4NjEyNDExMjg1YzZiNzIucG5n&s=XQCWWx-ZPIxRvej-5uVnptBjLHXB36Ug",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d718fb6ea",
       "type": "anime",
       "title": "Anime baru: Da Xia Qing Shang Gong",
@@ -5079,15 +5089,6 @@
       "href": "/anime-indo/n/wind-breaker-season-2-sub-indo",
       "ts": 1797592541392,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzY2NjcyYTE3MTllYmI5NTdhMzg2OTAuanBn&s=Yfjve40RnCG5Dkh9BvE5pgCamShd3XCN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "452ac826dc",
-      "type": "anime",
-      "title": "Anime baru: 9 Rulers Crown",
-      "body": "9 Rulers Crown sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/9-rulers-crown-sub-indo",
-      "ts": 1797592124765,
       "tag": "Anime baru"
     }
   ],
