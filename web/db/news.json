@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a26e79a56",
+      "type": "komik",
+      "title": "Komik baru: Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rash",
+      "body": "Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rashii sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/gakkou-de-yuumei-na-sandai-bishoujo-no-akogare-wa-ninki-model-no-josou-shita-ore-rashii",
+      "ts": 1797701741633,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAwOC8yOGI1N2YzNC0wNzRkLTRhOGMtODAyOC1jMzg5OGY0OWMxNzkva29taWstZ2Fra291LWRlLXl1dW1laS1uYS1zYW5kYWktYmlzaG91am8tbm8tYWtvZ2FyZS13YS1uaW5raS1tb2RlbC1uby1qb3NvdS1zaGl0YS1vcmUtcmFzaGlpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d07d4b3ad7",
       "type": "komik",
       "title": "Komik baru: Inakamono no Ossan wa Mujikaku ni Musou Suru: Tatta Hitori de Monban o Shitetara, Itsuno",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797624051443,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c090a5572f",
-      "type": "anime",
-      "title": "Anime baru: Xue Yu Xin",
-      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
-      "ts": 1797624049647,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
       "tag": "Anime baru"
     }
   ],
