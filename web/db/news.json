@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "69727bbf34",
+      "type": "anime",
+      "title": "Anime baru: Detroit Metal City",
+      "body": "Detroit Metal City sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/detroit-metal-city-ova-sub-indo",
+      "ts": 1797642940025,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDlmYTQ5NDYwMzNkNzk3MWUwZjgxNjMud2VicA&s=spvJ2W788HtPv_n1p9rR3vWSFA0w3BfE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a1145fb8a",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia 4",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/oideyo-mahou-shoujo-mura-fuhou-senkyo-sub-indo",
       "ts": 1797587139762,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzc3YTFmZGNiMDdiZmZmNjI1YmVhZTAud2VicA&s=PEWdXJqznn8H9AaHh3kkGO2-FpESXEid",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "65076147f6",
-      "type": "anime",
-      "title": "Anime baru: JoJo no Kimyou na Bouken: Adventure",
-      "body": "JoJo no Kimyou na Bouken: Adventure sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-adventure-sub-indo",
-      "ts": 1797586842436,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjZhOWNhYzJlNWM3OWFhY2RjYzc1NTIuanBn&s=bcI6xbG6WzrcvMhpPtW1hrriiBhBdBA3",
       "tag": "Anime baru"
     }
   ],
