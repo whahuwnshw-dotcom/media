@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dc7bbb8f7d",
+      "type": "komik",
+      "title": "Komik baru: My Dearest Nemesis",
+      "body": "My Dearest Nemesis sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/my-dearest-nemesis",
+      "ts": 1797685537304,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MzEyMy9jOGQ2MGFiMy01ZmQ3LTQxOTgtYmYxNy1kOWM1MDgyOGUwM2Eva29taWstbXktZGVhcmVzdC1uZW1lc2lzLmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c1b12d7b25",
       "type": "komik",
       "title": "Komik baru: Killer Peter",
@@ -5063,17 +5073,6 @@
       "ts": 1797609336699,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1ae6f630b0",
-      "type": "donghua",
-      "title": "Donghua baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3673",
-      "ts": 1797609048165,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
