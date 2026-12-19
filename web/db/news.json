@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aef4eee0e1",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797658535259,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca6ce252c4",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia",
@@ -5093,16 +5103,6 @@
       "ts": 1797596141697,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzVmZjFjZDgzNjI0ZDljMzk4ZWYwOGIuanBn&s=zFD6boPOp4LChwzSvGcXmCe2ZXrIhN3a",
       "tag": "Anime baru"
-    },
-    {
-      "id": "91284102a5",
-      "type": "komik",
-      "title": "Komik baru: Owari no Seraph",
-      "body": "Owari no Seraph sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/owari-no-seraph",
-      "ts": 1797596140010,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzUzNDgyL2RiOGE1MDU5LTU4NjQtNGNiYi1hY2E0LTMyYzk2ODkyNGJlOC9rb21pay1vd2FyaS1uby1zZXJhcGgtMjAzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
