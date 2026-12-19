@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0849823b1b",
+      "type": "donghua",
+      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
+      "body": "Ze Tian Ji (Way of Choices) Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2632",
+      "ts": 1797684637605,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "e70a5023ef",
       "type": "donghua",
       "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
@@ -5062,16 +5073,6 @@
       "href": "/komik/717088-dark-and-light-martial-emperor",
       "ts": 1797608744802,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NzU4My8yZWQyZDA5Ny1iZTBlLTQwNGMtYTM1OS0zOWY2NzJkYWEzOWUva29taWstZGFyay1hbmQtbGlnaHQtbWFydGlhbC1lbXBlcm9yLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9b34e05986",
-      "type": "komik",
-      "title": "Komik baru: Absolute Domination at Level 0 with My Analysis Skill",
-      "body": "Absolute Domination at Level 0 with My Analysis Skill sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/absolute-domination-at-level-0-with-my-analysis-skill",
-      "ts": 1797608743109,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstU2Fpa3lvdS1uby1MZXZlbC0wLUthaXNla2ktU3VraXJ1LWRlLUthbnplbi1NdXNvdS0yMjd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
