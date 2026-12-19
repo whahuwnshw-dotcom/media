@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "521fe4eeae",
+      "type": "anime",
+      "title": "Baru tayang: Uchi no Otouto-domo ga Sumimasen",
+      "body": "Uchi no Otouto-domo ga Sumimasen Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2510",
+      "ts": 1797681652571,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1783170827800-vs8z6xnw.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 24"
+    },
+    {
       "id": "b2a13b3863",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5063,16 +5074,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "214815dbdf",
-      "type": "anime",
-      "title": "Anime baru: Crayon Shin-chan Gaiden: Alien vs. Shinnosuke",
-      "body": "Crayon Shin-chan Gaiden: Alien vs. Shinnosuke sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/crayon-shin-chan-gaiden-alien-vs-shinnosuke-ona-sub-indo",
-      "ts": 1797607541658,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTM2MzQ4Y2M1ZDFiZGRkOTY5Y2YzMTUud2VicA&s=faCAFF_9_kg35y17NfELR9zTJlU4r2TA",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
