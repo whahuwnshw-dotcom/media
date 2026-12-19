@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f46468774",
+      "type": "anime",
+      "title": "Anime baru: A Good Day to Ascend",
+      "body": "A Good Day to Ascend sudah tersedia, tonton sekarang!",
+      "href": "/anime/a-good-day-to-ascend-2449xn",
+      "ts": 1797674742373,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDI2MC1tMmZnNU93ZHV3U3QuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a4abbd0cc",
       "type": "anime",
       "title": "Anime baru: BURN THE WITCH",
@@ -5072,17 +5082,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797604296-2649-PenWk0_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 1"
-    },
-    {
-      "id": "5dd9feefff",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu",
-      "body": "Feng Ling Yu Xiu Episode 4 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3669",
-      "ts": 1797604541920,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
