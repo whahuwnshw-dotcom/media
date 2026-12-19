@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f3752348cf",
+      "type": "film",
+      "title": "Film baru: The End of Oak Street",
+      "body": "The End of Oak Street Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3659",
+      "ts": 1797670244699,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797577478313-9hlzvob9.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "5edb5a126e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5073,16 +5084,6 @@
       "href": "/anime-indo/n/kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo-season-2-sub-indo",
       "ts": 1797602452559,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNzU1OTI0NjkxNTY2MTgzZWZiZWNkZjEuanBn&s=IlyeqxRDFGv1QYTNKlZZ8QZhLOZIxAcD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "184df71a5a",
-      "type": "anime",
-      "title": "Anime baru: Ingress",
-      "body": "Ingress sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ingress-ona-sub-indo",
-      "ts": 1797602450553,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMDNjMTY5MmY0NThiOWVhNTlkOTU4Yjcud2VicA&s=5T-JYWM3DP_PMASLfzoGAMKWa2z2iQ4e",
       "tag": "Anime baru"
     }
   ],
