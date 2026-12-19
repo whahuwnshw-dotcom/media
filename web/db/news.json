@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9329a17543",
+      "type": "film",
+      "title": "Film baru: Yang Lain Boleh Hilang Asal Kau Jangan",
+      "body": "Yang Lain Boleh Hilang Asal Kau Jangan Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3660",
+      "ts": 1797675937488,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797577851005-ypg1s7dh.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "ed33cf4668",
       "type": "anime",
       "title": "Anime baru: Aru Tabibito no Nikki",
@@ -5070,17 +5081,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797605305-8430-MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "20c2933249",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu",
-      "body": "Feng Ling Yu Xiu Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3669",
-      "ts": 1797605441371,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
