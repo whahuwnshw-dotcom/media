@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3761586523",
+      "type": "donghua",
+      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
+      "body": "Ze Tian Ji (Way of Choices) Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2632",
+      "ts": 1797684038044,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "a065933033",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5062,16 +5073,6 @@
       "href": "/anime-indo/n/cardfight-vanguard-divinez-deluxe-hen-sub-indo",
       "ts": 1797608450021,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMGYyYjhmNmNiOTdlMWExMmQ4Zjc0ZGYud2VicA&s=mClD9ltta0Mht_1m_2cJEYsApt7EmcKr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c6dd47612",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797608448209,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
