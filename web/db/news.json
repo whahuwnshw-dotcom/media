@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e07c084ac3",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun 2nd Season",
+      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
+      "ts": 1797708642478,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4f37a17e7f",
       "type": "drama",
       "title": "Drama baru: Diusir ibu, diselamatkan ibu tiri",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
       "ts": 1797631536007,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "12544819d0",
-      "type": "anime",
-      "title": "Anime baru: Fate/EXTRA Last Encore",
-      "body": "Fate/EXTRA Last Encore sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fate-extra-last-encore-sub-indo",
-      "ts": 1797631248836,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODI1MDViYzVhYjhjOWRjM2QyNjFlNDcud2VicA&s=3OBf5v5Akva7tA4IjaMOhqJ_2XRRLk53",
       "tag": "Anime baru"
     }
   ],
