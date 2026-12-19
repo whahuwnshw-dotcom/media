@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0987c26aa1",
+      "type": "anime",
+      "title": "Anime baru: FLCL Progressive",
+      "body": "FLCL Progressive sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/flcl-progressive-sub-indo",
+      "ts": 1797721538363,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWQ5NWNjMmY4YzE1MmVkYTZhZjYyZjIud2VicA&s=AH2yBwKxozJ9c7nPKmHswaQfpWv0Gr6b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dbb5b75391",
       "type": "anime",
       "title": "Baru tayang: #Zombie Sagashitemasu",
@@ -5108,16 +5118,6 @@
       "href": "/anime-indo/n/ameiro-cocoa-rainy-color-e-youkoso-sub-indo",
       "ts": 1797650740207,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYzg2NTY0ZTRlODJjYmQ1MjFhNDFjMjYud2VicA&s=oVG4d6ODncz5TAjqQ069U9h22v4mYgSF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ffde9cbc77",
-      "type": "anime",
-      "title": "Anime baru: High School DxD HERO",
-      "body": "High School DxD HERO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/high-school-dxd-hero-sub-indo",
-      "ts": 1797650738527,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE2ZjI2ZmYzNWY4MTYwZDA3YWIzZjguanBn&s=L-OJ_Boovr7Ab0xuXFwLlGT1SiM08Bq-",
       "tag": "Anime baru"
     }
   ],
