@@ -576,5 +576,19 @@
     "from": "admin-master",
     "text": "@KomikBot haj",
     "at": 1797676647951
+  },
+  {
+    "id": "mxua9n4eb9he",
+    "from": "bot-komik",
+    "text": "Hai! Ada yang bisa saya bantu? Kalau kamu suka anime dengan tema tertentu atau genre tertentu, kasih tahu aja ya!",
+    "at": 1797676658510,
+    "reply": {
+      "id": "mxua9ez3b1dn",
+      "from": "admin-master",
+      "text": "@KomikBot haj"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
