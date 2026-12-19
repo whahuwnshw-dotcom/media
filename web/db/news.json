@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ffde9cbc77",
+      "type": "anime",
+      "title": "Anime baru: High School DxD HERO",
+      "body": "High School DxD HERO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/high-school-dxd-hero-sub-indo",
+      "ts": 1797650738527,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE2ZjI2ZmYzNWY4MTYwZDA3YWIzZjguanBn&s=L-OJ_Boovr7Ab0xuXFwLlGT1SiM08Bq-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5a002ad41b",
       "type": "donghua",
       "title": "Donghua baru: Beyond Time’s Gaze Episode 53 Subtitle Indonesia",
@@ -5079,16 +5089,6 @@
       "href": "/anime-indo/n/xing-yuan-zhi-zhu-ona-sub-indo",
       "ts": 1797591652989,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWZkMWU3M2QyMGNkZTAxMWJkZDNiNzMud2VicA&s=AfLa4dHKkbOxxVqZOeOwtpK3selaRBrA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8316a5b67f",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797591651103,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
