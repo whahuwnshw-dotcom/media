@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "326e4f1869",
+      "type": "anime",
+      "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
+      "body": "Xin Yichang Shengwu Jianwen Lu: Xu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
+      "ts": 1797666935954,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODdmOWEwYmExNzRiNDU3N2JmM2FhMDIud2VicA&s=b_TF6qrYMsXLWTTDn6MnTrAw8tmDnq8U",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24340d853a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5078,17 +5088,6 @@
       "ts": 1797599739109,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8e022c8a1d",
-      "type": "drama",
-      "title": "Drama baru: Tantara Episode 10",
-      "body": "Tantara Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.tantara",
-      "ts": 1797599443655,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
