@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4bfc287d9e",
+      "type": "anime",
+      "title": "Anime baru: Highschool Aurabuster: Hikari no Mezame",
+      "body": "Highschool Aurabuster: Hikari no Mezame sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/highschool-aurabuster-hikari-no-mezame-ova-sub-indo",
+      "ts": 1797716438749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNzhlYmQ0MTI3NjdlMjJjZTQ0MmM3MjEud2VicA&s=54cBEJ72UkWPC8hN3MzOSwqQY67JaBPX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da8b01a7c0",
       "type": "donghua",
       "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/gd-men-sub-indo",
       "ts": 1797640244338,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmVjZjVhMTZhYzA4OWZmZjMwMTM5NTYud2VicA&s=GLVj6GJnx5fgN5xOA7OclnwiF6WC7N2T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "27237febce",
-      "type": "anime",
-      "title": "Anime baru: Ginga Eiyuu Densetsu: Die Neue These - Kaikou",
-      "body": "Ginga Eiyuu Densetsu: Die Neue These - Kaikou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ginga-eiyuu-densetsu-die-neue-these-kaikou-sub-indo",
-      "ts": 1797639935788,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjIxZTllOWFiNzMyZDNmMzQ5NjZmY2Iud2VicA&s=wFS2U0R71gQ-XunaqsSYTerZMosACxEJ",
       "tag": "Anime baru"
     }
   ],
