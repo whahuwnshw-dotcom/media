@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d14b75d2fb",
+      "type": "anime",
+      "title": "Baru tayang: Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "body": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2816",
+      "ts": 1797699661961,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789908838471-p97krlo0.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "7cafe80723",
       "type": "anime",
       "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5068,16 +5079,6 @@
       "href": "/anime-indo/n/omiai-aite-wa-oshiego-tsuyoki-na-mondaiji-sub-indo",
       "ts": 1797621810307,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjgxMTZlOTNmMWZiZjFlOTVhMmM0Y2Eud2VicA&s=utKKNXWeg6jAJdQDgfVuApHOthF2E8uL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "093bbd89f7",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797621642540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
