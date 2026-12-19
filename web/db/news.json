@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8c622df63f",
+      "type": "anime",
+      "title": "Anime baru: Glass no Kamen: Sen no Kamen wo Motsu Shoujo",
+      "body": "Glass no Kamen: Sen no Kamen wo Motsu Shoujo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/glass-no-kamen-sen-no-kamen-wo-motsu-shoujo-ova-sub-indo",
+      "ts": 1797694244560,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzc4YTA2ZjgzYTExMmUwOGI2NzU2ZDIud2VicA&s=vrhu3om1kZrZc8K9rmk1wx-YU4ydAbbU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11e3f72681",
       "type": "anime",
       "title": "Anime baru: Beyond Time's Gaze 2",
@@ -5056,17 +5066,6 @@
       "ts": 1797615939170,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTU1YjYyYTBkZTMwOTk1NGQzOGY1NzMuanBn&s=nMoa-7qtJfJxY8PgG3ht6d0Z1QOX9VMy",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e775c48fe8",
-      "type": "drama",
-      "title": "Drama baru: Just Makeup Season 2 Episode 9",
-      "body": "Just Makeup Season 2 Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.just-makeup-season-2",
-      "ts": 1797615650427,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795871229-1222-MV5BM2IwZmIwY2UtODBmYy00M2QyLTg4OTItMjI5M2ExYWFiZGM5XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
