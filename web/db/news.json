@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54a7530f19",
+      "type": "anime",
+      "title": "Anime baru: Comic Party Specials",
+      "body": "Comic Party Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/comic-party-specials-special-sub-indo",
+      "ts": 1797672935238,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjE5OGJmYzM1Y2ZmNGQ4NDg4MjhlOTgud2VicA&s=osoHCk-QX7Jd9UDqsxR08-LhgNKR3Bp_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a10223de1a",
       "type": "drama",
       "title": "Drama baru: Office Workers Season 3 Episode 10 END",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797603644819,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "696e42b929",
-      "type": "anime",
-      "title": "Anime baru: Kanchigai no Atelier Meister: Eiyuu Party no Moto Zatsuyougakari ga, Jitsu wa Sentou Iga",
-      "body": "Kanchigai no Atelier Meister: Eiyuu Party no Moto Zatsuyougakari ga, Jitsu wa Sentou Igai ga SSS Rank Datta to Iu Yoku Aru Hanashi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kanchigai-no-atelier-meister-eiyuu-party-no-moto-zatsuyougakari-ga-jitsu-wa-sentou-igai-ga-sss-rank-datta-to-iu-yoku-aru-hanashi-sub-indo",
-      "ts": 1797603642994,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOTA0NDI5NWYwOGIwOTdhNWM0ZTIwNmEucG5n&s=HeVc1xGNbTHqmEZKHvvyUhBDxXNUhYeI",
       "tag": "Anime baru"
     }
   ],
