@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ca7a24d17",
+      "type": "anime",
+      "title": "Anime baru: Kishin Heidan",
+      "body": "Kishin Heidan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kishin-heidan-ova-sub-indo",
+      "ts": 1797659146022,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZGI4MzM5YTFjZWNiNDNlMzIyMzYzNzkud2VicA&s=rAjNyA_VVQbU6REr7EfhSctvtD2QxvMv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "484dea627f",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia",
@@ -5092,17 +5102,6 @@
       "ts": 1797596437041,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMWY1Yzg2ZWM0ZDI2ZTMwNTZmMGI0MDQud2VicA&s=bg11BRiQg1gU_VKXao9uPDZBqSzCMiRc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7d698c7ca9",
-      "type": "donghua",
-      "title": "Donghua baru: Wan Ren Zhi Shang",
-      "body": "Wan Ren Zhi Shang Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3666",
-      "ts": 1797596147212,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
