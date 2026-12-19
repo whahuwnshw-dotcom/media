@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a2d2bd01ff",
+      "type": "anime",
+      "title": "Anime baru: Green Legend Ran",
+      "body": "Green Legend Ran sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/green-legend-ran-ova-sub-indo",
+      "ts": 1797716136167,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTJiNDM2MjQ3MjE1MjYyYmQ4ZTFlOTQud2VicA&s=FnD4lgBviqpgBNB0L0kILWnkf_pHvzHu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "39ae7318c1",
       "type": "anime",
       "title": "Anime baru: Hyakujitsu no Bara Specials",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797639639734,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f6a072454f",
-      "type": "anime",
-      "title": "Anime baru: Tempal: Item no Chikara",
-      "body": "Tempal: Item no Chikara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tempal-item-no-chikara-sub-indo",
-      "ts": 1797639342159,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGQ5ZDM2ODA3ZjQyYTZkYzJiZTcyNjguanBn&s=h5-c3azTKKhxeJ5xwumuwsIxAqYQenGB",
       "tag": "Anime baru"
     }
   ],
