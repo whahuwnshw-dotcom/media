@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "683575a622",
+      "type": "komik",
+      "title": "Komik baru: Saijaku Kizoku ni Tensei Shita node Akuyaku-tachi wo Atsumetemita",
+      "body": "Saijaku Kizoku ni Tensei Shita node Akuyaku-tachi wo Atsumetemita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/saijaku-kizoku-ni-tensei-shita-node-akuyaku-tachi-wo-atsumetemita",
+      "ts": 1797703254263,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxNy9mODU4NzcwNi1jZDMxLTQ3NzEtYWVhMi1lNTVmY2Q4ZDEwZmQva29taWstc2FpamFrdS1raXpva3UtbmktdGVuc2VpLXNoaXRhLW5vZGUtYWt1eWFrdS10YWNoaS13by1hdHN1bWV0ZW1pdGEtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "854b0086c8",
       "type": "komik",
       "title": "Komik baru: Scramble Recipe",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/fugou-keiji-balanceunlimited-sub-indo",
       "ts": 1797625536124,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDRhMmI1ZTE2YzNiNmE3YjE2MWZiZTkucG5n&s=Ty8WF0Tv3qcoqlRNsXiHThZOACjC0Ib5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b09261b673",
-      "type": "anime",
-      "title": "Anime baru: Mahoutsukai Precure!! MIRAI DAYS",
-      "body": "Mahoutsukai Precure!! MIRAI DAYS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahoutsukai-precure-mirai-days-sub-indo",
-      "ts": 1797625242586,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjdjOWVhYmNmM2YyZGMyNTJkNmM5ZDcud2VicA&s=Hkqn-oqSBrNupdAaZbdLiOMB-CvX0Ack",
       "tag": "Anime baru"
     }
   ],
