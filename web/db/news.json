@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ca438d6b84",
+      "type": "donghua",
+      "title": "Donghua baru: Shanhe Jian Xin",
+      "body": "Shanhe Jian Xin Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3702",
+      "ts": 1797721843221,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "25599e6df6",
       "type": "anime",
       "title": "Anime baru: Bu Mie Shen Wang",
@@ -5108,16 +5119,6 @@
       "href": "/anime-indo/n/yasuke-sub-indo",
       "ts": 1797651336878,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwNWY0NDA4NjEyNDExMjg1YzZiNzIucG5n&s=XQCWWx-ZPIxRvej-5uVnptBjLHXB36Ug",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4d718fb6ea",
-      "type": "anime",
-      "title": "Anime baru: Da Xia Qing Shang Gong",
-      "body": "Da Xia Qing Shang Gong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-xia-qing-shang-gong-ona-sub-indo",
-      "ts": 1797651335069,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYjI0MDU3ZGEzMmIyZjIyZjdlYWU0ODQud2VicA&s=B6pF-YxjsYAgRnqbpH-voyhWoIVQcQj5",
       "tag": "Anime baru"
     }
   ],
