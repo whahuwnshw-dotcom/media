@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0115172bf",
+      "type": "anime",
+      "title": "Anime baru: Black Jack",
+      "body": "Black Jack sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-jack-ova-sub-indo",
+      "ts": 1797646841824,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjNiYTE2MzM4OTJiNTFhNDhkZTFkMDYud2VicA&s=j9g6aM3Ef6WW_xuA9Lmbc5ioBBHO_5NX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "642c5810b3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797589846769,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4729b36213",
-      "type": "anime",
-      "title": "Anime baru: Magical Canan",
-      "body": "Magical Canan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/magical-canan-sub-indo",
-      "ts": 1797589535426,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTM1NGU1NDhiZjlkOGJhMmMxNGI0ZDIud2VicA&s=RPBFBTpZpg-wbCJVrxAN-n_LD9ovt4Zx",
       "tag": "Anime baru"
     }
   ],
