@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b387c13138",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 7 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797717040951,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 7"
+    },
+    {
       "id": "6e8ba23dab",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5088,16 +5099,6 @@
       "href": "/anime-indo/n/ef-a-tale-of-melodies-sub-indo",
       "ts": 1797641735829,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDA5MmZlY2E5NmJjMGJjNjdkYzcxZGMud2VicA&s=7BD0FjkPKVbmK03XS69Iu5GBpO5zKuXa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "024a958d21",
-      "type": "anime",
-      "title": "Anime baru: EX-ARM",
-      "body": "EX-ARM sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ex-arm-sub-indo",
-      "ts": 1797640842139,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzIzNDg5YTUzNmM4M2U1MTE5ZGZlNzcud2VicA&s=3MfPA2o77SGi0b-PK00XgI1r8qyRiyMx",
       "tag": "Anime baru"
     }
   ],
