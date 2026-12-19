@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5239bc327c",
+      "type": "anime",
+      "title": "Anime baru: Bongchon Gaksi",
+      "body": "Bongchon Gaksi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bongchon-gaksi-sub-indo",
+      "ts": 1797656449052,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDg5ZmM0Nzc4MjdkMTAxYzk1ZmZhYzMud2VicA&s=X5ENSqVIX7SBGNeWZLj0p0_6BAcIyUOt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "17c6eec5f5",
       "type": "anime",
       "title": "Anime baru: Xinghe Zhizun",
@@ -5092,16 +5102,6 @@
       "href": "/komik/my-disciples-are-all-big-villains",
       "ts": 1797595841665,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMzYwMi82Mjg2NDNhZC0wMTA4LTQ2NjItOGRmNS01YjBhMjg2MGQ0ZjYva29taWstbXktZGlzY2lwbGVzLWFyZS1hbGwtYmlnLXZpbGxhaW5zLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c4ec3b9caa",
-      "type": "komik",
-      "title": "Komik baru: Otherworld Invasion: I’m Busy Collecting Monsters",
-      "body": "Otherworld Invasion: I’m Busy Collecting Monsters sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/otherworld-invasion-im-busy-collecting-monsters",
-      "ts": 1797595839796,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mjc4NS81OWU0N2Q0Zi0xZWJmLTQxYjUtOGMxYS1jYTc3NzhmMTYwYjEva29taWstb3RoZXJ3b3JsZC1pbnZhc2lvbi1pbS1idXN5LWNvbGxlY3RpbmctbW9uc3RlcnMtMjM2eDMxNS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
