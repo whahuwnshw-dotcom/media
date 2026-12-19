@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8a1ce8da36",
+      "type": "komik",
+      "title": "Komik baru: The Ultimate Shut-In",
+      "body": "The Ultimate Shut-In Chapter 110 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-ultimate-shut-in?src=komikstation",
+      "ts": 1797717338865,
+      "thumb": "https://komikstation.org/wp-content/uploads/2024/11/The-Ultimate-Shut-In-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 110"
+    },
+    {
       "id": "bd9ebdeb41",
       "type": "komik",
       "title": "Komik baru: The Villain Wants to Live",
@@ -5091,16 +5102,6 @@
       "href": "/anime-indo/n/koitabi-true-tours-nanto-special-sub-indo",
       "ts": 1797642335894,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2FkNTEzZjljMjg5ODQ2OTQxMTgyYmYud2VicA&s=Ru0dwqZHY_I0VwZoMJuiRecC1zqA4c3i",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "70f7509c67",
-      "type": "anime",
-      "title": "Anime baru: Uchi no Otouto-domo ga Sumimasen",
-      "body": "Uchi no Otouto-domo ga Sumimasen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uchi-no-otouto-domo-ga-sumimasen-sub-indo",
-      "ts": 1797641739739,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjg3ZTdiNzdjMzA5MzU5MzUzNGQzODMuanBn&s=XD7eBveMpKOgq1rSYRwygOv0h0CMVLsn",
       "tag": "Anime baru"
     }
   ],
