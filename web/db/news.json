@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d07d4b3ad7",
+      "type": "komik",
+      "title": "Komik baru: Inakamono no Ossan wa Mujikaku ni Musou Suru: Tatta Hitori de Monban o Shitetara, Itsuno",
+      "body": "Inakamono no Ossan wa Mujikaku ni Musou Suru: Tatta Hitori de Monban o Shitetara, Itsunomanika Saikyou ni Natteita sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/inakamono-no-ossan-wa-mujikaku-ni-musou-suru-tatta-hitori-de-monban-o-shitetara-itsunomanika-saikyou-ni-natteita",
+      "ts": 1797701739904,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxMC9kMDFlYzc2My0xNDZjLTRjYTAtOTc2Zi1jYWFiZWEwYWZlZTQva29taWstaW5ha2Ftb25vLW5vLW9zc2FuLXdhLW11amlrYWt1LW5pLW11c291LXN1cnUtdGF0dGEtaGl0b3JpLWRlLW1vbmJhbi1vLXNoaXRldGFyYS1pdHN1bm9tYW5pa2Etc2Fpa3lvdS1uaS1uYXR0ZWl0YS0yMzZ4MjM2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c90aa94768",
       "type": "anime",
       "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
       "ts": 1797624049647,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c89b460c3c",
-      "type": "anime",
-      "title": "Anime baru: Masuda Kousuke Gekijou Gag Manga Biyori GO",
-      "body": "Masuda Kousuke Gekijou Gag Manga Biyori GO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/masuda-kousuke-gekijou-gag-manga-biyori-go-sub-indo",
-      "ts": 1797624047868,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmYyNmQ5YWY2NGUyYjRiNTQyN2U2NjEud2VicA&s=RLRGbkZeOPfTBDn_zaOvkzWI2-H-Vc2J",
       "tag": "Anime baru"
     }
   ],
