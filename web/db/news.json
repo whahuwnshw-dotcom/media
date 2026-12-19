@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38fcca2263",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797651338617,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bafc763eed",
       "type": "anime",
       "title": "Anime baru: Yasuke",
@@ -5080,16 +5090,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797561593753-g41lwgng.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "b1f232fd20",
-      "type": "anime",
-      "title": "Anime baru: WIND BREAKER Season 2",
-      "body": "WIND BREAKER Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wind-breaker-season-2-sub-indo",
-      "ts": 1797592541392,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzY2NjcyYTE3MTllYmI5NTdhMzg2OTAuanBn&s=Yfjve40RnCG5Dkh9BvE5pgCamShd3XCN",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
