@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "48bb624764",
+      "type": "anime",
+      "title": "Anime baru: INTERLUDE",
+      "body": "INTERLUDE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/interlude-ova-sub-indo",
+      "ts": 1797691840420,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWU5YmVjMzJkMWY3ZDdiYWJmNGE3OWEud2VicA&s=B1BPB-etK5lmLqXX3xWJPrDJ5tVxMLHr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a6749b6ac",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5060,16 +5070,6 @@
       "href": "/anime-indo/n/girlfriend-kari-sub-indo",
       "ts": 1797614738297,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTg3NjIxZGMyYWQwNWJkNThmYzEyMzUuanBn&s=SPwIE4LB8bAMtP8l1pWt1g1wI1bIrqbO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5dd2caff7f",
-      "type": "anime",
-      "title": "Anime baru: Genshiken 2",
-      "body": "Genshiken 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/genshiken-2-sub-indo",
-      "ts": 1797614736080,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjZkNWQ3N2MyZDUwMGY4OGUwN2Y1ZjkucG5n&s=Znc9ihrnoKmvOGpCy-p4D-KANgPY2luJ",
       "tag": "Anime baru"
     }
   ],
