@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38bc49d957",
+      "type": "anime",
+      "title": "Anime baru: Senki Zesshou Symphogear XV: Senki Zesshou Shinai Symphogear",
+      "body": "Senki Zesshou Symphogear XV: Senki Zesshou Shinai Symphogear sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/senki-zesshou-symphogear-xv-senki-zesshou-shinai-symphogear-special-sub-indo",
+      "ts": 1797683740086,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTBmOWZiYjhhYzAyZjZjNWViMWZhMWQud2VicA&s=YR4kfT8kdG71lJ5VzaqYZE_W-IwQihMK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "07005889d3",
       "type": "anime",
       "title": "Anime baru: Senki Zesshou Symphogear GX: Senki Zesshou Shinai Symphogear",
@@ -5063,16 +5073,6 @@
       "ts": 1797608446537,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTIxZjVhZDZlYWY4NDc1OWU3NjRhYjk5NDI5OTJlYTIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "cf0b3b781b",
-      "type": "komik",
-      "title": "Komik baru: I’m Being Misunderstood as a Soccer Genius",
-      "body": "I’m Being Misunderstood as a Soccer Genius sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/im-being-misunderstood-as-a-soccer-genius",
-      "ts": 1797608444787,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0MjUyNS9kYmFlYmVkZi00ZGU2LTQwNDAtOThjMy01NTgxMjM3YTk4MzQva29taWstaW0tYmVpbmctbWlzdW5kZXJzdG9vZC1hcy1hLXNvY2Nlci1nZW5pdXMtMjIxeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
