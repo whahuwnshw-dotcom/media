@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4ecde21cf9",
+      "type": "komik",
+      "title": "Komik baru: Becoming a Legendary Ace Employee",
+      "body": "Becoming a Legendary Ace Employee sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/682352-becoming-a-legendary-ace-employee",
+      "ts": 1797685251074,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NjYzMC85N2Y2YzM3NC0yNDE0LTRlMDAtYTdlYy1iMDAxYzIyNTY3MGMva29taWstYmVjb21pbmctYS1sZWdlbmRhcnktYWNlLWVtcGxveWVlLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8eeaf37950",
       "type": "komik",
       "title": "Komik baru: Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tataki T",
@@ -5065,16 +5075,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "0f3f069ab3",
-      "type": "anime",
-      "title": "Anime baru: Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Heal",
-      "body": "Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isshun-de-chiryou-shiteita-noni-yakutatazu-to-tsuihou-sareta-tensai-chiyushi-yami-healer-toshite-tanoshiku-ikiru-sub-indo",
-      "ts": 1797608752791,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YzQwODMxNWMyMGYxNzE2NDJjZDk0NzMuanBn&s=h7MDpRGybdkgsbvg7kD_d4iozrnz55Di",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
