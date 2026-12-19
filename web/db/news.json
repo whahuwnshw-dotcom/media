@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1237e21e41",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 16 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797719740991,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 16"
+    },
+    {
       "id": "f775706e81",
       "type": "anime",
       "title": "Anime baru: Fireball Humorous",
@@ -5101,16 +5112,6 @@
       "href": "/anime-indo/n/black-jack-ova-sub-indo",
       "ts": 1797646841824,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjNiYTE2MzM4OTJiNTFhNDhkZTFkMDYud2VicA&s=j9g6aM3Ef6WW_xuA9Lmbc5ioBBHO_5NX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "642c5810b3",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797646840078,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
