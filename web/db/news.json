@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ad537f8675",
+      "type": "film",
+      "title": "Film baru: Serangan Balik",
+      "body": "Serangan Balik Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3661",
+      "ts": 1797685851178,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797578243729-6l3vh6kl.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "6f454e616e",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5059,17 +5070,6 @@
       "ts": 1797609937313,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c5795717e5",
-      "type": "anime",
-      "title": "Baru tayang: Hotaru no Yomeiri",
-      "body": "Hotaru no Yomeiri Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2791",
-      "ts": 1797609658809,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
