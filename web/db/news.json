@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "60d53a423f",
+      "type": "anime",
+      "title": "Anime baru: Bosanimal",
+      "body": "Bosanimal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bosanimal-sub-indo",
+      "ts": 1797655244140,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjc0YTE3MGI0NDMxYzc5NDljZjljMDMud2VicA&s=Eudksm_JnNWlnmi1s0Jy0AafBNeOS4M7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c486d49a19",
       "type": "anime",
       "title": "Anime baru: Xuwu Bianjing",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/i-my-me-strawberry-eggs-sub-indo",
       "ts": 1797595542835,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDdlNmM2MmE4MWM3MjE2NjRmMmZkYjEud2VicA&s=dWl5Sj4OiNRA05_nhSX5gfEREm405Q4p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "57bbbc4ef1",
-      "type": "anime",
-      "title": "Anime baru: Xue Zhong Han Dao Xíng",
-      "body": "Xue Zhong Han Dao Xíng sudah tersedia, tonton sekarang!",
-      "href": "/anime/xue-zhong-han-dao-x-ng-zgdmxx",
-      "ts": 1797595540979,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
       "tag": "Anime baru"
     }
   ],
