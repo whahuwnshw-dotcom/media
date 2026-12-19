@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7faf76f56",
+      "type": "komik",
+      "title": "Komik baru: Sangeki",
+      "body": "Sangeki sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/sangeki",
+      "ts": 1797663935450,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMTUwOC9lOWQyZjFlNi01NjJjLTRhMmYtOGU2MS1mMzE3MGQ0NzE3M2Qva29taWstc2FuZ2VraS0yMTh4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7ba254d27e",
       "type": "anime",
       "title": "Anime baru: Wan Ren Zhi Shang",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/nazotoki-wa-dinner-no-ato-de-sub-indo",
       "ts": 1797597641907,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDk1Njg0NDA1MjQ3OGExYTdiY2RkYWUuanBn&s=Fdyyhn1kt8jJVqRhC68v_xYSWL91DFQI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "232a9d56ac",
-      "type": "anime",
-      "title": "Anime baru: Necronomico no Cosmic Horror Show",
-      "body": "Necronomico no Cosmic Horror Show sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/necronomico-no-cosmic-horror-show-sub-indo",
-      "ts": 1797597639978,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNjUxZDFjMmY1Mzk3NGJkOGQ2NjVhNWEuanBn&s=PMe10eh0cNNNJURpCEniAR_xPGwKICCV",
       "tag": "Anime baru"
     }
   ],
