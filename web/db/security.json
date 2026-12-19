@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1797708683661,
+      "ip": "114.79.4.253",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/anime-indo",
+        "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36",
+        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.4.253"
+      }
+    },
+    {
       "t": 1797708793055,
       "ip": "114.79.4.253",
       "dev": "abeca1f9fc1c009a63371c5cda161094",
@@ -9919,40 +9949,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "54.159.118.145"
-      }
-    },
-    {
-      "t": 1797678839564,
-      "ip": "114.79.5.113",
-      "dev": "abeca1f9fc1c009a63371c5cda161094",
-      "site": "komik2-ten.vercel.app",
-      "path": "episode/s5.41000110318/1",
-      "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Geck",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "valid",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "ref": "https://komik2-ten.vercel.app/drama/watch/s5.41000110318/1",
-        "ver": "3",
-        "ses": "mxucmy66.9b7…(58)",
-        "sesExp": 1797680638590,
-        "dv": "abeca1f9…(32)",
-        "ua": "Mozilla/5.0 (Linux; Android 13; Infinix X6528B Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36",
-        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.5.113"
       }
     }
   ],
