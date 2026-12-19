@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b639a0d5c",
+      "type": "anime",
+      "title": "Anime baru: Danshi Koukousei no Nichijou Specials",
+      "body": "Danshi Koukousei no Nichijou Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/danshi-koukousei-no-nichijou-specials-special-sub-indo",
+      "ts": 1797697849802,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDdiZGI4NjFlZTc1ZTE4ZjgyNGNkODEud2VicA&s=hlql_HIAKxcFnQ1MDc29N5Ff39k3Yp1D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0b778e084b",
       "type": "komik",
       "title": "Komik baru: Surviving as a PD Idol",
@@ -5058,16 +5068,6 @@
       "ts": 1797618941180,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjM3ZGJjOGIzYTg5N2RiZGYwNWM4MzYud2VicA&s=Ii3N6WvRIuCPF5r7M4fgpgYHHMQTFU68",
       "tag": "Anime baru"
-    },
-    {
-      "id": "dbe14e49c0",
-      "type": "komik",
-      "title": "Komik baru: The Ordinary Lawyer’s Subspace",
-      "body": "The Ordinary Lawyer’s Subspace sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/107701-the-ordinary-lawyers-subspace",
-      "ts": 1797618939506,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM2NDA1Ni85NzBkZDhmOC1lY2Y4LTRiODYtYjM4Ny0wODljNWVhOWJkNWEva29taWstdGhlLW9yZGluYXJ5LWxhd3llcnMtc3Vic3BhY2UtMjIxeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
