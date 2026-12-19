@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd1de38b92",
+      "type": "anime",
+      "title": "Anime baru: KERORO☆",
+      "body": "KERORO☆ sudah tersedia, tonton sekarang!",
+      "href": "/anime/keroro-yq65bp",
+      "ts": 1797642644407,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjU1Ny1iNzJkQXFiVkVETzcuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8370297c52",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5079,17 +5089,6 @@
       "ts": 1797586838914,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTg5MzllYmNkZjcyM2MxZWRlNmY3OGEud2VicA&s=HBv7obGrI3y-3H9bQ9Bej1_fNaDRmOmR",
       "tag": "Anime baru"
-    },
-    {
-      "id": "72baecc264",
-      "type": "drama",
-      "title": "Drama baru: Movie Life-Size (2000) WEBDL",
-      "body": "Movie Life-Size (2000) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-life-size-2000-webdl",
-      "ts": 1797586250580,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796899586-5918-MV5BY2VmZGI2MmYtMzVlOS00MTA4LTk3MTAtOGViYWM4NzdiYjhlXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
