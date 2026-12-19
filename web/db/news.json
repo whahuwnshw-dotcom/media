@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa33dd2187",
+      "type": "anime",
+      "title": "Anime baru: Yiren Jun Moxie",
+      "body": "Yiren Jun Moxie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
+      "ts": 1797649535539,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "21f7f5120d",
       "type": "donghua",
       "title": "Donghua baru: 100.000 Years of Refining Qi Episode 404 Subtitle Indonesia",
@@ -5079,17 +5089,6 @@
       "ts": 1797591343234,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGYyOTU5ZGQ2Y2M2N2M0NmI0YzFjNTYud2VicA&s=fotdgQ-spQPpd8sVtFtGP4grUCqYGJvC",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ae52499eb3",
-      "type": "donghua",
-      "title": "Donghua baru: Huowang",
-      "body": "Huowang Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3665",
-      "ts": 1797591045610,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
