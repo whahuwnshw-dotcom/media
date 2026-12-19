@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-burn-the-witch-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-burn-the-witch-sub-indo",
+    "ep": "2",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 2",
+    "href": "/anime-indo/n/burn-the-witch-sub-indo/2",
+    "updatedAt": 1797679071786
+  },
+  {
+    "userId": "admin-master",
     "id": "last|animeindo:n2-xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
     "scope": "last",
     "key": "animeindo:n2-xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
