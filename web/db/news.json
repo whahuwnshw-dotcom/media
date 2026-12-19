@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1dd243662f",
+      "type": "anime",
+      "title": "Anime baru: Cossette no Shouzou",
+      "body": "Cossette no Shouzou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cossette-no-shouzou-ova-sub-indo",
+      "ts": 1797693644474,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTc4YjIzZTQ4M2U0ZGRjNjU5Y2M4Mjkud2VicA&s=H4bnQUxhrqgifd5XO1ddnyogRfNurJo-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a8f88529e",
       "type": "anime",
       "title": "Anime baru: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
@@ -5058,17 +5068,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793375835-9016-MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "fdfa7837ca",
-      "type": "anime",
-      "title": "Anime baru: kusuriya no hitorigoto season 3",
-      "body": "kusuriya no hitorigoto season 3 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2491",
-      "ts": 1797615646854,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
