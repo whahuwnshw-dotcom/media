@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "14977e2a7f",
+      "type": "komik",
+      "title": "Komik baru: Maou taoshita shi kaeru ka",
+      "body": "Maou taoshita shi kaeru ka sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/maou-taoshita-shi-kaeru-ka",
+      "ts": 1797685842825,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstTWFvdS10YW9zaGl0YS1zaGkta2FlcnUta2EtMS0yMjd4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7fbd2b757f",
       "type": "komik",
       "title": "Komik baru: This Young Lady Hates Being Productive!",
@@ -5063,16 +5073,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "bf0026586e",
-      "type": "anime",
-      "title": "Anime baru: Nurse Witch Komugi-chan R",
-      "body": "Nurse Witch Komugi-chan R sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nurse-witch-komugi-chan-r-sub-indo",
-      "ts": 1797609338398,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYWEwMmRjNDc0OTMxNDYwMjk0MzEwYjAud2VicA&s=73uVgZMNBBSyBiw5rr37Xev8f4-VOOjm",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
