@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f156bd48c2",
+      "type": "anime",
+      "title": "Anime baru: Kasei Yakyoku",
+      "body": "Kasei Yakyoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kasei-yakyoku-ova-sub-indo",
+      "ts": 1797711043450,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jY2JlNDc5YzNjNGE2NmNhYTlhN2QzYzEud2VicA&s=RPqqA7XQQJ_IQKKh4fRjN4V1sAK-APBp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "49dfbd52cb",
       "type": "anime",
       "title": "Anime baru: You, Fireworks, and Our Promise",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/inugami-san-to-nekoyama-san-sub-indo",
       "ts": 1797633643747,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2IyMmJkOTAxYjZhYTgwZmM3M2RhNTYuanBn&s=HYaHaCJo6msX43hmxSfqXXqp6n6mVw2O",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4d48d6e34d",
-      "type": "anime",
-      "title": "Anime baru: Baki",
-      "body": "Baki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baki-sub-indo",
-      "ts": 1797633641890,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmViYzQwMWJmZGM3YjIzNzE3Nzk4NmEuanBn&s=wOUwukc_slo7zqhc2tmIED1r1SLs2JO1",
       "tag": "Anime baru"
     }
   ],
