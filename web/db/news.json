@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "34b3ca61f9",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 23 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797711937319,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 23"
+    },
+    {
       "id": "80890a616b",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797634847606,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d0c4cbfb3",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia",
-      "body": "Yi Ren Zhi Xia sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-sub-indo",
-      "ts": 1797634845840,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWYxODMwZjM4NGU2Y2Q2ODM2YjY0NDAud2VicA&s=Dc0jKAmJl3CwH_kimODXS5l1rqkEpOHr",
       "tag": "Anime baru"
     }
   ],
