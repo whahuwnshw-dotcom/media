@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d07594941f",
+      "type": "anime",
+      "title": "Anime baru: KO Seiki Beast Sanjuushi",
+      "body": "KO Seiki Beast Sanjuushi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ko-seiki-beast-sanjuushi-ova-sub-indo",
+      "ts": 1797671135455,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDM5YjY2M2Q5OGFkZGFhMTE3YjkzMzUud2VicA&s=eLYQxIBnCLx4kwCYZ7HbXGbmVb2lFSLK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df150d0a8d",
       "type": "film",
       "title": "Film baru: Crowyokan",
@@ -5074,17 +5084,6 @@
       "ts": 1797602456688,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
       "tag": "Baru tayang",
-      "ep": "Episode 8"
-    },
-    {
-      "id": "d9d88e8664",
-      "type": "anime",
-      "title": "Anime baru: Demons' Crest",
-      "body": "Demons' Crest Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3267",
-      "ts": 1797602454546,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
-      "tag": "Anime baru",
       "ep": "Episode 8"
     }
   ],
