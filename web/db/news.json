@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2a701feef8",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797713143086,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 24"
+    },
+    {
       "id": "5dbbff837b",
       "type": "anime",
       "title": "Anime baru: Ishii Hisaichi no Nanda Kanda Gekijou",
@@ -5079,17 +5090,6 @@
       "href": "/drama/detail/s4.7719182934989968402",
       "ts": 1797636046176,
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=658cf8b9&x-expires=1797721200&x-signature=Vt%2BDevMvEqGswOEAAWrLSx6Qc9w%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 57"
-    },
-    {
-      "id": "94f08ccd7b",
-      "type": "drama",
-      "title": "Drama baru: Curi pesonaku, berubah jadi monyet",
-      "body": "Curi pesonaku, berubah jadi monyet Episode 57 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7718067877702620168",
-      "ts": 1797636044405,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/75e9532797cc40a88d3b3b28a17c9c73~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=6ab0634a&x-expires=1797721200&x-signature=Kc7bXOtXronoNRHt86b0TmXkQeU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 57"
     }
