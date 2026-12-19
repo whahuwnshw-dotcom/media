@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0b778e084b",
+      "type": "komik",
+      "title": "Komik baru: Surviving as a PD Idol",
+      "body": "Surviving as a PD Idol sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/surviving-as-a-pd-idol",
+      "ts": 1797697848102,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstVGhlLVJvZ3VlLVByb2R1Y2VyLVN1cnZpdmVzLWFzLWFuLUlkb2wtMjEyeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d044093a7a",
       "type": "komik",
       "title": "Komik baru: Sakamoto Holidays",
@@ -5057,16 +5067,6 @@
       "href": "/komik/107701-the-ordinary-lawyers-subspace",
       "ts": 1797618939506,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM2NDA1Ni85NzBkZDhmOC1lY2Y4LTRiODYtYjM4Ny0wODljNWVhOWJkNWEva29taWstdGhlLW9yZGluYXJ5LWxhd3llcnMtc3Vic3BhY2UtMjIxeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "aaa30f992e",
-      "type": "komik",
-      "title": "Komik baru: The Prince of Joseon: A One-Way Journey to America",
-      "body": "The Prince of Joseon: A One-Way Journey to America sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-prince-of-joseon-a-one-way-journey-to-america",
-      "ts": 1797618937747,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0ODAzOC82NWNiY2IwYi0wOWU5LTQyMWUtOTE5Yy0yNTg1OTQ5OTBlNTgva29taWstdGhlLXByaW5jZS1vZi1qb3Nlb24tYS1vbmUtd2F5LWpvdXJuZXktdG8tYW1lcmljYS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
