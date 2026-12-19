@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65a5cf005d",
+      "type": "anime",
+      "title": "Anime baru: Arcade Gamer Fubuki",
+      "body": "Arcade Gamer Fubuki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arcade-gamer-fubuki-ova-sub-indo",
+      "ts": 1797681937389,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzRmODNlMGE3MTBjMjU4NDNjMTQ1NDkud2VicA&s=SFm_LoKHDnhnAykR4RbZkk1VK2Skf96b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8e4ff5be2",
       "type": "anime",
       "title": "Baru tayang: Black Clover 2nd Season",
@@ -5062,16 +5072,6 @@
       "href": "/anime-indo/n/classic-stars-sub-indo",
       "ts": 1797607849847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjg3ZThmMDg3MzQwNjNkYzRjZmY2OWMud2VicA&s=wsHDfNDEvEvFAUxtoWeTiJL0sMm8SDSE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "868fdf067a",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797607846438,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
