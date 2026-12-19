@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "da8b01a7c0",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797716139216,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "a2d2bd01ff",
       "type": "anime",
       "title": "Anime baru: Green Legend Ran",
@@ -5086,16 +5097,6 @@
       "href": "/anime-indo/n/ginga-eiyuu-densetsu-die-neue-these-kaikou-sub-indo",
       "ts": 1797639935788,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjIxZTllOWFiNzMyZDNmMzQ5NjZmY2Iud2VicA&s=wFS2U0R71gQ-XunaqsSYTerZMosACxEJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44255ac62d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797639639734,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
