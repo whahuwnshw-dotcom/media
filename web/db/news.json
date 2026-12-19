@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "28b0632eac",
+      "type": "anime",
+      "title": "Anime baru: Marronnier Oukoku no Shichinin no Kishi",
+      "body": "Marronnier Oukoku no Shichinin no Kishi Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2787",
+      "ts": 1797696054305,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "569d77060d",
       "type": "anime",
       "title": "Anime baru: Gensei Shugoshin P-hyoro Ikka",
@@ -5054,16 +5065,6 @@
       "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
       "ts": 1797617446242,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "992b2b0615",
-      "type": "anime",
-      "title": "Anime baru: Chii Fuyo",
-      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chii-fuyo-sub-indo",
-      "ts": 1797617443893,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
       "tag": "Anime baru"
     }
   ],
