@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "99c7b923c6",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797672938740,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ea9ea0a97",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5075,17 +5085,6 @@
       "ts": 1797604246798,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODQ1NmI3YzY1MDVkM2UyNmMyNzdhNmMud2VicA&s=NKWO6Jar5R4Qnuv3epc0vripb_173syh",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f8472282af",
-      "type": "drama",
-      "title": "Drama baru: Liao Zhai Episode 10",
-      "body": "Liao Zhai Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.liao-zhai",
-      "ts": 1797603936484,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
