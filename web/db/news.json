@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8fddbd523",
+      "type": "anime",
+      "title": "Anime baru: Be-Bop High School",
+      "body": "Be-Bop High School sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/be-bop-high-school-ova-sub-indo",
+      "ts": 1797657039307,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzk0NjExZWRjZThkYzJkYzM5NmM1MmMud2VicA&s=eL95GCdz_lO8NmPY3hTHf-NtUoWGeMts",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5239bc327c",
       "type": "anime",
       "title": "Anime baru: Bongchon Gaksi",
@@ -5093,16 +5103,6 @@
       "ts": 1797595846901,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "75460bd032",
-      "type": "komik",
-      "title": "Komik baru: My Disciples Are All Big Villains",
-      "body": "My Disciples Are All Big Villains sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/my-disciples-are-all-big-villains",
-      "ts": 1797595841665,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMzYwMi82Mjg2NDNhZC0wMTA4LTQ2NjItOGRmNS01YjBhMjg2MGQ0ZjYva29taWstbXktZGlzY2lwbGVzLWFyZS1hbGwtYmlnLXZpbGxhaW5zLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
