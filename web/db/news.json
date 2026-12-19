@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f65d6c3f94",
+      "type": "anime",
+      "title": "Anime baru: Haite Kudasai, Takamine-san",
+      "body": "Haite Kudasai, Takamine-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haite-kudasai-takamine-san-sub-indo",
+      "ts": 1797638739377,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ0NGQwYmQ4Y2I3MWQwYjY5NWFlZjYud2VicA&s=IjhoNG0G-mxI9n9-k5sgwjF4kOXIhnlU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f8c217b225",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797585040688,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3d227033c1",
-      "type": "anime",
-      "title": "Anime baru: Durarara!!x2 Shou",
-      "body": "Durarara!!x2 Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/durararax2-shou-sub-indo",
-      "ts": 1797584739286,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYmM0MTlkNGVjNDQ5YTg5MWNmNzNhZmMucG5n&s=HxJq-RPArJwsx0rj74_AS9lK6wsmiDb0",
       "tag": "Anime baru"
     }
   ],
