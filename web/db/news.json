@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cdb0c52dee",
+      "type": "komik",
+      "title": "Komik baru: Ore Wa Benkyo Ga Shitai Dake Nanoni!",
+      "body": "Ore Wa Benkyo Ga Shitai Dake Nanoni! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/ore-wa-benkyo-ga-shitai-dake-nanoni",
+      "ts": 1797663650408,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstT3JlLVdhLUJlbmt5by1HYS1TaGl0YWktRGFrZS1OYW5vbmktMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0ed9fc0118",
       "type": "komik",
       "title": "Komik baru: The Former Absolute Supreme",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/otome-kaijuu-carameliser-sub-indo",
       "ts": 1797597345852,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjJlMmIxMDE3NTY5YjBkOTc3ZTIwYTEucG5n&s=avEWXJNel0A9c3G2gRwE9dyMh_p69UiO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b395e3ba80",
-      "type": "anime",
-      "title": "Anime baru: Ninja to Koroshiya no Futarigurashi",
-      "body": "Ninja to Koroshiya no Futarigurashi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ninja-to-koroshiya-no-futarigurashi-sub-indo",
-      "ts": 1797597344065,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmZkMTJhMTIzZDgzOGYwNGNiNWQ5YzAucG5n&s=2sD5TxMnqWYwxf8zU-w2iWHwSZrE811B",
       "tag": "Anime baru"
     }
   ],
