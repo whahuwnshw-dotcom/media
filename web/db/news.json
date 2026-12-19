@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6f454e616e",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797685849527,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d5b724502a",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5060,17 +5070,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 10"
-    },
-    {
-      "id": "777e06492d",
-      "type": "anime",
-      "title": "Baru tayang: kusuriya no hitorigoto season 3",
-      "body": "kusuriya no hitorigoto season 3 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2491",
-      "ts": 1797609656743,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
