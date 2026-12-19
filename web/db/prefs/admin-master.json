@@ -18,6 +18,6 @@
     "n3q": "1080p|"
   },
   "SRV_KOMIK": "2",
-  "DL_LIST": "[{\"id\":\"anime|/anime-indo/n/shiunji-ke-no-kodomotachi-sub-indo/1\",\"cat\":\"anime\",\"kind\":\"video\",\"title\":\"Shiunji-ke no Kodomotachi\",\"sub\":\"Episode 1\",\"href\":\"/anime-indo/n/shiunji-ke-no-kodomotachi-sub-indo/1\",\"cover\":\"/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGQ1NzJiMTVmMjY3MTgxMmQyYWI1MjAuanBn&s=K7IhtSUmADaWkFCfYGUgJ7Bt6RBcBLj5\",\"pk\":\"\",\"at\":1797596480695}]",
+  "DL_LIST": "[]",
   "METEOR": true
 }
