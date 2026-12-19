@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df83b7cec6",
+      "type": "anime",
+      "title": "Anime baru: Jibi Eopseo",
+      "body": "Jibi Eopseo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jibi-eopseo-sub-indo",
+      "ts": 1797666038040,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTMwNzQ4ZjE0NzZjZTc1MTRjOTc2ZDEud2VicA&s=XaR7oLooqe_4kTLAsmI27-q5cQL-KdHq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "98ac0264d4",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5080,17 +5090,6 @@
       "ts": 1797599440138,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2QxODViYjNkZTBhODRmZmQwZmI5ZjkuanBn&s=ftZmCM617Zds-7cmYRsIXL18plWi6ram",
       "tag": "Anime baru"
-    },
-    {
-      "id": "373a3b964a",
-      "type": "drama",
-      "title": "Drama baru: Tantara Episode 9",
-      "body": "Tantara Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.tantara",
-      "ts": 1797599137923,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
