@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "00b8eb92c2",
+      "type": "anime",
+      "title": "Anime baru: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3012",
+      "ts": 1797662745035,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1791605795168-9a3a0xon.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "e7a384ffea",
       "type": "anime",
       "title": "Anime baru: Freezing Vibration Specials",
@@ -5091,16 +5102,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "517ef27430",
-      "type": "anime",
-      "title": "Anime baru: R-15",
-      "body": "R-15 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/anime-r-15-sub-indo",
-      "ts": 1797597047753,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YjM0Nzc3YjJkOGMwYzM1NDIwZTcxYTkuanBn&s=j-6nYhViYMfOJGcMdSFXvbm26vxGombD",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
