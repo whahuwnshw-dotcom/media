@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2155019e24",
+      "type": "donghua",
+      "title": "Donghua baru: Tian Guan Cifu Er",
+      "body": "Tian Guan Cifu Er Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3683",
+      "ts": 1797654347350,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "adb0261738",
       "type": "anime",
       "title": "Anime baru: BIKINI WARRIORS OVA",
@@ -5090,16 +5101,6 @@
       "ts": 1797595253817,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0NC8wYTkzMDZkZi1kNjJhLTQ5NzEtOGQwOS02YmI2ODViZDk5Nzgva29taWstc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "6ad6dc7dd2",
-      "type": "anime",
-      "title": "Anime baru: Honoo no Mirage",
-      "body": "Honoo no Mirage sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/honoo-no-mirage-sub-indo",
-      "ts": 1797594943333,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzI0YjViNTJiMTNiYzE3MDFkNzgxZWYud2VicA&s=Wl33alvTrSLHDmNA7VyqneiFp6_rI5v4",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
