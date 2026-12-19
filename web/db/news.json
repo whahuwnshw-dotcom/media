@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "065af47777",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 15 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797719447388,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 15"
+    },
+    {
       "id": "5ae01e5bb2",
       "type": "anime",
       "title": "Anime baru: Final Fantasy",
@@ -5100,16 +5111,6 @@
       "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
       "ts": 1797646838353,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "64ad55d5b6",
-      "type": "anime",
-      "title": "Anime baru: Spare Me, Great Lord! 3",
-      "body": "Spare Me, Great Lord! 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime/spare-me-great-lord-3-erfqy8",
-      "ts": 1797646545291,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTM1My1TMmpjekhqQ1dIR0wucG5n",
       "tag": "Anime baru"
     }
   ],
