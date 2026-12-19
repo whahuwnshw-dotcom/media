@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "75951fee4f",
+      "type": "film",
+      "title": "Film baru: Fall 2: Deadpoint",
+      "body": "Fall 2: Deadpoint Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3693",
+      "ts": 1797682845273,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797667163718-soj16i7o.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "42e1cdb5cc",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5062,16 +5073,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603933516-gv5zsfbn.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "26f4536254",
-      "type": "anime",
-      "title": "Anime baru: Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
-      "body": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jishou-akuyaku-reijou-na-konyakusha-no-kansatsu-kiroku-sub-indo",
-      "ts": 1797608143713,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2FiOWMyNDQ4NDZjYWE1NGQyNzBkYzIuanBn&s=nKIuvJ3NUg6RD1CTPBRJAQzPNDt8Dpxx",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
