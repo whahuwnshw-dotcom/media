@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "48b6c0c4f1",
+      "type": "anime",
+      "title": "Anime baru: BURN-UP W",
+      "body": "BURN-UP W sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/burn-up-w-ova-sub-indo",
+      "ts": 1797697241809,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDNlNDMxZjFhNmVjNWZhYzI0ZTUzY2Iud2VicA&s=aqU4x0gKRMtj-lTKBHCoVSHbsmomJhuS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c501e52b6",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5058,16 +5068,6 @@
       "ts": 1797618652455,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTFlNWY4ZTUwOGVhMTI1ZjRiZjgxZjAud2VicA&s=O3kMH7QFIk3ax-zxMW3M0s4X_91O0ERn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fff54aad7e",
-      "type": "komik",
-      "title": "Komik baru: Tono no Kanri o Shite Miyou",
-      "body": "Tono no Kanri o Shite Miyou sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tono-no-kanri-o-shite-miyou",
-      "ts": 1797618650527,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzU5MTY4L2NkZjg1MjJkLWIwYmUtNDZmYi05ZDUwLTA0NDUxMWJiMjJiNy9rb21pay10b25vLW5vLWthbnJpLW8tc2hpdGUtbWl5b3UtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
