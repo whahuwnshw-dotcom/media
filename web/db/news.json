@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c65fcf46bf",
+      "type": "drama",
+      "title": "Drama baru: Kebangkitan sisik emas",
+      "body": "Kebangkitan sisik emas Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719369660478673921",
+      "ts": 1797699042466,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=b49f9a84&x-expires=1797782400&x-signature=cL9MMjxTknMDwGKWAPQ3aWqidWE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "77af07941a",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5063,16 +5074,6 @@
       "ts": 1797620462994,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3MS9kZmEwZjAyYS02OGNmLTRmZTEtYTY1ZC1iMDg4ODFiNzc3OWYva29taWstYXJpZ2F0b3UtY2hlYXQtdG9uenVyYS15b3Vqby13YS1teS1wYWNlLW5pLWlzZWthaS1vLXRhbm5vdS1zdXJ1LWtvdG8tbmktc2hpbWFzaGl0YS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1f99b997b6",
-      "type": "anime",
-      "title": "Anime baru: Bernard-jou Iwaku.",
-      "body": "Bernard-jou Iwaku. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bernard-jou-iwaku-sub-indo",
-      "ts": 1797620460474,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjYwZjRkOTU5ZjliMzcwYjQ1MTZjNzYuanBn&s=2rk-9uUHqyJFL-xtl_IOWclNJyMvz2Uj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
