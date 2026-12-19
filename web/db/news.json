@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "cded38849c",
+      "type": "anime",
+      "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
+      "body": "Seitokai ni mo Ana wa Aru! Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2949",
+      "ts": 1797717658509,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791089713701-pt6pdec0.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "e64ec9835e",
       "type": "anime",
       "title": "Baru tayang: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore ",
@@ -5097,16 +5108,6 @@
       "href": "/anime-indo/n/yi-ren-zhi-xia-4-ona-sub-indo",
       "ts": 1797644137326,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjY3Zjc2M2ExMDQyZDdkMzlkMmNiYjQud2VicA&s=dtITa7bBWAbbXddB_ERhe0eVwswGev6g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed384e45c2",
-      "type": "anime",
-      "title": "Anime baru: Yiren Jun Moxie",
-      "body": "Yiren Jun Moxie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
-      "ts": 1797644135692,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
       "tag": "Anime baru"
     }
   ],
