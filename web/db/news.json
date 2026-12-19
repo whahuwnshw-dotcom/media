@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5cdb681cc1",
+      "type": "komik",
+      "title": "Komik baru: Full-time Hunter: I Hunt the World!",
+      "body": "Full-time Hunter: I Hunt the World! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/full-time-hunter-i-hunt-the-world",
+      "ts": 1797702045059,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvRnVsbC10aW1lLUh1bnRlci1JLUh1bnQtdGhlLVdvcmxkLTIzNngzMTMuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a74c1ef8af",
       "type": "komik",
       "title": "Komik baru: Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rash",
@@ -5072,17 +5082,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/05/Tono-no-Kanri-o-Shite-Miyou-Vol-19-211x300.png",
       "tag": "Komik · Server 2",
       "ep": "Chapter 100"
-    },
-    {
-      "id": "38262722dc",
-      "type": "komik",
-      "title": "Komik baru: Tougen Anki",
-      "body": "Tougen Anki Chapter 263 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/tougen-anki?src=komikstation",
-      "ts": 1797624337859,
-      "thumb": "https://komikstation.org/wp-content/uploads/2018/01/Tougen-Anki-Vol-31-194x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 263"
     }
   ],
   "seen": {
