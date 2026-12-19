@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "805977f0ff",
+      "type": "donghua",
+      "title": "Donghua baru: Shanhe Jian Xin",
+      "body": "Shanhe Jian Xin Episode 15 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3702",
+      "ts": 1797723641780,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 15"
+    },
+    {
       "id": "c0f6c61545",
       "type": "anime",
       "title": "Anime baru: Kurogane no Linebarrels OVA",
@@ -5110,16 +5121,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651037808-qs9cejvw.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 4"
-    },
-    {
-      "id": "83baa5806e",
-      "type": "anime",
-      "title": "Anime baru: 4-ju Aein",
-      "body": "4-ju Aein sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/4-ju-aein-ona-sub-indo",
-      "ts": 1797652535165,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2IwYmZiZDIxZWI2YzFkM2ViYTEyM2Uud2VicA&s=mq0ciTMIM7vAb8G0DY_EJH56CHx_CKWD",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
