@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7cafe80723",
+      "type": "anime",
+      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2822",
+      "ts": 1797699660174,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 10"
+    },
+    {
       "id": "aae1c579ca",
       "type": "anime",
       "title": "Baru tayang: Yowaki MAX Reijo Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
@@ -5067,16 +5078,6 @@
       "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
       "ts": 1797621642540,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8348c42c00",
-      "type": "anime",
-      "title": "Anime baru: Xue Yu Xin",
-      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
-      "ts": 1797621640790,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
       "tag": "Anime baru"
     }
   ],
