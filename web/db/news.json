@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "cc993163f8",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797698744107,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "c6880d9842",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5060,16 +5071,6 @@
       "href": "/anime-indo/n/beastars-sub-indo",
       "ts": 1797620458496,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmIwZTYwOWI1YjA1YWFhN2ZmODc4YzAucG5n&s=duI4e8doN5Efu-vh9AT0eCf7JsneNAOW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "755984533e",
-      "type": "anime",
-      "title": "Anime baru: Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
-      "body": "Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shirobuta-kizoku-desu-ga-zense-no-kioku-ga-haeta-node-hiyoko-na-otouto-sodatemasu-ona-sub-indo",
-      "ts": 1797620456713,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjMyMDBhM2E2MGZjY2Y2NzlhMTU5Y2Uud2VicA&s=WwVS9x15RFxicNeKWwgVMKCJvvqDDKlV",
       "tag": "Anime baru"
     }
   ],
