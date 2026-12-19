@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "915abdb000",
+      "type": "anime",
+      "title": "Anime baru: Katte ni Kaizou",
+      "body": "Katte ni Kaizou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/katte-ni-kaizou-ova-sub-indo",
+      "ts": 1797659735683,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ3N2UyYzZjODQxZTEyYWE2NDFmMTMud2VicA&s=b4AT-hLQdn3IF-En08ttI3oqpabpZ3ve",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7ca7a24d17",
       "type": "anime",
       "title": "Anime baru: Kishin Heidan",
@@ -5092,16 +5102,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 4"
-    },
-    {
-      "id": "3c8393cd96",
-      "type": "anime",
-      "title": "Anime baru: HAPPY☆LESSON (TV)",
-      "body": "HAPPY☆LESSON (TV) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/happy-lesson-tv-sub-indo",
-      "ts": 1797596437041,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMWY1Yzg2ZWM0ZDI2ZTMwNTZmMGI0MDQud2VicA&s=bg11BRiQg1gU_VKXao9uPDZBqSzCMiRc",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
