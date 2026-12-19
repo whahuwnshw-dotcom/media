@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb9db902ec",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi SD Gundam Mk-III",
+      "body": "Kidou Senshi SD Gundam Mk-III sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-sd-gundam-mk-iii-ova-sub-indo",
+      "ts": 1797677139540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmJkYjgyODY5YjIxZmE4NmIxYTcyODcud2VicA&s=fDSGzo8eAJ52JaiM3CXEwl2auk4U-2TM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be6bf5778e",
       "type": "film",
       "title": "Film baru: Lee Cronins The Mummy",
@@ -5071,17 +5081,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797605305-8430-MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 1"
-    },
-    {
-      "id": "51144ea76d",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu",
-      "body": "Feng Ling Yu Xiu Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3669",
-      "ts": 1797605741314,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
