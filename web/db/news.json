@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ba254d27e",
+      "type": "anime",
+      "title": "Anime baru: Wan Ren Zhi Shang",
+      "body": "Wan Ren Zhi Shang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wan-ren-zhi-shang-ona-sub-indo",
+      "ts": 1797663657012,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTg4NGRjYzE1YmZjNGJjNDBlNzE2YzAud2VicA&s=1f90jfkGgUxslL4ZbTJ0yTdb72WAsblY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2a73d8a020",
       "type": "anime",
       "title": "Anime baru: Keroro Gunsou Movie 2: Shinkai no Princess de Arimasu!",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/necronomico-no-cosmic-horror-show-sub-indo",
       "ts": 1797597639978,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNjUxZDFjMmY1Mzk3NGJkOGQ2NjVhNWEuanBn&s=PMe10eh0cNNNJURpCEniAR_xPGwKICCV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4963a0f853",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797597638111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
