@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2dd5f51b4f",
+      "type": "drama",
+      "title": "Drama baru: Tak lagi menjadi istrim yang buta",
+      "body": "Tak lagi menjadi istrim yang buta Episode 40 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7715992708195718152",
+      "ts": 1797657041082,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/14e2370d4bb24aa2808bdc84d2d998ce~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=7a7957ec&x-expires=1797742800&x-signature=w5WWMtfgggbECCz6Q1cU6YeTAZM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 40"
+    },
+    {
       "id": "c8fddbd523",
       "type": "anime",
       "title": "Anime baru: Be-Bop High School",
@@ -5092,16 +5103,6 @@
       "href": "/anime-indo/n/happy-happy-clover-sub-indo",
       "ts": 1797595848832,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lN2NlN2Y4NTFhZTM1NWMzZTg3ZGRjYjEud2VicA&s=ZRGHdOkpCcMWjWZWUwQhh4eQVrbDoKlK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1b76e00950",
-      "type": "anime",
-      "title": "Anime baru: Devils' Crest",
-      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime/devils-crest-nycpn4",
-      "ts": 1797595846901,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
       "tag": "Anime baru"
     }
   ],
