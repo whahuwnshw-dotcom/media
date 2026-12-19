@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0e4fec6e0e",
+      "type": "anime",
+      "title": "Anime baru: Binan Koukou Chikyuu Bouei-bu Haikara!",
+      "body": "Binan Koukou Chikyuu Bouei-bu Haikara! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/binan-koukou-chikyuu-bouei-bu-haikara-sub-indo",
+      "ts": 1797669048263,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmVlMzYzYmE3OGFiMzNhNTkzMzZmMWUud2VicA&s=L3S45fiMVCtUxRw8cx2Vs37HtqlD_JDs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4c5b82c6ef",
       "type": "anime",
       "title": "Anime baru: The First Order 2",
@@ -5075,17 +5085,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795958177-1178-O8DQPd_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 40"
-    },
-    {
-      "id": "2eabe92a59",
-      "type": "drama",
-      "title": "Drama baru: The Melody of Love Episode 37",
-      "body": "The Melody of Love Episode 37 Episode 37 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-melody-of-love",
-      "ts": 1797600646442,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795958177-1178-O8DQPd_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 37"
     }
   ],
   "seen": {
