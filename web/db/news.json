@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8a3c90f3c4",
+      "type": "anime",
+      "title": "Anime baru: Shuiro no Kamen",
+      "body": "Shuiro no Kamen Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3019",
+      "ts": 1797700242096,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791641648931-qg876iim.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "17a8253fc4",
       "type": "anime",
       "title": "Anime baru: Angel Densetsu",
@@ -5071,16 +5082,6 @@
       "href": "/anime-indo/n/akujiki-reijou-to-kyouketsu-koushaku-sub-indo",
       "ts": 1797622538754,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGE2N2IyNzEwOGUzYzcyZGQyOWVhZTguanBn&s=Ht5GlNEnXLo8VL8ZzBTPmCjv4Cwk_lI_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5fc93ad3eb",
-      "type": "anime",
-      "title": "Anime baru: Aharen-san wa Hakarenai Season 2",
-      "body": "Aharen-san wa Hakarenai Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aharen-san-wa-hakarenai-season-2-sub-indo",
-      "ts": 1797622536404,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjMwZmRmMTU0Y2JiYjQ1ZWI1YmEyZDEuanBn&s=04L3bLqoAjmTK5XlbHCCPxwVl3cwmwmx",
       "tag": "Anime baru"
     }
   ],
