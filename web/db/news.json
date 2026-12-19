@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "605b15acd5",
+      "type": "anime",
+      "title": "Anime baru: A Tale of the Secret Saint",
+      "body": "A Tale of the Secret Saint sudah tersedia, tonton sekarang!",
+      "href": "/anime/a-tale-of-the-secret-saint-88bpe5",
+      "ts": 1797686145449,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NzQwMi1SZUtrTHdGbU1WM3EuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "12156b9ab1",
       "type": "anime",
       "title": "Anime baru: Romelia War Chronicle",
@@ -5059,16 +5069,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "59f9f87a7b",
-      "type": "anime",
-      "title": "Anime baru: Avenger",
-      "body": "Avenger sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/avenger-sub-indo",
-      "ts": 1797610241196,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDQ4Y2IxMzE2YmMyM2FhMWNlMTZhOTQud2VicA&s=hgRtKmIHYTPgyBNZJgA7TfgdqlA-8oyG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
