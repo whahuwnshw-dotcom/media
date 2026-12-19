@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5f0eba5dc8",
+      "type": "film",
+      "title": "Film baru: Berbalas Kejam",
+      "body": "Berbalas Kejam Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3691",
+      "ts": 1797710454477,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797666241534-wxhxp1k9.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "66a29cfdf5",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam MS IGLOO: Mokushiroku 0079",
@@ -5074,16 +5085,6 @@
       "href": "/anime-indo/n/aoshi-dan-shen-ona-sub-indo",
       "ts": 1797633339697,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDJlOWE0MWVmNDZkNjEzMWQxZDk0NTkud2VicA&s=kpGGAsl1uwu9Vfeo7HL_1AYd_jD3r3L3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d8d9293266",
-      "type": "anime",
-      "title": "Anime baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
-      "ts": 1797633337873,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
       "tag": "Anime baru"
     }
   ],
