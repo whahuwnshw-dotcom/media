@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b2599c6ed",
+      "type": "anime",
+      "title": "Anime baru: Hajikechau! Dokidoki Trouble Freezing",
+      "body": "Hajikechau! Dokidoki Trouble Freezing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hajikechau-dokidoki-trouble-freezing-special-sub-indo",
+      "ts": 1797673840298,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2VjOTE4N2MyNjA0Nzk3OTA5NjgxY2Iud2VicA&s=3IsenIj3u0Wd4798OfckHcR4tTxNhzUU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cfb1657b49",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5074,17 +5084,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 6"
-    },
-    {
-      "id": "c1056be0cc",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu",
-      "body": "Feng Ling Yu Xiu Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3669",
-      "ts": 1797604252563,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
