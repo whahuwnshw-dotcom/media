@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11e3f72681",
+      "type": "anime",
+      "title": "Anime baru: Beyond Time's Gaze 2",
+      "body": "Beyond Time's Gaze 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/beyond-time-s-gaze-2-pd64d9",
+      "ts": 1797693942954,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1dd243662f",
       "type": "anime",
       "title": "Anime baru: Cossette no Shouzou",
@@ -5057,17 +5067,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795871229-1222-MV5BM2IwZmIwY2UtODBmYy00M2QyLTg4OTItMjI5M2ExYWFiZGM5XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 9"
-    },
-    {
-      "id": "5f4235cc5f",
-      "type": "drama",
-      "title": "Drama baru: Dexter: Resurrection Season 2 Episode 8",
-      "body": "Dexter: Resurrection Season 2 Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dexter-resurrection-season-2",
-      "ts": 1797615648596,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793375835-9016-MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
