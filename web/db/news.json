@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9c6c3eae14",
+      "type": "anime",
+      "title": "Anime baru: Xuwu Bianjing",
+      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
+      "ts": 1797649538658,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aa33dd2187",
       "type": "anime",
       "title": "Anime baru: Yiren Jun Moxie",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/jidou-hanbaiki-ni-umarekawatta-ore-wa-meikyuu-wo-samayou-season-3-sub-indo",
       "ts": 1797591345058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZWFmN2YwZDdlODNkY2QwNzA5ODhjMTMuanBn&s=5Oe5XFhVE5GC_Y1u1TnkQ-ObWV0MYIGG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a4bcb00fe5",
-      "type": "anime",
-      "title": "Anime baru: Kagihime Monogatari: Eikyuu Alice Rinbukyoku",
-      "body": "Kagihime Monogatari: Eikyuu Alice Rinbukyoku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kagihime-monogatari-eikyuu-alice-rinbukyoku-sub-indo",
-      "ts": 1797591343234,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGYyOTU5ZGQ2Y2M2N2M0NmI0YzFjNTYud2VicA&s=fotdgQ-spQPpd8sVtFtGP4grUCqYGJvC",
       "tag": "Anime baru"
     }
   ],
