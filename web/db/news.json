@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c98dc87e19",
+      "type": "anime",
+      "title": "Anime baru: Gabriel Dropout OVA",
+      "body": "Gabriel Dropout OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gabriel-dropout-specials-sub-indo",
+      "ts": 1797694536617,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjA0YzUyODJkYzZiYzUzYmQ2ZGVjNTYuanBn&s=Y9Ox34n3HZWIjmNDVYsgDV75jlQL5Geu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4f14fa7f7d",
       "type": "anime",
       "title": "Anime baru: Black Clover Season 2",
@@ -5055,17 +5065,6 @@
       "ts": 1797616241633,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "021c965303",
-      "type": "drama",
-      "title": "Drama baru: Tulsa King Season 4 Episode 10 END",
-      "body": "Tulsa King Season 4 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.tulsa-king-season-4",
-      "ts": 1797615944713,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792329918-6918-MV5BZWQ2ZmFjM2UtZDI3My00ZWJiLWFlZTQtOWI4OGFiMmMzNWZiXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
