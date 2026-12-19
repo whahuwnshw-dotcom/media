@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "484a235538",
+      "type": "anime",
+      "title": "Anime baru: Kimi ga Nozomu Eien OVA",
+      "body": "Kimi ga Nozomu Eien OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-ga-nozomu-eien-ova-sub-indo",
+      "ts": 1797709839005,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTI0YzU0NjU2YzhhMjM3NDQwOTMzYzEud2VicA&s=UKZR3G9kXQQ2KWmRyAAiH3MN18Y_-mx5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7dbd09deb1",
       "type": "anime",
       "title": "Anime baru: Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/ansatsu-kyoushitsu-2-kagaijugyou-hen-ona-sub-indo",
       "ts": 1797632735679,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWY0YzFjZDRkNjcwZjAzNTIxOTQ0YWQud2VicA&s=PNQWSex2-foayfUR2hxT2t5I5DnoVlwq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1a0239d7a6",
-      "type": "anime",
-      "title": "Anime baru: Osake wa Fuufu ni Natte kara",
-      "body": "Osake wa Fuufu ni Natte kara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
-      "ts": 1797632440610,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
       "tag": "Anime baru"
     }
   ],
