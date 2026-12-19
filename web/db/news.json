@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4156c5b7e0",
+      "type": "anime",
+      "title": "Anime baru: Armitage III",
+      "body": "Armitage III sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/armitage-iii-sub-indo",
+      "ts": 1797654643318,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODAxYzkyOThhM2Q3NDJkZDM3NjJhYTYuanBn&s=OZs9B4fuFPpCrJ1ZEXRNVScO5RMA3QS0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2155019e24",
       "type": "donghua",
       "title": "Donghua baru: Tian Guan Cifu Er",
@@ -5090,16 +5100,6 @@
       "href": "/komik/rental-hero",
       "ts": 1797595255797,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0ODkxOS80ZjZhOTI5ZS05ZmEyLTQ3NTctYjY2ZC1kNDc5NTc3ODAxY2Qva29taWstcmVudGFsLWhlcm8tMjIxeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7a84490be7",
-      "type": "komik",
-      "title": "Komik baru: Shiryou Majutsu no Yougisha",
-      "body": "Shiryou Majutsu no Yougisha sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/shiryou-majutsu-no-yougisha",
-      "ts": 1797595253817,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjY0NC8wYTkzMDZkZi1kNjJhLTQ5NzEtOGQwOS02YmI2ODViZDk5Nzgva29taWstc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
