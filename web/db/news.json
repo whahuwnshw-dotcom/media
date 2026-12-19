@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8cd22fac8b",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797654341712,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "538ba791b5",
       "type": "donghua",
       "title": "Donghua baru: Tian Guan Cifu Er",
@@ -5089,16 +5099,6 @@
       "href": "/komik/gakuen-no-madonna-no-watanabe-san-ga-naze-ka-maishu-yotei-wo-kitekuru",
       "ts": 1797594939805,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMjY5Mi82NzJiYTAxOC1lOGNmLTRhMzYtYTY1MC00NDc3MmYyNTFkYTEva29taWstZ2FrdWVuLW5vLW1hZG9ubmEtbm8td2F0YW5hYmUtc2FuLWdhLW5hemUta2EtbWFpc2h1LXlvdGVpLXdvLWtpdGVrdXJ1LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4feedc5706",
-      "type": "komik",
-      "title": "Komik baru: Executioner",
-      "body": "Executioner sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/784750-executioner",
-      "ts": 1797594937773,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwMDk4My84NDcwMWZlZC1iZGQ0LTQ3MzItOTU2MC02NjVjY2IzODk1MzAva29taWstZXhlY3V0aW9uZXItMjIxeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
