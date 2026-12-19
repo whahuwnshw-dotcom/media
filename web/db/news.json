@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3620d09780",
+      "type": "donghua",
+      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
+      "body": "Ze Tian Ji (Way of Choices) Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2632",
+      "ts": 1797685542458,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
+      "tag": "Donghua baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "9b45fcb542",
       "type": "anime",
       "title": "Anime baru: Memories Off",
@@ -5063,16 +5074,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "d1e9a3a0ea",
-      "type": "anime",
-      "title": "Anime baru: Nurse Witch Komugi-chan R",
-      "body": "Nurse Witch Komugi-chan R sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nurse-witch-komugi-chan-r-sub-indo",
-      "ts": 1797609340397,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYWEwMmRjNDc0OTMxNDYwMjk0MzEwYjAud2VicA&s=73uVgZMNBBSyBiw5rr37Xev8f4-VOOjm",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
