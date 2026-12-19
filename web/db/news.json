@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "075f6b07cf",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings Chapter 14 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/winning-with-drawings?src=komikstation",
+      "ts": 1797652240708,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Winning-With-Drawings-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 14"
+    },
+    {
       "id": "c3c3bb4130",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5078,16 +5089,6 @@
       "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
       "ts": 1797593137190,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "def4d2a240",
-      "type": "anime",
-      "title": "Anime baru: Juubei-chan: Lovely Gantai no Himitsu",
-      "body": "Juubei-chan: Lovely Gantai no Himitsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/juubei-chan-lovely-gantai-no-himitsu-sub-indo",
-      "ts": 1797592839943,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTJkMjlkMWRiOGYyYTZkN2FlY2Q4NjUud2VicA&s=PwES8fLO0WfR7MrmhqUZlc-Q_oiKicSl",
       "tag": "Anime baru"
     }
   ],
