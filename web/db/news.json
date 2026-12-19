@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "dbb5b75391",
+      "type": "anime",
+      "title": "Baru tayang: #Zombie Sagashitemasu",
+      "body": "#Zombie Sagashitemasu Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2944",
+      "ts": 1797721254285,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "876a4b7f71",
       "type": "anime",
       "title": "Baru tayang: Romelia Senki",
@@ -5108,17 +5119,6 @@
       "ts": 1797650738527,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE2ZjI2ZmYzNWY4MTYwZDA3YWIzZjguanBn&s=L-OJ_Boovr7Ab0xuXFwLlGT1SiM08Bq-",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5a002ad41b",
-      "type": "donghua",
-      "title": "Donghua baru: Beyond Time’s Gaze Episode 53 Subtitle Indonesia",
-      "body": "Beyond Time’s Gaze Episode 53 Subtitle Indonesia Episode 53 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/beyond-times-gaze-episode-53-subtitle-indonesia",
-      "ts": 1797650142018,
-      "thumb": "https://anichin.moe/wp-content/uploads/2025/12/Beyond-Times-Gaze-2-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 53"
     }
   ],
   "seen": {
