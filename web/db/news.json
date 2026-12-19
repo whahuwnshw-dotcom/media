@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef678f0e68",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long",
+      "body": "Yuan Long sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
+      "ts": 1797721540087,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=EA9fiivmG6kHU6rF3WhNIn9k2kq4xlI7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0987c26aa1",
       "type": "anime",
       "title": "Anime baru: FLCL Progressive",
@@ -5108,16 +5118,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797650741840,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62521ecdfa",
-      "type": "anime",
-      "title": "Anime baru: Ameiro Cocoa: Rainy color e Youkoso!",
-      "body": "Ameiro Cocoa: Rainy color e Youkoso! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ameiro-cocoa-rainy-color-e-youkoso-sub-indo",
-      "ts": 1797650740207,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYzg2NTY0ZTRlODJjYmQ1MjFhNDFjMjYud2VicA&s=oVG4d6ODncz5TAjqQ069U9h22v4mYgSF",
       "tag": "Anime baru"
     }
   ],
