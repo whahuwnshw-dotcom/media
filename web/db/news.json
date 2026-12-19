@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c7475f65e8",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797687938607,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5590263c75",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5060,16 +5070,6 @@
       "ts": 1797612937899,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjVhYWExMmVkNDI2YWVmOGMyYmE5ZDEyMzg5YmE4NjAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "3d3d8276a9",
-      "type": "anime",
-      "title": "Anime baru: Hulaing Babies",
-      "body": "Hulaing Babies sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hulaing-babies-sub-indo",
-      "ts": 1797612348194,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzc1NGYwODYxMjM2NmU0ZjlhNzMwNTQucG5n&s=JrU87h8QQ7bcd130EHwMR_TS-2Ejn7jR",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
