@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e33348438",
+      "type": "anime",
+      "title": "Baru tayang: Kyoufu Collector",
+      "body": "Kyoufu Collector sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6644",
+      "ts": 1797704439353,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2U1NzRiOWYyYzhkYTQ0OWQ5ZWI2OTEzYTRlZjJmNTQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e2d93b38a7",
       "type": "anime",
       "title": "Baru tayang: Kyoufu Collector",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
       "ts": 1797626579132,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=yIPc4DTc5T3sxqdeDOU9GuUl7QFw46vb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ac35636a96",
-      "type": "anime",
-      "title": "Anime baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
-      "ts": 1797626576843,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
       "tag": "Anime baru"
     }
   ],
