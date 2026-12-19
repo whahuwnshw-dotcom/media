@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "81b131dd88",
+      "type": "komik",
+      "title": "Komik baru: From Goblin to Goblin God",
+      "body": "From Goblin to Goblin God sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/from-goblin-to-goblin-god",
+      "ts": 1797698135797,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMxNDQxNy8yMjY3MzBiMC0wMDYzLTRjYTctOGM0MS1iMmI5MjNlNDU2MDcva29taWstZnJvbS1nb2JsaW4tdG8tZ29ibGluLWdvZC0yMzZ4MzEyLmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "326edd5bd8",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/bungou-stray-dogs-3rd-season-sub-indo",
       "ts": 1797618944788,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjU4YzcyYmQzZTQwOGM4NjIyOGZjM2IuanBn&s=38riy6BDLOyrLQ2j1RCl3bnXXpLHvdJB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "233fcc5c3f",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs",
-      "body": "Bungou Stray Dogs sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-sub-indo",
-      "ts": 1797618942996,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzEzOThhYjYzODQ4OWNiYmJlMWVhOTYuanBn&s=RwDH6RXcfiigGZzMivd3YALxdAPQPHhc",
       "tag": "Anime baru"
     }
   ],
