@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e31c711688",
+      "type": "anime",
+      "title": "Baru tayang: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "body": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2981",
+      "ts": 1797687046718,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1791345748922-bmqhsqye.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 13"
+    },
+    {
       "id": "14add242be",
       "type": "anime",
       "title": "Anime baru: MIRU: Watashi no Mirai",
@@ -5060,16 +5071,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/12/The-First-Order-Season-2-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 01"
-    },
-    {
-      "id": "4eea61adab",
-      "type": "anime",
-      "title": "Anime baru: Ichigo 100%",
-      "body": "Ichigo 100% sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ichigo-100-sub-indo",
-      "ts": 1797611737771,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWUwNDZmOTM3OWJkNWUyZGIyOTBhOTcuanBn&s=HpFs7rIyVAddNWhYGQ1JuntmScHJZGn8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
