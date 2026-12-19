@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0b18c9ed49",
+      "type": "anime",
+      "title": "Anime baru: Princess Rouge",
+      "body": "Princess Rouge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/princess-rouge-ova-sub-indo",
+      "ts": 1797705339362,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjY1MDVjMTZjOTc5MDMwMGY0MjM1ZTYud2VicA&s=7gr7PlQ3eIYq-DIpsCQF31Pg8YIwjTpg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "69cb6cc8fc",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/blood-lad-sub-indo",
       "ts": 1797627045076,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjRlMzFjMDY2ZmYzODZhNzg4MjQ3NTQuanBn&s=jGTG-08opZM3nzQ4TDfBnUjG3D5MG9MQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a7175dfc03",
-      "type": "anime",
-      "title": "Anime baru: Tougen Anki: Nikko Kegon no Taki-hen",
-      "body": "Tougen Anki: Nikko Kegon no Taki-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tougen-anki-nikko-kegon-no-taki-hen-sub-indo",
-      "ts": 1797627041704,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjQ4NWIzNzc0ZDgwOGZlOTQwMGE2YjMuanBn&s=pcpbm2-1KrMKh-MEhghk-Z60ljPQT256",
       "tag": "Anime baru"
     }
   ],
