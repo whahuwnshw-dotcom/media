@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "20b71aec7b",
+      "type": "anime",
+      "title": "Anime baru: Kokoro Connect: Michi Random",
+      "body": "Kokoro Connect: Michi Random sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kokoro-connect-michi-random-ova-sub-indo",
+      "ts": 1797687940328,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWY1ZWE2MTJhMWZjMTI0ODE5NzVhMjcud2VicA&s=19ElXUZYO1UB60uPIVMp_wmWy0NANGrU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c7475f65e8",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5060,16 +5070,6 @@
       "ts": 1797612939728,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODdhMThiODQ4YWE1MzExZmYxOWI1OGUud2VicA&s=HXXV4vJCcS3V5gs31PpwYHjNtvjk4CqF",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2f2f539cfd",
-      "type": "anime",
-      "title": "Baru tayang: Uchi no Otouto-domo ga Sumimasen",
-      "body": "Uchi no Otouto-domo ga Sumimasen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6463",
-      "ts": 1797612937899,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjVhYWExMmVkNDI2YWVmOGMyYmE5ZDEyMzg5YmE4NjAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
