@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d1eda7a293",
+      "type": "komik",
+      "title": "Komik baru: Global Job Change: Starting With the Hidden Class Necromancer Lord",
+      "body": "Global Job Change: Starting With the Hidden Class Necromancer Lord sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/global-job-change-starting-with-the-hidden-class-necromancer-lord",
+      "ts": 1797686138559,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstR2xvYmFsLUpvYi1DaGFuZ2UtU3RhcnRpbmctV2l0aC10aGUtSGlkZGVuLUNsYXNzLU5lY3JvbWFuY2VyLUxvcmQtMjM2eDMxNS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ad537f8675",
       "type": "film",
       "title": "Film baru: Serangan Balik",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/xingchen-bian-zuizhong-ji-ona-sub-indo",
       "ts": 1797609939360,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjZkYjVhN2JmOGJjYjc5MGNkNWUwMzAud2VicA&s=GnISzweEoOzHP1jywgWs_XGbMzU_C_xs",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b736305db3",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797609937313,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
