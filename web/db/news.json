@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76e77ade60",
+      "type": "anime",
+      "title": "Anime baru: Hanayamata",
+      "body": "Hanayamata sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanayamata-sub-indo",
+      "ts": 1797647448340,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzAwZjY0ZDk4ZDI0ZTlmZDlhNzU5NGIuanBn&s=m5I7i_6_VwCT4ozbYruMefpuj9Wom0_-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8b145d3e6",
       "type": "anime",
       "title": "Anime baru: Binan Koukou Chikyuu Bouei-bu HAPPY KISS!",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/akb0048-next-stage-sub-indo",
       "ts": 1797590135391,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zN2MzODdlZmIyODZmYmI1Mjk2Y2NkZTQuanBn&s=5Qtgpt2NOwzqRnly3S07O8dsogL5oTeu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b4d34575b8",
-      "type": "anime",
-      "title": "Anime baru: Ajin 2",
-      "body": "Ajin 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ajin-2-sub-indo",
-      "ts": 1797589850354,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWFiMjUyYzY2YWZlZWUyMGU4NTZmZjUuanBn&s=DF31AEOm33knaSrPsTVXAj3yGIaEdFv5",
       "tag": "Anime baru"
     }
   ],
