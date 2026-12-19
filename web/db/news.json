@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "24fd2c1511",
+      "type": "donghua",
+      "title": "Donghua baru: Tian Guan Cifu",
+      "body": "Tian Guan Cifu Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3682",
+      "ts": 1797653448250,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651037808-qs9cejvw.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "7c506dd06b",
       "type": "donghua",
       "title": "Donghua baru: Tian Guan Cifu Er",
@@ -5088,16 +5099,6 @@
       "ts": 1797594644093,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c146b173ee",
-      "type": "komik",
-      "title": "Komik baru: The Villain Protects the Lady",
-      "body": "The Villain Protects the Lady sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-villain-protects-the-lady",
-      "ts": 1797594642375,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
