@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "98ea94a6a9",
+      "type": "film",
+      "title": "Film baru: Fall 2022",
+      "body": "Fall 2022 Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3694",
+      "ts": 1797683137000,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797667393651-b4qsue3y.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "d20ae6618b",
       "type": "anime",
       "title": "Anime baru: Umayuru: Pretty Gray",
@@ -5061,16 +5072,6 @@
       "href": "/komik/hakushaku-ke-no-gonan-desuga-mukoiri-shite-koushaku-ni-narimashita-zense-chishiki-de-ryouchi-o-fukkou-shite-yome-ya-kashin-to-shiawase-ni-narimasu",
       "ts": 1797608442865,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NTU4OS8yMjAwZmY5Yy02NTJlLTQ0ZDQtYTJkZS03NjZmZjMyMmY0MTgva29taWstaGFrdXNoYWt1LWtlLW5vLWdvbmFuLWRlc3VnYS1tdWtvaXJpLXNoaXRlLWtvdXNoYWt1LW5pLW5hcmltYXNoaXRhLXplbnNlLWNoaXNoaWtpLWRlLXJ5b3VjaGktby1mdWtrb3Utc2hpdGUteW9tZS15YS1rYXNoaW4tdG8tc2hpYXdhc2UtbmktbmFyaW1hc3UtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "fb8d16050d",
-      "type": "komik",
-      "title": "Komik baru: Fushi Tantei: Reidou Momiji",
-      "body": "Fushi Tantei: Reidou Momiji sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/fushi-tantei-reidou-momiji",
-      "ts": 1797608441052,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjAyNi81NjlmMjY3MS1iODZhLTRiM2QtOTViNC1hZGMyY2M4NDczYzkva29taWstZnVzaGktdGFudGVpLXJlaWRvdS1tb21pamktMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
