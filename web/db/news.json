@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4daf289234",
+      "type": "anime",
+      "title": "Anime baru: Shuiro no Kamen",
+      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shuiro-no-kamen-sub-indo",
+      "ts": 1797680140411,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODc3NGQxODE1MGIxZmMxMTY1YzdmM2Mud2VicA&s=7SjOJAtmG24Dz5xzlbmu5I_mRNxDFEiO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b53074417",
       "type": "anime",
       "title": "Anime baru: Busou Chuugakusei: Basket Army",
@@ -5064,16 +5074,6 @@
       "href": "/anime-indo/n/awajima-hyakkei-sub-indo",
       "ts": 1797606941428,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDcxN2JhYmY0ODBmYWY0OWMyMDBmNjAucG5n&s=Ab_CvpAOjukwZ96I-j2lFpHynzqXx-jQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9765027e64",
-      "type": "anime",
-      "title": "Anime baru: Firefly Wedding",
-      "body": "Firefly Wedding sudah tersedia, tonton sekarang!",
-      "href": "/anime/firefly-wedding-8nay7n",
-      "ts": 1797606939090,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNTkwOS1ETTBmQXpOUXVsb2QuanBn",
       "tag": "Anime baru"
     }
   ],
