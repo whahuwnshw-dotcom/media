@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "08615d1609",
+      "type": "anime",
+      "title": "Anime baru: Yi Ren Zhi Xia 4",
+      "body": "Yi Ren Zhi Xia 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-ren-zhi-xia-4-ona-sub-indo",
+      "ts": 1797665737069,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjY3Zjc2M2ExMDQyZDdkMzlkMmNiYjQud2VicA&s=dtITa7bBWAbbXddB_ERhe0eVwswGev6g",
+      "tag": "Anime baru"
+    },
+    {
       "id": "70b62f5986",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5082,17 +5092,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "f574a1814a",
-      "type": "anime",
-      "title": "Baru tayang: STEEL BALL RUN: Jojo no Kimyou na Bouken",
-      "body": "STEEL BALL RUN: Jojo no Kimyou na Bouken Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/1644",
-      "ts": 1797598852277,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/static/uploads/anime/STEEL_BALL_RUN_Jojo_no_Kimyou_na_Bouken_1773961770296.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
