@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2274361ce5",
+      "type": "anime",
+      "title": "Baru tayang: TEMPAL ~Item no Chikara~",
+      "body": "TEMPAL ~Item no Chikara~ Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2820",
+      "ts": 1797699663751,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1790566021994-7muhkc12.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "d14b75d2fb",
       "type": "anime",
       "title": "Baru tayang: Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
@@ -5069,16 +5080,6 @@
       "href": "/anime-indo/n/neko-nanka-yondemo-konai-sub-indo",
       "ts": 1797622247007,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDE5ZjY3YjZjYzM3ZjcxMzk3ZjM0ZWUud2VicA&s=rf-t9TACQSM3oPn3JzJUsaCIpl7XzdgN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9618703f3d",
-      "type": "anime",
-      "title": "Anime baru: Omiai Aite wa Oshiego, Tsuyoki na, Mondaiji.",
-      "body": "Omiai Aite wa Oshiego, Tsuyoki na, Mondaiji. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/omiai-aite-wa-oshiego-tsuyoki-na-mondaiji-sub-indo",
-      "ts": 1797621810307,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjgxMTZlOTNmMWZiZjFlOTVhMmM0Y2Eud2VicA&s=utKKNXWeg6jAJdQDgfVuApHOthF2E8uL",
       "tag": "Anime baru"
     }
   ],
