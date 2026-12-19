@@ -1,6 +1,20 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|drama:s4.7715592769976357895",
+    "scope": "last",
+    "key": "drama:s4.7715592769976357895",
+    "ep": "3",
+    "chapter": "",
+    "page": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 3",
+    "href": "/drama/watch/s4.7715592769976357895/3",
+    "updatedAt": 1797712613059
+  },
+  {
+    "userId": "admin-master",
     "id": "video|drama:s4.7715592769976357895|3",
     "scope": "video",
     "key": "drama:s4.7715592769976357895",
@@ -432,20 +446,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1797679707730
-  },
-  {
-    "userId": "admin-master",
-    "id": "last|drama:s4.7715592769976357895",
-    "scope": "last",
-    "key": "drama:s4.7715592769976357895",
-    "ep": "1",
-    "chapter": "",
-    "page": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Episode 1",
-    "href": "/drama/watch/s4.7715592769976357895/1",
-    "updatedAt": 1797679704330
   },
   {
     "userId": "admin-master",
