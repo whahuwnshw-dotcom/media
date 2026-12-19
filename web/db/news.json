@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2d93b38a7",
+      "type": "anime",
+      "title": "Baru tayang: Kyoufu Collector",
+      "body": "Kyoufu Collector sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6644",
+      "ts": 1797704143423,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2U1NzRiOWYyYzhkYTQ0OWQ5ZWI2OTEzYTRlZjJmNTQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "d89b7a5107",
       "type": "anime",
       "title": "Baru tayang: Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
       "ts": 1797626576843,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d276c368ce",
-      "type": "anime",
-      "title": "Anime baru: Leviathan",
-      "body": "Leviathan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/leviathan-ona-sub-indo",
-      "ts": 1797626441582,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWI1NjdiN2VmYmIyNTBhY2ViMDU5N2Qud2VicA&s=iyMQeWL781PoEBgOOPoaAXL1kceNR6-u",
       "tag": "Anime baru"
     }
   ],
