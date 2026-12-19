@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1b12d7b25",
+      "type": "komik",
+      "title": "Komik baru: Killer Peter",
+      "body": "Killer Peter sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/712275-killer-peter",
+      "ts": 1797685535659,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI2OTg3Ny84OWQyODEyNi1lZmU1LTQwZjItOTdkYS1lZDM0YjY3N2JhMWMva29taWsta2lsbGVyLXBldGVyLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7122965e6b",
       "type": "anime",
       "title": "Anime baru: Senki Zesshou Symphogear AXZ: Senki Zesshou Shinai Symphogear",
@@ -5064,16 +5074,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "aa880932d5",
-      "type": "anime",
-      "title": "Anime baru: Isekai Nonbiri Nouka 2",
-      "body": "Isekai Nonbiri Nouka 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-nonbiri-nouka-season-2-sub-indo",
-      "ts": 1797609046314,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzk1NzI0N2M5NDE1NThjYTU5NDhhNTUucG5n&s=Dyfq8kffdA0h6eP0VJIhfn84ewhOhxAQ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
