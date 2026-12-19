@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1ba0d45633",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits: Mirage",
+      "body": "Battle Spirits: Mirage sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battle-spirits-mirage-ona-sub-indo",
+      "ts": 1797679843339,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OThhY2VhYjk4NzVmNjE5MzgzNjdkOTcud2VicA&s=Ec65M5b7P2tz_aJrRgOLfST5G1dacXx1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9b8c76e8d2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5066,16 +5076,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 6"
-    },
-    {
-      "id": "c60a03a077",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797606643457,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
