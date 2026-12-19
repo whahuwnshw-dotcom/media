@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa6227038e",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797686737132,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2991213be6",
       "type": "anime",
       "title": "Anime baru: Keroro Gunsou Movie 3: Tenkuu Daikessen de Arimasu!",
@@ -5059,16 +5069,6 @@
       "ts": 1797611450071,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzhlMmQ3ZmI4N2VlYjdhYzBmZDk2N2IyZjMzMjJkYTMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "5ae1f9944f",
-      "type": "anime",
-      "title": "Anime baru: Xue Zhong Han Dao Xíng",
-      "body": "Xue Zhong Han Dao Xíng sudah tersedia, tonton sekarang!",
-      "href": "/anime/xue-zhong-han-dao-x-ng-zgdmxx",
-      "ts": 1797611448008,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
