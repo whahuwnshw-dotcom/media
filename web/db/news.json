@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "16a9c453c9",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 16 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797700243808,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 16"
+    },
+    {
       "id": "8a3c90f3c4",
       "type": "anime",
       "title": "Anime baru: Shuiro no Kamen",
@@ -5072,16 +5083,6 @@
       "href": "/anime-indo/n/my-melody-kuromi-ona-sub-indo",
       "ts": 1797622838938,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZGEzYTg5OTIwODc2OTQzM2M4OGZjNmMud2VicA&s=EvaYgPuoYytSkIejtlafmNsbDU8r8hE1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44113e57c9",
-      "type": "anime",
-      "title": "Anime baru: Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu!",
-      "body": "Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akujiki-reijou-to-kyouketsu-koushaku-sub-indo",
-      "ts": 1797622538754,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGE2N2IyNzEwOGUzYzcyZGQyOWVhZTguanBn&s=Ht5GlNEnXLo8VL8ZzBTPmCjv4Cwk_lI_",
       "tag": "Anime baru"
     }
   ],
