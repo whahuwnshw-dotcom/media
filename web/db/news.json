@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8cad4b712a",
+      "type": "anime",
+      "title": "Anime baru: Meitantei Conan vs. Wooo",
+      "body": "Meitantei Conan vs. Wooo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/meitantei-conan-vs-wooo-ona-sub-indo",
+      "ts": 1797706538138,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2Q1ZjkxOTBkNTM0NGNiN2RkZjI4NzMud2VicA&s=fWAVxVQyPdO8g237JO3wqct94k7LuhQh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36b62c389c",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/hotaru-no-yomeiri-sub-indo",
       "ts": 1797628241706,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTUzNmU4NDc3ZDNjZGYzNWQzMDEzYTMud2VicA&s=tlD5K-xfQIeo273v1JuwAJMOiDrLClSv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c07a6cd5e7",
-      "type": "anime",
-      "title": "Anime baru: Aggressive Retsuko (ONA) Season 2",
-      "body": "Aggressive Retsuko (ONA) Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aggressive-retsuko-ona-season-2-sub-indo",
-      "ts": 1797628239778,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9kODRmOGFhNC01YzE5LWI5NmEtYjg2ZC1iY2U3ODkwNmU2ZTMud2VicA&s=mGHyy170Z52auWAbDUhpWvTpsG2d8kwr",
       "tag": "Anime baru"
     }
   ],
