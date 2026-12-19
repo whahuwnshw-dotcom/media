@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7d7780d70",
+      "type": "anime",
+      "title": "Anime baru: Wangzhe Rongyao: Rongyao Zhi Zhang - Mingyun Pian",
+      "body": "Wangzhe Rongyao: Rongyao Zhi Zhang - Mingyun Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wangzhe-rongyao-rongyao-zhi-zhang-mingyun-pian-ona-sub-indo",
+      "ts": 1797678337757,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTkxNWQ2ODYzZGE4YWJiZjkyM2FhNTkud2VicA&s=24IVWdlMagKR350WpiSs0GzmqW6hAeUX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0af863f3c7",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5066,17 +5076,6 @@
       "ts": 1797606336096,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjMyNjI2OGU1YzMxMGU3MjY4ZjczYjEud2VicA&s=OzPUcnbQpBfwe5BM_9Vodm_7ztP69259",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8d4727b46a",
-      "type": "drama",
-      "title": "Drama baru: Frisco King Season 1 Episode 2",
-      "body": "Frisco King Season 1 Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.frisco-king-season-1",
-      "ts": 1797606063564,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797605305-8430-MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
