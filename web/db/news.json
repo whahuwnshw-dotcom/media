@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d53f910d8",
+      "type": "anime",
+      "title": "Anime baru: \"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu",
+      "body": "\"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-wo-aisuru-ki-wa-nai-to-itta-jiki-koushaku-sama-ga-naze-ka-dekiai-shitekimasu-sub-indo",
+      "ts": 1797651938058,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2M5OThkZTNlNGNjYmU4YmZjNTMyMTgud2VicA&s=BHIxHPFXRM1wPcEH60AW3YQq-FRZFYiZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38fcca2263",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5079,17 +5089,6 @@
       "ts": 1797592838038,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "aa1687dbb1",
-      "type": "film",
-      "title": "Film baru: Ghost Ship",
-      "body": "Ghost Ship Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3644",
-      "ts": 1797592543170,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797561593753-g41lwgng.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
