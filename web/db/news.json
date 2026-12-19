@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c38a1ecc5d",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1797682240428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65a5cf005d",
       "type": "anime",
       "title": "Anime baru: Arcade Gamer Fubuki",
@@ -5063,16 +5073,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603895671-375nzfs9.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "f37c6513ff",
-      "type": "anime",
-      "title": "Anime baru: CLASSIC★STARS",
-      "body": "CLASSIC★STARS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/classic-stars-sub-indo",
-      "ts": 1797607849847,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjg3ZThmMDg3MzQwNjNkYzRjZmY2OWMud2VicA&s=wsHDfNDEvEvFAUxtoWeTiJL0sMm8SDSE",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
