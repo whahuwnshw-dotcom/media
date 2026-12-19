@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e5589ea92a",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun 2nd Season",
+      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
+      "ts": 1797696637617,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "221a6b50f8",
       "type": "anime",
       "title": "Anime baru: Futari Ecchi: The One And Only Step Up Love Story",
@@ -5057,16 +5067,6 @@
       "href": "/komik/345461-overgeared",
       "ts": 1797618345091,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstT3ZlcmdlYXJlZC0yMzZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "db2c42cd3f",
-      "type": "komik",
-      "title": "Komik baru: “Oaite wa Ippan no Kata desu”",
-      "body": "“Oaite wa Ippan no Kata desu” sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/oaite-wa-ippan-no-kata-desu",
-      "ts": 1797618343238,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTkyNC8yY2M5MmQ1Ni0wZDk0LTQzOGYtOTZkNy0xMTcwMzczMmUzY2Eva29taWstb2FpdGUtd2EtaXBwYW4tbm8ta2F0YS1kZXN1LTIzNngxMzIuanBn",
       "tag": "Komik · Server 1"
     }
   ],
