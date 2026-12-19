@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17c6eec5f5",
+      "type": "anime",
+      "title": "Anime baru: Xinghe Zhizun",
+      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
+      "ts": 1797656447156,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6f2a762b05",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun",
@@ -5092,16 +5102,6 @@
       "href": "/komik/otherworld-invasion-im-busy-collecting-monsters",
       "ts": 1797595839796,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mjc4NS81OWU0N2Q0Zi0xZWJmLTQxYjUtOGMxYS1jYTc3NzhmMTYwYjEva29taWstb3RoZXJ3b3JsZC1pbnZhc2lvbi1pbS1idXN5LWNvbGxlY3RpbmctbW9uc3RlcnMtMjM2eDMxNS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e2c1e920be",
-      "type": "komik",
-      "title": "Komik baru: The Calamity Prince Desires the Fake Princess",
-      "body": "The Calamity Prince Desires the Fake Princess sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-calamity-prince-desires-the-fake-princess",
-      "ts": 1797595837827,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstWWFrdXNhaS1uby1PdWppLXdhLU5pc2Vtb25vLUtvdWpvLXdvLUdvc2hvbW91LWRlc3UtMjI2eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
