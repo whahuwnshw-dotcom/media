@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5fcb5f3cad",
+      "type": "komik",
+      "title": "Komik baru: The Clan’s Failure is the Former Strongest in the Continent",
+      "body": "The Clan’s Failure is the Former Strongest in the Continent sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-clans-failure-is-the-former-strongest-in-the-continent",
+      "ts": 1797686141931,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstU3Ryb25nZXN0LUFiYW5kb25lZC1Tb24tMjAyNS0yMzZ4MzE1LnBuZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6e9c1f53bc",
       "type": "komik",
       "title": "Komik baru: The Baby Dragon Only Wants To Live Alone With The Princess",
@@ -5060,16 +5070,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "11c0250c02",
-      "type": "anime",
-      "title": "Anime baru: Lamune",
-      "body": "Lamune sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lamune-sub-indo",
-      "ts": 1797609941194,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOTYwMDg3YjhkZTMxYjM3NzY1MGUzNzkud2VicA&s=rHboQhVzgI6shWF4aVvWcBhi-DLtlM_u",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
