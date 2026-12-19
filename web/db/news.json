@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "145fc37b83",
+      "type": "komik",
+      "title": "Komik baru: SSS-Level Paladin Who Breaks All Logic",
+      "body": "SSS-Level Paladin Who Breaks All Logic sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/sss-level-paladin-who-breaks-all-logic",
+      "ts": 1797697844592,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NzA5MS9iMGE5MGM1ZS0xZjY1LTRkYmUtOTM2Zi1hYzNkN2UxYzA1NzAva29taWstc3NzLWxldmVsLXBhbGFkaW4td2hvLWJyZWFrcy1hbGwtbG9naWMtMjM2eDMxMi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f4c3cc1455",
       "type": "anime",
       "title": "Anime baru: Yuu☆Yuu☆Hakusho: Two Shots/Noru ka Soru ka",
@@ -5058,16 +5068,6 @@
       "ts": 1797618936012,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0OTIzOC8yYjU2NGMwZi1kMjY4LTRjNjYtOTE5Zi01MzhkYzEyODBkZjcva29taWstcmljaGVzLWNhbnQtYnV5LWxveWFsdHktMjM2eDMxMi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "5a3a6639c1",
-      "type": "anime",
-      "title": "Anime baru: BULLET/BULLET",
-      "body": "BULLET/BULLET sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bullet-bullet-sub-indo",
-      "ts": 1797618656191,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGNjYzVkZTVmYzUwM2ExNzkyZDVjMDcuanBn&s=6qPrnbqIj65PVmTGZPNuT7IGsP3KK2r7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
