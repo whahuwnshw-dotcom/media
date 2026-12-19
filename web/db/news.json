@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e70a5023ef",
+      "type": "donghua",
+      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
+      "body": "Ze Tian Ji (Way of Choices) Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2632",
+      "ts": 1797684345427,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "c8428f4601",
       "type": "anime",
       "title": "Anime baru: NIJIYON ANIMATION: Shinsaku Animation",
@@ -5061,16 +5072,6 @@
       "href": "/komik/absolute-domination-at-level-0-with-my-analysis-skill",
       "ts": 1797608743109,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstU2Fpa3lvdS1uby1MZXZlbC0wLUthaXNla2ktU3VraXJ1LWRlLUthbnplbi1NdXNvdS0yMjd4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1e5230a162",
-      "type": "komik",
-      "title": "Komik baru: Became The Patron Of Villains",
-      "body": "Became The Patron Of Villains sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/192757-became-the-patron-of-villains",
-      "ts": 1797608739722,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NTk5My85NDIzZTkzZS0zOWM5LTRkZDktYTBjMy03ZjliNDA4NzQzMGIva29taWstYmVjYW1lLXRoZS1wYXRyb24tb2YtdmlsbGFpbnMtMjIxeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
