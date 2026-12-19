@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa7c3b35f6",
+      "type": "anime",
+      "title": "Baru tayang: Detective Conan",
+      "body": "Detective Conan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/1755",
+      "ts": 1797682840101,
+      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZhZmM2NjIxOThkNmM1MGFmMWY2ZTVhNjY5YjI2OGNkLmpwZw",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3a7ef7c213",
       "type": "anime",
       "title": "Anime baru: Ladies versus Butlers! Specials",
@@ -5061,16 +5071,6 @@
       "href": "/komik/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
       "ts": 1797608139835,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstS2VpeWFrdS1NYW1haGFoYS1uYS1uby1uaS1Cb3VrdW4tZ2EtS2Fob2dvLVN1Z2lydS0yMjZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "88f8754f29",
-      "type": "komik",
-      "title": "Komik baru: I Am a Max-level Priestess in Another World",
-      "body": "I Am a Max-level Priestess in Another World sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-am-a-max-level-priestess-in-another-world",
-      "ts": 1797608137936,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNzMzOC81ZmYzNmVmNC00ZDFhLTQxYTYtOTlkMy1mYmI3ZGYxZTFjZDMva29taWstaS1hbS1hLW1heC1sZXZlbC1wcmllc3Rlc3MtaW4tYW5vdGhlci13b3JsZC0yMzZ4MzE2LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
