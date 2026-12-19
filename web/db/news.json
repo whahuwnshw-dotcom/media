@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "408b9752e0",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797698447243,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "f8021126dc",
       "type": "anime",
       "title": "Anime baru: Detatoko Princess",
@@ -5060,16 +5071,6 @@
       "ts": 1797620448058,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3MS9kZmEwZjAyYS02OGNmLTRmZTEtYTY1ZC1iMDg4ODFiNzc3OWYva29taWstYXJpZ2F0b3UtY2hlYXQtdG9uenVyYS15b3Vqby13YS1teS1wYWNlLW5pLWlzZWthaS1vLXRhbm5vdS1zdXJ1LWtvdG8tbmktc2hpbWFzaGl0YS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d4858101ec",
-      "type": "anime",
-      "title": "Anime baru: UniteUp!: Uni:Birth",
-      "body": "UniteUp!: Uni:Birth sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uniteup-uni-birth-sub-indo",
-      "ts": 1797620149021,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2NmZGVlZTM2OGY1MzNkNTZkNjU4OWMud2VicA&s=cVbD31dVm64rtjWx77yCa-WJ3J7p00oR",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
