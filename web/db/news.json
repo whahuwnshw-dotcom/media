@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e6ca7f9592",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng",
+      "body": "Yong Sheng sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-ona-sub-indo",
+      "ts": 1797718237395,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTY1MThiZGFkMGRjNWEzM2ExZjY3ODkud2VicA&s=NiCJF1cz1MAXlvlpeszTM4VBamJBmrFo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cded38849c",
       "type": "anime",
       "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/coyote-ragtime-show-sub-indo",
       "ts": 1797644139018,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NGZhZWEyMTBiYmM0NTc2MzYxYTZkZDIud2VicA&s=FONyn20OjwDQ7_DuGG9qG_V9f41YE9P9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c821afe199",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia 4",
-      "body": "Yi Ren Zhi Xia 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-4-ona-sub-indo",
-      "ts": 1797644137326,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjY3Zjc2M2ExMDQyZDdkMzlkMmNiYjQud2VicA&s=dtITa7bBWAbbXddB_ERhe0eVwswGev6g",
       "tag": "Anime baru"
     }
   ],
