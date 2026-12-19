@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8a2a86de19",
+      "type": "anime",
+      "title": "Anime baru: DARK MACHINE THE ANIMATION",
+      "body": "DARK MACHINE THE ANIMATION Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2788",
+      "ts": 1797689144918,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "19cd795a05",
       "type": "anime",
       "title": "Anime baru: Koisuru ONE PIECE",
@@ -5059,16 +5070,6 @@
       "href": "/anime-indo/n/gift-eternal-rainbow-sub-indo",
       "ts": 1797613845303,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjFlNDkxMjg0NTM3YzRlMmIyODYzZGQuanBn&s=EYGmPWJvG8jFttPucxlStOmWA4DXl1qr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6e51db3153",
-      "type": "anime",
-      "title": "Anime baru: Ai no Wakakusa Yama Monogatari",
-      "body": "Ai no Wakakusa Yama Monogatari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ai-no-wakakusa-yama-monogatari-sub-indo",
-      "ts": 1797613440832,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjllM2JlNmRlNzkzMTRmOTE1ZTZhNTgud2VicA&s=PlZyUOmWf_4OrY394D9UeWa8FfaCcgzJ",
       "tag": "Anime baru"
     }
   ],
