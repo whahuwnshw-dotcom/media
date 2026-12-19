@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ab4c6b3074",
+      "type": "anime",
+      "title": "Anime baru: Bartender",
+      "body": "Bartender sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bartender-sub-indo",
+      "ts": 1797649540431,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2EwZDNkYTY1NTY3YTFhOTFlOTM5NTUud2VicA&s=mov8MPZMoegB_PVB5vZYDcT-6Tv2icNm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9c6c3eae14",
       "type": "anime",
       "title": "Anime baru: Xuwu Bianjing",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/kenkou-zenrakei-suieibu-umishou-sub-indo",
       "ts": 1797591649256,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDgyM2E1MmNjODU1ZGM3OGQwZmFlYzgud2VicA&s=i3-8x531pLrEzCF1mOEQ-JthduenU-9k",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8f17a50fc",
-      "type": "anime",
-      "title": "Anime baru: Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season",
-      "body": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jidou-hanbaiki-ni-umarekawatta-ore-wa-meikyuu-wo-samayou-season-3-sub-indo",
-      "ts": 1797591345058,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZWFmN2YwZDdlODNkY2QwNzA5ODhjMTMuanBn&s=5Oe5XFhVE5GC_Y1u1TnkQ-ObWV0MYIGG",
       "tag": "Anime baru"
     }
   ],
