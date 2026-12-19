@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ded1af9296",
+      "type": "film",
+      "title": "Film baru: Cyberbullying",
+      "body": "Cyberbullying Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3662",
+      "ts": 1797686149001,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797579032925-o85jo8xr.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "58fa76f316",
       "type": "film",
       "title": "Film baru: Proxies (2026)",
@@ -5058,16 +5069,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797610541617,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4065ebb7d9",
-      "type": "anime",
-      "title": "Anime baru: TOUGEN ANKI: Nikko Kegon Falls Arc",
-      "body": "TOUGEN ANKI: Nikko Kegon Falls Arc sudah tersedia, tonton sekarang!",
-      "href": "/anime/tougen-anki-nikko-kegon-falls-arc-teszw5",
-      "ts": 1797610539870,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDY1MC1jQVFPelE4NEx3azgucG5n",
       "tag": "Anime baru"
     }
   ],
