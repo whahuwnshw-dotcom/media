@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c7145d626a",
+      "type": "anime",
+      "title": "Anime baru: Kakugo no Susume",
+      "body": "Kakugo no Susume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kakugo-no-susume-ova-sub-indo",
+      "ts": 1797710135972,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NThiN2ZjNWI1MzMzNzM4YTg1YzFjNzQud2VicA&s=SplIoabNMHJuWYOvQuPbvhx4ZfBPoKbL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "484a235538",
       "type": "anime",
       "title": "Anime baru: Kimi ga Nozomu Eien OVA",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797632737825,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d9c1640de",
-      "type": "anime",
-      "title": "Anime baru: Ansatsu Kyoushitsu 2: Kagaijugyou-hen",
-      "body": "Ansatsu Kyoushitsu 2: Kagaijugyou-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ansatsu-kyoushitsu-2-kagaijugyou-hen-ona-sub-indo",
-      "ts": 1797632735679,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWY0YzFjZDRkNjcwZjAzNTIxOTQ0YWQud2VicA&s=PNQWSex2-foayfUR2hxT2t5I5DnoVlwq",
       "tag": "Anime baru"
     }
   ],
