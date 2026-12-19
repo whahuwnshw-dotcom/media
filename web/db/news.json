@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d86fb6c9c",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797660640620,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7ad31ee898",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5090,16 +5100,6 @@
       "ts": 1797596737724,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2I1MDQ1YjM5NzZjN2Y2MjM5YjYzN2MucG5n&s=I6T3vC2s2ISncICnTBIVw5H5NQ6cxw8e",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c95ba5644f",
-      "type": "anime",
-      "title": "Baru tayang: Demons' Crest",
-      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6654",
-      "ts": 1797596735762,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWFiYTEyNTUwNjg4MjU5ZjgzNGMxMjY5MGViMmEwNzkuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
