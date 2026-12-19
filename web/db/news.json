@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17a8253fc4",
+      "type": "anime",
+      "title": "Anime baru: Angel Densetsu",
+      "body": "Angel Densetsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/angel-densetsu-sub-indo",
+      "ts": 1797700240347,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmZjNTc3YzdlMDAzNTE3ZjA2MzcwNjIuanBn&s=7yNQSlB5bvDoa0Dhxwp87a8r-uPAAPKf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c7e439861f",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5071,16 +5081,6 @@
       "href": "/anime-indo/n/aharen-san-wa-hakarenai-season-2-sub-indo",
       "ts": 1797622536404,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjMwZmRmMTU0Y2JiYjQ1ZWI1YmEyZDEuanBn&s=04L3bLqoAjmTK5XlbHCCPxwVl3cwmwmx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "31c16e289d",
-      "type": "anime",
-      "title": "Anime baru: Ame to Kimi to",
-      "body": "Ame to Kimi to sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ame-to-kimi-to-sub-indo",
-      "ts": 1797622250661,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTRmNTk0ODI0NGM2YTE4MDNjMzlmYzIuanBn&s=XISNseIas0Wmfh3WeiKGmyrpmziyDQ4O",
       "tag": "Anime baru"
     }
   ],
