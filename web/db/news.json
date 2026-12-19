@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c892aa9ab",
+      "type": "anime",
+      "title": "Anime baru: I''s Pure Bonus",
+      "body": "I''s Pure Bonus sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/i-s-pure-bonus-special-sub-indo",
+      "ts": 1797673241622,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNzM0MjRjM2Y1NGQxYzhhYmJkOWFjZDAud2VicA&s=FOYb7vk33mOPegmxRip5vTYOxALQdkzq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0683c2b78d",
       "type": "anime",
       "title": "Anime baru: The Vermilion Mask",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
       "ts": 1797604250565,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5a5f075042",
-      "type": "anime",
-      "title": "Anime baru: Kanan-sama wa Akumade Choroi",
-      "body": "Kanan-sama wa Akumade Choroi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kanan-sama-wa-akumade-choroi-sub-indo",
-      "ts": 1797604248710,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmFkMDgyMzJjZGY5MTIzNjFjNDIxNWQuanBn&s=kc5SG148bxPbESc-6qqt2uCgGH3-bezJ",
       "tag": "Anime baru"
     }
   ],
