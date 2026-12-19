@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ab776bfb3",
+      "type": "anime",
+      "title": "Anime baru: Spirit of Wonder: Shounen Kagaku Club",
+      "body": "Spirit of Wonder: Shounen Kagaku Club sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/spirit-of-wonder-shounen-kagaku-club-ova-sub-indo",
+      "ts": 1797703846109,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjM2MjdkYTdlZDcwMWI5NDYwMDVjZmEud2VicA&s=iU4cRQallADK3Cj-FU5q1r_FoEzHqWLi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "047d6465ed",
       "type": "komik",
       "title": "Komik baru: Onii-chan ga Sukutte Ageru",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/utagoe-wa-mille-feuille-sub-indo",
       "ts": 1797626136085,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmU0ZDA4MjcwNDRkMzg5NTZhMTMzMzIucG5n&s=TTbCfQ75-nYfgDfXIgBPq89ZWyix0y8A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1c456d2282",
-      "type": "anime",
-      "title": "Anime baru: Fractale",
-      "body": "Fractale sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fractale-sub-indo",
-      "ts": 1797625850254,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDU1MDNkMzJlZGYwY2NlNDcyN2Q4ZWUucG5n&s=T0hF9vR7wYloEFkzoaJXqqVRkRkj-xtX",
       "tag": "Anime baru"
     }
   ],
