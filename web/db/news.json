@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa8631d41d",
+      "type": "komik",
+      "title": "Komik baru: Trash of the Count’s Family",
+      "body": "Trash of the Count’s Family sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/102863-trash-of-the-counts-family",
+      "ts": 1797687337514,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODYxL2IzMmUxMjliLWViMWUtNDY3MC1hOGQ1LTFiZmMyODdhN2FmOS9rb21pay10cmFzaC1vZi10aGUtY291bnRzLWZhbWlseS0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d92db332ba",
       "type": "komik",
       "title": "Komik baru: Tonari no Kurokawa-san",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
       "ts": 1797612045638,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b91d40525c",
-      "type": "anime",
-      "title": "Anime baru: Please Excuse My Younger Brothers",
-      "body": "Please Excuse My Younger Brothers sudah tersedia, tonton sekarang!",
-      "href": "/anime/please-excuse-my-younger-brothers-mbrt6h",
-      "ts": 1797612043868,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMzQ5MC1ZUVhpeW1VaURRTkEuanBn",
       "tag": "Anime baru"
     }
   ],
