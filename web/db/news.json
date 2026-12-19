@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d044093a7a",
+      "type": "komik",
+      "title": "Komik baru: Sakamoto Holidays",
+      "body": "Sakamoto Holidays sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/sakamoto-holidays",
+      "ts": 1797697846453,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTAyNS9jYmJlYmNmNy1jYWRhLTQxMWQtOGQ2ZC03YTdkMzZlYjI4ZWMva29taWstc2FrYW1vdG8taG9saWRheXMtMjAzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "145fc37b83",
       "type": "komik",
       "title": "Komik baru: SSS-Level Paladin Who Breaks All Logic",
@@ -5057,16 +5067,6 @@
       "href": "/komik/the-prince-of-joseon-a-one-way-journey-to-america",
       "ts": 1797618937747,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0ODAzOC82NWNiY2IwYi0wOWU5LTQyMWUtOTE5Yy0yNTg1OTQ5OTBlNTgva29taWstdGhlLXByaW5jZS1vZi1qb3Nlb24tYS1vbmUtd2F5LWpvdXJuZXktdG8tYW1lcmljYS0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "0c320a5ea2",
-      "type": "komik",
-      "title": "Komik baru: Riches Can’t Buy Loyalty",
-      "body": "Riches Can’t Buy Loyalty sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/riches-cant-buy-loyalty",
-      "ts": 1797618936012,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0OTIzOC8yYjU2NGMwZi1kMjY4LTRjNjYtOTE5Zi01MzhkYzEyODBkZjcva29taWstcmljaGVzLWNhbnQtYnV5LWxveWFsdHktMjM2eDMxMi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
