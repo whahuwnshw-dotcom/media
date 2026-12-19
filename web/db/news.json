@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2dd769ecfd",
+      "type": "komik",
+      "title": "Komik baru: BE BLUES ~Ao ni Nare~",
+      "body": "BE BLUES ~Ao ni Nare~ sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/be-blues-ao-ni-nare",
+      "ts": 1797685252783,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI0MDMwNC82ZmE5YWVhNS1jYWUzLTQ5NTYtYmU4NS0yOTU5ZmZjODA2ODEva29taWstYmUtYmx1ZXMtYW8tbmktbmFyZS0yMDN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "4ecde21cf9",
       "type": "komik",
       "title": "Komik baru: Becoming a Legendary Ace Employee",
@@ -5064,17 +5074,6 @@
       "ts": 1797609044491,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "1d635efb40",
-      "type": "donghua",
-      "title": "Donghua baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3673",
-      "ts": 1797608754536,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
