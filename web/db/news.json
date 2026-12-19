@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7122965e6b",
+      "type": "anime",
+      "title": "Anime baru: Senki Zesshou Symphogear AXZ: Senki Zesshou Shinai Symphogear",
+      "body": "Senki Zesshou Symphogear AXZ: Senki Zesshou Shinai Symphogear sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/senki-zesshou-symphogear-axz-senki-zesshou-shinai-symphogear-special-sub-indo",
+      "ts": 1797685254485,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWJiZWM1N2U2YWJiZjVjNjQwMWVmNzYud2VicA&s=g08eeUB23ArRq1imcYQKhgUAR7eTN7f0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2dd769ecfd",
       "type": "komik",
       "title": "Komik baru: BE BLUES ~Ao ni Nare~",
@@ -5064,16 +5074,6 @@
       "ts": 1797609046314,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzk1NzI0N2M5NDE1NThjYTU5NDhhNTUucG5n&s=Dyfq8kffdA0h6eP0VJIhfn84ewhOhxAQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1e645bb77b",
-      "type": "anime",
-      "title": "Baru tayang: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6571",
-      "ts": 1797609044491,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
