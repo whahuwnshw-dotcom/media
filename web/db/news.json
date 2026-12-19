@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a9e2fb09cf",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long",
+      "body": "Yuan Long sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
+      "ts": 1797719443944,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=EA9fiivmG6kHU6rF3WhNIn9k2kq4xlI7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aec88a0e09",
       "type": "donghua",
       "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797645940029,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ab7faae964",
-      "type": "anime",
-      "title": "Anime baru: Yiren Jun Moxie",
-      "body": "Yiren Jun Moxie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
-      "ts": 1797645938026,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
       "tag": "Anime baru"
     }
   ],
