@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b495a4a90",
+      "type": "anime",
+      "title": "Anime baru: Amagi Brilliant Park: Wakuwaku Mini Theater Rakugaki Backstage",
+      "body": "Amagi Brilliant Park: Wakuwaku Mini Theater Rakugaki Backstage sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amagi-brilliant-park-wakuwaku-mini-theater-rakugaki-backstage-special-sub-indo",
+      "ts": 1797666338211,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MWUzN2NlMDdmMTNlNWFkMzg5N2FjNDEud2VicA&s=hVK4umn125oA0IyR25H0fuGi520TbPER",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df83b7cec6",
       "type": "anime",
       "title": "Anime baru: Jibi Eopseo",
@@ -5080,16 +5090,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595647058-x2orw4pr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 4"
-    },
-    {
-      "id": "5567c1796d",
-      "type": "anime",
-      "title": "Anime baru: Manyuu Hikenchou",
-      "body": "Manyuu Hikenchou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/manyuu-hikenchou-sub-indo",
-      "ts": 1797599440138,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2QxODViYjNkZTBhODRmZmQwZmI5ZjkuanBn&s=ftZmCM617Zds-7cmYRsIXL18plWi6ram",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
