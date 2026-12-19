@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa778864a0",
+      "type": "anime",
+      "title": "Anime baru: Collar×Malice: deep cover",
+      "body": "Collar×Malice: deep cover sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/collar-malice-deep-cover-ova-sub-indo",
+      "ts": 1797720339274,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmYxYjg2NGJlYzhmOTE4YzJjYmFkZTQud2VicA&s=ONm3Ec_v_rfCkxz9T8VRERiLyx4T8t08",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5be3922196",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5103,16 +5113,6 @@
       "href": "/anime-indo/n/binan-koukou-chikyuu-bouei-bu-happy-kiss-sub-indo",
       "ts": 1797647446445,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWYzMjVlYWI4OWJmYWZmN2ZiNWQyNjgud2VicA&s=ZbDhvVykgc_nueqn4olBsPBEDWRzWTxO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ae9e662615",
-      "type": "anime",
-      "title": "Anime baru: Ghost Meets Gal!",
-      "body": "Ghost Meets Gal! sudah tersedia, tonton sekarang!",
-      "href": "/anime/ghost-meets-gal-edqybj",
-      "ts": 1797647444470,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDcwMy1pWG9hVkg2VWtpWmQucG5n",
       "tag": "Anime baru"
     }
   ],
