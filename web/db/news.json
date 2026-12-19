@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef755055e3",
+      "type": "anime",
+      "title": "Anime baru: RILAKKUMA",
+      "body": "RILAKKUMA sudah tersedia, tonton sekarang!",
+      "href": "/anime/rilakkuma-sxskcu",
+      "ts": 1797642646180,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4MzIzMS16N1Nnam1YWkJjb1gucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd1de38b92",
       "type": "anime",
       "title": "Anime baru: KERORO☆",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/crystal-blaze-sub-indo",
       "ts": 1797586840599,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjJhZmM5MTVlOTY2MmI5ODEwZDU0ZjMuanBn&s=Tcys4X5CGIR4rIA76cE1BQSrrsgVwTcz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0892c2785d",
-      "type": "anime",
-      "title": "Anime baru: Night Wizard The ANIMATION",
-      "body": "Night Wizard The ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/night-wizard-the-animation-sub-indo",
-      "ts": 1797586838914,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTg5MzllYmNkZjcyM2MxZWRlNmY3OGEud2VicA&s=HBv7obGrI3y-3H9bQ9Bej1_fNaDRmOmR",
       "tag": "Anime baru"
     }
   ],
