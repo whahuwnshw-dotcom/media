@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9098af4afe",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun",
+      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
+      "ts": 1797652248497,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb58bcfe9b",
       "type": "anime",
       "title": "Anime baru: Binchou-tan",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-sub-indo",
       "ts": 1797593446238,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjI3MDZjMGMxYWNiNTlmZjEzZGU2OTkuanBn&s=2ze7zUaKL7E2o6Q3S3pNe-AzeCu99m9B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "91e43acfe3",
-      "type": "anime",
-      "title": "Anime baru: Jun Lin Chengxia",
-      "body": "Jun Lin Chengxia sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jun-lin-chengxia-ona-sub-indo",
-      "ts": 1797593443020,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzZjNDdiN2IwMjczNTIwM2IwZDNjN2Mud2VicA&s=G8aMST1GRt5IuTvlWRhfZ2vrF9dE6HRN",
       "tag": "Anime baru"
     }
   ],
