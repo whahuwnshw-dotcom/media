@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "be6bf5778e",
+      "type": "film",
+      "title": "Film baru: Lee Cronins The Mummy",
+      "body": "Lee Cronins The Mummy Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3692",
+      "ts": 1797676845134,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797666546241-d77g1tuq.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "882949cb0c",
       "type": "anime",
       "title": "Anime baru: Nunchi Eobsneun Dolsoe",
@@ -5071,16 +5082,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603827718-iinu2vc4.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "ef56964295",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797605739644,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
