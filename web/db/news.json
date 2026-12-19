@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4fd4ba66e9",
+      "type": "anime",
+      "title": "Anime baru: ICE",
+      "body": "ICE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ice-ova-sub-indo",
+      "ts": 1797689438036,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTA0ZWVjNDRhMjVhNjQ1N2NmYjQ1ZjUud2VicA&s=NPw-9U-1dgVJFQ2W4kHC09JUB9PitV5s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a2a86de19",
       "type": "anime",
       "title": "Anime baru: DARK MACHINE THE ANIMATION",
@@ -5060,16 +5070,6 @@
       "href": "/anime-indo/n/hanamaru-youchien-sub-indo",
       "ts": 1797613847278,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjNiMDQyNWEzZTEzMzBjNWI0NjgzMTkucG5n&s=ThyYXEZOJEacjcCD1C26zP-cV2FwMSNU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "06d36266d1",
-      "type": "anime",
-      "title": "Anime baru: Gift: eternal rainbow",
-      "body": "Gift: eternal rainbow sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gift-eternal-rainbow-sub-indo",
-      "ts": 1797613845303,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjFlNDkxMjg0NTM3YzRlMmIyODYzZGQuanBn&s=EYGmPWJvG8jFttPucxlStOmWA4DXl1qr",
       "tag": "Anime baru"
     }
   ],
