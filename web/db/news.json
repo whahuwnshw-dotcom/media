@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b3cf4e016c",
+      "type": "anime",
+      "title": "Anime baru: Yishi Du Zun 2nd Season",
+      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
+      "ts": 1797715844592,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4040e7bfac",
       "type": "donghua",
       "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/musaigen-no-phantom-world-limitless-phantom-world-special-sub-indo",
       "ts": 1797639338897,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGY1YTA1MWZiOWE1MGY5YzJjMGIwYzcud2VicA&s=--wNOOdwwHBm8-BjcjTjpeLBInpwAfrD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f65d6c3f94",
-      "type": "anime",
-      "title": "Anime baru: Haite Kudasai, Takamine-san",
-      "body": "Haite Kudasai, Takamine-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haite-kudasai-takamine-san-sub-indo",
-      "ts": 1797638739377,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ0NGQwYmQ4Y2I3MWQwYjY5NWFlZjYud2VicA&s=IjhoNG0G-mxI9n9-k5sgwjF4kOXIhnlU",
       "tag": "Anime baru"
     }
   ],
