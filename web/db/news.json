@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39b8801eda",
+      "type": "anime",
+      "title": "Anime baru: Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA",
+      "body": "Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsuki-wa-higashi-ni-hi-wa-nishi-ni-operation-sanctuary-ova-sub-indo",
+      "ts": 1797723939696,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU2MWYyYTY5M2NkMmJhMzA1YzQ3YzIud2VicA&s=CS9vwNOD8_p8ZR88vXQcqSBNRtOpepZa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "805977f0ff",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5110,17 +5120,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
       "tag": "Donghua",
       "ep": "Episode 510"
-    },
-    {
-      "id": "7c5dafe42a",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu",
-      "body": "Tian Guan Cifu Episode 4 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3682",
-      "ts": 1797652536799,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651037808-qs9cejvw.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
