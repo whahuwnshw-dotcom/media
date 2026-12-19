@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c719de42fc",
+      "type": "komik",
+      "title": "Komik baru: Damn Reincarnation 2",
+      "body": "Damn Reincarnation 2 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/damn-reincarnation-2",
+      "ts": 1797698442073,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzQ1Ny9lNGU5MzAxNy02Y2U4LTQ0NWMtOWQyNi04YTkzNWVhNzBlYTYva29taWstZGFtbi1yZWluY2FybmF0aW9uLTItMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "5f236c5c91",
       "type": "komik",
       "title": "Komik baru: Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
@@ -5059,16 +5069,6 @@
       "href": "/komik/apocalypse-battle",
       "ts": 1797620142931,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MDQyOC82ZWY4ZGZkMC01MDFlLTQ0ZDYtODFiOS0yYmJhOWU2ZWU1OWQva29taWstYXBvY2FseXBzZS1iYXR0bGUtMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ef32088bc4",
-      "type": "komik",
-      "title": "Komik baru: Fell into the Murim With an Insta-Kill Skill",
-      "body": "Fell into the Murim With an Insta-Kill Skill sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/fell-into-the-murim-with-an-insta-kill-skill",
-      "ts": 1797620140988,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MDcwMy9jMGM1NmI5MC05ZTEzLTQ3ZDItODJlMi1jYTQ2ZTNmMjg4MWEva29taWstZmVsbC1pbnRvLXRoZS1tdXJpbS13aXRoLWFuLWluc3RhLWtpbGwtc2tpbGwtMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
