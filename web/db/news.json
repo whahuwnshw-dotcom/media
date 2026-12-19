@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8a36f8836d",
+      "type": "donghua",
+      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
+      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3562",
+      "ts": 1797718240816,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "45bda84950",
       "type": "anime",
       "title": "Anime baru: Genshiken OVA",
@@ -5098,17 +5109,6 @@
       "ts": 1797644445307,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzQxNjJlMWI5OGUyYTE0MmY3Yjg0NWEud2VicA&s=c-XfopzA81XuQZ9K0BBH0-EtX8lesIU2",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5ce1fb6d4a",
-      "type": "donghua",
-      "title": "Donghua baru: A Good Day to Ascend Episode 25 Subtitle Indonesia",
-      "body": "A Good Day to Ascend Episode 25 Subtitle Indonesia Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/a-good-day-to-ascend-episode-25-subtitle-indonesia",
-      "ts": 1797644443639,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/A-Good-Day-to-Ascend-Sampul.webp",
-      "tag": "Donghua",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
