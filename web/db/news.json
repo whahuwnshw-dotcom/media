@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "25741d84ca",
+      "type": "komik",
+      "title": "Komik baru: Genjitsu Shugi Yuusha no Oukoku Saikenki",
+      "body": "Genjitsu Shugi Yuusha no Oukoku Saikenki sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/genjitsu-shugi-yuusha-no-oukoku-saikenki",
+      "ts": 1797685844458,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyNTAxNi83MzJlMWNjMi03MWMxLTRlMzctOGYxYy1lYmUxNTU1NjIwMjEva29taWstZ2Vuaml0c3Utc2h1Z2kteXV1c2hhLW5vLW91a29rdS1zYWlrZW5raS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "14977e2a7f",
       "type": "komik",
       "title": "Komik baru: Maou taoshita shi kaeru ka",
@@ -5062,17 +5072,6 @@
       "ts": 1797609652408,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE1OWU2MDE1MzBmMWEwOGZjNTE0MjUuanBn&s=X9jUSqE-FN7SvA8ioEkIxdjaPVB9IBfM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f66d9fecbc",
-      "type": "donghua",
-      "title": "Donghua baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3673",
-      "ts": 1797609348920,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
