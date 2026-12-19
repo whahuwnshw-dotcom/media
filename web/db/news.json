@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "07c44030bf",
+      "type": "anime",
+      "title": "Anime baru: Yiren Jun Moxie",
+      "body": "Yiren Jun Moxie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
+      "ts": 1797671440847,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d07594941f",
       "type": "anime",
       "title": "Anime baru: KO Seiki Beast Sanjuushi",
@@ -5074,17 +5084,6 @@
       "ts": 1797602736094,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjFmODRmZTQyMDU3ZmFiZmE0MGQ2ZTEud2VicA&s=_x7MxcYSCyIHKBN6qpy1b_ab1p-Iz0ZR",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fb655c5509",
-      "type": "anime",
-      "title": "Baru tayang: Demons' Crest",
-      "body": "Demons' Crest Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3267",
-      "ts": 1797602456688,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
-      "tag": "Baru tayang",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
