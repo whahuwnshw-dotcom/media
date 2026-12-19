@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "24505144c8",
+      "type": "anime",
+      "title": "Baru tayang: Magical★Explorer",
+      "body": "Magical★Explorer Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2955",
+      "ts": 1797717653334,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791113899303-kkx9gsvd.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "d2ccaf8e48",
       "type": "donghua",
       "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
@@ -5094,16 +5105,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797643537467,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "69727bbf34",
-      "type": "anime",
-      "title": "Anime baru: Detroit Metal City",
-      "body": "Detroit Metal City sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/detroit-metal-city-ova-sub-indo",
-      "ts": 1797642940025,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDlmYTQ5NDYwMzNkNzk3MWUwZjgxNjMud2VicA&s=spvJ2W788HtPv_n1p9rR3vWSFA0w3BfE",
       "tag": "Anime baru"
     }
   ],
