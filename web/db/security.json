@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1797709639402,
+      "ip": "54.183.149.156",
+      "dev": "6b1d2359433b0e07958f1df1ea2e6225",
+      "site": "komik2-qke7na5v1-users-projects-9d6b9767.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-qke7na5v1-users-projects-9d6b9767.vercel.app",
+        "ref": "https://komik2-qke7na5v1-users-projects-9d6b9767.vercel.app/",
+        "ver": "2",
+        "dv": "6b1d2359…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "54.183.149.156"
+      }
+    },
+    {
       "t": 1797709536709,
       "ip": "32.192.255.11",
       "dev": "",
@@ -9912,39 +9944,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "3.235.21.232"
-      }
-    },
-    {
-      "t": 1797679621499,
-      "ip": "13.57.148.235",
-      "dev": "08cedfb93b1b6c988912a97bfab16dc4",
-      "site": "komik2-be6ingb06-users-projects-9d6b9767.vercel.app",
-      "path": "/api/manual",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "valid",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "ref": "https://komik2-be6ingb06-users-projects-9d6b9767.vercel.app/",
-        "ver": "3",
-        "ses": "mxud3oco.a16…(58)",
-        "sesExp": 1797681419016,
-        "dv": "08cedfb9…(32)",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
-        "cty": "US",
-        "city": "San Jose",
-        "xff": "13.57.148.235"
       }
     }
   ],
