@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "429ce64a09",
+      "type": "donghua",
+      "title": "Donghua baru: Shanhe Jian Xin",
+      "body": "Shanhe Jian Xin Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3702",
+      "ts": 1797722439565,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "0726169d73",
       "type": "anime",
       "title": "Anime baru: Bakuon!! OVA",
@@ -5111,16 +5122,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Winning-With-Drawings-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 14"
-    },
-    {
-      "id": "c3c3bb4130",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797651941634,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
