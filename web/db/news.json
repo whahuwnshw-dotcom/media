@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8f7720f312",
+      "type": "drama",
+      "title": "Drama baru: Pengantin mantan narapidana penakluk keluarga mafia",
+      "body": "Pengantin mantan narapidana penakluk keluarga mafia Episode 41 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7715900187437159445",
+      "ts": 1797699044278,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/337f6889840c454f99ce2b6fa2876940~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=30fb0369&x-expires=1797782400&x-signature=in0o2btCuipd8IvhH2g9h8sRNtk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 41"
+    },
+    {
       "id": "c65fcf46bf",
       "type": "drama",
       "title": "Drama baru: Kebangkitan sisik emas",
@@ -5063,16 +5074,6 @@
       "href": "/komik/maou-sama-retry-r",
       "ts": 1797620468081,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzkwMzg1LzdkMWE2MDFmLWNmOWUtNDJhYS05YzI4LTQ3MGFmOWU0MmRlNS9rb21pay1tYW91LXNhbWEtcmV0cnktci0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ff7642abfb",
-      "type": "komik",
-      "title": "Komik baru: Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
-      "body": "Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita",
-      "ts": 1797620462994,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3MS9kZmEwZjAyYS02OGNmLTRmZTEtYTY1ZC1iMDg4ODFiNzc3OWYva29taWstYXJpZ2F0b3UtY2hlYXQtdG9uenVyYS15b3Vqby13YS1teS1wYWNlLW5pLWlzZWthaS1vLXRhbm5vdS1zdXJ1LWtvdG8tbmktc2hpbWFzaGl0YS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
