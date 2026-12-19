@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39bb25a33d",
+      "type": "anime",
+      "title": "Anime baru: Dreamland",
+      "body": "Dreamland sudah tersedia, tonton sekarang!",
+      "href": "/anime/dreamland-vp3a42",
+      "ts": 1797707442024,
+      "thumb": "/api/img/aHR0cHM6Ly9pbWFnZS50bWRiLm9yZy90L3Avb3JpZ2luYWwvbUREVEFsUGx6VmE0Z1F2aGFiOWhoWlhHVmtvLmpwZw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2dc1f15a2a",
       "type": "komik",
       "title": "Komik baru: The Ultimate Shut-In",
@@ -5072,16 +5082,6 @@
       "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
       "ts": 1797629445905,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cf0637f947",
-      "type": "anime",
-      "title": "Anime baru: Osake wa Fuufu ni Natte kara",
-      "body": "Osake wa Fuufu ni Natte kara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/osake-wa-fuufu-ni-natte-kara-sub-indo",
-      "ts": 1797629443968,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2M0NTkxMThiMDA4NmY5YTA1ZDYyODEuanBn&s=y7BGx6qB1qL51_1xXpGu8AzIwa4DDHva",
       "tag": "Anime baru"
     }
   ],
