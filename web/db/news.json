@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd4e9ee077",
+      "type": "anime",
+      "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
+      "body": "Xin Yichang Shengwu Jianwen Lu: Xu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
+      "ts": 1797669336030,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODdmOWEwYmExNzRiNDU3N2JmM2FhMDIud2VicA&s=b_TF6qrYMsXLWTTDn6MnTrAw8tmDnq8U",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0e4fec6e0e",
       "type": "anime",
       "title": "Anime baru: Binan Koukou Chikyuu Bouei-bu Haikara!",
@@ -5074,17 +5084,6 @@
       "ts": 1797601241755,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMTZkZWQ2YTIzZTliYWVhNjNmYzRmMjQud2VicA&s=7PaiWpJ1H7oGKMB9d_H2CmR4Jw4R0oNM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9e878e65de",
-      "type": "drama",
-      "title": "Drama baru: The Melody of Love Episode 40 END",
-      "body": "The Melody of Love Episode 40 END Episode 40 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-melody-of-love",
-      "ts": 1797600943292,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795958177-1178-O8DQPd_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 40"
     }
   ],
   "seen": {
