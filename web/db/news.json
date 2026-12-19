@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "106a150b62",
+      "type": "komik",
+      "title": "Komik baru: Absolute Dominion",
+      "body": "Absolute Dominion sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/absolute-dominion",
+      "ts": 1797663940666,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNzgwNC81ODYyNDJlYS1lOWFjLTQzZmUtYTMxMS02NmU4MTNmNTY3OTUva29taWstYWJzb2x1dGUtZG9taW5pb24tMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ce09d7b4c2",
       "type": "komik",
       "title": "Komik baru: Return of the Mad Demon",
@@ -5086,17 +5096,6 @@
       "ts": 1797597940845,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "59268b573c",
-      "type": "donghua",
-      "title": "Donghua baru: Wan Ren Zhi Shang",
-      "body": "Wan Ren Zhi Shang Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3666",
-      "ts": 1797597644002,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797595485112-wbjcahfl.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
