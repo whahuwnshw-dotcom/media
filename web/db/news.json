@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "326edd5bd8",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797697851547,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "6b639a0d5c",
       "type": "anime",
       "title": "Anime baru: Danshi Koukousei no Nichijou Specials",
@@ -5057,16 +5068,6 @@
       "href": "/anime-indo/n/bungou-stray-dogs-sub-indo",
       "ts": 1797618942996,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzEzOThhYjYzODQ4OWNiYmJlMWVhOTYuanBn&s=RwDH6RXcfiigGZzMivd3YALxdAPQPHhc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca7a51981d",
-      "type": "anime",
-      "title": "Anime baru: Tongari Boushi no Memole",
-      "body": "Tongari Boushi no Memole sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tongari-boushi-no-memole-sub-indo",
-      "ts": 1797618941180,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjM3ZGJjOGIzYTg5N2RiZGYwNWM4MzYud2VicA&s=Ii3N6WvRIuCPF5r7M4fgpgYHHMQTFU68",
       "tag": "Anime baru"
     }
   ],
