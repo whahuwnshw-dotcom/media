@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e7da731936",
+      "type": "anime",
+      "title": "Anime baru: Onipan!",
+      "body": "Onipan! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onipan-sub-indo",
+      "ts": 1797685846165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWVkZGNiNTk4YWQ1ZTViMzQxNjFhZmUud2VicA&s=Qb24VJRhk-4unX-PK9LzpH0ALD5nWqXe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "25741d84ca",
       "type": "komik",
       "title": "Komik baru: Genjitsu Shugi Yuusha no Oukoku Saikenki",
@@ -5062,16 +5072,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "c11d91cae2",
-      "type": "anime",
-      "title": "Anime baru: Ameku Takao no Suiri Karte",
-      "body": "Ameku Takao no Suiri Karte sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ameku-takao-no-suiri-karte-sub-indo",
-      "ts": 1797609652408,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE1OWU2MDE1MzBmMWEwOGZjNTE0MjUuanBn&s=X9jUSqE-FN7SvA8ioEkIxdjaPVB9IBfM",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
