@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0726169d73",
+      "type": "anime",
+      "title": "Anime baru: Bakuon!! OVA",
+      "body": "Bakuon!! OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bakuon-ova-sub-indo",
+      "ts": 1797722437855,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjU1N2ZhNTlhMzA1OTdiYjU1MGIxZDQud2VicA&s=n9nEaU1cEQeFRHQtx7b-8xduzXMY1zMc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f74c03379e",
       "type": "donghua",
       "title": "Donghua baru: Shanhe Jian Xin",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797651941634,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d53f910d8",
-      "type": "anime",
-      "title": "Anime baru: \"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu",
-      "body": "\"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-wo-aisuru-ki-wa-nai-to-itta-jiki-koushaku-sama-ga-naze-ka-dekiai-shitekimasu-sub-indo",
-      "ts": 1797651938058,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2M5OThkZTNlNGNjYmU4YmZjNTMyMTgud2VicA&s=BHIxHPFXRM1wPcEH60AW3YQq-FRZFYiZ",
       "tag": "Anime baru"
     }
   ],
