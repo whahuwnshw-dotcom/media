@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d18a3a9176",
+      "type": "anime",
+      "title": "Anime baru: King of Fighters: Another Day",
+      "body": "King of Fighters: Another Day sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/king-of-fighters-another-day-ova-sub-indo",
+      "ts": 1797690338496,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDc2YTBmM2U3NTllNTYwZmY1YzBjMzgud2VicA&s=b8RssHcurPh2Tj3GZ-l1_vqHgsEvGiGA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2554380a7a",
       "type": "anime",
       "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
@@ -5060,16 +5070,6 @@
       "href": "/anime-indo/n/gorilla-no-kami-kara-kago-sareta-reijou-wa-ouritsu-kishidan-de-kawaigarareru-sub-indo",
       "ts": 1797614441740,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTc0NDllMGNjZjJmZjgxZjMwNWZmOWQuanBn&s=KTB1dYpOa_zhiGs9qvz-vYJzTC8zWJS9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "92e92b3bc7",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797614150209,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
