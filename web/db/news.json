@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "58fa76f316",
+      "type": "film",
+      "title": "Film baru: Proxies (2026)",
+      "body": "Proxies (2026) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3663",
+      "ts": 1797686147335,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797579812842-ce8gcl8g.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "605b15acd5",
       "type": "anime",
       "title": "Anime baru: A Tale of the Secret Saint",
@@ -5058,17 +5069,6 @@
       "ts": 1797610539870,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDY1MC1jQVFPelE4NEx3azgucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a54ef02035",
-      "type": "donghua",
-      "title": "Donghua baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3673",
-      "ts": 1797610243145,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797604983180-ospc4xdi.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
