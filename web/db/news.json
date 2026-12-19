@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ed9fc0118",
+      "type": "komik",
+      "title": "Komik baru: The Former Absolute Supreme",
+      "body": "The Former Absolute Supreme sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-former-absolute-supreme",
+      "ts": 1797663647171,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVGhlLVVsdGltYXRlLUNsYXNzLU1hc3Rlci0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c5918d5d1b",
       "type": "komik",
       "title": "Komik baru: Mechanic: Slayer",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/ninja-to-koroshiya-no-futarigurashi-sub-indo",
       "ts": 1797597344065,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmZkMTJhMTIzZDgzOGYwNGNiNWQ5YzAucG5n&s=2sD5TxMnqWYwxf8zU-w2iWHwSZrE811B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7c9bb14dd4",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Oshi wa Akuyaku Reijou.",
-      "body": "Watashi no Oshi wa Akuyaku Reijou. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
-      "ts": 1797597342116,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
       "tag": "Anime baru"
     }
   ],
