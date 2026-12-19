@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "df8cc24b2a",
+      "type": "donghua",
+      "title": "Donghua baru: Tian Guan Cifu Er",
+      "body": "Tian Guan Cifu Er Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3683",
+      "ts": 1797654646923,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "bf8a3d5740",
       "type": "donghua",
       "title": "Donghua baru: Tian Guan Cifu Special",
@@ -5091,16 +5102,6 @@
       "href": "/komik/the-three-genius-siblings-of-wudang",
       "ts": 1797595535445,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTMyMS82NjlkMjNmOS04YmRjLTQxZWEtYWViYy0zYmFmNmJlNzI4ZGUva29taWstdGhlLXRocmVlLWdlbml1cy1zaWJsaW5ncy1vZi13dWRhbmctMjIweDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "77bcd4ad05",
-      "type": "komik",
-      "title": "Komik baru: The Villainous Duke’s Daughter Hides Her Identity",
-      "body": "The Villainous Duke’s Daughter Hides Her Identity sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-villainous-dukes-daughter-hides-her-identity",
-      "ts": 1797595257687,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstQWtkYW5nLUdvbmdueWVvbmltaS1KZW9uZ2NoZXJldWwtU3VtZ2ltLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
