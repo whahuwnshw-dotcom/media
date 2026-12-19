@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f6a072454f",
+      "type": "anime",
+      "title": "Anime baru: Tempal: Item no Chikara",
+      "body": "Tempal: Item no Chikara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tempal-item-no-chikara-sub-indo",
+      "ts": 1797639342159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGQ5ZDM2ODA3ZjQyYTZkYzJiZTcyNjguanBn&s=h5-c3azTKKhxeJ5xwumuwsIxAqYQenGB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "657aadc55b",
       "type": "anime",
       "title": "Anime baru: Musaigen no Phantom World: Limitless Phantom World",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-ni-sub-indo",
       "ts": 1797585044199,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmYwM2UyYmQ0YzE0OGU3MDkwM2JjOTYuanBn&s=D8qCmjHoagaiU9_l2_1C_APFkNEVwKzG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1045050700",
-      "type": "anime",
-      "title": "Anime baru: Baka to Test to Shoukanjuu",
-      "body": "Baka to Test to Shoukanjuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baka-to-test-to-shoukanjuu-sub-indo",
-      "ts": 1797585042438,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGJmNDEwNzVkMzUwMGYxMTY2MzU4NDguanBn&s=itrYhWRIsL7eHmBQZkxo8bx4xDNPkIer",
       "tag": "Anime baru"
     }
   ],
