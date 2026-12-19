@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44d0e2f07a",
+      "type": "anime",
+      "title": "Anime baru: Chuan Shu Zijiu Zhinan",
+      "body": "Chuan Shu Zijiu Zhinan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chuan-shu-zijiu-zhinan-ona-sub-indo",
+      "ts": 1797655838031,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWM3ZGQzN2U2YmU2YzM4N2VhODA0ZTYud2VicA&s=rez4A9PLFPSnHyezQXu_0FKIn-46hEF0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0119e97671",
       "type": "anime",
       "title": "Anime baru: Uma Musume: BNW no Chikai",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/gate-s2-sub-indo",
       "ts": 1797595546622,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzFkZWRiMDJlMGFlMTVkMTMzMmRjYTQuanBn&s=fjhdQhE1Igl-IaYXuVTWw_KSpZ7kU6fD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "65c11fccca",
-      "type": "anime",
-      "title": "Anime baru: Tenmaku no Jaadugar",
-      "body": "Tenmaku no Jaadugar sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenmaku-no-jaadugar-sub-indo",
-      "ts": 1797595544690,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTkxOTVjMjRhMjA0YzdmYmZjYWE5NTkuanBn&s=LZpyfzeAgCGT92brSeHQrx2P0CyUHdp-",
       "tag": "Anime baru"
     }
   ],
