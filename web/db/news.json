@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "db8a1e16d6",
+      "type": "anime",
+      "title": "Anime baru: Bokusatsu Tenshi Dokuro-chan",
+      "body": "Bokusatsu Tenshi Dokuro-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bokusatsu-tenshi-dokuro-chan-sub-indo",
+      "ts": 1797653740829,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjkwOWRkMzMxNGQxODg4MTI5OTNlNmIuanBn&s=JzxvPH1rrHFQjBXl96iErkCEnH06OKbe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ac21e8763",
       "type": "anime",
       "title": "Anime baru: Yonghansonyeo",
@@ -5089,16 +5099,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "28488993a2",
-      "type": "anime",
-      "title": "Anime baru: Golden Kamuy",
-      "body": "Golden Kamuy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/golden-kamuy-sub-indo",
-      "ts": 1797594645886,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2Y2MzM0NzYzYTA1ZTQyMjk3YjNjMzQuanBn&s=1RbVlfEm05utkbkfycUA4zz_b_jlW1E7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
