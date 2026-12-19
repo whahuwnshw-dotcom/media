@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa0059f539",
+      "type": "anime",
+      "title": "Anime baru: Keitai Shoujo",
+      "body": "Keitai Shoujo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/keitai-shoujo-ona-sub-indo",
+      "ts": 1797677738978,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTQ5NjlkM2U3MzY4ZWJhNWJjNzkwZjcud2VicA&s=-OZSNc-rwtGd2xvF9TRMudy0pQhruFR-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58158e2e8f",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam: The Origin",
@@ -5069,17 +5079,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796371440-4309-ArrxDE_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 3"
-    },
-    {
-      "id": "65fc0fb1b7",
-      "type": "donghua",
-      "title": "Donghua baru: Feng Ling Yu Xiu 2nd Season",
-      "body": "Feng Ling Yu Xiu 2nd Season Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3670",
-      "ts": 1797606057951,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797603862620-tnnjhl29.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
