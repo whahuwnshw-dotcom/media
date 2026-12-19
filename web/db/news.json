@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0c8e67893b",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 22 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797712541093,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 22"
+    },
+    {
       "id": "0ea6ac4ee3",
       "type": "anime",
       "title": "Anime baru: Buttobi!! CPU",
@@ -5079,16 +5090,6 @@
       "href": "/anime-indo/n/android-wa-keiken-ninzuu-ni-hairimasu-ka-sub-indo",
       "ts": 1797635740559,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGJmMTliNDY4YmNjMTQxMzJlNjJjZjIuanBn&s=WRQ2DPNsJI69qcebT-6vFx52SGRzF_5e",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4f9385f8af",
-      "type": "anime",
-      "title": "Anime baru: Hua Jianghu: Buliang Ren 7",
-      "body": "Hua Jianghu: Buliang Ren 7 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hua-jianghu-buliang-ren-7-ona-sub-indo",
-      "ts": 1797635738200,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hM2U1OTQ5ZjFiMTE2ZjZlNDJkMjE0YTYud2VicA&s=QvD8LlBKX2A2oTfStiSJcQeJ6T9xlKtF",
       "tag": "Anime baru"
     }
   ],
