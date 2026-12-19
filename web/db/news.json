@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "04b9a28f4e",
+      "type": "anime",
+      "title": "Anime baru: BURN THE WITCH",
+      "body": "BURN THE WITCH sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/burn-the-witch-sub-indo",
+      "ts": 1797674446372,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGNlYmU2NmZmN2IzNGYwY2IxNTBiMWMuanBn&s=QbPKhvjcurhknu-YFbKqdeKANhkrK-YU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11efeca039",
       "type": "anime",
       "title": "Anime baru: Trinity Seven",
@@ -5072,16 +5082,6 @@
       "href": "/anime-indo/n/watashi-no-oshi-wa-akuyaku-reijou-sub-indo",
       "ts": 1797604540017,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDVlYzBkYWU1M2QxYjNlNGNkZTU5MTcuanBn&s=8gNpLZ8dQ0iv-lqMGS0Lble5CpoQSESx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fd06bf2ba1",
-      "type": "anime",
-      "title": "Anime baru: Keishicho Tokumu-bu Tokushu Kyoaku-han Taisaku-Shitsu Dai-Nana-ka: Tokunana",
-      "body": "Keishicho Tokumu-bu Tokushu Kyoaku-han Taisaku-Shitsu Dai-Nana-ka: Tokunana sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokunana-sub-indo",
-      "ts": 1797604538216,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTZiMDg3Mjk4ZWEwNzIxMGFhOWUzNjkuanBn&s=ZwB1P1XZ2G8H7tFwVeEKEcqxvYHq9o0J",
       "tag": "Anime baru"
     }
   ],
