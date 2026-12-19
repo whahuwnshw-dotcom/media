@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d253881577",
+      "type": "anime",
+      "title": "Baru tayang: Shuiro no Kamen",
+      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6600",
+      "ts": 1797675641705,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjE0ZWJhOGQ2ZjUxODVkOGQyNzQxZWM0YzZlOGQyYTYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e77fcd63ae",
       "type": "anime",
       "title": "Anime baru: Gensou Jotan Ellcia",
@@ -5071,16 +5081,6 @@
       "href": "/anime-indo/n/kanojo-okarishimasu-season-5-sub-indo",
       "ts": 1797605142686,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmJiOGE5NDM0MTJhMTUxNWE0NGQ5MDcucG5n&s=Esg7FkTsUNEp_2Ixi6LvbqyreJPWJqC4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "70ffcf2819",
-      "type": "anime",
-      "title": "Anime baru: Asu no Yoichi!",
-      "body": "Asu no Yoichi! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/asu-no-yoichi-sub-indo",
-      "ts": 1797605140819,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGUxZWU3MTliNDc1OTE5ODlhMWI5ZDcuanBn&s=EDGaQmmIrJd_GCGyNUhyleRmmZKlZp6H",
       "tag": "Anime baru"
     }
   ],
