@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "aa5f9554fb",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797748844791,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 24"
+    },
+    {
       "id": "027571a9cd",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5108,17 +5119,6 @@
       "href": "/drama/detail/s3.movie-batman-knightfall-part-2-knightquest-2026-bluray",
       "ts": 1797675046360,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154041-5477-MV5BY2JkYzg3OGEtMjE2OS00ZTMwLWIyOTktYTQ5ZTI3ZmVkMTQyXkEyXkFqcGc@._V1_QL75_UY562_CR210380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "090f64ced8",
-      "type": "drama",
-      "title": "Drama baru: Movie The Parent Trap (1998) BluRay",
-      "body": "Movie The Parent Trap (1998) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-parent-trap-1998-bluray",
-      "ts": 1797675044580,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797172719-9393-MV5BNTRkYmY3Y2QtMGM2Ny00MTNmLTk4NjYtNjMwNTNmMGY5ZDllXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
