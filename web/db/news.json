@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "893f8df2c1",
+      "type": "anime",
+      "title": "Anime baru: Majo Demo Steady",
+      "body": "Majo Demo Steady sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majo-demo-steady-ova-sub-indo",
+      "ts": 1797736837861,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjBmMDE3NThlODNiMzZmNmIwODI4YzQud2VicA&s=6lsHa1Ufssk5kntbC4bfqQ3y72NjJY5y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e2d45548d1",
       "type": "anime",
       "title": "Anime baru: Niji no Kanata e! Shoujo Diana Monogatari",
@@ -5112,16 +5122,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797665138084,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6029878ee4",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797664538178,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
     }
   ],
