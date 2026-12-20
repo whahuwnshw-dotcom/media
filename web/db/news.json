@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "acd52c950a",
+      "type": "anime",
+      "title": "Anime baru: BanG Dream! Season 3",
+      "body": "BanG Dream! Season 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bang-dream-season-3-sub-indo",
+      "ts": 1797752144864,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWZiMDNjZjM3YWE4YzU4ZjZkNGU5MTcucG5n&s=j1D-qzUoR_QNac7q1KPNmx33_eI-fsAo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b608e0792",
       "type": "anime",
       "title": "Anime baru: Zhui Xu 2nd Season",
@@ -5108,16 +5118,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 06"
-    },
-    {
-      "id": "a7d7780d70",
-      "type": "anime",
-      "title": "Anime baru: Wangzhe Rongyao: Rongyao Zhi Zhang - Mingyun Pian",
-      "body": "Wangzhe Rongyao: Rongyao Zhi Zhang - Mingyun Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wangzhe-rongyao-rongyao-zhi-zhang-mingyun-pian-ona-sub-indo",
-      "ts": 1797678337757,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTkxNWQ2ODYzZGE4YWJiZjkyM2FhNTkud2VicA&s=24IVWdlMagKR350WpiSs0GzmqW6hAeUX",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
