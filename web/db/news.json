@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa9034ab2b",
+      "type": "anime",
+      "title": "Anime baru: Iron Man: Rise of Technovore",
+      "body": "Iron Man: Rise of Technovore sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/iron-man-rise-of-technovore-ova-sub-indo",
+      "ts": 1797760847915,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWIyNWRlODUzOWI0YTI4NDU4YmRjMTAud2VicA&s=LhyV6aVov0JPJWtv4OiOxuXUdSVbjBcP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "363331b165",
       "type": "anime",
       "title": "Anime baru: Ao no Hako Season 2",
@@ -5100,16 +5110,6 @@
       "href": "/komik/the-baby-dragon-only-wants-to-live-alone-with-the-princess",
       "ts": 1797686140291,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODAwNi8wMjM1ZjA2YS1kNmRkLTRhYjktODJlYi0xMTlkMzAwYTYzYjcva29taWstdGhlLWJhYnktZHJhZ29uLW9ubHktd2FudHMtdG8tbGl2ZS1hbG9uZS13aXRoLXRoZS1wcmluY2Vzcy0yMjF4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d1eda7a293",
-      "type": "komik",
-      "title": "Komik baru: Global Job Change: Starting With the Hidden Class Necromancer Lord",
-      "body": "Global Job Change: Starting With the Hidden Class Necromancer Lord sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/global-job-change-starting-with-the-hidden-class-necromancer-lord",
-      "ts": 1797686138559,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstR2xvYmFsLUpvYi1DaGFuZ2UtU3RhcnRpbmctV2l0aC10aGUtSGlkZGVuLUNsYXNzLU5lY3JvbWFuY2VyLUxvcmQtMjM2eDMxNS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
