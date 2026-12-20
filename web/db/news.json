@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac9b3b9e84",
+      "type": "anime",
+      "title": "Anime baru: Zichuan",
+      "body": "Zichuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zichuan-ona-sub-indo",
+      "ts": 1797780343205,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b48cb51c4f",
       "type": "anime",
       "title": "Anime baru: Hanayaka Nari, Waga Ichizoku: Kinetograph",
@@ -5094,17 +5104,6 @@
       "ts": 1797701739904,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxMC9kMDFlYzc2My0xNDZjLTRjYTAtOTc2Zi1jYWFiZWEwYWZlZTQva29taWstaW5ha2Ftb25vLW5vLW9zc2FuLXdhLW11amlrYWt1LW5pLW11c291LXN1cnUtdGF0dGEtaGl0b3JpLWRlLW1vbmJhbi1vLXNoaXRldGFyYS1pdHN1bm9tYW5pa2Etc2Fpa3lvdS1uaS1uYXR0ZWl0YS0yMzZ4MjM2LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c90aa94768",
-      "type": "anime",
-      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2949",
-      "ts": 1797701450927,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791089713701-pt6pdec0.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
