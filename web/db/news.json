@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3bb99d0c2d",
+      "type": "komik",
+      "title": "Komik baru: Ushiro no Seki no Gal ni Sukarete Shimatta.",
+      "body": "Ushiro no Seki no Gal ni Sukarete Shimatta. sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/ushiro-no-seki-no-gal-ni-sukarete-shimatta",
+      "ts": 1797757246470,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVXNoaXJvLW5vLVNla2ktbm8tR3lhcnUtbmktU3VrYXJldGUtU2hpbWF0dGEtTW91LU9yZS13YS1EYW1lLUthbW9zaGlyYW5haS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e2bf01e9a6",
       "type": "komik",
       "title": "Komik baru: The Flawed Knight Returns with the Power of the Phoenix",
@@ -5102,16 +5112,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
       "tag": "Donghua baru",
       "ep": "Episode 6"
-    },
-    {
-      "id": "7808c2e409",
-      "type": "anime",
-      "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo! 3: BONUS STAGE",
-      "body": "Kono Subarashii Sekai ni Shukufuku wo! 3: BONUS STAGE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-2-ova-sub-indo-4",
-      "ts": 1797684940368,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMmY0ZDNlMjY0Y2JmNjg5MWNiYmE5ZjguanBn&s=hJDDYKGLlunBqLn4eIGHjUPF22xmwJ4w",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
