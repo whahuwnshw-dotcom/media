@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a3d76e6ec",
+      "type": "anime",
+      "title": "Anime baru: Zhu Xian: Zuizhong Ji",
+      "body": "Zhu Xian: Zuizhong Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
+      "ts": 1797792040165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9072cbc7f7",
       "type": "anime",
       "title": "Anime baru: Gokujo.: Souda Onsen ni Ikou!!",
@@ -5097,17 +5107,6 @@
       "ts": 1797713139489,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d8c5baa3c0",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 21 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797712838107,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 21"
     }
   ],
   "seen": {
