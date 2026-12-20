@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "10f2925c67",
+      "type": "anime",
+      "title": "Anime baru: Black Magic M-66",
+      "body": "Black Magic M-66 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-magic-m-66-ova-sub-indo",
+      "ts": 1797755136352,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2M0OGYxZDlmNTMzZTc4N2EzM2FjOWQud2VicA&s=kYhMOJEKA-pnuDtfiP1UIqtrvuZVlXjf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c14e414fd2",
       "type": "anime",
       "title": "Anime baru: Zhui Xu 2nd Season",
@@ -5106,16 +5116,6 @@
       "href": "/anime-indo/n/usagi-chan-de-cue-ova-sub-indo",
       "ts": 1797682242197,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjMxNmRmMGI0ZDQzMzRiYTg0NWM2MGIud2VicA&s=D1b2XpTKjHAPN5ZXVJeSL4P9cunZl1w5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c38a1ecc5d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797682240428,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
