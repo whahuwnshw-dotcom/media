@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d61e7bffc6",
+      "type": "anime",
+      "title": "Anime baru: Gall Force: New Era",
+      "body": "Gall Force: New Era sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gall-force-new-era-ova-sub-indo",
+      "ts": 1797762335473,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDA2Nzg0N2Y4ZjliY2NlOWU2YTQyZTAud2VicA&s=O_-c361X7yWaq7NMGRBvSDzmXsckHBTs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "01cf96dd73",
       "type": "anime",
       "title": "Anime baru: Manga \"Bakemonogatari\" Shaft Seisaku Tokubetsu PV",
@@ -5103,16 +5113,6 @@
       "ts": 1797686440686,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzBkNjIwZGEzMmEzMzg0ZTI0MDM4ZTcud2VicA&s=b17v1wY6EQzUC6P2UX0znMN3xn_fR_PS",
       "tag": "Anime baru"
-    },
-    {
-      "id": "91069a1034",
-      "type": "anime",
-      "title": "Baru tayang: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "body": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6544",
-      "ts": 1797686439021,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNTg3MmY3ZmVhMjEwOGFiOTNlZDQ5YWM2MzczYTYzMDYuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
