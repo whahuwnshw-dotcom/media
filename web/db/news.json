@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "18d88a4846",
+      "type": "anime",
+      "title": "Anime baru: Zichuan",
+      "body": "Zichuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zichuan-ona-sub-indo",
+      "ts": 1797765338529,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d427893b21",
       "type": "anime",
       "title": "Anime baru: Zichuan",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/kokoro-connect-michi-random-ova-sub-indo",
       "ts": 1797687940328,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWY1ZWE2MTJhMWZjMTI0ODE5NzVhMjcud2VicA&s=19ElXUZYO1UB60uPIVMp_wmWy0NANGrU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c7475f65e8",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797687938607,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
