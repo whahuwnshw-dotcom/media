@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e445fc0cd2",
+      "type": "komik",
+      "title": "Komik baru: +99 Wooden Stick",
+      "body": "+99 Wooden Stick sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/393629-99-wooden-stick",
+      "ts": 1797753647814,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE3NDY1MS8wMTRmMjM1Yi03NGViLTRiZGQtYTRhMC03YzJmMjE4YWU2NDgva29taWstOTktd29vZGVuLXN0aWNrLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fb6ad9234f",
       "type": "komik",
       "title": "Komik baru: Koshaku no Tsukibito Ossan, Yonaoshi Tabi de Harem to Naru",
@@ -5106,16 +5116,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797679535732,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62eefa88c7",
-      "type": "anime",
-      "title": "Anime baru: Dominion",
-      "body": "Dominion sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dominion-ova-sub-indo",
-      "ts": 1797679238282,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjA4NmQ2YjFjYTJlZjAyOWNmYmU4ZmUud2VicA&s=J0ntccvJs0zKxQUSChkkbRpMAOFGdzKM",
       "tag": "Anime baru"
     }
   ],
