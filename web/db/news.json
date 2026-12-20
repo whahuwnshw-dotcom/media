@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "437dfe3e19",
+      "type": "komik",
+      "title": "Komik baru: A Baby Cat Who Commands the Dog Clan",
+      "body": "A Baby Cat Who Commands the Dog Clan sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/a-baby-cat-who-commands-the-dog-clan",
+      "ts": 1797768940878,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstQS1CYWJ5LUNhdC1XaG8tQ29tbWFuZHMtdGhlLURvZy1DbGFuLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e5c48428ce",
       "type": "anime",
       "title": "Anime baru: Tenshi no Drop",
@@ -5100,16 +5110,6 @@
       "href": "/anime/beyond-time-s-gaze-2-pd64d9",
       "ts": 1797693942954,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1dd243662f",
-      "type": "anime",
-      "title": "Anime baru: Cossette no Shouzou",
-      "body": "Cossette no Shouzou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cossette-no-shouzou-ova-sub-indo",
-      "ts": 1797693644474,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTc4YjIzZTQ4M2U0ZGRjNjU5Y2M4Mjkud2VicA&s=H4bnQUxhrqgifd5XO1ddnyogRfNurJo-",
       "tag": "Anime baru"
     }
   ],
