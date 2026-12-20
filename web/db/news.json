@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "35f48b7d11",
+      "type": "drama",
+      "title": "Drama baru: Dua perut hamil, satu pewaris",
+      "body": "Dua perut hamil, satu pewaris Episode 80 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719195284886377492",
+      "ts": 1797791737739,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/8662a888e1f44a7ebd2bccaa692d1217~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=52a188a7&x-expires=1797876000&x-signature=hq4LUvbpmJIvxMxUXaWeZFn4hi8%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 80"
+    },
+    {
       "id": "e54070e7b0",
       "type": "anime",
       "title": "Anime baru: Fumoon",
@@ -5098,16 +5109,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 22"
-    },
-    {
-      "id": "0ea6ac4ee3",
-      "type": "anime",
-      "title": "Anime baru: Buttobi!! CPU",
-      "body": "Buttobi!! CPU sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/buttobi-cpu-sub-indo",
-      "ts": 1797712539458,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWNjNjA2ZTUwODlkM2JjYTE4NmQ3N2IuanBn&s=TxZ_1lqCzff3DwFq-7usdPmzP3hYfkdr",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
