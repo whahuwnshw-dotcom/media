@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1797791896424,
+      "ip": "54.183.149.156",
+      "dev": "d461c66bd27d4bd058415a6ca8a03ed5",
+      "site": "komik2-n96ja7hbz-users-projects-9d6b9767.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-n96ja7hbz-users-projects-9d6b9767.vercel.app",
+        "ref": "https://komik2-n96ja7hbz-users-projects-9d6b9767.vercel.app/",
+        "ver": "2",
+        "dv": "d461c66b…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "54.183.149.156"
+      }
+    },
+    {
       "t": 1797791773206,
       "ip": "114.79.7.103",
       "dev": "abeca1f9fc1c009a63371c5cda161094",
@@ -10007,38 +10039,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "44.201.138.223"
-      }
-    },
-    {
-      "t": 1797758141696,
-      "ip": "114.79.2.151",
-      "dev": "96097ebbc30eede01893a82028751a85",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/preferences",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "ref": "https://komik2-ten.vercel.app/anime-indo/x/2955",
-        "dv": "96097ebb…(32)",
-        "auth": "eyJpZC…(212)",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
-        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.2.151"
       }
     }
   ],
