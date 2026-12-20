@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "748ca7a586",
+      "type": "anime",
+      "title": "Baru tayang: Pokemon Horizons",
+      "body": "Pokemon Horizons Episode 156 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2054",
+      "ts": 1797786050146,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1777197678941-1pxodkp9.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 156"
+    },
+    {
       "id": "140e2f9f51",
       "type": "anime",
       "title": "Anime baru: Daxia Shou Mu Ren",
@@ -5091,16 +5102,6 @@
       "href": "/komik/617788-the-villain-wants-to-live",
       "ts": 1797707438602,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvS29taWstVGhlLVZpbGxhaW4tV2FudHMtdG8tTGl2ZS0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "46f308e337",
-      "type": "komik",
-      "title": "Komik baru: I Became a God Devouring Souls at the Crematorium",
-      "body": "I Became a God Devouring Souls at the Crematorium sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-became-a-god-devouring-souls-at-the-crematorium",
-      "ts": 1797707139884,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvSS1CZWNhbWUtYS1Hb2QtRGV2b3VyaW5nLVNvdWxzLWF0LXRoZS1DcmVtYXRvcml1bS0yMjd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
