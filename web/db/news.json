@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "21493fc310",
+      "type": "anime",
+      "title": "Anime baru: Dragon's Heaven",
+      "body": "Dragon's Heaven sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-s-heaven-ova-sub-indo",
+      "ts": 1797795940578,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjZjNmMyMjY0ZTdjZDY1ZGEwYmIxOGEud2VicA&s=WF6oT0VJ_J3KUrZSRtRdAn6Dcw8NrMmY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "158e7888fd",
       "type": "anime",
       "title": "Anime baru: Finder no Hyouteki",
@@ -5094,17 +5104,6 @@
       "ts": 1797714941625,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODZjMzY1YWE1ZTVlZjU0MmRhZWE2ODAud2VicA&s=t47IO5UHHToRJ58TfHl1gZdn6MDdGKCg",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1043f27183",
-      "type": "donghua",
-      "title": "Donghua baru: Xin Yichang Shengwu Jianwen Lu: Xu",
-      "body": "Xin Yichang Shengwu Jianwen Lu: Xu Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3701",
-      "ts": 1797714638175,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797710725456-tz6su9pn.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
