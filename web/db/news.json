@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8878217eb3",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Z: Kyokugen Battle!! Sandai Super Saiyajin Special",
+      "body": "Dragon Ball Z: Kyokugen Battle!! Sandai Super Saiyajin Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-ball-z-kyokugen-battle-sandai-super-saiyajin-special-sub-indo",
+      "ts": 1797732336999,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODViOTE0MGVlZDg5Y2I5ODY0YmEyOWQud2VicA&s=Dbb8snbj7I5ZbJoAyTeJy3c51uQ4sN2w",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ae9bf26733",
       "type": "anime",
       "title": "Anime baru: Zhan Shen: Fanchen Shen Yu",
@@ -5113,17 +5123,6 @@
       "ts": 1797662143208,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWE4MTM1MDc2MDJlNTlkZDMxZDY5N2YwY2FlMDc1YjQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "6d24d9ac64",
-      "type": "drama",
-      "title": "Drama baru: The Penthouse: War in Life Episode 4",
-      "body": "The Penthouse: War in Life Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-penthouse-war-in-life",
-      "ts": 1797661848964,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797661423-6645-QyBA2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
