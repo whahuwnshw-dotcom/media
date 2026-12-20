@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2aaf129ed",
+      "type": "anime",
+      "title": "Anime baru: Handsome na Kanojo",
+      "body": "Handsome na Kanojo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/handsome-na-kanojo-ova-sub-indo",
+      "ts": 1797783342749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZWUxZWNhMDBhMjM5MjY1MzQ1MmY4MGYud2VicA&s=vH2S9woR_6yx9AmXATkl_olHeJM9EODF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c4a68bc94",
       "type": "anime",
       "title": "Baru tayang: Hotel Inhumans 2nd Season",
@@ -5091,16 +5101,6 @@
       "ts": 1797704735902,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmEwZWZjZDY0ODE5ZmYyZWFjYTU4YWEud2VicA&s=mRF-t8RmVoBC4V5N9XkmD0D0r7BXhbej",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7e33348438",
-      "type": "anime",
-      "title": "Baru tayang: Kyoufu Collector",
-      "body": "Kyoufu Collector sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6644",
-      "ts": 1797704439353,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2U1NzRiOWYyYzhkYTQ0OWQ5ZWI2OTEzYTRlZjJmNTQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
