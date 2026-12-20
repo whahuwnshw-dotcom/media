@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "42549f79c7",
+      "type": "anime",
+      "title": "Anime baru: Junk Boy",
+      "body": "Junk Boy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/junk-boy-ova-sub-indo",
+      "ts": 1797745537917,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYjkyNTIyZWU2Y2FjYTEyNWY3NWIyNjgud2VicA&s=Y4nTCHgQ5BtYo-_UIW5HUB_MB_qsAQ64",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c3c2d9dae",
       "type": "anime",
       "title": "Anime baru: Kaze no Matasaburou",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797672938740,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2ea9ea0a97",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797672936986,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
     }
   ],
