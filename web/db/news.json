@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8a14cda64",
+      "type": "anime",
+      "title": "Anime baru: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tank-chair-sub-indo",
+      "ts": 1797789646775,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10f19020db",
       "type": "drama",
       "title": "Drama baru: Liao Zhai Episode 12",
@@ -5101,16 +5111,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 18"
-    },
-    {
-      "id": "f156bd48c2",
-      "type": "anime",
-      "title": "Anime baru: Kasei Yakyoku",
-      "body": "Kasei Yakyoku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kasei-yakyoku-ova-sub-indo",
-      "ts": 1797711043450,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jY2JlNDc5YzNjNGE2NmNhYTlhN2QzYzEud2VicA&s=RPqqA7XQQJ_IQKKh4fRjN4V1sAK-APBp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
