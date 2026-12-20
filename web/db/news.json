@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd6b33ef52",
+      "type": "anime",
+      "title": "Anime baru: Idol Fight Suchie-Pai 2",
+      "body": "Idol Fight Suchie-Pai 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/idol-fight-suchie-pai-2-ova-sub-indo",
+      "ts": 1797785735808,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTZjYTRkZTE5ODc2MDA1NmNmOWM3ZWUud2VicA&s=Y_4QGUOUCceW71MUTmgxncBZVogalkQX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c78b90e879",
       "type": "anime",
       "title": "Anime baru: Juuza Engi: Engetsu Sangokuden - Gaiden Youzhou Genya",
@@ -5091,16 +5101,6 @@
       "href": "/komik/ore-wa-kage-no-eiyuu-ja-arimasen-sekai-kusshi-no-majutsushi-nani-sore",
       "ts": 1797707137766,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NTgzOC85N2Y1NGEyMS1iMGU3LTQ1ZjQtOTE1OS05OTM2YmJmMDA0NDIva29taWstb3JlLXdhLWthZ2Utbm8tZWl5dXUtamEtYXJpbWFzZW4tc2VrYWkta3Vzc2hpLW5vLW1hanV0c3VzaGktbmFuaS1zb3JlLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3fbd70517a",
-      "type": "komik",
-      "title": "Komik baru: The Supreme Prodigy",
-      "body": "The Supreme Prodigy sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-supreme-prodigy",
-      "ts": 1797707135921,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NDQ5My8zMzIzNTFkOC0yMGMwLTRhNmUtOTQxZC04NzExYmM4MjIxNDcva29taWstdGhlLXN1cHJlbWUtcHJvZGlneS0yMzZ4MzE1LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
