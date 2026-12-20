@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ae4f9e8062",
+      "type": "donghua",
+      "title": "Donghua baru: Renegade Immortal",
+      "body": "Renegade Immortal Episode 172 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/330",
+      "ts": 1797772241494,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1773539398240-vtslfg7w.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 172"
+    },
+    {
       "id": "92ca61dd74",
       "type": "donghua",
       "title": "Donghua baru: Huowang",
@@ -5099,16 +5110,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797696639774,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e5589ea92a",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797696637617,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
