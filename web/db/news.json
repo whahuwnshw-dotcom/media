@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d2e265def5",
+      "type": "komik",
+      "title": "Komik baru: I’m The Only Granddaughter Of The Strongest Duke",
+      "body": "I’m The Only Granddaughter Of The Strongest Duke sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/im-the-only-granddaughter-of-the-strongest-duke",
+      "ts": 1797768047902,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstSW0tdGhlLU9ubHktR3JhbmRkYXVnaHRlci1vZi10aGUtU3Ryb25nZXN0LUR1a2UtMjM2eDMxMS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "366cbad930",
       "type": "komik",
       "title": "Komik baru: Junjou Gyaru wa Kanojo Janai no ni",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/gosenzo-sama-banbanzai-ova-sub-indo",
       "ts": 1797692449832,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZmE4NDU5YmQzMzAxNzU3MmZiNGY5NmQud2VicA&s=vLdP_OYYoRKZbbIG8rwLStQzaSGSRXKd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b05049cee8",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797692135699,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
