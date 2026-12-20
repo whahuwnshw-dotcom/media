@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c3c2d9dae",
+      "type": "anime",
+      "title": "Anime baru: Kaze no Matasaburou",
+      "body": "Kaze no Matasaburou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaze-no-matasaburou-ova-sub-indo",
+      "ts": 1797745238389,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGZkM2JhMDc3OWYwNmM1N2ZkODgzOTEud2VicA&s=b80DbEh7qIwieBLXN2AQJGXhckwqRsdV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e42c0c37d3",
       "type": "anime",
       "title": "Anime baru: Cure Miracle to Mofurun no Mahou Lesson",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797672936986,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "54a7530f19",
-      "type": "anime",
-      "title": "Anime baru: Comic Party Specials",
-      "body": "Comic Party Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/comic-party-specials-special-sub-indo",
-      "ts": 1797672935238,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjE5OGJmYzM1Y2ZmNGQ4NDg4MjhlOTgud2VicA&s=osoHCk-QX7Jd9UDqsxR08-LhgNKR3Bp_",
       "tag": "Anime baru"
     }
   ],
