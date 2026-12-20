@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fd6db30e28",
+      "type": "anime",
+      "title": "Anime baru: Kite Liberator",
+      "body": "Kite Liberator sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kite-liberator-sub-indo",
+      "ts": 1797754837202,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjhhZDI3OTcwZDU0Mzc0MmNkN2RhYzkucG5n&s=qRUyyhy1Tzk6-DcIPAy0CAxHkAY4qqEA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b789f92082",
       "type": "anime",
       "title": "Anime baru: Kuttsukiboshi",
@@ -5107,16 +5117,6 @@
       "ts": 1797681937389,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzRmODNlMGE3MTBjMjU4NDNjMTQ1NDkud2VicA&s=SFm_LoKHDnhnAykR4RbZkk1VK2Skf96b",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e8e4ff5be2",
-      "type": "anime",
-      "title": "Baru tayang: Black Clover 2nd Season",
-      "body": "Black Clover 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6484",
-      "ts": 1797681935386,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjQ3NDM0YzE0YzczMmRkZTVhZTBmNTExNGM4YzlhNzkuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
