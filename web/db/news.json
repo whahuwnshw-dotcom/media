@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf7ff34b6d",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/winning-with-drawings",
+      "ts": 1797768638276,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMi80MjQ1NjQxNy0xODU2LTQ3OTUtOWVjMy1iY2NhODQzZDJmZjEva29taWstd2lubmluZy13aXRoLWRyYXdpbmdzLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3cb11401ad",
       "type": "anime",
       "title": "Anime baru: OL Kaizou Kouza",
@@ -5100,16 +5110,6 @@
       "href": "/anime/i-m-looking-for-a-zombie-x8c3u5",
       "ts": 1797693639315,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1b68554d43",
-      "type": "anime",
-      "title": "Anime baru: The Seven Knights of the Marronnier Kingdom",
-      "body": "The Seven Knights of the Marronnier Kingdom sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-seven-knights-of-the-marronnier-kingdom-6fu4pq",
-      "ts": 1797693637664,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMjc5OS1uN1dEZGljN0lMMXoucG5n",
       "tag": "Anime baru"
     }
   ],
