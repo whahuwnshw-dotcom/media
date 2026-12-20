@@ -1,5 +1,15 @@
 {
-  "admin-master": [],
+  "admin-master": [
+    {
+      "sid": "tODhHbHPl39p",
+      "name": "Chrome · Android",
+      "t": 1797768630267,
+      "ip": "114.79.2.103",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "dev": "96097ebbc30eede01893a82028751a85",
+      "cty": "ID"
+    }
+  ],
   "1796824404171": [
     {
       "sid": "JOBr3E2OoAA4",
