@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5f7d823c48",
+      "type": "anime",
+      "title": "Anime baru: HeatGuy J Special",
+      "body": "HeatGuy J Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/heatguy-j-special-sub-indo",
+      "ts": 1797789038160,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWI5NjUwNzI5NGI4ZDkzYjE0ZDdiNGIud2VicA&s=d-J4JHAgUuSKTDsoJg_ohstc_qy-rzW-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aeff5b73c9",
       "type": "anime",
       "title": "Anime baru: Ni Tian Zhizun",
@@ -5099,16 +5109,6 @@
       "href": "/anime/kimi-to-hanabi-to-yakusoku-to-8byk99",
       "ts": 1797710447527,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjgxOS05VkpPZFNDNnlGRVQuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a12c2d06da",
-      "type": "anime",
-      "title": "Anime baru: The IDOLM@STER Million Live!: The Backstage",
-      "body": "The IDOLM@STER Million Live!: The Backstage sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-idolmster-million-live-the-backstage-sub-indo",
-      "ts": 1797710137639,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzZiZDE5ZjVlYWFjNDkzODdjZmNmZjEuanBn&s=O-wOIwXj-mTVBfLgLlfrAwdUAlLtnrqc",
       "tag": "Anime baru"
     }
   ],
