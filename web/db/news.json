@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b645809f7",
+      "type": "anime",
+      "title": "Anime baru: Grappler Baki",
+      "body": "Grappler Baki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grappler-baki-ova-sub-indo",
+      "ts": 1797790238720,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTAxODAyMTMyODZlM2IzOTc4Njg0MGEud2VicA&s=ng-gel3yL-Z2C-SyUPxWQKn8V5aXcdd-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d373b322ae",
       "type": "anime",
       "title": "Anime baru: Higurashi no Naku Koro ni: Nekogoroshi-hen",
@@ -5100,17 +5110,6 @@
       "ts": 1797711935554,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "96f6c28ecd",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 20 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797711640001,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
