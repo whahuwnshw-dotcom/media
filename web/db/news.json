@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d0897d392",
+      "type": "anime",
+      "title": "Anime baru: Boku no Hero Academia: Training of the Dead",
+      "body": "Boku no Hero Academia: Training of the Dead sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/boku-no-hero-academia-training-of-the-dead-ova-sub-indo",
+      "ts": 1797730535545,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNGQ5NWVhMTI2YTY4YjJkOTQyYTQzM2Yud2VicA&s=KpSHDiISy9ai9T5ueSVfpgaPbNzNSZid",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4554df03f6",
       "type": "anime",
       "title": "Anime baru: Keifuku-san",
@@ -5115,16 +5125,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 102"
-    },
-    {
-      "id": "915abdb000",
-      "type": "anime",
-      "title": "Anime baru: Katte ni Kaizou",
-      "body": "Katte ni Kaizou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/katte-ni-kaizou-ova-sub-indo",
-      "ts": 1797659735683,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ3N2UyYzZjODQxZTEyYWE2NDFmMTMud2VicA&s=b4AT-hLQdn3IF-En08ttI3oqpabpZ3ve",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
