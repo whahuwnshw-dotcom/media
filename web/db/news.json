@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d57ae3bd54",
+      "type": "anime",
+      "title": "Anime baru: Aoashi Season 2",
+      "body": "Aoashi Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/aoashi-season-2-w2wfmh",
+      "ts": 1797758140306,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5MTc4OC1YQzZGMjRMZFg2YTQuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "caa0cb0e97",
       "type": "anime",
       "title": "Anime baru: Ace of the Diamond act II -Second Season-",
@@ -5101,16 +5111,6 @@
       "ts": 1797685535659,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI2OTg3Ny84OWQyODEyNi1lZmU1LTQwZjItOTdkYS1lZDM0YjY3N2JhMWMva29taWsta2lsbGVyLXBldGVyLTIzNngzMDYuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7122965e6b",
-      "type": "anime",
-      "title": "Anime baru: Senki Zesshou Symphogear AXZ: Senki Zesshou Shinai Symphogear",
-      "body": "Senki Zesshou Symphogear AXZ: Senki Zesshou Shinai Symphogear sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senki-zesshou-symphogear-axz-senki-zesshou-shinai-symphogear-special-sub-indo",
-      "ts": 1797685254485,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWJiZWM1N2U2YWJiZjVjNjQwMWVmNzYud2VicA&s=g08eeUB23ArRq1imcYQKhgUAR7eTN7f0",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
