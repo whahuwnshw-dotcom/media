@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7960ae020",
+      "type": "anime",
+      "title": "Anime baru: Zhengjing Shao Zhu De Xingfu Shenghuo",
+      "body": "Zhengjing Shao Zhu De Xingfu Shenghuo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhengjing-shao-zhu-de-xingfu-shenghuo-ona-sub-indo",
+      "ts": 1797741336164,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWY0M2VjZDgzYjM3ODMzNzBiNjlhMjgud2VicA&s=NKWkp6WVnPpSJqBgLhER3kzwxRmgSS2_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0b408c6405",
       "type": "anime",
       "title": "Anime baru: Zhengjing Shao Zhu De Xingfu Shenghuo",
@@ -5114,17 +5124,6 @@
       "ts": 1797669046603,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI4My1wdmFPN2gxQ1l6cHIuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0fedf9392d",
-      "type": "anime",
-      "title": "Anime baru: TOUGEN ANKI ~Nikko Kegon no Taki-hen~",
-      "body": "TOUGEN ANKI ~Nikko Kegon no Taki-hen~ Episode 14 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2818",
-      "ts": 1797668438763,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789911213933-1brka4cz.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 14"
     }
   ],
   "seen": {
