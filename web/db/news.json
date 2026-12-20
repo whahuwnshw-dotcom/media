@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4b66a48a28",
+      "type": "drama",
+      "title": "Drama baru: Sword & Silence Episode 12",
+      "body": "Sword & Silence Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.sword-silence",
+      "ts": 1797787537948,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794674553-9980-ArBy3g_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 12"
+    },
+    {
       "id": "a0d3fab2f5",
       "type": "anime",
       "title": "Anime baru: Itsuka Tenma no Kuro Usagi OVA",
@@ -5096,16 +5107,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/88358967b85a41ce88fc89ddfbfb48d8~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1d317e78&x-expires=1797793200&x-signature=uki%2BOQRfPulQsvmOxwgu2n4hm3Q%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 44"
-    },
-    {
-      "id": "67a3df90ce",
-      "type": "anime",
-      "title": "Baru tayang: Dreamland Dub Japan",
-      "body": "Dreamland Dub Japan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6649",
-      "ts": 1797708335196,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvM2I5ZDBjZjY2NDMyNTkzZmQ5NzI2YmFjMTViYmU1NmIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
