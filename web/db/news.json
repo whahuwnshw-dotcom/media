@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "365ad68737",
+      "type": "anime",
+      "title": "Anime baru: Koupen-chan",
+      "body": "Koupen-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime/koupen-chan-73q72k",
+      "ts": 1797739248030,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4345249c3b",
       "type": "donghua",
       "title": "Donghua baru: Tales of Herding Gods Episode 114 Subtitle Indonesia",
@@ -5115,16 +5125,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797666638205,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2b495a4a90",
-      "type": "anime",
-      "title": "Anime baru: Amagi Brilliant Park: Wakuwaku Mini Theater Rakugaki Backstage",
-      "body": "Amagi Brilliant Park: Wakuwaku Mini Theater Rakugaki Backstage sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/amagi-brilliant-park-wakuwaku-mini-theater-rakugaki-backstage-special-sub-indo",
-      "ts": 1797666338211,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MWUzN2NlMDdmMTNlNWFkMzg5N2FjNDEud2VicA&s=hVK4umn125oA0IyR25H0fuGi520TbPER",
       "tag": "Anime baru"
     }
   ],
