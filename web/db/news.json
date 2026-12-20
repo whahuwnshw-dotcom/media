@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eb7c44e827",
+      "type": "anime",
+      "title": "Baru tayang: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6103",
+      "ts": 1797773445181,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvODMzZDc1MTEwZmI5NTNjZjg0ZWFkNWEyYzdmNDM5MGUuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "04cc10baf7",
       "type": "anime",
       "title": "Anime baru: Zuihou De Zhaohuan Shi",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/burn-up-w-ova-sub-indo",
       "ts": 1797697241809,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDNlNDMxZjFhNmVjNWZhYzI0ZTUzY2Iud2VicA&s=aqU4x0gKRMtj-lTKBHCoVSHbsmomJhuS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1c501e52b6",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797697240036,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
