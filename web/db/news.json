@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6c796cb3c",
+      "type": "komik",
+      "title": "Komik baru: Kininatteru Hito ga Otoko Jyanakatta",
+      "body": "Kininatteru Hito ga Otoko Jyanakatta sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kininatteru-hito-ga-otoko-jyanakatta",
+      "ts": 1797754237718,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4ODgwNy9kNjZkMDgyZC1hNGFjLTRiNjAtOWY2Ny0yNGI2ZjA2M2QyNzcva29taWsta2luaW5hdHRlcnUtaGl0by1nYS1vdG9rby1qeWFuYWthdHRhLTIyNXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "704ee319dd",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji: Book of Murder",
@@ -5107,16 +5117,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797680449536,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2b314fe3fd",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797680447835,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
     }
   ],
