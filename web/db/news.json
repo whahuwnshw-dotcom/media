@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b66cf364b3",
+      "type": "drama",
+      "title": "Drama baru: Son of the Mask (2005)",
+      "body": "Son of the Mask (2005) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.son-of-the-mask-2005",
+      "ts": 1797777645630,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797777533-2385-MV5BMTIxNzA5NzIzOV5BMl5BanBnXkFtZTcwOTc5NzcyMQ@@._V1_SX300.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "714f103581",
       "type": "anime",
       "title": "Anime baru: Cang Yuan Tu 3",
@@ -5099,17 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "cc993163f8",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797698744107,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
