@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "496c15ded1",
+      "type": "anime",
+      "title": "Anime baru: Quiz Magic Academy: The Original Animation",
+      "body": "Quiz Magic Academy: The Original Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/quiz-magic-academy-the-original-animation-ova-sub-indo",
+      "ts": 1797771645343,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODg0NzZiYjc1Zjc3ZTg3ODhlYTMzNzkud2VicA&s=HBZVWec2ibmOEns0tXDXdh0GPVwA2SDv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2e097be5af",
       "type": "anime",
       "title": "Anime baru: Zuihou De Zhaohuan Shi",
@@ -5100,16 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "569d77060d",
-      "type": "anime",
-      "title": "Anime baru: Gensei Shugoshin P-hyoro Ikka",
-      "body": "Gensei Shugoshin P-hyoro Ikka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensei-shugoshin-p-hyoro-ikka-ova-sub-indo",
-      "ts": 1797696052535,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYjEzOWRhM2VkZmZmNDMyNzUyZmUwZmQud2VicA&s=ZFR4a3pYS1lqu9M3XmF27Xc5T7sXFAlM",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
