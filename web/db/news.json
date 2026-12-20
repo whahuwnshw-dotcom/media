@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "027571a9cd",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 22 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797748537521,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 22"
+    },
+    {
       "id": "9a08160a48",
       "type": "anime",
       "title": "Anime baru: Hiyokoi",
@@ -5108,17 +5119,6 @@
       "href": "/drama/detail/s3.movie-the-parent-trap-1998-bluray",
       "ts": 1797675044580,
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797172719-9393-MV5BNTRkYmY3Y2QtMGM2Ny00MTNmLTk4NjYtNjMwNTNmMGY5ZDllXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "0271db6dc9",
-      "type": "drama",
-      "title": "Drama baru: Movie Ramayana: Rise of a Legend (2026) EXTENDED WEBDL",
-      "body": "Movie Ramayana: Rise of a Legend (2026) EXTENDED WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-ramayana-rise-of-a-legend-2026-extended-webdl",
-      "ts": 1797675042763,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797490303-4116-MV5BMzljMTFkYTktMjQ0MC00NjFhLWFmOTEtOTMyZmVhNTBmYTMzXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
