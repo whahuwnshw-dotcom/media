@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "05733b241b",
+      "type": "komik",
+      "title": "Komik baru: Spy X Family",
+      "body": "Spy X Family sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/924567-spy-x-family",
+      "ts": 1797796537172,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstU1BZRkFNSUxZLTIwM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "21493fc310",
       "type": "anime",
       "title": "Anime baru: Dragon's Heaven",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/hayou-no-tsurugi-shikkoku-no-mashou-ova-sub-indo",
       "ts": 1797715238854,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDM5NmYyYWYxMTQzYjU4NWM0OTA2NzQud2VicA&s=xr-KFpU36wvkM5dmpfLHJuv4OEa0bVz_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "443cc69e62",
-      "type": "anime",
-      "title": "Anime baru: Himouto! Umaru-chan OVA",
-      "body": "Himouto! Umaru-chan OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/himouto-umaru-chan-ova-sub-indo",
-      "ts": 1797714941625,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODZjMzY1YWE1ZTVlZjU0MmRhZWE2ODAud2VicA&s=t47IO5UHHToRJ58TfHl1gZdn6MDdGKCg",
       "tag": "Anime baru"
     }
   ],
