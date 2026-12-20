@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "85c21231a5",
+      "type": "komik",
+      "title": "Komik baru: My Healing Skill Can Copy Anything, So I Conquered the Abyss",
+      "body": "My Healing Skill Can Copy Anything, So I Conquered the Abyss sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/my-healing-skill-can-copy-anything-so-i-conquered-the-abyss",
+      "ts": 1797779739094,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstTXktSGVhbGluZy1Ta2lsbC1DYW4tQ29weS1Bbnl0aGluZy1zby1JLUNvbnF1ZXJlZC10aGUtQWJ5c3MtMjM2eDMxNS5wbmc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "70b4cb3a66",
       "type": "anime",
       "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
@@ -5092,17 +5102,6 @@
       "ts": 1797700537976,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTg3Mi1SQmVWUHF3ZWpIRnAuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "16a9c453c9",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 16 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797700243808,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 16"
     }
   ],
   "seen": {
