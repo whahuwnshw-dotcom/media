@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75ed054dc4",
+      "type": "anime",
+      "title": "Anime baru: HOTEL INHUMANS Season 2",
+      "body": "HOTEL INHUMANS Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/hotel-inhumans-season-2-33x8zs",
+      "ts": 1797780651460,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTQyNi0wbkJnVFY5QnJjSm4uanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "650a739245",
       "type": "komik",
       "title": "Komik baru: Stand-in Hero",
@@ -5093,16 +5103,6 @@
       "href": "/komik/full-time-hunter-i-hunt-the-world",
       "ts": 1797702045059,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvRnVsbC10aW1lLUh1bnRlci1JLUh1bnQtdGhlLVdvcmxkLTIzNngzMTMuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a74c1ef8af",
-      "type": "komik",
-      "title": "Komik baru: Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rash",
-      "body": "Gakkou de Yuumei na Sandai Bishoujo no Akogare wa, Ninki Model no \"Josou\" Shita Ore Rashii sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/gakkou-de-yuumei-na-sandai-bishoujo-no-akogare-wa-ninki-model-no-josou-shita-ore-rashii",
-      "ts": 1797702043391,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAwOC8yOGI1N2YzNC0wNzRkLTRhOGMtODAyOC1jMzg5OGY0OWMxNzkva29taWstZ2Fra291LWRlLXl1dW1laS1uYS1zYW5kYWktYmlzaG91am8tbm8tYWtvZ2FyZS13YS1uaW5raS1tb2RlbC1uby1qb3NvdS1zaGl0YS1vcmUtcmFzaGlpLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
