@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "95ab1b341e",
+      "type": "komik",
+      "title": "Komik baru: D Rank Adventurer Invited By A Brave Party, And The Stalking Princess",
+      "body": "D Rank Adventurer Invited By A Brave Party, And The Stalking Princess sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/d-rank-adventurer-invited-by-a-brave-party-and-the-stalking-princess",
+      "ts": 1797767739765,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE1NzI0MS9jNTM4NjE5MC05MjVhLTQ2NjItYTQ4MS1hNDFlNWU1YTRlZTMva29taWstZC1yYW5rLWFkdmVudHVyZXItaW52aXRlZC1ieS1hLWJyYXZlLXBhcnR5LWFuZC10aGUtc3RhbGtpbmctcHJpbmNlc3MtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ed86674fb1",
       "type": "komik",
       "title": "Komik baru: Debut or Die",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/interlude-ova-sub-indo",
       "ts": 1797691840420,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWU5YmVjMzJkMWY3ZDdiYWJmNGE3OWEud2VicA&s=B1BPB-etK5lmLqXX3xWJPrDJ5tVxMLHr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3a6749b6ac",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797691538398,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
