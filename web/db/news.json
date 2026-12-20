@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f220d072d",
+      "type": "anime",
+      "title": "Anime baru: Higurashi no Naku Koro ni Kaku: Outbreak",
+      "body": "Higurashi no Naku Koro ni Kaku: Outbreak sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/higurashi-no-naku-koro-ni-kaku-outbreak-ova-sub-indo",
+      "ts": 1797788744497,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2JhZjVlMzIyY2RjMGFmMDQxYWE2OTgud2VicA&s=4nl1TikhON1PqhTx6Oi2icS0qE9jh1ou",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f78401f0ad",
       "type": "komik",
       "title": "Komik baru: Winning With Drawings",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/kakugo-no-susume-ova-sub-indo",
       "ts": 1797710135972,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NThiN2ZjNWI1MzMzNzM4YTg1YzFjNzQud2VicA&s=SplIoabNMHJuWYOvQuPbvhx4ZfBPoKbL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "484a235538",
-      "type": "anime",
-      "title": "Anime baru: Kimi ga Nozomu Eien OVA",
-      "body": "Kimi ga Nozomu Eien OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-ga-nozomu-eien-ova-sub-indo",
-      "ts": 1797709839005,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTI0YzU0NjU2YzhhMjM3NDQwOTMzYzEud2VicA&s=UKZR3G9kXQQ2KWmRyAAiH3MN18Y_-mx5",
       "tag": "Anime baru"
     }
   ],
