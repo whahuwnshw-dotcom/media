@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a90bfe5649",
+      "type": "anime",
+      "title": "Anime baru: Neko ni Naritai Tamagawa-kun",
+      "body": "Neko ni Naritai Tamagawa-kun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/neko-ni-naritai-tamagawa-kun-special-sub-indo",
+      "ts": 1797774639329,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2YwYmE2Y2NiYTY1Mzk2NjRkZWY2YTEud2VicA&s=GDs5hP1G-UJAXEDVRPDLrW7klGRkxbz2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "740b63fbc9",
       "type": "anime",
       "title": "Anime baru: NINKU: Knife no Bohyou",
@@ -5100,16 +5110,6 @@
       "href": "/komik/surviving-as-a-pd-idol",
       "ts": 1797697848102,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstVGhlLVJvZ3VlLVByb2R1Y2VyLVN1cnZpdmVzLWFzLWFuLUlkb2wtMjEyeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d044093a7a",
-      "type": "komik",
-      "title": "Komik baru: Sakamoto Holidays",
-      "body": "Sakamoto Holidays sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/sakamoto-holidays",
-      "ts": 1797697846453,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTAyNS9jYmJlYmNmNy1jYWRhLTQxMWQtOGQ2ZC03YTdkMzZlYjI4ZWMva29taWstc2FrYW1vdG8taG9saWRheXMtMjAzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
