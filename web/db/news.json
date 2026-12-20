@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "32316180f4",
+      "type": "anime",
+      "title": "Baru tayang: Diamond no Ace: Act II Second Season Part 2",
+      "body": "Diamond no Ace: Act II Second Season Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6614",
+      "ts": 1797759640725,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWZiZjRkZmNiNjMwMDkwZjQ5MzAxMGJlMjBhZjcwZTkuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "d847cd6d23",
       "type": "anime",
       "title": "Anime baru: Honoo no Labyrinth",
@@ -5102,16 +5112,6 @@
       "ts": 1797685846165,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWVkZGNiNTk4YWQ1ZTViMzQxNjFhZmUud2VicA&s=Qb24VJRhk-4unX-PK9LzpH0ALD5nWqXe",
       "tag": "Anime baru"
-    },
-    {
-      "id": "25741d84ca",
-      "type": "komik",
-      "title": "Komik baru: Genjitsu Shugi Yuusha no Oukoku Saikenki",
-      "body": "Genjitsu Shugi Yuusha no Oukoku Saikenki sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/genjitsu-shugi-yuusha-no-oukoku-saikenki",
-      "ts": 1797685844458,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyNTAxNi83MzJlMWNjMi03MWMxLTRlMzctOGYxYy1lYmUxNTU1NjIwMjEva29taWstZ2Vuaml0c3Utc2h1Z2kteXV1c2hhLW5vLW91a29rdS1zYWlrZW5raS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
