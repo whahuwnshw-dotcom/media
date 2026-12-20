@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ae4e849997",
+      "type": "anime",
+      "title": "Baru tayang: Wu Shang Shen Di",
+      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6068",
+      "ts": 1797783040505,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "7798f4f555",
       "type": "anime",
       "title": "Anime baru: From Far Away",
@@ -5091,16 +5101,6 @@
       "ts": 1797704141758,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTRjNjY0ZTM4ZDBhMzE0MGU4NTZkZjVmMTQ5OTU1ZmMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "399fbc70d5",
-      "type": "anime",
-      "title": "Anime baru: Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the",
-      "body": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! sudah tersedia, tonton sekarang!",
-      "href": "/anime/magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-become-the-strongest-2s3z3g",
-      "ts": 1797704140050,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjI1MC1tcG0yY3ZyOTJBdTIuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
