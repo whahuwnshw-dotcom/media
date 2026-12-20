@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "868898f408",
+      "type": "anime",
+      "title": "Anime baru: Kono Danshi, Sekika ni Nayandemasu.",
+      "body": "Kono Danshi, Sekika ni Nayandemasu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kono-danshi-sekika-ni-nayandemasu-ova-sub-indo",
+      "ts": 1797779744278,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGZhNDg0MThmNDQwOTcxMDY1MzFjZGQud2VicA&s=frxstp05UVNoOaEB6O7a8UbrLabAWQLG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ad345df36f",
       "type": "komik",
       "title": "Komik baru: High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797700544079,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b9acdd3655",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797700542178,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
