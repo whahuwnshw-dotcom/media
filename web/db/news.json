@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "64d39d9dbe",
+      "type": "anime",
+      "title": "Baru tayang: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5854",
+      "ts": 1797782138353,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "5efab1ce6e",
       "type": "anime",
       "title": "Baru tayang: Mushen Ji",
@@ -5091,16 +5101,6 @@
       "ts": 1797702937812,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2FiZTVlZDE1YWYxNmJiMDYxYzM0NDAud2VicA&s=2tQfbf6EvwJluCWBHKzIFlwHfWT3tSse",
       "tag": "Anime baru"
-    },
-    {
-      "id": "af1e4718a0",
-      "type": "komik",
-      "title": "Komik baru: Inakamono no Ossan wa Mujikaku ni Musou Suru: Tatta Hitori de Monban o Shitetara, Itsuno",
-      "body": "Inakamono no Ossan wa Mujikaku ni Musou Suru: Tatta Hitori de Monban o Shitetara, Itsunomanika Saikyou ni Natteita sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/inakamono-no-ossan-wa-mujikaku-ni-musou-suru-tatta-hitori-de-monban-o-shitetara-itsunomanika-saikyou-ni-natteita",
-      "ts": 1797702936198,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxMC9kMDFlYzc2My0xNDZjLTRjYTAtOTc2Zi1jYWFiZWEwYWZlZTQva29taWstaW5ha2Ftb25vLW5vLW9zc2FuLXdhLW11amlrYWt1LW5pLW11c291LXN1cnUtdGF0dGEtaGl0b3JpLWRlLW1vbmJhbi1vLXNoaXRldGFyYS1pdHN1bm9tYW5pa2Etc2Fpa3lvdS1uaS1uYXR0ZWl0YS0yMzZ4MjM2LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
