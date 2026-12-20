@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "addf8532dd",
+      "type": "donghua",
+      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
+      "body": "Yong Sheng: Qizhuang Shanhe Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3703",
+      "ts": 1797725135217,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "b58da4e032",
       "type": "drama",
       "title": "Drama baru: Menunggu hari kamu kembali",
@@ -5109,17 +5120,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651037808-qs9cejvw.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "7c506dd06b",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu Er",
-      "body": "Tian Guan Cifu Er Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3683",
-      "ts": 1797653446522,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
