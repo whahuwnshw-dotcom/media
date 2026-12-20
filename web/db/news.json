@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fd8c0ba73a",
+      "type": "anime",
+      "title": "Anime baru: Soushin Shoujo Matoi: Kabushiki Gaisha Knight Busters",
+      "body": "Soushin Shoujo Matoi: Kabushiki Gaisha Knight Busters sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soushin-shoujo-matoi-kabushiki-gaisha-knight-busters-special-sub-indo",
+      "ts": 1797769845432,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmRlYjZiZGRiMGU3ZGZhY2E5MWIwZWMud2VicA&s=jzG2CyJc2FEsWpdazZq0qSKD9CRUEmU1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "994303e068",
       "type": "anime",
       "title": "Anime baru: Tensei Akujo no Kuro Rekishi OVA",
@@ -5100,16 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791047015630-r2r4c50v.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "c98dc87e19",
-      "type": "anime",
-      "title": "Anime baru: Gabriel Dropout OVA",
-      "body": "Gabriel Dropout OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gabriel-dropout-specials-sub-indo",
-      "ts": 1797694536617,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjA0YzUyODJkYzZiYzUzYmQ2ZGVjNTYuanBn&s=Y9Ox34n3HZWIjmNDVYsgDV75jlQL5Geu",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
