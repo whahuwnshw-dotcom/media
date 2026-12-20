@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88c78065bb",
+      "type": "anime",
+      "title": "Anime baru: Koiko no Mainichi",
+      "body": "Koiko no Mainichi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koiko-no-mainichi-ova-sub-indo",
+      "ts": 1797762644087,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2YzODAxMjY2NzEwM2Y2OWUwMzRkZDcud2VicA&s=ztJVLoERZ7uGVeMxeChCkfeLAYMUaaTx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d61e7bffc6",
       "type": "anime",
       "title": "Anime baru: Gall Force: New Era",
@@ -5102,16 +5112,6 @@
       "href": "/anime-indo/n/keroro-gunsou-movie-3-tenkuu-daikessen-de-arimasu-sub-indo",
       "ts": 1797686735477,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8yNGE5MzdhOS0wNTg1LTVkZGQtNDZlNi1hNTQyZWQ0NmU2ZjIud2VicA&s=CVY4OHP3gr2rHdpv5zjH9bEF7lsTfXBt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cf526cd867",
-      "type": "anime",
-      "title": "Anime baru: Memories Off 3.5: Omoide no Kanata e",
-      "body": "Memories Off 3.5: Omoide no Kanata e sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/memories-off-3-5-omoide-no-kanata-e-ova-sub-indo",
-      "ts": 1797686440686,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzBkNjIwZGEzMmEzMzg0ZTI0MDM4ZTcud2VicA&s=b17v1wY6EQzUC6P2UX0znMN3xn_fR_PS",
       "tag": "Anime baru"
     }
   ],
