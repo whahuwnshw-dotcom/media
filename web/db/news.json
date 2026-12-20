@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d427893b21",
+      "type": "anime",
+      "title": "Anime baru: Zichuan",
+      "body": "Zichuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zichuan-ona-sub-indo",
+      "ts": 1797765044369,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b383ab425c",
       "type": "anime",
       "title": "Anime baru: Chou Bakumatsu Shounen Seiki Takamaru",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797687938607,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5590263c75",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797687344304,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
     }
   ],
