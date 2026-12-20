@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c505bb888f",
+      "type": "anime",
+      "title": "Anime baru: Holy Knight",
+      "body": "Holy Knight sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/holy-knight-ova-sub-indo",
+      "ts": 1797760240379,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2QyMDU4MzI2NGM2YTk5YmRmY2U1Mjkud2VicA&s=yLnJEiWto28Wlx9ic0eWZjRM3SEWkHx-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f1057ce326",
       "type": "anime",
       "title": "Anime baru: Honoo no Alpen Rose",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797685849527,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d5b724502a",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797685847850,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
