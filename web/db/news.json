@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3dbe96f445",
+      "type": "anime",
+      "title": "Anime baru: Lovedol: Lovely Idol OVA",
+      "body": "Lovedol: Lovely Idol OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lovedol-lovely-idol-ova-sub-indo",
+      "ts": 1797779137393,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMWFhMmE2NjkzMTNkNmFmMWNjYjI3NmQud2VicA&s=GvNz5PWh5dhszzefLBm618CE1eWOwh3z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7bd22a661",
       "type": "anime",
       "title": "Anime baru: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
@@ -5097,17 +5107,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 10"
-    },
-    {
-      "id": "aae1c579ca",
-      "type": "anime",
-      "title": "Baru tayang: Yowaki MAX Reijo Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "body": "Yowaki MAX Reijo Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2817",
-      "ts": 1797699658438,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789910814802-vqfjvc1v.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
