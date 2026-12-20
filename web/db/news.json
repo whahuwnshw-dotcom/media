@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "be1d524161",
+      "type": "komik",
+      "title": "Komik baru: Zero's Rite: The Vengeance Contractor",
+      "body": "Zero's Rite: The Vengeance Contractor sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/zeros-rite-the-vengeance-contractor",
+      "ts": 1797756038530,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA2OS85ZTEzMGUyZC1mMjE1LTQxZjMtYTNmMy0wYzdhZjYxN2I2NTYva29taWstemVyb3Mtcml0ZS10aGUtdmVuZ2VhbmNlLWNvbnRyYWN0b3ItMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8c20c09635",
       "type": "anime",
       "title": "Anime baru: Sansha Sanyou Specials",
@@ -5105,17 +5115,6 @@
       "ts": 1797683446315,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDRiMzNjZmZkNWE0ZjYxM2YzYzQxMDEud2VicA&s=WhLPmiFc_KdIzShTj17xpeqIKuiqbNOM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "98ea94a6a9",
-      "type": "film",
-      "title": "Film baru: Fall 2022",
-      "body": "Fall 2022 Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3694",
-      "ts": 1797683137000,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797667393651-b4qsue3y.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
