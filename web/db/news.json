@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bfdac7d37d",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 18 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797727543322,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 18"
+    },
+    {
       "id": "a957ee2d92",
       "type": "anime",
       "title": "Anime baru: Magical★Explorer",
@@ -5114,17 +5125,6 @@
       "ts": 1797657338847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2dd5f51b4f",
-      "type": "drama",
-      "title": "Drama baru: Tak lagi menjadi istrim yang buta",
-      "body": "Tak lagi menjadi istrim yang buta Episode 40 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7715992708195718152",
-      "ts": 1797657041082,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/14e2370d4bb24aa2808bdc84d2d998ce~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=7a7957ec&x-expires=1797742800&x-signature=w5WWMtfgggbECCz6Q1cU6YeTAZM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 40"
     }
   ],
   "seen": {
