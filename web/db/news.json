@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "01cf96dd73",
+      "type": "anime",
+      "title": "Anime baru: Manga \"Bakemonogatari\" Shaft Seisaku Tokubetsu PV",
+      "body": "Manga \"Bakemonogatari\" Shaft Seisaku Tokubetsu PV sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/manga-bakemonogatari-shaft-seisaku-tokubetsu-pv-sub-indo",
+      "ts": 1797761738174,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTM1ZTAxYjIwYmY0N2Y4ODhiMDBhMTYud2VicA&s=r7_l2DrwkGyWu75TMKcmvnFed-lQPDtz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e0ff3526fb",
       "type": "drama",
       "title": "Drama baru: Murder Club: Liar’s Table Episode 6 END",
@@ -5103,17 +5113,6 @@
       "ts": 1797686439021,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNTg3MmY3ZmVhMjEwOGFiOTNlZDQ5YWM2MzczYTYzMDYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "ded1af9296",
-      "type": "film",
-      "title": "Film baru: Cyberbullying",
-      "body": "Cyberbullying Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3662",
-      "ts": 1797686149001,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797579032925-o85jo8xr.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
