@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0e7cde94ca",
+      "type": "drama",
+      "title": "Drama baru: Kali ini aku tidak akan mundur lagi",
+      "body": "Kali ini aku tidak akan mundur lagi Episode 63 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7715622010587714581",
+      "ts": 1797741341638,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/5df40ef370204bdcb7405f3067a2181f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=24ad64e3&x-expires=1797825600&x-signature=OY0UWgnSIGtv5xCimSMSQ7pkh9g%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 63"
+    },
+    {
       "id": "16cdb6052e",
       "type": "anime",
       "title": "Anime baru: D-1 Devastator",
@@ -5113,16 +5124,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797669337941,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd4e9ee077",
-      "type": "anime",
-      "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
-      "body": "Xin Yichang Shengwu Jianwen Lu: Xu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
-      "ts": 1797669336030,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODdmOWEwYmExNzRiNDU3N2JmM2FhMDIud2VicA&s=b_TF6qrYMsXLWTTDn6MnTrAw8tmDnq8U",
       "tag": "Anime baru"
     }
   ],
