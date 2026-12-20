@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2ac572dda9",
+      "type": "anime",
+      "title": "Anime baru: Btooom!: Bakusatsu Digest",
+      "body": "Btooom!: Bakusatsu Digest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/btooom-bakusatsu-digest-sub-indo",
+      "ts": 1797750938235,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODE2YTZlMTVlMTQ5ZDU4YmFkNmY0MWQud2VicA&s=vEPQe4QV-4RA-j1w3xedHEOHyumR1cFz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19fc1b0d22",
       "type": "anime",
       "title": "Anime baru: Bokura Mangaka: Tokiwasou Monogatari",
@@ -5106,17 +5116,6 @@
       "ts": 1797677139540,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmJkYjgyODY5YjIxZmE4NmIxYTcyODcud2VicA&s=fDSGzo8eAJ52JaiM3CXEwl2auk4U-2TM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "be6bf5778e",
-      "type": "film",
-      "title": "Film baru: Lee Cronins The Mummy",
-      "body": "Lee Cronins The Mummy Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3692",
-      "ts": 1797676845134,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797666546241-d77g1tuq.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
