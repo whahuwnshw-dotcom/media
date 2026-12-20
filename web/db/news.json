@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2e2a7cd02",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon Tokubetsu-hen",
+      "body": "Watashi no Shiawase na Kekkon Tokubetsu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-tokubetsu-hen-sub-indo",
+      "ts": 1797756638230,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMjE0OWE4NjkwNDljYmY4ZjNjZDdkODcud2VicA&s=CUmO5ut5qyHEFOzSq2xOC1XnCWVfDEkT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "afed60dcd9",
       "type": "anime",
       "title": "Anime baru: Black★Rock Shooter (OVA)",
@@ -5104,16 +5114,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "c8428f4601",
-      "type": "anime",
-      "title": "Anime baru: NIJIYON ANIMATION: Shinsaku Animation",
-      "body": "NIJIYON ANIMATION: Shinsaku Animation sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nijiyon-animation-shinsaku-animation-special-sub-indo",
-      "ts": 1797684343639,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMjc0ZjEyYzMyNzgxYzQ5Y2JjMjhkZTkud2VicA&s=rwZE--p8mZ80Sn2BUvzmpSqsAJJyajLs",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
