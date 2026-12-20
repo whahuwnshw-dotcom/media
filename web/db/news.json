@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aeff5b73c9",
+      "type": "anime",
+      "title": "Anime baru: Ni Tian Zhizun",
+      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ni-tian-zhizun-ona-sub-indo",
+      "ts": 1797788746365,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmNmYmQ1NTczNTBhYjE1ZmJiODFhNzQud2VicA&s=QvPn5Ycmn6RoJq3Dae9Ox_kfIZr-_hQl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f220d072d",
       "type": "anime",
       "title": "Anime baru: Higurashi no Naku Koro ni Kaku: Outbreak",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/the-idolmster-million-live-the-backstage-sub-indo",
       "ts": 1797710137639,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzZiZDE5ZjVlYWFjNDkzODdjZmNmZjEuanBn&s=O-wOIwXj-mTVBfLgLlfrAwdUAlLtnrqc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c7145d626a",
-      "type": "anime",
-      "title": "Anime baru: Kakugo no Susume",
-      "body": "Kakugo no Susume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakugo-no-susume-ova-sub-indo",
-      "ts": 1797710135972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NThiN2ZjNWI1MzMzNzM4YTg1YzFjNzQud2VicA&s=SplIoabNMHJuWYOvQuPbvhx4ZfBPoKbL",
       "tag": "Anime baru"
     }
   ],
