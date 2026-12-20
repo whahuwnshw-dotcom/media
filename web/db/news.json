@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb9b903a89",
+      "type": "anime",
+      "title": "Baru tayang: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6615",
+      "ts": 1797780653195,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzk4MDFlZmQ0NTY4ZGRkNGE5ZTNjYWUyNzhkZDdiNjYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "75ed054dc4",
       "type": "anime",
       "title": "Anime baru: HOTEL INHUMANS Season 2",
@@ -5094,16 +5104,6 @@
       "ts": 1797702046677,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5cdb681cc1",
-      "type": "komik",
-      "title": "Komik baru: Full-time Hunter: I Hunt the World!",
-      "body": "Full-time Hunter: I Hunt the World! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/full-time-hunter-i-hunt-the-world",
-      "ts": 1797702045059,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvRnVsbC10aW1lLUh1bnRlci1JLUh1bnQtdGhlLVdvcmxkLTIzNngzMTMuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
