@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24ca744d38",
+      "type": "komik",
+      "title": "Komik baru: You’re the Only One I Can See",
+      "body": "You’re the Only One I Can See sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/youre-the-only-one-i-can-see",
+      "ts": 1797768640017,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMTQ4Mi9lODA5YzExYS04YmFlLTQ3NzEtYWY2ZC0zMTgxMGJkYzA3Njcva29taWsteW91cmUtdGhlLW9ubHktb25lLWktY2FuLXNlZS0yMzZ4MzA2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "cf7ff34b6d",
       "type": "komik",
       "title": "Komik baru: Winning With Drawings",
@@ -5100,16 +5110,6 @@
       "href": "/anime/black-clover-season-2-pj578y",
       "ts": 1797693641061,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTYwNC10U1pjZktiVnFTRUcuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "97a7cfc2a7",
-      "type": "anime",
-      "title": "Anime baru: #I'm Looking For a Zombie",
-      "body": "#I'm Looking For a Zombie sudah tersedia, tonton sekarang!",
-      "href": "/anime/i-m-looking-for-a-zombie-x8c3u5",
-      "ts": 1797693639315,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
       "tag": "Anime baru"
     }
   ],
