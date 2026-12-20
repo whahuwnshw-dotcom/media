@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "704ee319dd",
+      "type": "anime",
+      "title": "Anime baru: Kuroshitsuji: Book of Murder",
+      "body": "Kuroshitsuji: Book of Murder sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuroshitsuji-book-of-murder-ova-sub-indo",
+      "ts": 1797753941152,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjRlY2ExMDg4ZDI2NGU5NWU0NTczZGEud2VicA&s=gr_r2nTeaJTJMBUEDTbn-3-DCuEsmJN8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bcf53d08c5",
       "type": "komik",
       "title": "Komik baru: Disastrous Necromancer",
@@ -5107,16 +5117,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797680447835,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "712d80cfaa",
-      "type": "anime",
-      "title": "Anime baru: Papillon Rose",
-      "body": "Papillon Rose sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/papillon-rose-sub-indo",
-      "ts": 1797680446079,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmJkMTBiNDUzMjkyNjU4MmEyNDliY2Yud2VicA&s=H6Wr_R6zmRFxXH5-uDUCi8g0BqucZmsN",
       "tag": "Anime baru"
     }
   ],
