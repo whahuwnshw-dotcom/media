@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e973beef96",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/winning-with-drawings",
+      "ts": 1797753935658,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMi80MjQ1NjQxNy0xODU2LTQ3OTUtOWVjMy1iY2NhODQzZDJmZjEva29taWstd2lubmluZy13aXRoLWRyYXdpbmdzLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c33e572b1c",
       "type": "anime",
       "title": "Baru tayang: Yozakura-san Chi no Daisakusen 2nd Season Cour 2",
@@ -5107,16 +5117,6 @@
       "href": "/anime/detective-conan-5mwqr8",
       "ts": 1797680442496,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIzNS1NeVlUN0szY2hCZE8uanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4daf289234",
-      "type": "anime",
-      "title": "Anime baru: Shuiro no Kamen",
-      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shuiro-no-kamen-sub-indo",
-      "ts": 1797680140411,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODc3NGQxODE1MGIxZmMxMTY1YzdmM2Mud2VicA&s=7SjOJAtmG24Dz5xzlbmu5I_mRNxDFEiO",
       "tag": "Anime baru"
     }
   ],
