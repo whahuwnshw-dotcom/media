@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9d1ec147b0",
+      "type": "anime",
+      "title": "Anime baru: Da Wang Rao Ming 3",
+      "body": "Da Wang Rao Ming 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/da-wang-rao-ming-3-ona-sub-indo",
+      "ts": 1797778852950,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODY4MzI4NWM4OWI4MGMwZmM0ZDc1NTMud2VicA&s=MwfQ4M5zAH2nQE1locX4_JzVc2di6fcQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7ddd3e48d",
       "type": "anime",
       "title": "Anime baru: Daxia Shou Mu Ren",
@@ -5098,16 +5108,6 @@
       "ts": 1797699653293,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDlkMDdhYjkwOGYwMzgxYzNjZDg0ZjIud2VicA&s=D1VWRBz0RWK3jjHw9fG6BAcCq_vM2Vp6",
       "tag": "Anime baru"
-    },
-    {
-      "id": "17f293129f",
-      "type": "anime",
-      "title": "Baru tayang: Vertex Force",
-      "body": "Vertex Force sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6631",
-      "ts": 1797699651311,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjhkYjc1OTk1MTJkZmFkZDZjNDE1Y2IzNmJiYjIxMDcuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
