@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2cd647b92",
+      "type": "anime",
+      "title": "Anime baru: Izumo",
+      "body": "Izumo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/izumo-ova-sub-indo",
+      "ts": 1797758438439,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjFkZjU1NjdkYmFlNDYwZTg1YjNhM2Uud2VicA&s=zrpdjCuihFGbBZ73YKRBbIboTljCSmcR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f2f6d1123",
       "type": "anime",
       "title": "Anime baru: Boku no Oldies wa All Color",
@@ -5100,16 +5110,6 @@
       "href": "/komik/885841-kaoru-hana-wa-rin-to-saku",
       "ts": 1797685539082,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMTEvS29taWstS2FvcnUtSGFuYS1XYS1SaW4tVG8tU2FrdS0yMzR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dc7bbb8f7d",
-      "type": "komik",
-      "title": "Komik baru: My Dearest Nemesis",
-      "body": "My Dearest Nemesis sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/my-dearest-nemesis",
-      "ts": 1797685537304,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MzEyMy9jOGQ2MGFiMy01ZmQ3LTQxOTgtYmYxNy1kOWM1MDgyOGUwM2Eva29taWstbXktZGVhcmVzdC1uZW1lc2lzLmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
