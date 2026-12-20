@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c534954b2a",
+      "type": "anime",
+      "title": "Anime baru: Burn Up",
+      "body": "Burn Up sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/burn-up-sub-indo",
+      "ts": 1797725747055,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGRmYWQ4MzUwM2NmNDc0ZWZjYTQwYzkuanBn&s=aDyERbNORPvgFmzXFf_xGPsi8bVsuSxK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be6e49c06a",
       "type": "anime",
       "title": "Anime baru: Legend of Crystania",
@@ -5109,17 +5119,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 8"
-    },
-    {
-      "id": "68c5859df2",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu Er",
-      "body": "Tian Guan Cifu Er Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3683",
-      "ts": 1797653742952,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
