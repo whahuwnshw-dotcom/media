@@ -3,6 +3,41 @@
   "devices": [],
   "log": [
     {
+      "t": 1797770000970,
+      "ip": "114.79.7.103",
+      "dev": "96097ebbc30eede01893a82028751a85",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/preferences",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "valid",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/unduhan",
+        "ver": "3",
+        "ses": "mxvudufq.08e…(58)",
+        "sesExp": 1797770913110,
+        "dv": "96097ebb…(32)",
+        "auth": "eyJpZC…(212)",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.7.103"
+      }
+    },
+    {
       "t": 1797770126987,
       "ip": "114.79.2.103",
       "dev": "abeca1f9fc1c009a63371c5cda161094",
@@ -9945,31 +9980,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "34.204.203.16"
-      }
-    },
-    {
-      "t": 1797730243634,
-      "ip": "13.220.255.139",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "13.220.255.139"
       }
     }
   ],
