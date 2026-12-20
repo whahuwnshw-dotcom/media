@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b58da4e032",
+      "type": "drama",
+      "title": "Drama baru: Menunggu hari kamu kembali",
+      "body": "Menunggu hari kamu kembali Episode 180 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7715377830200267777",
+      "ts": 1797724850253,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/f1333eeb96f4410bb8fa964f7c2a712f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=00a82157&x-expires=1797811200&x-signature=doS5fKZyPlTSGbZ1A0fqz%2B%2Bxn7M%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 180"
+    },
+    {
       "id": "951368fc61",
       "type": "anime",
       "title": "Anime baru: Yuan Zun",
@@ -5109,17 +5120,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "af23ed33d6",
-      "type": "donghua",
-      "title": "Donghua baru: A Record of A Mortal’s Journey to Immortality Episode 205 Subtitle Indonesia",
-      "body": "A Record of A Mortal’s Journey to Immortality Episode 205 Subtitle Indonesia Episode 205 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/a-record-of-a-mortals-journey-to-immortality-episode-205-subtitle-indonesia",
-      "ts": 1797653444681,
-      "thumb": "https://anichin.moe/wp-content/uploads/2020/07/A-Record-of-A-Mortals-Journey-to-Immortality-Subtitle-Indonesia-1.webp",
-      "tag": "Donghua",
-      "ep": "Episode 205"
     }
   ],
   "seen": {
