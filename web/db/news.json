@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "794f63b9f7",
+      "type": "anime",
+      "title": "Anime baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cang-yuan-tu-3-ona-sub-indo",
+      "ts": 1797776739230,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2FlZDI3YzIzMDQ4OTg0M2JmNmIzMTkud2VicA&s=c6sne2iT0zjdHdGr1si96mQ97IO_5dkT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "07a60b9a7f",
       "type": "anime",
       "title": "Anime baru: Murenase! Seton Gakuen EX: Juu Joshi-tachi no Yuzame Chuuihou",
@@ -5101,16 +5111,6 @@
       "ts": 1797698445541,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZThjYWIzY2JmNjk4NzUwNWYwMWRiMjcud2VicA&s=U47BaslAK0rNzWjVTRwsDatulSUOYAeQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3482e84823",
-      "type": "komik",
-      "title": "Komik baru: Boku wa Imasugu Zense no Kioku o Sutetai.: Akogare no Inaka wa Jingai Makyou deshita",
-      "body": "Boku wa Imasugu Zense no Kioku o Sutetai.: Akogare no Inaka wa Jingai Makyou deshita sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/boku-wa-imasugu-zense-no-kioku-o-sutetai-akogare-no-inaka-wa-jingai-makyou-deshita",
-      "ts": 1797698443757,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NTgxMy8zM2FiYjVlYi00OWM0LTRiYWQtOGM4Yi1iZmNjZjU1ODNkMGYva29taWstYm9rdS13YS1pbWFzdWd1LXplbnNlLW5vLWtpb2t1LW8tc3V0ZXRhaS1ha29nYXJlLW5vLWluYWthLXdhLWppbmdhaS1tYWt5b3UtZGVzaGl0YS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
