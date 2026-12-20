@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51b3016af1",
+      "type": "anime",
+      "title": "Anime baru: Star Detective Precure!",
+      "body": "Star Detective Precure! sudah tersedia, tonton sekarang!",
+      "href": "/anime/star-detective-precure-tnmgxs",
+      "ts": 1797731138078,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjk1Ny1meFpHZ0pUdndYelAuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8d0897d392",
       "type": "anime",
       "title": "Anime baru: Boku no Hero Academia: Training of the Dead",
@@ -5114,17 +5124,6 @@
       "ts": 1797660336032,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzBiZmE4OGQ4NmNiNzc5YTg0NzNmYzkud2VicA&s=R2-2ytkfdGEx-uoqpDkv4tSOgqQL7pU-",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ec3d5402d4",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty Episode 102 Subtitle Indonesia",
-      "body": "Jade Dynasty Episode 102 Subtitle Indonesia Episode 102 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/jade-dynasty-episode-102-subtitle-indonesia",
-      "ts": 1797660052127,
-      "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 102"
     }
   ],
   "seen": {
