@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "60be5d165b",
+      "type": "komik",
+      "title": "Komik baru: Yotaka-kun Chi no Rokushimai",
+      "body": "Yotaka-kun Chi no Rokushimai sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/yotaka-kun-chi-no-rokushimai",
+      "ts": 1797755443733,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3MS9iODkwM2E0Ni0yMzIxLTQwN2EtOTRhZi1kYmRiMzYyNzVhZGMva29taWsteW90YWthLWt1bi1jaGktbm8tcm9rdXNoaW1haS0yMzZ4MTI0LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "1124d94625",
       "type": "komik",
       "title": "Komik baru: The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
@@ -5107,16 +5117,6 @@
       "ts": 1797682840101,
       "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZhZmM2NjIxOThkNmM1MGFmMWY2ZTVhNjY5YjI2OGNkLmpwZw",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "3a7ef7c213",
-      "type": "anime",
-      "title": "Anime baru: Ladies versus Butlers! Specials",
-      "body": "Ladies versus Butlers! Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ladies-versus-butlers-specials-special-sub-indo",
-      "ts": 1797682538409,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDE4OWY0M2VhZDc0MjkzMTgxZGMxZjIud2VicA&s=S-lHsqeN7RCkFXl-vwb_br7W1YuNKN9K",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
