@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "26e5afd143",
+      "type": "anime",
+      "title": "Anime baru: Kasei Ryodan DNA Sights 999.9",
+      "body": "Kasei Ryodan DNA Sights 999.9 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kasei-ryodan-dna-sights-999-9-ova-sub-indo",
+      "ts": 1797764137675,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWFlYmFiZjBlZDc3YjJmODUwNDhlYTEud2VicA&s=qw0YVkQI_vFU-0nG747CFwIODrH-_6wJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a329816f44",
       "type": "anime",
       "title": "Anime baru: Ao Ashi Season 2",
@@ -5100,16 +5110,6 @@
       "href": "/komik/745753-tsuki-no-joou-no-nekashitsukekata",
       "ts": 1797687339218,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMTEwNy9kMGMwYTliNC01OWM2LTRiOWMtYmU1ZS01ODIzNjBjMDRiYmYva29taWstdHN1a2ktbm8tam9vdS1uby1uZWthc2hpdHN1a2VrYXRhLTIzNngxMzIuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "aa8631d41d",
-      "type": "komik",
-      "title": "Komik baru: Trash of the Count’s Family",
-      "body": "Trash of the Count’s Family sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/102863-trash-of-the-counts-family",
-      "ts": 1797687337514,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODYxL2IzMmUxMjliLWViMWUtNDY3MC1hOGQ1LTFiZmMyODdhN2FmOS9rb21pay10cmFzaC1vZi10aGUtY291bnRzLWZhbWlseS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
