@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d17fbf6745",
+      "type": "anime",
+      "title": "Anime baru: Hand Maid Mai",
+      "body": "Hand Maid Mai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hand-maid-mai-ova-sub-indo",
+      "ts": 1797767137794,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDM4YTk0Yjk4MTk0NzEyNmExMGQ5MTkud2VicA&s=CEQSCOE9Y2iuVF0W7OxyeEQzJNUi_IA-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dcb1948c3f",
       "type": "anime",
       "title": "Anime baru: Zhu Xian",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
       "ts": 1797690037726,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9b2cdb0163",
-      "type": "anime",
-      "title": "Anime baru: eX-Driver",
-      "body": "eX-Driver sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ex-driver-ova-sub-indo",
-      "ts": 1797689742559,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTM1ZTFmMzhhODE0ZDRmMjg2NGU2MDAud2VicA&s=h73fdZkaTpOPXDfOqNlEGpJ7TmMWqwKT",
       "tag": "Anime baru"
     }
   ],
