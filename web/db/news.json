@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d3088ed1ee",
+      "type": "anime",
+      "title": "Anime baru: Yuan Zun",
+      "body": "Yuan Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-zun-ona-sub-indo",
+      "ts": 1797726041290,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGZkMDRjZGM1YTgxNWFlYWI1OGI3N2Eud2VicA&s=B4P2jR1WYD9xELREA8ZIR3eJG6GWn_gN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e917bdd57f",
       "type": "anime",
       "title": "Anime baru: Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi",
@@ -5109,16 +5119,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "adb0261738",
-      "type": "anime",
-      "title": "Anime baru: BIKINI WARRIORS OVA",
-      "body": "BIKINI WARRIORS OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bikini-warriors-ova-sub-indo",
-      "ts": 1797654345665,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2M2YjUwNDAxNTY4YWI3ZTUyZDdmNGMuanBn&s=CoSchovnUUSPWml6XGAjpVNdiuTxjWFN",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
