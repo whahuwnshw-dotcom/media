@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2a77b10b38",
+      "type": "anime",
+      "title": "Baru tayang: Meitantei Precure",
+      "body": "Meitantei Precure Episode 27 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2418",
+      "ts": 1797760849719,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 27"
+    },
+    {
       "id": "fa9034ab2b",
       "type": "anime",
       "title": "Anime baru: Iron Man: Rise of Technovore",
@@ -5100,16 +5111,6 @@
       "href": "/komik/the-clans-failure-is-the-former-strongest-in-the-continent",
       "ts": 1797686141931,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstU3Ryb25nZXN0LUFiYW5kb25lZC1Tb24tMjAyNS0yMzZ4MzE1LnBuZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "6e9c1f53bc",
-      "type": "komik",
-      "title": "Komik baru: The Baby Dragon Only Wants To Live Alone With The Princess",
-      "body": "The Baby Dragon Only Wants To Live Alone With The Princess sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-baby-dragon-only-wants-to-live-alone-with-the-princess",
-      "ts": 1797686140291,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODAwNi8wMjM1ZjA2YS1kNmRkLTRhYjktODJlYi0xMTlkMzAwYTYzYjcva29taWstdGhlLWJhYnktZHJhZ29uLW9ubHktd2FudHMtdG8tbGl2ZS1hbG9uZS13aXRoLXRoZS1wcmluY2Vzcy0yMjF4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
