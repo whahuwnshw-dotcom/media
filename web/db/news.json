@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2e32d106dc",
+      "type": "anime",
+      "title": "Anime baru: Zichuan",
+      "body": "Zichuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zichuan-ona-sub-indo",
+      "ts": 1797787242109,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "418fe8ab87",
       "type": "anime",
       "title": "Anime baru: Mu Shen Ji",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/megami-paradise-ova-sub-indo",
       "ts": 1797707738897,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTk5NmQ3NDQyYzkyMDgzMDdjOGNmMDAud2VicA&s=_xwP6gS_2k2ZzVGAZkKfJG59zpSBtlw5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0befd5a7ac",
-      "type": "anime",
-      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
-      "ts": 1797707447456,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
       "tag": "Anime baru"
     }
   ],
