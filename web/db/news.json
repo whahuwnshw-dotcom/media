@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "140e2f9f51",
+      "type": "anime",
+      "title": "Anime baru: Daxia Shou Mu Ren",
+      "body": "Daxia Shou Mu Ren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
+      "ts": 1797785737565,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bd6b33ef52",
       "type": "anime",
       "title": "Anime baru: Idol Fight Suchie-Pai 2",
@@ -5091,16 +5101,6 @@
       "href": "/komik/i-became-a-god-devouring-souls-at-the-crematorium",
       "ts": 1797707139884,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvSS1CZWNhbWUtYS1Hb2QtRGV2b3VyaW5nLVNvdWxzLWF0LXRoZS1DcmVtYXRvcml1bS0yMjd4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "115974652f",
-      "type": "komik",
-      "title": "Komik baru: Ore wa Kage no Eiyuu ja Arimasen! Sekai Kusshi no Majutsushi?…… Nani Sore",
-      "body": "Ore wa Kage no Eiyuu ja Arimasen! Sekai Kusshi no Majutsushi?…… Nani Sore sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/ore-wa-kage-no-eiyuu-ja-arimasen-sekai-kusshi-no-majutsushi-nani-sore",
-      "ts": 1797707137766,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NTgzOC85N2Y1NGEyMS1iMGU3LTQ1ZjQtOTE1OS05OTM2YmJmMDA0NDIva29taWstb3JlLXdhLWthZ2Utbm8tZWl5dXUtamEtYXJpbWFzZW4tc2VrYWkta3Vzc2hpLW5vLW1hanV0c3VzaGktbmFuaS1zb3JlLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
