@@ -46,22 +46,6 @@
   },
   {
     "userId": "admin-master",
-    "id": "comic|a-baby-cat-who-commands-the-dog-clan",
-    "scope": "comic",
-    "key": "a-baby-cat-who-commands-the-dog-clan",
-    "ep": "",
-    "chapter": "a-baby-cat-who-commands-the-dog-clan-chapter-41",
-    "page": 5,
-    "off": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Komik\n              A Baby Cat Who Commands the Dog Clan Chapter 41",
-    "href": "/chapter/a-baby-cat-who-commands-the-dog-clan-chapter-41?comic=a-baby-cat-who-commands-the-dog-clan",
-    "chs": "{\"a-baby-cat-who-commands-the-dog-clan-chapter-41\":[5,48,1797770494113],\"a-baby-cat-who-commands-the-dog-clan-chapter-40\":[46,46,1797770488396],\"a-baby-cat-who-commands-the-dog-clan-chapter-39\":[2,11,1797770215618]}",
-    "updatedAt": 1797770503528
-  },
-  {
-    "userId": "admin-master",
     "id": "video|n3-2773|35976",
     "scope": "video",
     "key": "n3-2773",
