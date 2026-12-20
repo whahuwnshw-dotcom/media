@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e8473e637e",
+      "type": "anime",
+      "title": "Anime baru: Kyoufu Collector",
+      "body": "Kyoufu Collector Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3024",
+      "ts": 1797727242455,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791663734982-dg340fur.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "5410243c37",
       "type": "anime",
       "title": "Anime baru: Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi",
@@ -5108,16 +5119,6 @@
       "href": "/anime-indo/n/strike-the-blood-final-sub-indo",
       "ts": 1797655839794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGFjMmQ1YWRiNjQwOTY0ODcyNmVhMzkuanBn&s=ORjomC229Oo7nNcYJdcs21q1XA3BauYF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44d0e2f07a",
-      "type": "anime",
-      "title": "Anime baru: Chuan Shu Zijiu Zhinan",
-      "body": "Chuan Shu Zijiu Zhinan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chuan-shu-zijiu-zhinan-ona-sub-indo",
-      "ts": 1797655838031,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWM3ZGQzN2U2YmU2YzM4N2VhODA0ZTYud2VicA&s=rez4A9PLFPSnHyezQXu_0FKIn-46hEF0",
       "tag": "Anime baru"
     }
   ],
