@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bcf53d08c5",
+      "type": "komik",
+      "title": "Komik baru: Disastrous Necromancer",
+      "body": "Disastrous Necromancer sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/399370-disastrous-necromancer",
+      "ts": 1797753939471,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDYvS29taWstRGlzYXN0cm91cy1OZWNyb21hbmNlci0yMzZ4MzEzLmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a79a62790e",
       "type": "komik",
       "title": "Komik baru: Houkago, Bokura wa Uchuu ni Madou",
@@ -5107,16 +5117,6 @@
       "href": "/anime-indo/n/papillon-rose-sub-indo",
       "ts": 1797680446079,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmJkMTBiNDUzMjkyNjU4MmEyNDliY2Yud2VicA&s=H6Wr_R6zmRFxXH5-uDUCi8g0BqucZmsN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9a2812c37c",
-      "type": "anime",
-      "title": "Anime baru: Warriors Brisk in Snow",
-      "body": "Warriors Brisk in Snow sudah tersedia, tonton sekarang!",
-      "href": "/anime/warriors-brisk-in-snow-zgdmxx",
-      "ts": 1797680444235,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
       "tag": "Anime baru"
     }
   ],
