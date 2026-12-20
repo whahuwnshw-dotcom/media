@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "248ceaf822",
+      "type": "anime",
+      "title": "Anime baru: Blue Box Season 2",
+      "body": "Blue Box Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/blue-box-season-2-3m552p",
+      "ts": 1797754544520,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4OTEyMy0wc2VjWEVMSWhrSVcuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "835e72ec37",
       "type": "komik",
       "title": "Komik baru: Mermaid Trap",
@@ -5108,16 +5118,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1783170827800-vs8z6xnw.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 24"
-    },
-    {
-      "id": "b2a13b3863",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun",
-      "body": "Yishi Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
-      "ts": 1797681650727,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
