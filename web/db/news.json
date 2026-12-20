@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4976331d07",
+      "type": "anime",
+      "title": "Baru tayang: Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "body": "Yozakura-san Chi no Daisakusen 2nd Season Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6564",
+      "ts": 1797757534943,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOGFmYTg5Zjc2YjVmZDVmODExOGI1MDI5ZmZmZTFlOTMuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3bb99d0c2d",
       "type": "komik",
       "title": "Komik baru: Ushiro no Seki no Gal ni Sukarete Shimatta.",
@@ -5101,17 +5111,6 @@
       "ts": 1797685249393,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDMzMy9jMjVmMjdiZS1lODRjLTQzOTAtYWM1Ni0zYTgyOGJhZTk0ODEva29taWstYnVjaGlnaXJlLXJlaWpvdS13YS1ob3VmdWt1LXdvLWNoaWthaW1hc2hpdGEtbWFkb3VzaG8tbm8tY2hpa2FyYS1kZS1zb2tva3Utd28tdGF0YWtpLXRzdWJ1c2hpbWFzdS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7adb219200",
-      "type": "donghua",
-      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
-      "body": "Ze Tian Ji (Way of Choices) Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2632",
-      "ts": 1797684942003,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
