@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "64c202b3c4",
+      "type": "donghua",
+      "title": "Baru tayang: Battle Through the Heavens Season 5",
+      "body": "Battle Through the Heavens Season 5 Episode 173 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/327",
+      "ts": 1797742850083,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1775230150117-u18g3jl0.webp",
+      "tag": "Baru tayang",
+      "ep": "Episode 173"
+    },
+    {
       "id": "8c3ceca7fd",
       "type": "anime",
       "title": "Anime baru: Mahou Shoujo Ikusei Keikaku",
@@ -5112,16 +5123,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797671444470,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "429254dd79",
-      "type": "anime",
-      "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
-      "body": "Xin Yichang Shengwu Jianwen Lu: Xu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
-      "ts": 1797671442572,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODdmOWEwYmExNzRiNDU3N2JmM2FhMDIud2VicA&s=b_TF6qrYMsXLWTTDn6MnTrAw8tmDnq8U",
       "tag": "Anime baru"
     }
   ],
