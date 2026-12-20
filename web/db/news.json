@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f9c413066",
+      "type": "komik",
+      "title": "Komik baru: Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning",
+      "body": "Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/global-superpowers-awakening-the-zixiao-divine-thunder-at-the-beginning",
+      "ts": 1797796847122,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM3MDY3NS81Y2VhMDQ1Ni0wZTFjLTRhYTUtYWYxYi1jY2JiMTA4NTE0MmIva29taWstZ2xvYmFsLXN1cGVycG93ZXJzLWF3YWtlbmluZy10aGUteml4aWFvLWRpdmluZS10aHVuZGVyLWF0LXRoZS1iZWdpbm5pbmctMjM2eDI5MC5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "10dfa10803",
       "type": "anime",
       "title": "Anime baru: Deimos no Hanayome: Ran no Kumikyoku",
@@ -5092,17 +5102,6 @@
       "ts": 1797715844592,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4040e7bfac",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797715535462,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
