@@ -1,20 +1,5 @@
 {
-  "admin-master": [
-    {
-      "sid": "GVC2lFauFpjy",
-      "name": "Chrome · Android",
-      "t": 1796818752613
-    },
-    {
-      "sid": "BhO_uXp6XJAs",
-      "name": "Chrome · Android",
-      "t": 1797712397100,
-      "ip": "114.79.4.253",
-      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chr",
-      "dev": "abeca1f9fc1c009a63371c5cda161094",
-      "cty": "ID"
-    }
-  ],
+  "admin-master": [],
   "1796824404171": [
     {
       "sid": "JOBr3E2OoAA4",
