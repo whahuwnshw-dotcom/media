@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f1ddb28c7c",
+      "type": "donghua",
+      "title": "Baru tayang: Tales Of Herding Gods",
+      "body": "Tales Of Herding Gods Episode 20 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/1685",
+      "ts": 1797739251418,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774331960596-wofndg26.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 20"
+    },
+    {
       "id": "5bf22a67e7",
       "type": "anime",
       "title": "Anime baru: Bishoujo Yuugekitai Battle Skipper",
@@ -5116,16 +5127,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/12/The-First-Order-Season-2-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 02"
-    },
-    {
-      "id": "326e4f1869",
-      "type": "anime",
-      "title": "Anime baru: Xin Yichang Shengwu Jianwen Lu: Xu",
-      "body": "Xin Yichang Shengwu Jianwen Lu: Xu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xin-yichang-shengwu-jianwen-lu-xu-ona-sub-indo",
-      "ts": 1797666935954,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODdmOWEwYmExNzRiNDU3N2JmM2FhMDIud2VicA&s=b_TF6qrYMsXLWTTDn6MnTrAw8tmDnq8U",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
