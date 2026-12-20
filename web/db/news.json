@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b679a2c4d6",
+      "type": "anime",
+      "title": "Anime baru: Hikari: Kariya wo Tsunagu Monogatari",
+      "body": "Hikari: Kariya wo Tsunagu Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hikari-kariya-wo-tsunagu-monogatari-special-sub-indo",
+      "ts": 1797749138909,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWRhNzM4ODU3MDgzNWRmN2U1YjE1M2Eud2VicA&s=t6nP-4kRWaui8FJzqGakV1BQ2VXmJ-ZV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aa5f9554fb",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5110,17 +5120,6 @@
       "ts": 1797675338658,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZmIyNWYyNTA0ZTI0MTY2MWM2ZDQ1YTgud2VicA&s=clbNMkmbQWEY94H9J1Ry7nsI-BA8p2DV",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3a4376bece",
-      "type": "drama",
-      "title": "Drama baru: Movie Batman: Knightfall Part 2: Knightquest (2026) BluRay",
-      "body": "Movie Batman: Knightfall Part 2: Knightquest (2026) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-batman-knightfall-part-2-knightquest-2026-bluray",
-      "ts": 1797675046360,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797154041-5477-MV5BY2JkYzg3OGEtMjE2OS00ZTMwLWIyOTktYTQ5ZTI3ZmVkMTQyXkEyXkFqcGc@._V1_QL75_UY562_CR210380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
