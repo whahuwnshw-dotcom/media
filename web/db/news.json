@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "363331b165",
+      "type": "anime",
+      "title": "Anime baru: Ao no Hako Season 2",
+      "body": "Ao no Hako Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-hako-season-2-sub-indo",
+      "ts": 1797760537176,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDE0ZWNjOWIyODg2MTllMDNiZGRhM2IuanBn&s=nZ-BkAHmqPIDRUXOHpw3YpHn3VWUyAjg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1e97a39293",
       "type": "anime",
       "title": "Anime baru: Honoo no Tenkousei",
@@ -5101,17 +5111,6 @@
       "ts": 1797686138559,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstR2xvYmFsLUpvYi1DaGFuZ2UtU3RhcnRpbmctV2l0aC10aGUtSGlkZGVuLUNsYXNzLU5lY3JvbWFuY2VyLUxvcmQtMjM2eDMxNS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ad537f8675",
-      "type": "film",
-      "title": "Film baru: Serangan Balik",
-      "body": "Serangan Balik Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3661",
-      "ts": 1797685851178,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797578243729-6l3vh6kl.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
