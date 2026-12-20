@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3cfed23776",
+      "type": "anime",
+      "title": "Anime baru: Zuihou De Zhaohuan Shi",
+      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
+      "ts": 1797774044624,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f84e1c8e11",
       "type": "anime",
       "title": "Anime baru: Paniponi Dash!: Danjite Okonaeba Kishin mo Kore wo Saku",
@@ -5101,16 +5111,6 @@
       "ts": 1797697844592,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI4NzA5MS9iMGE5MGM1ZS0xZjY1LTRkYmUtOTM2Zi1hYzNkN2UxYzA1NzAva29taWstc3NzLWxldmVsLXBhbGFkaW4td2hvLWJyZWFrcy1hbGwtbG9naWMtMjM2eDMxMi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f4c3cc1455",
-      "type": "anime",
-      "title": "Anime baru: Yuu☆Yuu☆Hakusho: Two Shots/Noru ka Soru ka",
-      "body": "Yuu☆Yuu☆Hakusho: Two Shots/Noru ka Soru ka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuu-yuu-hakusho-two-shots-noru-ka-soru-ka-special-sub-indo",
-      "ts": 1797697535988,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzBiNTc3NWFhZTA2N2Y0MTUyMzlhMjkud2VicA&s=2ww1IEv04eWVOpOsHZuYf92-gAs8nprE",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
