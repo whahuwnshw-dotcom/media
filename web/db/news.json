@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c63c222247",
+      "type": "anime",
+      "title": "Anime baru: CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen",
+      "body": "CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/clannad-mou-hitotsu-no-sekai-tomoyo-hen-ova-sub-indo",
+      "ts": 1797745838610,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MmZkOTI3YmZkMWQ0YjEzMDM1ZTc3Mzcud2VicA&s=ACSzFPGFBKT_srUMHQVY8ozOHV2_r8CB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c7a7c1d7bd",
       "type": "anime",
       "title": "Anime baru: Zhu Xian",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/i-s-pure-bonus-special-sub-indo",
       "ts": 1797673241622,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNzM0MjRjM2Y1NGQxYzhhYmJkOWFjZDAud2VicA&s=FOYb7vk33mOPegmxRip5vTYOxALQdkzq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0683c2b78d",
-      "type": "anime",
-      "title": "Anime baru: The Vermilion Mask",
-      "body": "The Vermilion Mask sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-vermilion-mask-5577y8",
-      "ts": 1797673239764,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
       "tag": "Anime baru"
     }
   ],
