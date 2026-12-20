@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9b33b59214",
+      "type": "donghua",
+      "title": "Donghua baru: Li Ba Shanhe Xi Zitang",
+      "body": "Li Ba Shanhe Xi Zitang Episode 20 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3704",
+      "ts": 1797727245870,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711323452-odkkbrqm.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 20"
+    },
+    {
       "id": "8e179be434",
       "type": "donghua",
       "title": "Donghua baru: Zeri Feisheng",
@@ -5110,16 +5121,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797656445438,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bd4cc4b1a1",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797655841549,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
