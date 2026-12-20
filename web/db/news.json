@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f5f025714",
+      "type": "komik",
+      "title": "Komik baru: Leveling With the Gods",
+      "body": "Leveling With the Gods sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/308020-leveling-with-the-gods",
+      "ts": 1797796540807,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyNTMwMS9iY2MyYmVlZi02NjBkLTRkZDItOGRjMS03OTQ1ZWUyMTEwN2Yva29taWstbGV2ZWxpbmctd2l0aC10aGUtZ29kcy0yMzZ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "5c19e06a84",
       "type": "komik",
       "title": "Komik baru: Majo no Ending Note",
@@ -5094,16 +5104,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797710725456-tz6su9pn.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "df24aad166",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797715240669,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
