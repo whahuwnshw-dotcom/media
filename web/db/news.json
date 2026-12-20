@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2dd7bbc471",
+      "type": "anime",
+      "title": "Anime baru: RAKSHASA STREET 5",
+      "body": "RAKSHASA STREET 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime/rakshasa-street-5-2enxbu",
+      "ts": 1797736238122,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjg0Ni1GSTV4cFFzWkpwbG0ucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ad1bcefecf",
       "type": "anime",
       "title": "Anime baru: Aki-Sora: Yume no Naka",
@@ -5112,16 +5122,6 @@
       "href": "/komik/494220-my-exclusive-tower-guide",
       "ts": 1797664244639,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwMjcyMC9mNjQ3OTkyMS1iNWNiLTRiYmItYTQ5Yy1mNTI5ZDIyMWMzMGUva29taWstbXktZXhjbHVzaXZlLXRvd2VyLWd1aWRlLTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "73b810b92d",
-      "type": "komik",
-      "title": "Komik baru: My Dad Is The Strongest Under Heaven",
-      "body": "My Dad Is The Strongest Under Heaven sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/my-dad-is-the-strongest-under-heaven",
-      "ts": 1797664242793,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstTXktRGFkLUlzLXRoZS1aZW5pdGgtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
