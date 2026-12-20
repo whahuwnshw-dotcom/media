@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c316b510ad",
+      "type": "komik",
+      "title": "Komik baru: Yotaka-kun Chi no Rokushimai",
+      "body": "Yotaka-kun Chi no Rokushimai sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/yotaka-kun-chi-no-rokushimai",
+      "ts": 1797756040288,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3MS9iODkwM2E0Ni0yMzIxLTQwN2EtOTRhZi1kYmRiMzYyNzVhZGMva29taWsteW90YWthLWt1bi1jaGktbm8tcm9rdXNoaW1haS0yMzZ4MTI0LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "be1d524161",
       "type": "komik",
       "title": "Komik baru: Zero's Rite: The Vengeance Contractor",
@@ -5104,16 +5114,6 @@
       "href": "/anime-indo/n/senki-zesshou-symphogear-xv-senki-zesshou-shinai-symphogear-special-sub-indo",
       "ts": 1797683740086,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTBmOWZiYjhhYzAyZjZjNWViMWZhMWQud2VicA&s=YR4kfT8kdG71lJ5VzaqYZE_W-IwQihMK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "07005889d3",
-      "type": "anime",
-      "title": "Anime baru: Senki Zesshou Symphogear GX: Senki Zesshou Shinai Symphogear",
-      "body": "Senki Zesshou Symphogear GX: Senki Zesshou Shinai Symphogear sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senki-zesshou-symphogear-gx-senki-zesshou-shinai-symphogear-special-sub-indo",
-      "ts": 1797683446315,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDRiMzNjZmZkNWE0ZjYxM2YzYzQxMDEud2VicA&s=WhLPmiFc_KdIzShTj17xpeqIKuiqbNOM",
       "tag": "Anime baru"
     }
   ],
