@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e5286eea68",
+      "type": "anime",
+      "title": "Anime baru: Canary",
+      "body": "Canary sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/canary-ova-sub-indo",
+      "ts": 1797750043937,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mY2U4MjU0YmQ3Yjk3NDExMzZjNWFjNDkud2VicA&s=fhIc8DCfoSEwz-QWh9Fkr5W-TSifDMne",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2690de0eaf",
       "type": "anime",
       "title": "Anime baru: Call Me Tonight",
@@ -5109,17 +5119,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-xbj99bix8q-sg/b609a14394b144b4a5842d7f7baac48f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=b323dde2&x-expires=1797760800&x-signature=gNnlz%2FOAd%2BHtIO9gHdCbvE%2Bc9nk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 56"
-    },
-    {
-      "id": "9329a17543",
-      "type": "film",
-      "title": "Film baru: Yang Lain Boleh Hilang Asal Kau Jangan",
-      "body": "Yang Lain Boleh Hilang Asal Kau Jangan Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3660",
-      "ts": 1797675937488,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797577851005-ypg1s7dh.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
