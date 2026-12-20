@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8e179be434",
+      "type": "donghua",
+      "title": "Donghua baru: Zeri Feisheng",
+      "body": "Zeri Feisheng Episode 17 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3695",
+      "ts": 1797727244150,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 17"
+    },
+    {
       "id": "e8473e637e",
       "type": "anime",
       "title": "Anime baru: Kyoufu Collector",
@@ -5109,16 +5120,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797655841549,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd8082e274",
-      "type": "anime",
-      "title": "Anime baru: Strike the Blood FINAL",
-      "body": "Strike the Blood FINAL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/strike-the-blood-final-sub-indo",
-      "ts": 1797655839794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGFjMmQ1YWRiNjQwOTY0ODcyNmVhMzkuanBn&s=ORjomC229Oo7nNcYJdcs21q1XA3BauYF",
       "tag": "Anime baru"
     }
   ],
