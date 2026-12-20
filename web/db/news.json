@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f86eeb0854",
+      "type": "anime",
+      "title": "Anime baru: Hokuto no Ken: LEGEND of HEROES",
+      "body": "Hokuto no Ken: LEGEND of HEROES sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hokuto-no-ken-legend-of-heroes-special-sub-indo",
+      "ts": 1797789336071,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2RiZTVkYmUwYzJhZmY3OWRkMTdlZDEud2VicA&s=gXbU6CIDFe_ZdpFEGsiMf2FzV01dorpf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "223782e0f2",
       "type": "anime",
       "title": "Anime baru: Ni Tian Zhizun",
@@ -5100,17 +5110,6 @@
       "ts": 1797711041835,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjgxOS05VkpPZFNDNnlGRVQuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5f0eba5dc8",
-      "type": "film",
-      "title": "Film baru: Berbalas Kejam",
-      "body": "Berbalas Kejam Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3691",
-      "ts": 1797710454477,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797666241534-wxhxp1k9.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
