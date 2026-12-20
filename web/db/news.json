@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb9f65e594",
+      "type": "anime",
+      "title": "Anime baru: Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow",
+      "body": "Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rezero-kara-hajimeru-isekai-seikatsu-memory-snow-sub-indo",
+      "ts": 1797781238303,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2ZhYzdlYWFkMWRhMTQwNDZjOWJjZTIuanBn&s=YBbFbyij7ER192F9sHGJQTTVuVCrj7ig",
+      "tag": "Anime baru"
+    },
+    {
       "id": "66323ba4c2",
       "type": "anime",
       "title": "Anime baru: Kenritsu Chikyuu Boueigun",
@@ -5093,17 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791114279330-i6iumju1.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "a2107d14ba",
-      "type": "anime",
-      "title": "Anime baru: #Zombie Sagashitemasu",
-      "body": "#Zombie Sagashitemasu Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2944",
-      "ts": 1797702050089,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
