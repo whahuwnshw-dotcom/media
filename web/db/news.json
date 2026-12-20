@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "934a7eabf5",
+      "type": "anime",
+      "title": "Anime baru: Go! Go! Ackman",
+      "body": "Go! Go! Ackman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/go-go-ackman-ova-sub-indo",
+      "ts": 1797792339299,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjAzMjMyODU0N2QyM2VmYmI3Y2FlODAud2VicA&s=SeN21PEZofZFGkGE4RmzW2HeySm339pU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6a3d76e6ec",
       "type": "anime",
       "title": "Anime baru: Zhu Xian: Zuizhong Ji",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/ishii-hisaichi-no-nanda-kanda-gekijou-ova-sub-indo",
       "ts": 1797713141320,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjNhYjZkOWRhNTg3OTBjODA4NDAyZTcud2VicA&s=UoSS1tOadFixZU5L4-VdWKZaHgKuY6zI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "94aa0f61e5",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797713139489,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
