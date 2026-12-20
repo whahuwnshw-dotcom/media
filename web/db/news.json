@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7f5c405c8f",
+      "type": "anime",
+      "title": "Anime baru: Aki-Sora",
+      "body": "Aki-Sora sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aki-sora-sub-indo",
+      "ts": 1797735335748,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjdkMDFhMzg0OGYyMWFkYWI2YTM2NzguanBn&s=y01e58ZyUZtutQCFh0qsKB-bRLDKeeds",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c683e72f56",
       "type": "anime",
       "title": "Anime baru: Zhen Dao Ge",
@@ -5111,16 +5121,6 @@
       "href": "/anime-indo/n/wan-ren-zhi-shang-ona-sub-indo",
       "ts": 1797663657012,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTg4NGRjYzE1YmZjNGJjNDBlNzE2YzAud2VicA&s=1f90jfkGgUxslL4ZbTJ0yTdb72WAsblY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a73d8a020",
-      "type": "anime",
-      "title": "Anime baru: Keroro Gunsou Movie 2: Shinkai no Princess de Arimasu!",
-      "body": "Keroro Gunsou Movie 2: Shinkai no Princess de Arimasu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/keroro-gunsou-movie-2-shinkai-no-princess-de-arimasu-sub-indo",
-      "ts": 1797663655304,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8xMzJjNTA1Zi1lNTYwLWY2NzgtMGNjYS1lNjBiN2I5NWY0NTgud2VicA&s=5v8m_DWVhqY3zTaXd0HsbL78txOsqkbO",
       "tag": "Anime baru"
     }
   ],
