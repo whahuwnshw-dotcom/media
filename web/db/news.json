@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1d95d6dc0f",
+      "type": "komik",
+      "title": "Komik baru: I Love Amy",
+      "body": "I Love Amy sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-love-amy",
+      "ts": 1797779740822,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTQ4My9lZjA1YWE5NS0zZjM2LTQ5ZjItOWY3Ny0wYzE5ZDg1YzU3ZTUva29taWstaS1sb3ZlLWFteS0yMTl4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "85c21231a5",
       "type": "komik",
       "title": "Komik baru: My Healing Skill Can Copy Anything, So I Conquered the Abyss",
@@ -5091,16 +5101,6 @@
       "href": "/anime/even-the-student-council-has-its-holes-6ayeba",
       "ts": 1797700540237,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5MTY1Ni14Rkh0eE04U1VUZFUucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e42b3dac1",
-      "type": "anime",
-      "title": "Anime baru: Ranma1/2 (2024) Season 3",
-      "body": "Ranma1/2 (2024) Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime/ranma1-2-2024-season-3-2625fv",
-      "ts": 1797700537976,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTg3Mi1SQmVWUHF3ZWpIRnAuanBn",
       "tag": "Anime baru"
     }
   ],
