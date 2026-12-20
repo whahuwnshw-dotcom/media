@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c9fb569297",
+      "type": "anime",
+      "title": "Anime baru: Zhen Dao Ge Specials",
+      "body": "Zhen Dao Ge Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhen-dao-ge-specials-ona-sub-indo",
+      "ts": 1797736239816,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzU1NGEwYTVmZTZmNjNjMjUzNTBlYmIud2VicA&s=kYOWA_z78SXJua5AlITP4xTnPGOdsWfL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2dd7bbc471",
       "type": "anime",
       "title": "Anime baru: RAKSHASA STREET 5",
@@ -5113,16 +5123,6 @@
       "ts": 1797664246381,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmY3Nzg1M2I2MTM4MzgxYzE4OGJmYTkud2VicA&s=XQ8s8aK3AX8QPL6WoRKHfrW_GFIZbrqa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "260267694b",
-      "type": "komik",
-      "title": "Komik baru: My Exclusive Tower Guide",
-      "body": "My Exclusive Tower Guide sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/494220-my-exclusive-tower-guide",
-      "ts": 1797664244639,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwMjcyMC9mNjQ3OTkyMS1iNWNiLTRiYmItYTQ5Yy1mNTI5ZDIyMWMzMGUva29taWstbXktZXhjbHVzaXZlLXRvd2VyLWd1aWRlLTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
