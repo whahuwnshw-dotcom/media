@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "407754135e",
+      "type": "komik",
+      "title": "Komik baru: Agent Reborn",
+      "body": "Agent Reborn sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/agent-reborn",
+      "ts": 1797768942715,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MzI3NC9mODhlYTRlMS1lZDUyLTQ1MjYtOTk5ZC05YzY0NGY3NTU2MTYva29taWstYWdlbnQtcmVib3JuLTIyNXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "437dfe3e19",
       "type": "komik",
       "title": "Komik baru: A Baby Cat Who Commands the Dog Clan",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/glass-no-kamen-sen-no-kamen-wo-motsu-shoujo-ova-sub-indo",
       "ts": 1797694244560,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzc4YTA2ZjgzYTExMmUwOGI2NzU2ZDIud2VicA&s=vrhu3om1kZrZc8K9rmk1wx-YU4ydAbbU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "11e3f72681",
-      "type": "anime",
-      "title": "Anime baru: Beyond Time's Gaze 2",
-      "body": "Beyond Time's Gaze 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/beyond-time-s-gaze-2-pd64d9",
-      "ts": 1797693942954,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
       "tag": "Anime baru"
     }
   ],
