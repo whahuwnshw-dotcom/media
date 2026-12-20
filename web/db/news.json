@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8a1ab68cb4",
+      "type": "anime",
+      "title": "Baru tayang: Da Zhuzai: Nian Fan 2",
+      "body": "Da Zhuzai: Nian Fan 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6576",
+      "ts": 1797785138497,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZGRhNGEyMzkzMzk3ZGQwZTA3ZDBkYTgyY2U3MjEwZGQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "1f49f58b07",
       "type": "anime",
       "title": "Anime baru: Dragon Ball Super: Beerus",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/ng-kishi-ramune-40-ex-biku-biku-triangle-ai-no-arashi-daisakusen-ova-sub-indo",
       "ts": 1797706848736,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTBlZTBlMGZhNWY2YzdjNTJmMjI4ODgud2VicA&s=4D8YnCX8cLkHsFt83W-mCjWxGoGvRQSY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8cad4b712a",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Conan vs. Wooo",
-      "body": "Meitantei Conan vs. Wooo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meitantei-conan-vs-wooo-ona-sub-indo",
-      "ts": 1797706538138,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2Q1ZjkxOTBkNTM0NGNiN2RkZjI4NzMud2VicA&s=fWAVxVQyPdO8g237JO3wqct94k7LuhQh",
       "tag": "Anime baru"
     }
   ],
