@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5efab1ce6e",
+      "type": "anime",
+      "title": "Baru tayang: Mushen Ji",
+      "body": "Mushen Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6207",
+      "ts": 1797782136486,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWI4ZTcyMTg1NDdmM2M3YzIwNzBmZjk5ODBlNTUwOWIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "6b8063eb3d",
       "type": "anime",
       "title": "Anime baru: Kishin Houkou Demonbane",
@@ -5091,16 +5101,6 @@
       "ts": 1797702936198,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxMC9kMDFlYzc2My0xNDZjLTRjYTAtOTc2Zi1jYWFiZWEwYWZlZTQva29taWstaW5ha2Ftb25vLW5vLW9zc2FuLXdhLW11amlrYWt1LW5pLW11c291LXN1cnUtdGF0dGEtaGl0b3JpLWRlLW1vbmJhbi1vLXNoaXRldGFyYS1pdHN1bm9tYW5pa2Etc2Fpa3lvdS1uaS1uYXR0ZWl0YS0yMzZ4MjM2LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9c2d109a4d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797702638647,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
