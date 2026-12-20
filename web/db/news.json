@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a329816f44",
+      "type": "anime",
+      "title": "Anime baru: Ao Ashi Season 2",
+      "body": "Ao Ashi Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
+      "ts": 1797764135876,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjM1Y2Q4OGFlZGJhZDQ2ZTkyMzdhZWIuanBn&s=5VQkSaNQeiCoPNYUZsQ6tIc9rfpfnAcg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2a7dfa56e4",
       "type": "anime",
       "title": "Anime baru: Zhengjing Shao Zhu De Xingfu Shenghuo",
@@ -5100,16 +5110,6 @@
       "href": "/komik/102863-trash-of-the-counts-family",
       "ts": 1797687337514,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODYxL2IzMmUxMjliLWViMWUtNDY3MC1hOGQ1LTFiZmMyODdhN2FmOS9rb21pay10cmFzaC1vZi10aGUtY291bnRzLWZhbWlseS0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d92db332ba",
-      "type": "komik",
-      "title": "Komik baru: Tonari no Kurokawa-san",
-      "body": "Tonari no Kurokawa-san sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tonari-no-kurokawa-san",
-      "ts": 1797687335790,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMTIxNi9jN2FlN2Q3Zi1jMDJhLTRhNDEtYTVmMC0yNTczYmFjOWE5ZTUva29taWstdG9uYXJpLW5vLWt1cm9rYXdhLXNhbi0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
