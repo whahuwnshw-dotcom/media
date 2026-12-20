@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f1e6ae1571",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits: Saga Brave",
+      "body": "Battle Spirits: Saga Brave sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battle-spirits-saga-brave-ona-sub-indo",
+      "ts": 1797776438355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGUxY2RkYmU0NTFjNjQ1MGQxNTBjMWYud2VicA&s=Bzzqbnn_8EPMQ3-vW2C4yA3QfLUT_Uyu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b6686743b7",
       "type": "anime",
       "title": "Baru tayang: Dragon Ball Super: Beerus",
@@ -5100,16 +5110,6 @@
       "href": "/komik/damn-reincarnation-2",
       "ts": 1797698442073,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzQ1Ny9lNGU5MzAxNy02Y2U4LTQ0NWMtOWQyNi04YTkzNWVhNzBlYTYva29taWstZGFtbi1yZWluY2FybmF0aW9uLTItMjIzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "5f236c5c91",
-      "type": "komik",
-      "title": "Komik baru: Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
-      "body": "Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~ sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/akari-the-final-boss-girl-im-going-to-the-modern-age-to-find-someone-stronger-than-me",
-      "ts": 1797698440404,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzExMS85YjRhYjAxNi03ZmE0LTQxZDctYWRhOC00YThmOGRjNmFiNTkva29taWstYWthcmktdGhlLWZpbmFsLWJvc3MtZ2lybC1pbS1nb2luZy10by10aGUtbW9kZXJuLWFnZS10by1maW5kLXNvbWVvbmUtc3Ryb25nZXItdGhhbi1tZS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
