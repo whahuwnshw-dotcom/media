@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "05ae2821da",
+      "type": "anime",
+      "title": "Baru tayang: Kanata kara",
+      "body": "Kanata kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6624",
+      "ts": 1797786343087,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjkxMDg1NDFhYzVlZTA1ZGIxMzZiY2RhNmU5MGE5NTUuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "748ca7a586",
       "type": "anime",
       "title": "Baru tayang: Pokemon Horizons",
@@ -5092,16 +5102,6 @@
       "href": "/komik/212491-the-ultimate-shut-in",
       "ts": 1797707440326,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTEvS29taWstVGhlLVVsdGltYXRlLVNodXQtSW4tMjIweDMxOS5wbmc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "5e45638473",
-      "type": "komik",
-      "title": "Komik baru: The Villain Wants to Live",
-      "body": "The Villain Wants to Live sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/617788-the-villain-wants-to-live",
-      "ts": 1797707438602,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvS29taWstVGhlLVZpbGxhaW4tV2FudHMtdG8tTGl2ZS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
