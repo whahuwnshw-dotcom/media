@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "19fc1b0d22",
+      "type": "anime",
+      "title": "Anime baru: Bokura Mangaka: Tokiwasou Monogatari",
+      "body": "Bokura Mangaka: Tokiwasou Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bokura-mangaka-tokiwasou-monogatari-special-sub-indo",
+      "ts": 1797750641720,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mM2IxNzI3ODkxNTg5ZDE1NTI2Y2ZkNGEud2VicA&s=gYxL3UvYy5c3xU7Z3gCLzI0CwDp0aR0f",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c6dfc042f7",
       "type": "anime",
       "title": "Anime baru: Zhui Xu 2nd Season",
@@ -5107,16 +5117,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797666546241-d77g1tuq.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "882949cb0c",
-      "type": "anime",
-      "title": "Anime baru: Nunchi Eobsneun Dolsoe",
-      "body": "Nunchi Eobsneun Dolsoe sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nunchi-eobsneun-dolsoe-ona-sub-indo",
-      "ts": 1797676247532,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjBhZjg1ZTNiNTc5MTcxMTRjOWMwZTQud2VicA&s=6tymk1gPwS4YTX-uJZm9P1PP6rtmFtSc",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
