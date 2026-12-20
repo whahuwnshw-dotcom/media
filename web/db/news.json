@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c148055aae",
+      "type": "anime",
+      "title": "Anime baru: Neko Neko Fantasia",
+      "body": "Neko Neko Fantasia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/neko-neko-fantasia-ova-sub-indo",
+      "ts": 1797775535794,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWM1ODYxNTFmY2Q0OGI4MTUwODIwMjIud2VicA&s=HHbhZnwcccBfzPYYBW02551hXQIi7IVu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a6080f686",
       "type": "donghua",
       "title": "Baru tayang: Zeri Feisheng",
@@ -5101,16 +5111,6 @@
       "ts": 1797698141225,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d6afb7d91f",
-      "type": "komik",
-      "title": "Komik baru: I Will Raise the Villain Properly",
-      "body": "I Will Raise the Villain Properly sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-will-raise-the-villain-properly",
-      "ts": 1797698139560,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstTGV0cy1SYWlzZS10aGUtVmlsbGFpbi1Qcm9wZXJseS0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
