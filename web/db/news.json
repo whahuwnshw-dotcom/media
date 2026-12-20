@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b57acdfc31",
+      "type": "komik",
+      "title": "Komik baru: Genius Archer’s Streaming",
+      "body": "Genius Archer’s Streaming sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/119416-genius-archers-streaming",
+      "ts": 1797767736327,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwNDk1My80NzMxMjE0Zi1jZWM2LTQ2ODctYTlhOS03NjllMDc5ZTdhYTkva29taWstZ2VuaXVzLWFyY2hlcnMtc3RyZWFtaW5nLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "5c0ba762d4",
       "type": "anime",
       "title": "Anime baru: Zhu Xian",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/honoo-no-mirage-minagiwa-no-hangyakusha-ova-sub-indo",
       "ts": 1797691240385,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjVkYmIzY2ExM2MzMjNiOTEzNGI0MzQud2VicA&s=YBLp5sIZ7pLTOcKTAa1aICTM3YVPu3D3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "199fdd390d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797690644913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
