@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "88abcd1c4f",
+      "type": "drama",
+      "title": "Drama baru: Miliarder yang disewa putrinya",
+      "body": "Miliarder yang disewa putrinya Episode 79 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719316540403012626",
+      "ts": 1797751845324,
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf95374b16ab44049b84bd2c1ec155b5~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=28555e52&x-expires=1797836400&x-signature=ZU3DNci1%2Bc6QNMQNXwtAYZtd5LE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 79"
+    },
+    {
       "id": "9bf1b6497e",
       "type": "drama",
       "title": "Drama baru: Menunggu hari kamu kembali",
@@ -5106,16 +5117,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797677740613,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fa0059f539",
-      "type": "anime",
-      "title": "Anime baru: Keitai Shoujo",
-      "body": "Keitai Shoujo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/keitai-shoujo-ona-sub-indo",
-      "ts": 1797677738978,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTQ5NjlkM2U3MzY4ZWJhNWJjNzkwZjcud2VicA&s=-OZSNc-rwtGd2xvF9TRMudy0pQhruFR-",
       "tag": "Anime baru"
     }
   ],
