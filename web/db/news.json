@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68f7d854c9",
+      "type": "anime",
+      "title": "Baru tayang: Guangyin Zhi Wai 2",
+      "body": "Guangyin Zhi Wai 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6574",
+      "ts": 1797775245232,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e3f02158f3",
       "type": "anime",
       "title": "Anime baru: Zuihou De Zhaohuan Shi",
@@ -5100,17 +5110,6 @@
       "ts": 1797698135797,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMxNDQxNy8yMjY3MzBiMC0wMDYzLTRjYTctOGM0MS1iMmI5MjNlNDU2MDcva29taWstZnJvbS1nb2JsaW4tdG8tZ29ibGluLWdvZC0yMzZ4MzEyLmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "326edd5bd8",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797697851547,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
