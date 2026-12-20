@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ef058f2197",
+      "type": "anime",
+      "title": "Anime baru: Ojisan wa Kawaii Mono ga Osuki.",
+      "body": "Ojisan wa Kawaii Mono ga Osuki. Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2786",
+      "ts": 1797780040516,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622742169-re4l18hm.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "73231a2508",
       "type": "anime",
       "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
@@ -5093,16 +5104,6 @@
       "ts": 1797701142973,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzQ3My1wenlhcVY0MzJRa28uanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "268449e500",
-      "type": "anime",
-      "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6562",
-      "ts": 1797700840299,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNThlOTgwZmIxNTU4MWE0OTE1MjNlYmY1NWU3NzE0NjEuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
