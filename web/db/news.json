@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "89567af9cd",
+      "type": "anime",
+      "title": "Anime baru: éphémère",
+      "body": "éphémère sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ephemere-ona-sub-indo",
+      "ts": 1797733240219,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2U5YzJiMzk1YWRjNWViNDA1Yzc1ODAud2VicA&s=lT_UNlRADynS9xYJVDZwGmtEPgJ_S9nd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "92e8f5d251",
       "type": "anime",
       "title": "Anime baru: Shizukanaru Don: Yakuza Side Story",
@@ -5113,16 +5123,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1791605795168-9a3a0xon.jpg",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "e7a384ffea",
-      "type": "anime",
-      "title": "Anime baru: Freezing Vibration Specials",
-      "body": "Freezing Vibration Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/freezing-vibration-specials-special-sub-indo",
-      "ts": 1797662440719,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDllMGJmMmFmNTFkNzRjMGZmZjM0MGIud2VicA&s=wXLPjJu7k7yOcG9gkKuf3yi0xztKDg90",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
