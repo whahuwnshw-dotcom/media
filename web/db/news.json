@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8373e8bff2",
+      "type": "anime",
+      "title": "Anime baru: Itsudatte My Santa!",
+      "body": "Itsudatte My Santa! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/itsudatte-my-santa-ova-sub-indo",
+      "ts": 1797758738114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMjY4NmY5Njk1MDU0MWU5N2E5YmMyZGEud2VicA&s=jgdRIwxUxS3_1ztuaMbPB8lOf8kqNDO5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "43de4d885f",
       "type": "film",
       "title": "Film baru: Beetlejuice (1988)",
@@ -5102,16 +5112,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
       "tag": "Donghua baru",
       "ep": "Episode 5"
-    },
-    {
-      "id": "9b45fcb542",
-      "type": "anime",
-      "title": "Anime baru: Memories Off",
-      "body": "Memories Off sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/memories-off-ova-sub-indo",
-      "ts": 1797685540788,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjk2MTYwZDdkY2IyOWQyNDRlOWFlYzcud2VicA&s=if_xPTYc-XpJjl60_rRgWg9PbsTz_aiS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
