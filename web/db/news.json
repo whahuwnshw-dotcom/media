@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8bf011de3b",
+      "type": "donghua",
+      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
+      "body": "Yong Sheng: Qizhuang Shanhe Episode 7 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3703",
+      "ts": 1797726042854,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 7"
+    },
+    {
       "id": "d3088ed1ee",
       "type": "anime",
       "title": "Anime baru: Yuan Zun",
@@ -5108,17 +5119,6 @@
       "ts": 1797654643318,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODAxYzkyOThhM2Q3NDJkZDM3NjJhYTYuanBn&s=OZs9B4fuFPpCrJ1ZEXRNVScO5RMA3QS0",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2155019e24",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu Er",
-      "body": "Tian Guan Cifu Er Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3683",
-      "ts": 1797654347350,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
