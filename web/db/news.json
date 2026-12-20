@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "07a60b9a7f",
+      "type": "anime",
+      "title": "Anime baru: Murenase! Seton Gakuen EX: Juu Joshi-tachi no Yuzame Chuuihou",
+      "body": "Murenase! Seton Gakuen EX: Juu Joshi-tachi no Yuzame Chuuihou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/murenase-seton-gakuen-ex-juu-joshi-tachi-no-yuzame-chuuihou-special-sub-indo",
+      "ts": 1797776737540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDA0NTg5NGNkNTlhMWZmNDA2YzA0MDAud2VicA&s=eUfQg4GGttT46SoEzMZa46SMSrwPkQ1E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f1e6ae1571",
       "type": "anime",
       "title": "Anime baru: Battle Spirits: Saga Brave",
@@ -5100,16 +5110,6 @@
       "href": "/komik/boku-wa-imasugu-zense-no-kioku-o-sutetai-akogare-no-inaka-wa-jingai-makyou-deshita",
       "ts": 1797698443757,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NTgxMy8zM2FiYjVlYi00OWM0LTRiYWQtOGM4Yi1iZmNjZjU1ODNkMGYva29taWstYm9rdS13YS1pbWFzdWd1LXplbnNlLW5vLWtpb2t1LW8tc3V0ZXRhaS1ha29nYXJlLW5vLWluYWthLXdhLWppbmdhaS1tYWt5b3UtZGVzaGl0YS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c719de42fc",
-      "type": "komik",
-      "title": "Komik baru: Damn Reincarnation 2",
-      "body": "Damn Reincarnation 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/damn-reincarnation-2",
-      "ts": 1797698442073,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzQ1Ny9lNGU5MzAxNy02Y2U4LTQ0NWMtOWQyNi04YTkzNWVhNzBlYTYva29taWstZGFtbi1yZWluY2FybmF0aW9uLTItMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
