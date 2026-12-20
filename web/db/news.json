@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8660f18da5",
+      "type": "komik",
+      "title": "Komik baru: Zero's Rite: The Vengeance Contractor",
+      "body": "Zero's Rite: The Vengeance Contractor sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/zeros-rite-the-vengeance-contractor",
+      "ts": 1797755445381,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA2OS85ZTEzMGUyZC1mMjE1LTQxZjMtYTNmMy0wYzdhZjYxN2I2NTYva29taWstemVyb3Mtcml0ZS10aGUtdmVuZ2VhbmNlLWNvbnRyYWN0b3ItMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "60be5d165b",
       "type": "komik",
       "title": "Komik baru: Yotaka-kun Chi no Rokushimai",
@@ -5107,16 +5117,6 @@
       "ts": 1797682841846,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fa7c3b35f6",
-      "type": "anime",
-      "title": "Baru tayang: Detective Conan",
-      "body": "Detective Conan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/1755",
-      "ts": 1797682840101,
-      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZhZmM2NjIxOThkNmM1MGFmMWY2ZTVhNjY5YjI2OGNkLmpwZw",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
