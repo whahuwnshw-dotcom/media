@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c7a7c1d7bd",
+      "type": "anime",
+      "title": "Anime baru: Zhu Xian",
+      "body": "Zhu Xian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
+      "ts": 1797745539645,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "42549f79c7",
       "type": "anime",
       "title": "Anime baru: Junk Boy",
@@ -5110,16 +5120,6 @@
       "href": "/anime/the-vermilion-mask-5577y8",
       "ts": 1797673239764,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "99c7b923c6",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1797672938740,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
