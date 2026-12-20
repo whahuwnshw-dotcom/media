@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5c2892b64a",
+      "type": "anime",
+      "title": "Anime baru: Bokutachi wa Benkyou ga Dekinai!: Chapel no Kane wa [X] wo Shukufuku Suru",
+      "body": "Bokutachi wa Benkyou ga Dekinai!: Chapel no Kane wa [X] wo Shukufuku Suru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bokutachi-wa-benkyou-ga-dekinai-chapel-no-kane-wa-x-wo-shukufuku-suru-ova-sub-indo",
+      "ts": 1797756935547,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDUzNzI3MTZjZGVmMzcxNTA2M2E3YmMud2VicA&s=nY12209D0oM49Rm4tNGlHutxrrT9DYE7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b2e2a7cd02",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon Tokubetsu-hen",
@@ -5103,17 +5113,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
       "tag": "Donghua baru",
       "ep": "Episode 4"
-    },
-    {
-      "id": "e70a5023ef",
-      "type": "donghua",
-      "title": "Donghua baru: Ze Tian Ji (Way of Choices)",
-      "body": "Ze Tian Ji (Way of Choices) Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2632",
-      "ts": 1797684345427,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1784900932143-7uiw2nw0.png",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
