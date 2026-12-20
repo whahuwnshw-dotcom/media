@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4554df03f6",
+      "type": "anime",
+      "title": "Anime baru: Keifuku-san",
+      "body": "Keifuku-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/keifuku-san-ona-sub-indo",
+      "ts": 1797730249136,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjlkMTUxYTUyODU3NWNmODc0OGE4NTcud2VicA&s=6mCPGLDr6wXdQsQzShARvnJQLiWLhIv0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a71563a42d",
       "type": "anime",
       "title": "Anime baru: Yishi Du Zun 2nd Season",
@@ -5114,16 +5124,6 @@
       "href": "/anime-indo/n/katte-ni-kaizou-ova-sub-indo",
       "ts": 1797659735683,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ3N2UyYzZjODQxZTEyYWE2NDFmMTMud2VicA&s=b4AT-hLQdn3IF-En08ttI3oqpabpZ3ve",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ca7a24d17",
-      "type": "anime",
-      "title": "Anime baru: Kishin Heidan",
-      "body": "Kishin Heidan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kishin-heidan-ova-sub-indo",
-      "ts": 1797659146022,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZGI4MzM5YTFjZWNiNDNlMzIyMzYzNzkud2VicA&s=rAjNyA_VVQbU6REr7EfhSctvtD2QxvMv",
       "tag": "Anime baru"
     }
   ],
