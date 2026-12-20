@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "730975e8b8",
+      "type": "komik",
+      "title": "Komik baru: Watashi no Mahou wa Zettai ni Atarun desu",
+      "body": "Watashi no Mahou wa Zettai ni Atarun desu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/watashi-no-mahou-wa-zettai-ni-atarun-desu",
+      "ts": 1797779440545,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMDU1OC82YzM4ZGU4OC0yZGMwLTQ5MDAtYjlkYi1kZjUyN2FkMDE1YmUva29taWstd2F0YXNoaS1uby1tYWhvdS13YS16ZXR0YWktbmktYXRhcnVuLWRlc3UtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3dbe96f445",
       "type": "anime",
       "title": "Anime baru: Lovedol: Lovely Idol OVA",
@@ -5096,17 +5106,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789908838471-p97krlo0.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "7cafe80723",
-      "type": "anime",
-      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2822",
-      "ts": 1797699660174,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
