@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "700a365ed1",
+      "type": "anime",
+      "title": "Anime baru: Chainsaw Man Recap",
+      "body": "Chainsaw Man Recap sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chainsaw-man-recap-ona-sub-indo",
+      "ts": 1797764447444,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjhiNjAzOGI1MDU2ZGYxNWMwZjc2Yjkud2VicA&s=iTGutLKH0R1IdEqsUAX0tadfSq3yTFfh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "26e5afd143",
       "type": "anime",
       "title": "Anime baru: Kasei Ryodan DNA Sights 999.9",
@@ -5101,16 +5111,6 @@
       "ts": 1797687340848,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjVlYzUyMmNmY2Y2MGNiYjJkYjYyNzcud2VicA&s=FEc_P07mfbK7tXlHKhUnm169vCCKNwVJ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a4441924dc",
-      "type": "komik",
-      "title": "Komik baru: Tsuki no Joou no Nekashitsukekata",
-      "body": "Tsuki no Joou no Nekashitsukekata sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/745753-tsuki-no-joou-no-nekashitsukekata",
-      "ts": 1797687339218,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMTEwNy9kMGMwYTliNC01OWM2LTRiOWMtYmU1ZS01ODIzNjBjMDRiYmYva29taWstdHN1a2ktbm8tam9vdS1uby1uZWthc2hpdHN1a2VrYXRhLTIzNngxMzIuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
