@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c9f2bb833d",
+      "type": "drama",
+      "title": "Drama baru: Balaraw: Blood Island Episode 6 END",
+      "body": "Balaraw: Blood Island Episode 6 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.balaraw-blood-island",
+      "ts": 1797761445846,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793282187-5782-m0BRX0_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "61fd18388c",
       "type": "drama",
       "title": "Drama baru: The Perfect Lie Episode 12 END",
@@ -5103,16 +5114,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1797579812842-ce8gcl8g.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "605b15acd5",
-      "type": "anime",
-      "title": "Anime baru: A Tale of the Secret Saint",
-      "body": "A Tale of the Secret Saint sudah tersedia, tonton sekarang!",
-      "href": "/anime/a-tale-of-the-secret-saint-88bpe5",
-      "ts": 1797686145449,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NzQwMi1SZUtrTHdGbU1WM3EuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
