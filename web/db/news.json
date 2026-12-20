@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "470933b502",
+      "type": "anime",
+      "title": "Baru tayang: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6494",
+      "ts": 1797783937010,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "9732a3dde1",
       "type": "anime",
       "title": "Anime baru: Renegade Immortal",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/princess-rouge-ova-sub-indo",
       "ts": 1797705339362,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjY1MDVjMTZjOTc5MDMwMGY0MjM1ZTYud2VicA&s=7gr7PlQ3eIYq-DIpsCQF31Pg8YIwjTpg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "69cb6cc8fc",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797705336226,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
