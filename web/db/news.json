@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b145f6d2aa",
+      "type": "komik",
+      "title": "Komik baru: Childhood Friend Of The Zenith",
+      "body": "Childhood Friend Of The Zenith sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/282819-childhood-friend-of-the-zenith",
+      "ts": 1797780337589,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMxOTk4OS9mOWE1NTU1Zi00YzExLTRiZWUtYTcxMi1lZTI3Njk0MjE1MTEva29taWstY2hpbGRob29kLWZyaWVuZC1vZi10aGUtemVuaXRoLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "aa0242189a",
       "type": "komik",
       "title": "Komik baru: Lord Preston’s Secret Tutor",
@@ -5094,16 +5104,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797701447257,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "301f196712",
-      "type": "anime",
-      "title": "Anime baru: Black Clover Season 2",
-      "body": "Black Clover Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/black-clover-season-2-sub-indo",
-      "ts": 1797701444786,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=HVsyT1RPoJ7OttXG2JJ7uJry1RSSjcnv",
       "tag": "Anime baru"
     }
   ],
