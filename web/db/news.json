@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2ebc31104",
+      "type": "anime",
+      "title": "Anime baru: Mahou no Princess Minky Momo: Yume wo Dakishimete Specials",
+      "body": "Mahou no Princess Minky Momo: Yume wo Dakishimete Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahou-no-princess-minky-momo-yume-wo-dakishimete-specials-special-sub-indo",
+      "ts": 1797726645179,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWVmMDgzMGE1MTQxOTY0MDYzZWI0NmYud2VicA&s=96v-pKPYFumV1aTBWOL_EYeSziSJ0cN_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6f8687534d",
       "type": "anime",
       "title": "Anime baru: Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi",
@@ -5107,17 +5117,6 @@
       "ts": 1797655238458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1cf5e4a237",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu Short Films",
-      "body": "Tian Guan Cifu Short Films Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3685",
-      "ts": 1797654943048,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651432956-rqq5tjir.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
