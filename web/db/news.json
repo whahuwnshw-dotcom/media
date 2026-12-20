@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ee261aaa4f",
+      "type": "anime",
+      "title": "Anime baru: The Supergal",
+      "body": "The Supergal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-supergal-ova-sub-indo",
+      "ts": 1797767741583,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTk5NzMxYjBmZjE0ZDI2OTcwZGVjZTcud2VicA&s=8tVygTyYtENVto2_HN8g1R0HNDNSTI4P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "95ab1b341e",
       "type": "komik",
       "title": "Komik baru: D Rank Adventurer Invited By A Brave Party, And The Stalking Princess",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/romelia-senki-sub-indo",
       "ts": 1797691842158,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmFmMWI0YThkNTcxMzI1ODBmNjY3NDEuanBn&s=tV-kxsQz4gSsnOt0cukcmJhbn_8bwcjS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "48bb624764",
-      "type": "anime",
-      "title": "Anime baru: INTERLUDE",
-      "body": "INTERLUDE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/interlude-ova-sub-indo",
-      "ts": 1797691840420,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWU5YmVjMzJkMWY3ZDdiYWJmNGE3OWEud2VicA&s=B1BPB-etK5lmLqXX3xWJPrDJ5tVxMLHr",
       "tag": "Anime baru"
     }
   ],
