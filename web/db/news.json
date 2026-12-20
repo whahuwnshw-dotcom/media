@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "10b20f888e",
+      "type": "anime",
+      "title": "Anime baru: Gall Force: THE REVOLUTION",
+      "body": "Gall Force: THE REVOLUTION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gall-force-the-revolution-ova-sub-indo",
+      "ts": 1797731140135,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDQwNGNmNGZiNjBlNTgzNDIyYTAzMmQud2VicA&s=VhMm_sHI7ANiohLvSoNoUm3cCvrmcIVA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "51b3016af1",
       "type": "anime",
       "title": "Anime baru: Star Detective Precure!",
@@ -5113,16 +5123,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797660338125,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "46d92de1b1",
-      "type": "anime",
-      "title": "Anime baru: Bulgeun Yeou",
-      "body": "Bulgeun Yeou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bulgeun-yeou-ona-sub-indo",
-      "ts": 1797660336032,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzBiZmE4OGQ4NmNiNzc5YTg0NzNmYzkud2VicA&s=R2-2ytkfdGEx-uoqpDkv4tSOgqQL7pU-",
       "tag": "Anime baru"
     }
   ],
