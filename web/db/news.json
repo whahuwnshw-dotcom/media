@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f78401f0ad",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings Chapter 18 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/winning-with-drawings?src=komikstation",
+      "ts": 1797788742677,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Winning-With-Drawings-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 18"
+    },
+    {
       "id": "f584ce7dd4",
       "type": "komik",
       "title": "Komik baru: You’re the Only One I Can See",
@@ -5098,16 +5109,6 @@
       "href": "/anime-indo/n/kimi-ga-nozomu-eien-ova-sub-indo",
       "ts": 1797709839005,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTI0YzU0NjU2YzhhMjM3NDQwOTMzYzEud2VicA&s=UKZR3G9kXQQ2KWmRyAAiH3MN18Y_-mx5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7dbd09deb1",
-      "type": "anime",
-      "title": "Anime baru: Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
-      "body": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-sub-indo",
-      "ts": 1797709243518,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGI3YmY1ZDBkM2RkMWFlYTgxYTBhOGQuanBn&s=uopwD4JyE6YoRHFgRMJ2oeXFDud44imv",
       "tag": "Anime baru"
     }
   ],
