@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1f49f58b07",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2783",
+      "ts": 1797784844292,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "0ab2a35188",
       "type": "anime",
       "title": "Anime baru: Zichuan",
@@ -5090,16 +5101,6 @@
       "href": "/anime-indo/n/meitantei-conan-vs-wooo-ona-sub-indo",
       "ts": 1797706538138,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2Q1ZjkxOTBkNTM0NGNiN2RkZjI4NzMud2VicA&s=fWAVxVQyPdO8g237JO3wqct94k7LuhQh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36b62c389c",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797706536429,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
