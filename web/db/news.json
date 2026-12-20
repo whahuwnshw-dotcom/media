@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "34aadf94ff",
+      "type": "anime",
+      "title": "Anime baru: Daxia Shou Mu Ren",
+      "body": "Daxia Shou Mu Ren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
+      "ts": 1797784247299,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ae60be32d",
       "type": "anime",
       "title": "Anime baru: Kanojo ga Flag wo Oraretara OVA",
@@ -5091,16 +5101,6 @@
       "ts": 1797705641956,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOWMwNDU4ZjUzMGU4ZWZlZGY3Y2ZkM2Yud2VicA&s=VY3VLYqGjUs5LhGxZghJL7d2m_YtkIU5",
       "tag": "Anime baru"
-    },
-    {
-      "id": "572beedd3f",
-      "type": "anime",
-      "title": "Baru tayang: Kyoufu Collector",
-      "body": "Kyoufu Collector sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6644",
-      "ts": 1797705640180,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2U1NzRiOWYyYzhkYTQ0OWQ5ZWI2OTEzYTRlZjJmNTQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
