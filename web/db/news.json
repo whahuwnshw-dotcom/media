@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "418fe8ab87",
+      "type": "anime",
+      "title": "Anime baru: Mu Shen Ji",
+      "body": "Mu Shen Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mu-shen-ji-ona-sub-indo",
+      "ts": 1797787240246,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTBkZDEwMmFmMDc5MmUyZDU0YTQ5MTIud2VicA&s=p00lI8QiSyayenP_fXb0ymOSs3CajGtD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3cd2018524",
       "type": "drama",
       "title": "Drama baru: Gift (KR) Episode 6",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
       "ts": 1797707447456,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "460241ff1d",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam MS IGLOO 2: Juuryoku Sensen",
-      "body": "Kidou Senshi Gundam MS IGLOO 2: Juuryoku Sensen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-ms-igloo-2-juuryoku-sensen-ova-sub-indo",
-      "ts": 1797707445637,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hM2YwOTRkMGQyYzNhYWE4Y2U4MTU3YjAud2VicA&s=JlA4NMx-syonYKk0gzYqP-t9bCbCO1d_",
       "tag": "Anime baru"
     }
   ],
