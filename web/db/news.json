@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fe2237812",
+      "type": "anime",
+      "title": "Anime baru: Zhen Dao Ge",
+      "body": "Zhen Dao Ge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhen-dao-ge-ona-sub-indo",
+      "ts": 1797734439077,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MjhjMGM1ZmVmZTcxMmM3NWE0NTU3NDUud2VicA&s=mAj5gMY-RpsNionG4L9sBwGWVkXU4y0S",
+      "tag": "Anime baru"
+    },
+    {
       "id": "269a5adb53",
       "type": "anime",
       "title": "Anime baru: Tanjou: Debut",
@@ -5111,16 +5121,6 @@
       "href": "/komik/the-former-absolute-supreme",
       "ts": 1797663647171,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstVGhlLVVsdGltYXRlLUNsYXNzLU1hc3Rlci0yMjB4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c5918d5d1b",
-      "type": "komik",
-      "title": "Komik baru: Mechanic: Slayer",
-      "body": "Mechanic: Slayer sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/mechanic-slayer",
-      "ts": 1797663339929,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MjQ5My83OTEyZGVhZS03NzM0LTRmNDYtYjE2OS1lZmUzMTZmZTVhNTcva29taWstbWVjaGFuaWMtc2xheWVyLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
