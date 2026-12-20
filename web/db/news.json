@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "87622259f4",
+      "type": "anime",
+      "title": "Anime baru: Nekohiki no Oruorane",
+      "body": "Nekohiki no Oruorane sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nekohiki-no-oruorane-ova-sub-indo",
+      "ts": 1797775247004,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZDViOWNlODc0ODIwZGZhYmY2OWVjY2Uud2VicA&s=XmOZWsiaEPKNO5N3bKdAQYImrxLPDWqR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "68f7d854c9",
       "type": "anime",
       "title": "Baru tayang: Guangyin Zhi Wai 2",
@@ -5099,16 +5109,6 @@
       "href": "/komik/i-start-with-13-hidden-traits",
       "ts": 1797698137796,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4OTA2NC80ZjkxZDFjMS1jMzBlLTQ0YTEtODFiMy1mYjc4MzgyODE1ZTQva29taWstaS1zdGFydC13aXRoLTEzLWhpZGRlbi10cmFpdHMtMjIxeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "81b131dd88",
-      "type": "komik",
-      "title": "Komik baru: From Goblin to Goblin God",
-      "body": "From Goblin to Goblin God sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/from-goblin-to-goblin-god",
-      "ts": 1797698135797,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMxNDQxNy8yMjY3MzBiMC0wMDYzLTRjYTctOGM0MS1iMmI5MjNlNDU2MDcva29taWstZnJvbS1nb2JsaW4tdG8tZ29ibGluLWdvZC0yMzZ4MzEyLmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
