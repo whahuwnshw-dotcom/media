@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "804cfb0afb",
+      "type": "donghua",
+      "title": "Baru tayang: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
+      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 26 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2393",
+      "ts": 1797771648680,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 26"
+    },
+    {
       "id": "496c15ded1",
       "type": "anime",
       "title": "Anime baru: Quiz Magic Academy: The Original Animation",
@@ -5098,17 +5109,6 @@
       "ts": 1797696056068,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
       "tag": "Baru tayang",
-      "ep": "Episode 11"
-    },
-    {
-      "id": "28b0632eac",
-      "type": "anime",
-      "title": "Anime baru: Marronnier Oukoku no Shichinin no Kishi",
-      "body": "Marronnier Oukoku no Shichinin no Kishi Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2787",
-      "ts": 1797696054305,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
-      "tag": "Anime baru",
       "ep": "Episode 11"
     }
   ],
