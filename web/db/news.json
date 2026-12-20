@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c70b2072fd",
+      "type": "anime",
+      "title": "Anime baru: Ao ashi Season 2",
+      "body": "Ao ashi Season 2 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2953",
+      "ts": 1797780042308,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791111775842-bnggy3ek.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "ef058f2197",
       "type": "anime",
       "title": "Anime baru: Ojisan wa Kawaii Mono ga Osuki.",
@@ -5094,16 +5105,6 @@
       "ts": 1797701443078,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTQ0MWMzZTRjNWFhOGEyYWRiNzhmOTY0NjBhMTI2MWIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "e90d019882",
-      "type": "anime",
-      "title": "Anime baru: HORROR COLLECTOR",
-      "body": "HORROR COLLECTOR sudah tersedia, tonton sekarang!",
-      "href": "/anime/horror-collector-95zpuj",
-      "ts": 1797701142973,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzQ3My1wenlhcVY0MzJRa28uanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
