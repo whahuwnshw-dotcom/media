@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d24b453317",
+      "type": "anime",
+      "title": "Anime baru: Ginga Sengoku Gunyuuden Rai",
+      "body": "Ginga Sengoku Gunyuuden Rai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ginga-sengoku-gunyuuden-rai-sub-indo",
+      "ts": 1797792936688,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGYxZGI2NmJkZTEwNGQ0OGI1NDBiMzIud2VicA&s=5mR5Hzt0kyUWQj1CvOltY1a1nstxIWER",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce1dd692fe",
       "type": "anime",
       "title": "Anime baru: Ao no hako season 2",
@@ -5098,16 +5108,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 25"
-    },
-    {
-      "id": "e7a56ee75b",
-      "type": "anime",
-      "title": "Anime baru: Kaitouranma: THE ANIMATION",
-      "body": "Kaitouranma: THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaitouranma-the-animation-ova-sub-indo",
-      "ts": 1797713444909,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTUzZmYxZDRlYjNlOThmNmVmZDhmODAud2VicA&s=PyUE0VSDNzXxC3wHL_bQzLMkpCuwajur",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
