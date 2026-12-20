@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "10dfa10803",
+      "type": "anime",
+      "title": "Anime baru: Deimos no Hanayome: Ran no Kumikyoku",
+      "body": "Deimos no Hanayome: Ran no Kumikyoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/deimos-no-hanayome-ran-no-kumikyoku-ova-sub-indo",
+      "ts": 1797796542562,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGRhYTY5ZjU1ZGEzYmRkNDY0M2QwYmYud2VicA&s=N-HiIau2RsnFsHnDomSd4qPpXQJBWCBN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f5f025714",
       "type": "komik",
       "title": "Komik baru: Leveling With the Gods",
@@ -5093,17 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "6a7f324394",
-      "type": "donghua",
-      "title": "Donghua baru: Xin Yichang Shengwu Jianwen Lu: Xu",
-      "body": "Xin Yichang Shengwu Jianwen Lu: Xu Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3701",
-      "ts": 1797715242314,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797710725456-tz6su9pn.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
