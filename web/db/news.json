@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "589278d22e",
+      "type": "anime",
+      "title": "Anime baru: Outlanders",
+      "body": "Outlanders sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/outlanders-ova-sub-indo",
+      "ts": 1797726935853,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmUxYmFhYmRkZWRiMzRjMzk2NmViYTAud2VicA&s=U5xkyVLdzzMS9tlqhB0sI7wIL1vq0gEK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c02e8e0d4",
       "type": "donghua",
       "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
@@ -5107,16 +5117,6 @@
       "href": "/anime-indo/n/bosanimal-sub-indo",
       "ts": 1797655244140,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjc0YTE3MGI0NDMxYzc5NDljZjljMDMud2VicA&s=Eudksm_JnNWlnmi1s0Jy0AafBNeOS4M7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c486d49a19",
-      "type": "anime",
-      "title": "Anime baru: Xuwu Bianjing",
-      "body": "Xuwu Bianjing sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xuwu-bianjing-ona-sub-indo",
-      "ts": 1797655242027,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmMzN2I5Y2RkMDM5NjhlMzhhODU1MzIud2VicA&s=Y1cJHW034rRSY2UHVb0l3JKOZYx2obVd",
       "tag": "Anime baru"
     }
   ],
