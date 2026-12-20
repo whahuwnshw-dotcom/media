@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b88b5c25a6",
+      "type": "anime",
+      "title": "Baru tayang: Ni Tian Zhizun",
+      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6584",
+      "ts": 1797782736008,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "cb2334aae9",
       "type": "anime",
       "title": "Baru tayang: Kanata kara",
@@ -5091,17 +5101,6 @@
       "ts": 1797703844399,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAxNS8xYTg5NjdmNS00MWI2LTRhZmQtYTdlMS0xN2U1NzhiZDJkMDIva29taWstb25paS1jaGFuLWdhLXN1a3V0dGUtYWdlcnUtMjI1eDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c146c9eb76",
-      "type": "anime",
-      "title": "Anime baru: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2776",
-      "ts": 1797703538928,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
