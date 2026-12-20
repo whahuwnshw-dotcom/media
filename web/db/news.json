@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa0242189a",
+      "type": "komik",
+      "title": "Komik baru: Lord Preston’s Secret Tutor",
+      "body": "Lord Preston’s Secret Tutor sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/lord-prestons-secret-tutor",
+      "ts": 1797780335739,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstVGhlLVNlY3JldC1UdXRvci1vZi1Mb3JkLVByZXN0b24tMjM2eDMwNS5wbmc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c70b2072fd",
       "type": "anime",
       "title": "Anime baru: Ao ashi Season 2",
@@ -5095,16 +5105,6 @@
       "ts": 1797701444786,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=HVsyT1RPoJ7OttXG2JJ7uJry1RSSjcnv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7b14df763f",
-      "type": "anime",
-      "title": "Baru tayang: Ranma ½ (2024) 3rd Season",
-      "body": "Ranma ½ (2024) 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6539",
-      "ts": 1797701443078,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTQ0MWMzZTRjNWFhOGEyYWRiNzhmOTY0NjBhMTI2MWIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
