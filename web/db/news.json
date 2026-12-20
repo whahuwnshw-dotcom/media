@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b383ab425c",
+      "type": "anime",
+      "title": "Anime baru: Chou Bakumatsu Shounen Seiki Takamaru",
+      "body": "Chou Bakumatsu Shounen Seiki Takamaru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chou-bakumatsu-shounen-seiki-takamaru-ova-sub-indo",
+      "ts": 1797765042554,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wM2ViYmNhYzE1OWIzMmRmOWJiZTYyMDkud2VicA&s=s4yS3tt_0dRIjZMJhuRqEZD7vtm86CP0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "809ab49a6a",
       "type": "donghua",
       "title": "Donghua baru: Renegade Immortal Episode 172 Subtitle Indonesia",
@@ -5101,16 +5111,6 @@
       "href": "/anime-indo/n/yishi-du-zun-ona-sub-indo",
       "ts": 1797687344304,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzRjMzRmNzQ1ZDBlMDE3MWE3OTY4OGMud2VicA&s=Y7pR1Qo1U_VtC9Q41At5l7vrPpzU9N-5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5b7fda73ba",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797687342648,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
