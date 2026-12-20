@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9bf1b6497e",
+      "type": "drama",
+      "title": "Drama baru: Menunggu hari kamu kembali",
+      "body": "Menunggu hari kamu kembali Episode 180 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7715377830200267777",
+      "ts": 1797751843568,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/f1333eeb96f4410bb8fa964f7c2a712f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d80f0df3&x-expires=1797836400&x-signature=Zvi5IjV8QO1NXzNcAM07w2U0arQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 180"
+    },
+    {
       "id": "85f0f6376c",
       "type": "anime",
       "title": "Anime baru: Mouryou Senki MADARA",
@@ -5105,16 +5116,6 @@
       "href": "/anime-indo/n/keitai-shoujo-ona-sub-indo",
       "ts": 1797677738978,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTQ5NjlkM2U3MzY4ZWJhNWJjNzkwZjcud2VicA&s=-OZSNc-rwtGd2xvF9TRMudy0pQhruFR-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "58158e2e8f",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam: The Origin",
-      "body": "Kidou Senshi Gundam: The Origin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-the-origin-ova-sub-indo",
-      "ts": 1797677437806,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTUxN2IzYmRlMWQxZDZkMzBmNWFhZGEud2VicA&s=ssWIosVug87jOanmW8mggVHjJDiPmo2h",
       "tag": "Anime baru"
     }
   ],
