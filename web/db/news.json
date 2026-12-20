@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d847cd6d23",
+      "type": "anime",
+      "title": "Anime baru: Honoo no Labyrinth",
+      "body": "Honoo no Labyrinth sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/honoo-no-labyrinth-ova-sub-indo",
+      "ts": 1797759335851,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjMxYjgzOWI3NmEzMzE4MzNhMWIwMjAud2VicA&s=sPT-1ubUX2x92xho_lkJXIggHldv4vxY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8966ac325",
       "type": "anime",
       "title": "Baru tayang: Ao Ashi Season 2",
@@ -5101,16 +5111,6 @@
       "href": "/komik/genjitsu-shugi-yuusha-no-oukoku-saikenki",
       "ts": 1797685844458,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyNTAxNi83MzJlMWNjMi03MWMxLTRlMzctOGYxYy1lYmUxNTU1NjIwMjEva29taWstZ2Vuaml0c3Utc2h1Z2kteXV1c2hhLW5vLW91a29rdS1zYWlrZW5raS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "14977e2a7f",
-      "type": "komik",
-      "title": "Komik baru: Maou taoshita shi kaeru ka",
-      "body": "Maou taoshita shi kaeru ka sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/maou-taoshita-shi-kaeru-ka",
-      "ts": 1797685842825,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstTWFvdS10YW9zaGl0YS1zaGkta2FlcnUta2EtMS0yMjd4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
