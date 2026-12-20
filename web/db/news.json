@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b6686743b7",
+      "type": "anime",
+      "title": "Baru tayang: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2783",
+      "ts": 1797776146880,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
+      "tag": "Baru tayang",
+      "ep": "Episode 10"
+    },
+    {
       "id": "3b21d73cfd",
       "type": "anime",
       "title": "Anime baru: Natsufuku No Shoujotachi",
@@ -5100,17 +5111,6 @@
       "ts": 1797698440404,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzExMS85YjRhYjAxNi03ZmE0LTQxZDctYWRhOC00YThmOGRjNmFiNTkva29taWstYWthcmktdGhlLWZpbmFsLWJvc3MtZ2lybC1pbS1nb2luZy10by10aGUtbW9kZXJuLWFnZS10by1maW5kLXNvbWVvbmUtc3Ryb25nZXItdGhhbi1tZS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f144eca2d9",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 4 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797698146642,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
