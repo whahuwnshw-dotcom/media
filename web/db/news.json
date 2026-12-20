@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fc40257c2",
+      "type": "anime",
+      "title": "Anime baru: Papa no Iukoto wo Kikinasai! OVA",
+      "body": "Papa no Iukoto wo Kikinasai! OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/papa-no-iukoto-wo-kikinasai-ova-sub-indo",
+      "ts": 1797790838619,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2VhNzY0Mzk3ZDI3N2I1OGJkOGU0MjAud2VicA&s=f7BJgsoc2jft8SBNcFXCArt4424ZMh91",
+      "tag": "Anime baru"
+    },
+    {
       "id": "30e09497f9",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5098,17 +5108,6 @@
       "ts": 1797712242472,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNmRlZTM2MjJlMWNlODUyZjE3ZmVjMmUud2VicA&s=aP4RJ0lPYusTa-JDABa3fShsF5QGiXea",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d6cefa9bb1",
-      "type": "anime",
-      "title": "Baru tayang: Kyoufu Collector",
-      "body": "Kyoufu Collector Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3024",
-      "ts": 1797711940863,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791663734982-dg340fur.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
