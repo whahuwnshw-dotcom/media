@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e1b2c4c53b",
+      "type": "anime",
+      "title": "Anime baru: Yuuri!!! on ICE The Movie: ICE ADOLESCENCE",
+      "body": "Yuuri!!! on ICE The Movie: ICE ADOLESCENCE sudah tersedia, tonton sekarang!",
+      "href": "/anime/yuuri-on-ice-the-movie-ice-adolescence-j9whmr",
+      "ts": 1797750335540,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ueDk4NjU2LUhSc0Q3c2tJenpHcS5qcGc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e5286eea68",
       "type": "anime",
       "title": "Anime baru: Canary",
@@ -5108,17 +5118,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/6e7d76145783403385af6de044aa262e~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1c2a9aa8&x-expires=1797760800&x-signature=S6qJF928LGcnUWTzUAeRB1qKQhg%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 59"
-    },
-    {
-      "id": "8f43c3fb62",
-      "type": "drama",
-      "title": "Drama baru: Siswa Pindahan: Kesayangan Para Pewaris",
-      "body": "Siswa Pindahan: Kesayangan Para Pewaris Episode 56 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7710920534892106753",
-      "ts": 1797675939252,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-xbj99bix8q-sg/b609a14394b144b4a5842d7f7baac48f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=b323dde2&x-expires=1797760800&x-signature=gNnlz%2FOAd%2BHtIO9gHdCbvE%2Bc9nk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 56"
     }
   ],
   "seen": {
