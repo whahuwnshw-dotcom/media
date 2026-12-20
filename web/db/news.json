@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "10f19020db",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 12",
+      "body": "Liao Zhai Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1797789337763,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 12"
+    },
+    {
       "id": "f86eeb0854",
       "type": "anime",
       "title": "Anime baru: Hokuto no Ken: LEGEND of HEROES",
@@ -5099,16 +5110,6 @@
       "href": "/anime-indo/n/kasei-yakyoku-ova-sub-indo",
       "ts": 1797711043450,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jY2JlNDc5YzNjNGE2NmNhYTlhN2QzYzEud2VicA&s=RPqqA7XQQJ_IQKKh4fRjN4V1sAK-APBp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "49dfbd52cb",
-      "type": "anime",
-      "title": "Anime baru: You, Fireworks, and Our Promise",
-      "body": "You, Fireworks, and Our Promise sudah tersedia, tonton sekarang!",
-      "href": "/anime/you-fireworks-and-our-promise-8byk99",
-      "ts": 1797711041835,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjgxOS05VkpPZFNDNnlGRVQuanBn",
       "tag": "Anime baru"
     }
   ],
