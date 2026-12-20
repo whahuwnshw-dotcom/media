@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6f8687534d",
+      "type": "anime",
+      "title": "Anime baru: Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi",
+      "body": "Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yun-shen-buzhi-meng-special-zhu-ming-zhi-yi-ona-sub-indo",
+      "ts": 1797726643410,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTgxOTcwMzY5YmM2ZTJlZDRhMzBlZjQud2VicA&s=L4zayvUkCFxV-KIImTCLGN69Jz6RRf1k",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4afcfe225f",
       "type": "donghua",
       "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
@@ -5108,17 +5118,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651432956-rqq5tjir.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "df8cc24b2a",
-      "type": "donghua",
-      "title": "Donghua baru: Tian Guan Cifu Er",
-      "body": "Tian Guan Cifu Er Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3683",
-      "ts": 1797654646923,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797651065102-f2x1gwzr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
