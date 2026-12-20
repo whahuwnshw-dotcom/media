@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b62525e65a",
+      "type": "anime",
+      "title": "Anime baru: Harbor Light Monogatari: Fashion Lala yori",
+      "body": "Harbor Light Monogatari: Fashion Lala yori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/harbor-light-monogatari-fashion-lala-yori-ova-sub-indo",
+      "ts": 1797779449271,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmE3MWRlZmMyYzZjYTYzY2Y1MDRmOTQud2VicA&s=cC9_4MivL8cZb4wHSM1pozbuOFmx12cO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "79137de4f8",
       "type": "anime",
       "title": "Anime baru: Zichuan",
@@ -5093,16 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791641648931-qg876iim.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "17a8253fc4",
-      "type": "anime",
-      "title": "Anime baru: Angel Densetsu",
-      "body": "Angel Densetsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/angel-densetsu-sub-indo",
-      "ts": 1797700240347,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmZjNTc3YzdlMDAzNTE3ZjA2MzcwNjIuanBn&s=7yNQSlB5bvDoa0Dhxwp87a8r-uPAAPKf",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
