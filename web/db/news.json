@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "650a739245",
+      "type": "komik",
+      "title": "Komik baru: Stand-in Hero",
+      "body": "Stand-in Hero sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/stand-in-hero",
+      "ts": 1797780649816,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU3Vic3RpdHV0ZS1IZXJvLTIyMHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0494b022ec",
       "type": "komik",
       "title": "Komik baru: The Heavenly Demon Destroys the Tower",
@@ -5094,16 +5104,6 @@
       "ts": 1797702043391,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjAwOC8yOGI1N2YzNC0wNzRkLTRhOGMtODAyOC1jMzg5OGY0OWMxNzkva29taWstZ2Fra291LWRlLXl1dW1laS1uYS1zYW5kYWktYmlzaG91am8tbm8tYWtvZ2FyZS13YS1uaW5raS1tb2RlbC1uby1qb3NvdS1zaGl0YS1vcmUtcmFzaGlpLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8a31323285",
-      "type": "anime",
-      "title": "Anime baru: Tokimeki Memorial",
-      "body": "Tokimeki Memorial sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokimeki-memorial-ova-sub-indo",
-      "ts": 1797701743374,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTAwNGRkZTQxMDUzZWM0OTkyNGUzNDEud2VicA&s=N0GMvQKE_kcfyQQ3BwLKqUa-u_nPd0MW",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
