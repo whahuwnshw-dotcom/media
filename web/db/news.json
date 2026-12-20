@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7bd2125469",
+      "type": "anime",
+      "title": "Anime baru: Zhu Xian",
+      "body": "Zhu Xian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
+      "ts": 1797742846514,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "21bd412c88",
       "type": "anime",
       "title": "Anime baru: Kindaichi Shounen no Jikenbo R: Akechi Keibu no Jikenbo",
@@ -5112,16 +5122,6 @@
       "href": "/anime-indo/n/yiren-jun-moxie-ona-sub-indo",
       "ts": 1797671440847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzQwNGNjOTc5Y2I4M2Q4NGU2OWI3Zjkud2VicA&s=t7jnSHbcAkclNjrE9km45rxHo0VjNVcv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d07594941f",
-      "type": "anime",
-      "title": "Anime baru: KO Seiki Beast Sanjuushi",
-      "body": "KO Seiki Beast Sanjuushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ko-seiki-beast-sanjuushi-ova-sub-indo",
-      "ts": 1797671135455,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDM5YjY2M2Q5OGFkZGFhMTE3YjkzMzUud2VicA&s=eLYQxIBnCLx4kwCYZ7HbXGbmVb2lFSLK",
       "tag": "Anime baru"
     }
   ],
