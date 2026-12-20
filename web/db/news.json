@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1d4a5e5bd",
+      "type": "anime",
+      "title": "Anime baru: Nine 2: Koibito Sengen",
+      "body": "Nine 2: Koibito Sengen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nine-2-koibito-sengen-special-sub-indo",
+      "ts": 1797727538068,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Nzk2Njg0OGMyNjU3YWI3MDI1YzUyYzcud2VicA&s=eyu-R427_oCv-2FNq6oQM0LhwYTzZERJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b82295b85a",
       "type": "donghua",
       "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
@@ -5112,16 +5122,6 @@
       "href": "/anime-indo/n/bongchon-gaksi-sub-indo",
       "ts": 1797656449052,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDg5ZmM0Nzc4MjdkMTAxYzk1ZmZhYzMud2VicA&s=X5ENSqVIX7SBGNeWZLj0p0_6BAcIyUOt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "17c6eec5f5",
-      "type": "anime",
-      "title": "Anime baru: Xinghe Zhizun",
-      "body": "Xinghe Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xinghe-zhizun-ona-sub-indo",
-      "ts": 1797656447156,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjU4OTI1MzBlOWZlOTgzMGQ0NTcxNGIud2VicA&s=OEpHiLA_s4JECJtAe2eb5fhzwLYUDkKj",
       "tag": "Anime baru"
     }
   ],
