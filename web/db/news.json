@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "978d925cad",
+      "type": "anime",
+      "title": "Anime baru: Makasete Iruka!",
+      "body": "Makasete Iruka! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/makasete-iruka-ova-sub-indo",
+      "ts": 1797778243639,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjA4N2FhZDJmNDI5YjY0YThhODU3NjEud2VicA&s=76U9-MaAj-rkA9Qwlk3FLkLlF7b-yZG6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "13aa8ff011",
       "type": "anime",
       "title": "Anime baru: TANK CHAIR",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1797699339865,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b0dfaeb010",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797699336267,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
