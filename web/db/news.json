@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e7340d4b69",
+      "type": "anime",
+      "title": "Anime baru: Ichigeki Sacchuu!! Hoihoi-san",
+      "body": "Ichigeki Sacchuu!! Hoihoi-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ichigeki-sacchuu-hoihoi-san-ova-sub-indo",
+      "ts": 1797788136214,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzQxODRmOTczMzIzYTkxYmU0N2MzN2Iud2VicA&s=eRZk53DMC5PkaubejmIL5hHoN0kpBLoH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4b66a48a28",
       "type": "drama",
       "title": "Drama baru: Sword & Silence Episode 12",
@@ -5096,17 +5106,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/6e7d76145783403385af6de044aa262e~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=e6924806&x-expires=1797793200&x-signature=jMUndLWCurUUMNnhbYcnolX%2FDO4%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 59"
-    },
-    {
-      "id": "df20e7f948",
-      "type": "drama",
-      "title": "Drama baru: A noiva errada, o príncipe certo",
-      "body": "A noiva errada, o príncipe certo Episode 44 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7718527913662911508",
-      "ts": 1797708336782,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/88358967b85a41ce88fc89ddfbfb48d8~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1d317e78&x-expires=1797793200&x-signature=uki%2BOQRfPulQsvmOxwgu2n4hm3Q%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 44"
     }
   ],
   "seen": {
