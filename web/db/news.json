@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3b90300b78",
+      "type": "anime",
+      "title": "Anime baru: AIKa ZERO",
+      "body": "AIKa ZERO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aika-zero-sub-indo",
+      "ts": 1797741640507,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTFhOWZlNmMxNjdhZDNlNjJjZjAwMWMuanBn&s=1PFGaZ2M4_menmMOVuKwuCiLyiraN2Zz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b0de1b5cb7",
       "type": "anime",
       "title": "Anime baru: KIZUNA",
@@ -5114,16 +5124,6 @@
       "href": "/anime-indo/n/hakumei-no-tsubasa-ona-sub-indo",
       "ts": 1797669937776,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Nzk5MmU4MDExMGY1ZTVkMmQzYzVhZGIud2VicA&s=eMoJXWHOCd9t6ruYwimgEGoXULBhrZDj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e39442ca96",
-      "type": "anime",
-      "title": "Anime baru: Black Lagoon Omake",
-      "body": "Black Lagoon Omake sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/black-lagoon-omake-special-sub-indo",
-      "ts": 1797669339621,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODk5ZTNhMTExYTU0OWVhYzc1OTJjMWUud2VicA&s=GdlCLLORcOE783wTUjs2zvyU8KcICNAT",
       "tag": "Anime baru"
     }
   ],
