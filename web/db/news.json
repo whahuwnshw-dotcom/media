@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "efb715a197",
+      "type": "donghua",
+      "title": "Baru tayang: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3456",
+      "ts": 1797771650315,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 5"
+    },
+    {
       "id": "804cfb0afb",
       "type": "donghua",
       "title": "Baru tayang: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
@@ -5099,17 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/9/1776952793369-iiauhd2i.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "61794cc7eb",
-      "type": "anime",
-      "title": "Baru tayang: Marronnier Oukoku no Shichinin no Kishi",
-      "body": "Marronnier Oukoku no Shichinin no Kishi Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2787",
-      "ts": 1797696056068,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
