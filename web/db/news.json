@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e54070e7b0",
+      "type": "anime",
+      "title": "Anime baru: Fumoon",
+      "body": "Fumoon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fumoon-special-sub-indo",
+      "ts": 1797791735762,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTdiMGZlNzUyNDgwZWUxZjFlYjBmMmEud2VicA&s=bhFqFNrmLXqgchXzYCnOW9dwgH5_kZxC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "01fa86b545",
       "type": "anime",
       "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/buttobi-cpu-sub-indo",
       "ts": 1797712539458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWNjNjA2ZTUwODlkM2JjYTE4NmQ3N2IuanBn&s=TxZ_1lqCzff3DwFq-7usdPmzP3hYfkdr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6ffb6ec990",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797712537607,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
       "tag": "Anime baru"
     }
   ],
