@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "032eab166c",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797834337869,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d318faf92a",
       "type": "anime",
       "title": "Anime baru: Free!: Dive to the Future Episode 0: Soushun no Build-up!",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/boku-no-hero-academia-training-of-the-dead-ova-sub-indo",
       "ts": 1797730535545,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNGQ5NWVhMTI2YTY4YjJkOTQyYTQzM2Yud2VicA&s=KpSHDiISy9ai9T5ueSVfpgaPbNzNSZid",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4554df03f6",
-      "type": "anime",
-      "title": "Anime baru: Keifuku-san",
-      "body": "Keifuku-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/keifuku-san-ona-sub-indo",
-      "ts": 1797730249136,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjlkMTUxYTUyODU3NWNmODc0OGE4NTcud2VicA&s=6mCPGLDr6wXdQsQzShARvnJQLiWLhIv0",
       "tag": "Anime baru"
     }
   ],
