@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ba4b4dc004",
+      "type": "anime",
+      "title": "Anime baru: Jewelpet",
+      "body": "Jewelpet sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jewelpet-sub-indo",
+      "ts": 1797867336713,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjgyN2FjODZiYTU0NTcxZTkxZTk1YTkud2VicA&s=bjPiEtgjRAnTKjVEKkHdliHCg6Je-zt8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7684e0f668",
       "type": "anime",
       "title": "Anime baru: PSYREN",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/chainsaw-man-recap-ona-sub-indo",
       "ts": 1797764447444,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjhiNjAzOGI1MDU2ZGYxNWMwZjc2Yjkud2VicA&s=iTGutLKH0R1IdEqsUAX0tadfSq3yTFfh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "26e5afd143",
-      "type": "anime",
-      "title": "Anime baru: Kasei Ryodan DNA Sights 999.9",
-      "body": "Kasei Ryodan DNA Sights 999.9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kasei-ryodan-dna-sights-999-9-ova-sub-indo",
-      "ts": 1797764137675,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWFlYmFiZjBlZDc3YjJmODUwNDhlYTEud2VicA&s=qw0YVkQI_vFU-0nG747CFwIODrH-_6wJ",
       "tag": "Anime baru"
     }
   ],
