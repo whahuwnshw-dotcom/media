@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e699e07d31",
+      "type": "komik",
+      "title": "Komik baru: The Weakest Awakened Rises Through Slime Synthesis",
+      "body": "The Weakest Awakened Rises Through Slime Synthesis sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-weakest-awakened-rises-through-slime-synthesis",
+      "ts": 1797833143080,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mzk1Ny80ZWJjZGI0OC0zMjI1LTRhNjQtYjQ3YS1jMDk4MTIyNzIzNTEva29taWstdGhlLXdlYWtlc3QtYXdha2VuZWQtcmlzZXMtdGhyb3VnaC1zbGltZS1zeW50aGVzaXMtMjI2eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a594e7c0f6",
       "type": "anime",
       "title": "Anime baru: Gakuen Utopia Manabi Straight! Special",
@@ -5071,17 +5081,6 @@
       "ts": 1797727538068,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Nzk2Njg0OGMyNjU3YWI3MDI1YzUyYzcud2VicA&s=eyu-R427_oCv-2FNq6oQM0LhwYTzZERJ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b82295b85a",
-      "type": "donghua",
-      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
-      "body": "Yong Sheng: Qizhuang Shanhe Episode 16 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3703",
-      "ts": 1797727247513,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 16"
     }
   ],
   "seen": {
