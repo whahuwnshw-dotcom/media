@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ebb0a15060",
+      "type": "anime",
+      "title": "Baru tayang: Ojisan wa Kawaii Mono ga Osuki.",
+      "body": "Ojisan wa Kawaii Mono ga Osuki. Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2786",
+      "ts": 1797811596886,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622742169-re4l18hm.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "b70d9d47c6",
       "type": "anime",
       "title": "Baru tayang: Ao ashi Season 2",
@@ -5091,16 +5102,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "7fc4117c43",
-      "type": "anime",
-      "title": "Anime baru: Yong Sheng",
-      "body": "Yong Sheng sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yong-sheng-ona-sub-indo",
-      "ts": 1797717649932,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTY1MThiZGFkMGRjNWEzM2ExZjY3ODkud2VicA&s=NiCJF1cz1MAXlvlpeszTM4VBamJBmrFo",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
