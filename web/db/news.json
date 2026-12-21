@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f4070c9c5d",
+      "type": "anime",
+      "title": "Anime baru: Majokko Club Yoningumi: A Kuukan kara no Alien X",
+      "body": "Majokko Club Yoningumi: A Kuukan kara no Alien X sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majokko-club-yoningumi-a-kuukan-kara-no-alien-x-ova-sub-indo",
+      "ts": 1797816335492,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDFhMGYzY2FmODkzZTA4NzA0MjU1N2Mud2VicA&s=wXi8Lz-5umReCUlSWdWoKrU602KVXWqM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2fc6e6b96a",
       "type": "anime",
       "title": "Anime baru: Karuizawa Syndrome",
@@ -5086,16 +5096,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 15"
-    },
-    {
-      "id": "5ae01e5bb2",
-      "type": "anime",
-      "title": "Anime baru: Final Fantasy",
-      "body": "Final Fantasy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/final-fantasy-ova-sub-indo",
-      "ts": 1797719445675,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU4Nzg0YWNmMTk0NDM4YmIzYTgzYjYud2VicA&s=rGGSJbWu1hu4FT2zA5oAI5AbkyVCUTlG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
