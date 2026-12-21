@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e22f8c58b5",
+      "type": "anime",
+      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru",
+      "body": "Tensei Goblin dakedo Shitsumon Aru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
+      "ts": 1797862840927,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7b1b71ac6",
       "type": "anime",
       "title": "Anime baru: Tanoshii Moomin Ikka",
@@ -5090,16 +5100,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797758381843-9sr6rlkj.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "e2cd647b92",
-      "type": "anime",
-      "title": "Anime baru: Izumo",
-      "body": "Izumo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/izumo-ova-sub-indo",
-      "ts": 1797758438439,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjFkZjU1NjdkYmFlNDYwZTg1YjNhM2Uud2VicA&s=zrpdjCuihFGbBZ73YKRBbIboTljCSmcR",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
