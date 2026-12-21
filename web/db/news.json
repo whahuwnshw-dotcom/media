@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2607168229",
+      "type": "komik",
+      "title": "Komik baru: Momose Akira no Hatsukoi Hatan-chuu.",
+      "body": "Momose Akira no Hatsukoi Hatan-chuu. sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/momose-akira-no-hatsukoi-hatan-chuu",
+      "ts": 1797855640624,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzIwMC8yYTZjYzJiOS03ZTc0LTQ2ZTItYjMyYy0zMjhmNDFhOGQ0MDgva29taWstbW9tb3NlLWFraXJhLW5vLWhhdHN1a29pLWhhdGFuLWNodXUtMjAzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "61121230fd",
       "type": "komik",
       "title": "Komik baru: Mood Disorder",
@@ -5077,17 +5087,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf95374b16ab44049b84bd2c1ec155b5~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=28555e52&x-expires=1797836400&x-signature=ZU3DNci1%2Bc6QNMQNXwtAYZtd5LE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 79"
-    },
-    {
-      "id": "9bf1b6497e",
-      "type": "drama",
-      "title": "Drama baru: Menunggu hari kamu kembali",
-      "body": "Menunggu hari kamu kembali Episode 180 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7715377830200267777",
-      "ts": 1797751843568,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/f1333eeb96f4410bb8fa964f7c2a712f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d80f0df3&x-expires=1797836400&x-signature=Zvi5IjV8QO1NXzNcAM07w2U0arQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 180"
     }
   ],
   "seen": {
