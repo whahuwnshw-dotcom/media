@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2179ed122a",
+      "type": "anime",
+      "title": "Anime baru: Yowamushi Pedal",
+      "body": "Yowamushi Pedal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
+      "ts": 1797882038717,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "697873ed79",
       "type": "anime",
       "title": "Anime baru: Devil may cry",
@@ -5093,16 +5103,6 @@
       "ts": 1797777042344,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNDI1Nzk1NDNkYTk3Njg1YjI1MTlkNWM2NzBkYjI0NDkuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "794f63b9f7",
-      "type": "anime",
-      "title": "Anime baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cang-yuan-tu-3-ona-sub-indo",
-      "ts": 1797776739230,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2FlZDI3YzIzMDQ4OTg0M2JmNmIzMTkud2VicA&s=c6sne2iT0zjdHdGr1si96mQ97IO_5dkT",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
