@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6c21787067",
+      "type": "anime",
+      "title": "Anime baru: Yama no Susume",
+      "body": "Yama no Susume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yama-no-susume-sub-indo",
+      "ts": 1797894940089,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTU1MzcxMTQzOThlOWI5YTY1MDcyMjUuanBn&s=6v4e32XZh24deknQKwU-a8HPkJkhqvCC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b1e73468c",
       "type": "anime",
       "title": "Anime baru: Tokyo Ghoul",
@@ -5087,16 +5097,6 @@
       "ts": 1797783937010,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "9732a3dde1",
-      "type": "anime",
-      "title": "Anime baru: Renegade Immortal",
-      "body": "Renegade Immortal sudah tersedia, tonton sekarang!",
-      "href": "/anime/renegade-immortal-f7cdsg",
-      "ts": 1797783935180,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY1My0xd0hiQ1Z2QUJHT3IucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
