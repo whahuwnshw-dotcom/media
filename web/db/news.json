@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5165e9e6fc",
+      "type": "anime",
+      "title": "Anime baru: Ginga Eiyuu Densetsu",
+      "body": "Ginga Eiyuu Densetsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ginga-eiyuu-densetsu-sub-indo",
+      "ts": 1797834339954,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWY4OWZjMjAwNmVlOTBjMDI4ZDdjMzkucG5n&s=2XFr_Yg7b8eicr9HDs1BkPp0XyAi2Ccq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "032eab166c",
       "type": "anime",
       "title": "Anime baru: Guangyin Zhi Wai",
@@ -5067,16 +5077,6 @@
       "href": "/anime/star-detective-precure-tnmgxs",
       "ts": 1797731138078,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjk1Ny1meFpHZ0pUdndYelAuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8d0897d392",
-      "type": "anime",
-      "title": "Anime baru: Boku no Hero Academia: Training of the Dead",
-      "body": "Boku no Hero Academia: Training of the Dead sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/boku-no-hero-academia-training-of-the-dead-ova-sub-indo",
-      "ts": 1797730535545,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNGQ5NWVhMTI2YTY4YjJkOTQyYTQzM2Yud2VicA&s=KpSHDiISy9ai9T5ueSVfpgaPbNzNSZid",
       "tag": "Anime baru"
     }
   ],
