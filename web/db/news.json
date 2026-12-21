@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "796b8506d5",
+      "type": "anime",
+      "title": "Anime baru: Shaman King",
+      "body": "Shaman King sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-sub-indo",
+      "ts": 1797839737170,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzI5OWY5YWRhZmY3MDgxY2ZhNmViNTMucG5n&s=KcnK_DE9wEhzw1tESV6invUeE5yIYvaB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54dcd2908f",
       "type": "anime",
       "title": "Anime baru: BLEACH: memories in the rain",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/zhen-dao-ge-ona-sub-indo",
       "ts": 1797735647272,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MjhjMGM1ZmVmZTcxMmM3NWE0NTU3NDUud2VicA&s=mAj5gMY-RpsNionG4L9sBwGWVkXU4y0S",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5b24aad865",
-      "type": "anime",
-      "title": "Anime baru: Zhen Dao Ge Specials",
-      "body": "Zhen Dao Ge Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhen-dao-ge-specials-ona-sub-indo",
-      "ts": 1797735645625,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzU1NGEwYTVmZTZmNjNjMjUzNTBlYmIud2VicA&s=kYOWA_z78SXJua5AlITP4xTnPGOdsWfL",
       "tag": "Anime baru"
     }
   ],
