@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0042f90fa7",
+      "type": "anime",
+      "title": "Anime baru: Bero-dashi Chonma",
+      "body": "Bero-dashi Chonma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bero-dashi-chonma-ova-sub-indo",
+      "ts": 1797842743035,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Njc5ZmNmOWUyNWE3NjRlOWY4YjliYmYud2VicA&s=yVrZi7JfwXbKw65UY9KKQz8806ksMA_j",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f005f3fd77",
       "type": "anime",
       "title": "Anime baru: Bernard-jou Iwaku. - Ofuro dokusho",
@@ -5066,17 +5076,6 @@
       "ts": 1797737443893,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMWY5MTEyNTIxZDE3NGU4YTBlNGM1NTUud2VicA&s=SpD9FD36E9olu8Yxw5ZNBqSmVQ6kd0vh",
       "tag": "Anime baru"
-    },
-    {
-      "id": "18b0735dce",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty Episode 104 Tamat Subtitle Indonesia",
-      "body": "Jade Dynasty Episode 104 Tamat Subtitle Indonesia 104 END sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/jade-dynasty-episode-104-tamat-subtitle-indonesia",
-      "ts": 1797737441987,
-      "thumb": "https://anichin.moe/wp-content/uploads/2022/08/Jade-Dynasty-Season-4-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "104 END"
     }
   ],
   "seen": {
