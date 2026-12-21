@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6fb514a54d",
+      "type": "anime",
+      "title": "Anime baru: Nagi no Asukara",
+      "body": "Nagi no Asukara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nagi-no-asukara-sub-indo",
+      "ts": 1797868238765,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDQ3ZmM2NTZhMWIxN2I3ZjlkMWVkOWMucG5n&s=2R5MJyJ25vumTrWuEPkAtg32xAL0MsWV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b75c72d301",
       "type": "anime",
       "title": "Anime baru: Pretty Rhythm: Dear My Future",
@@ -5096,17 +5106,6 @@
       "ts": 1797765042554,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wM2ViYmNhYzE1OWIzMmRmOWJiZTYyMDkud2VicA&s=s4yS3tt_0dRIjZMJhuRqEZD7vtm86CP0",
       "tag": "Anime baru"
-    },
-    {
-      "id": "809ab49a6a",
-      "type": "donghua",
-      "title": "Donghua baru: Renegade Immortal Episode 172 Subtitle Indonesia",
-      "body": "Renegade Immortal Episode 172 Subtitle Indonesia Episode 172 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/renegade-immortal-episode-172-subtitle-indonesia",
-      "ts": 1797765040476,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/09/RENEGADE-IMMORTAL-SUBTITLE-INDONESIA-3.webp",
-      "tag": "Donghua",
-      "ep": "Episode 172"
     }
   ],
   "seen": {
