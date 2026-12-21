@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "33934ab31d",
+      "type": "komik",
+      "title": "Komik baru: The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
+      "body": "The Troublemaker Daughter of the Grand Duke Wants To Live Alone sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
+      "ts": 1797855940174,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3My9kNzRlNTE0Yi0wOGNjLTQyOTEtOWEwMy1hZDU4MDRjYzk0OWUva29taWstdGhlLXRyb3VibGVtYWtlci1kYXVnaHRlci1vZi10aGUtZ3JhbmQtZHVrZS13YW50cy10by1saXZlLWFsb25lLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "efb13bf2b4",
       "type": "komik",
       "title": "Komik baru: The Villain Protects the Lady",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/kidou-senshi-sd-gundam-mk-ii-ova-sub-indo",
       "ts": 1797753037233,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOTg0MDZiNzdjNjc3YjkxZjg0ZmQ5MjAud2VicA&s=EDfGbTV9Sb1UqRH8puXjXbIjn09pFBCE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "edbba73b1c",
-      "type": "anime",
-      "title": "Anime baru: Early Reins",
-      "body": "Early Reins sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/early-reins-ova-sub-indo",
-      "ts": 1797752738671,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzA2ZDA0NzU0NDI0NjJjMTE3MmFkNWMud2VicA&s=zL4kXtFaHnvWu9_vnMAd3EDz6vdRt7-M",
       "tag": "Anime baru"
     }
   ],
