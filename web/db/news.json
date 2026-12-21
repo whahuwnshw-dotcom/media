@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2e2c13135f",
+      "type": "anime",
+      "title": "Anime baru: Les Misérables: Shoujo Cosette",
+      "body": "Les Misérables: Shoujo Cosette sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/les-miserables-shoujo-cosette-sub-indo",
+      "ts": 1797871837986,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzA5Nzk4MmIzYjE3Y2Q4YzUxMTc2YzMud2VicA&s=JyEThuwUNT4zFI7NrU4z6x-sAEMLdRM9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7993879acb",
       "type": "anime",
       "title": "Anime baru: Higurashi no Naku Koro ni",
@@ -5097,16 +5107,6 @@
       "ts": 1797768643357,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTMyNGE0YjFjM2VjN2RiZTE5YmVjMGEud2VicA&s=qyLEVZ307M_-d-x79BncQFBb7nZO7zJx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4401dc960c",
-      "type": "komik",
-      "title": "Komik baru: Third-Rate Martial Family Becomes the Best Under Heaven",
-      "body": "Third-Rate Martial Family Becomes the Best Under Heaven sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/third-rate-martial-family-becomes-the-best-under-heaven",
-      "ts": 1797768641698,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstVGhpcmQtUmF0ZS1NYXJ0aWFsLUZhbWlseS1CZWNvbWVzLXRoZS1CZXN0LVVuZGVyLUhlYXZlbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
