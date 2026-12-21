@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c49ceb8679",
+      "type": "anime",
+      "title": "Anime baru: Mujin Wakusei Survive",
+      "body": "Mujin Wakusei Survive sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mujin-wakusei-survive-sub-indo",
+      "ts": 1797866441038,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjM1MTUyZjRiNThmOTMwM2Q5MmVjODMud2VicA&s=gwclH5cuFt2Jkm-goGFhwyyGufUV9dGr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b33034028",
       "type": "drama",
       "title": "Drama baru: Crash Season 2 Episode 11",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/kizuna-koi-no-karasawagi-ova-sub-indo",
       "ts": 1797763538374,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kM2Q2Nzk4NTI5MTIyMWIzY2U2NmM0NGEud2VicA&s=xS5lSzzgm3QADpSxzHJehSU8bsqUabia",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b10f351c4e",
-      "type": "anime",
-      "title": "Anime baru: Eromanga Sensei OVA",
-      "body": "Eromanga Sensei OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/eromanga-sensei-ova-sub-indo",
-      "ts": 1797763241598,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOGRjZWZlYjE4NTc3YTQ3MDE0YTk4N2Qud2VicA&s=nfUGoMtnpGcRi3AKojvS7VKMZJAiKopx",
       "tag": "Anime baru"
     }
   ],
