@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8968fa330a",
+      "type": "anime",
+      "title": "Anime baru: Rockman.EXE Beast+",
+      "body": "Rockman.EXE Beast+ sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rockman-exe-beast-sub-indo",
+      "ts": 1797891338174,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZmM4Nzg2ZWZkOTE2NjkyOWIzZTU2MDUud2VicA&s=SJ1Buq8TzFZgN-ONtUoQiuePCzk2bjc7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9998b572d8",
       "type": "anime",
       "title": "Anime baru: Tenshi ni Narumon!",
@@ -5088,16 +5098,6 @@
       "ts": 1797780654899,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjlmMGIxMTgxNzRlNDdiOTg4NjcwZDIud2VicA&s=rADGvcLIspOfWJ6zHe_iX1d0bXRlygrM",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fb9b903a89",
-      "type": "anime",
-      "title": "Baru tayang: Tank Chair",
-      "body": "Tank Chair sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6615",
-      "ts": 1797780653195,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzk4MDFlZmQ0NTY4ZGRkNGE5ZTNjYWUyNzhkZDdiNjYuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
