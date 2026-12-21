@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5682975cb6",
+      "type": "anime",
+      "title": "Anime baru: Madou King Granzort",
+      "body": "Madou King Granzort sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/madou-king-granzort-sub-indo",
+      "ts": 1797885043467,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTMwZGZlZGMwZjcwOWMxMjA1M2I2ZTIud2VicA&s=OOmW0Zcfse3QzTHKqph71iRgJZSuyIeD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "482c710ce1",
       "type": "anime",
       "title": "Anime baru: Nihon Animator Mihonichi",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/da-wang-rao-ming-3-ona-sub-indo",
       "ts": 1797778852950,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODY4MzI4NWM4OWI4MGMwZmM0ZDc1NTMud2VicA&s=MwfQ4M5zAH2nQE1locX4_JzVc2di6fcQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7ddd3e48d",
-      "type": "anime",
-      "title": "Anime baru: Daxia Shou Mu Ren",
-      "body": "Daxia Shou Mu Ren sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
-      "ts": 1797778851126,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
       "tag": "Anime baru"
     }
   ],
