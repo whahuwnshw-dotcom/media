@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88150f8c23",
+      "type": "anime",
+      "title": "Anime baru: Nichijou no 0-wa",
+      "body": "Nichijou no 0-wa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nichijou-no-0-wa-ova-sub-indo",
+      "ts": 1797813277818,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTk1YzZlODBlM2Y3MjY0ZjdjMTk4MzYud2VicA&s=6cLB_F6g3Bw7wOOr5SN4URKlFWtkADni",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d6d83f1c28",
       "type": "anime",
       "title": "Baru tayang: HOTEL INHUMANS 2nd Season",
@@ -5091,17 +5101,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "48e108f0d3",
-      "type": "anime",
-      "title": "Baru tayang: Ranma1/2 3rd Season",
-      "body": "Ranma1/2 3rd Season Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2956",
-      "ts": 1797717654986,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791114279330-i6iumju1.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
