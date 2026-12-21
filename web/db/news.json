@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75b66211ab",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam",
+      "body": "Kidou Senshi Gundam sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-sub-indo",
+      "ts": 1797878443958,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDA1Njk0ZWNhMjg4MmY4NDYyYjRkMTMud2VicA&s=VstjBUBUmRs5ga4MC5hgqGnRkd9102zf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f7b181387",
       "type": "anime",
       "title": "Anime baru: Phi Brain: Kami no Puzzle 3rd Season",
@@ -5095,16 +5105,6 @@
       "ts": 1797775245232,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "e3f02158f3",
-      "type": "anime",
-      "title": "Anime baru: Zuihou De Zhaohuan Shi",
-      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
-      "ts": 1797774642943,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
