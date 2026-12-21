@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "efb13bf2b4",
+      "type": "komik",
+      "title": "Komik baru: The Villain Protects the Lady",
+      "body": "The Villain Protects the Lady sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-villain-protects-the-lady",
+      "ts": 1797855938163,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "85b47799ad",
       "type": "komik",
       "title": "Komik baru: Zombie no Afureta Sekai Ore Dake ga Osowarenai",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/early-reins-ova-sub-indo",
       "ts": 1797752738671,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzA2ZDA0NzU0NDI0NjJjMTE3MmFkNWMud2VicA&s=zL4kXtFaHnvWu9_vnMAd3EDz6vdRt7-M",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "acd52c950a",
-      "type": "anime",
-      "title": "Anime baru: BanG Dream! Season 3",
-      "body": "BanG Dream! Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bang-dream-season-3-sub-indo",
-      "ts": 1797752144864,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWZiMDNjZjM3YWE4YzU4ZjZkNGU5MTcucG5n&s=j1D-qzUoR_QNac7q1KPNmx33_eI-fsAo",
       "tag": "Anime baru"
     }
   ],
