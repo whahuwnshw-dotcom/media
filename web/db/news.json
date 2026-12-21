@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ab2522cc5",
+      "type": "anime",
+      "title": "Anime baru: Gall Force 2: Destruction",
+      "body": "Gall Force 2: Destruction sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gall-force-2-destruction-ova-sub-indo",
+      "ts": 1797813940334,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjY3MGFlMzIyZTAyM2QwYmVlMmNlY2Eud2VicA&s=4DJTqzOrU0P5xfqC25y8wTWJ6tJgYK7n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca14332b10",
       "type": "anime",
       "title": "Anime baru: Zhu Xian: Zuizhong Ji",
@@ -5088,17 +5098,6 @@
       "ts": 1797718839360,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1NmU2MjBlZGRkMzc3ZjcxNzgyYWI2OTViOTZlMmQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "8a36f8836d",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797718240816,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
