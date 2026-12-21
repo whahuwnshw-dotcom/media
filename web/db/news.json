@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4d0783977",
+      "type": "anime",
+      "title": "Anime baru: Tongling Fei",
+      "body": "Tongling Fei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tong-ling-fei-sub-indo",
+      "ts": 1797894051196,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTJmNzAzNGVlN2Y2Y2ZiZDlkZGNhOTIuanBn&s=gncb8PpcmoCpQL0AKcwQd3pLIjHwGIqo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c75d6bcc5a",
       "type": "anime",
       "title": "Anime baru: Tetsuwan Birdy DECODE",
@@ -5086,16 +5096,6 @@
       "href": "/anime/from-far-away-2zcgzs",
       "ts": 1797783038631,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTQ2My1ZeGsycTEwUlhnZzguanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "59dab084f0",
-      "type": "anime",
-      "title": "Anime baru: Katsugeki Shoujo Tanteidan",
-      "body": "Katsugeki Shoujo Tanteidan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/katsugeki-shoujo-tanteidan-ova-sub-indo",
-      "ts": 1797782737690,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZGJlMjc4MWYzYTk0MGM5MTZiODRhNDAud2VicA&s=t6Mz47FrQ9fkwcOaaUsiTY8IMZDG8SGW",
       "tag": "Anime baru"
     }
   ],
