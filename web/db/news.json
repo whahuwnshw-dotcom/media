@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1568adebb5",
+      "type": "anime",
+      "title": "Anime baru: Major 2nd Season 2",
+      "body": "Major 2nd Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/major-2nd-tv-season-2-sub-indo",
+      "ts": 1797879335827,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Yjk4ZWMxM2M4YjZjYzUxNDcwN2I3MjQuanBn&s=ku52ww1qqjILaFJiJnK960MDVdj4BlZR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "06dac7149c",
       "type": "anime",
       "title": "Anime baru: Wu Geng Ji 2",
@@ -5094,17 +5104,6 @@
       "ts": 1797775535794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWM1ODYxNTFmY2Q0OGI4MTUwODIwMjIud2VicA&s=HHbhZnwcccBfzPYYBW02551hXQIi7IVu",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0a6080f686",
-      "type": "donghua",
-      "title": "Baru tayang: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797775248774,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
