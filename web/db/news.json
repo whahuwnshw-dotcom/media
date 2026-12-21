@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c84f956631",
+      "type": "komik",
+      "title": "Komik baru: Boku dake no Amakute Kowai Manager-santachi",
+      "body": "Boku dake no Amakute Kowai Manager-santachi sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/boku-dake-no-amakute-kowai-manager-santachi",
+      "ts": 1797854735629,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjI0Mi81ZmNjM2YxZi1iYTk2LTRlMWMtOWI4Ny00NGFhNTQ5NzUwZjcva29taWstYm9rdS1kYWtlLW5vLWFtYWt1dGUta293YWktbWFuYWdlci1zYW50YWNoaS0yMjl4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0fb523540e",
       "type": "anime",
       "title": "Anime baru: NARUTO: Shippuuden",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/call-me-tonight-ova-sub-indo",
       "ts": 1797749736282,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjliOGU5MmVkZGYzZDExMTBiMjUzNzkud2VicA&s=6hTul0lfOdUzL3QWJzBshxgVsT7LTXw2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1003190a53",
-      "type": "anime",
-      "title": "Anime baru: Zhui Xu 2nd Season",
-      "body": "Zhui Xu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
-      "ts": 1797749437396,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
       "tag": "Anime baru"
     }
   ],
