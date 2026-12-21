@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d4fb3dcf1d",
+      "type": "anime",
+      "title": "Anime baru: Andromeda Stories",
+      "body": "Andromeda Stories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/andromeda-stories-special-sub-indo",
+      "ts": 1797848138628,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNWIzMDdmOTk0ODAzN2QzNjdjNzQxMTMud2VicA&s=1OYH6CjVua9axjT7GdvpLCdBJ3jt4ngZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99f402bca0",
       "type": "drama",
       "title": "Drama baru: Extraordinary Attorney Minami Episode 9",
@@ -5071,16 +5081,6 @@
       "href": "/anime-indo/n/kindaichi-shounen-no-jikenbo-r-akechi-keibu-no-jikenbo-special-sub-indo",
       "ts": 1797742844798,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MGIzMjc1NzQ5NTJmNzRhMjdjNmVlYjYud2VicA&s=H4hNo8kkxuUqGX9p3V7It0HoOY6hET6S",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed5539fae5",
-      "type": "anime",
-      "title": "Anime baru: KIRARA",
-      "body": "KIRARA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kirara-ova-sub-indo",
-      "ts": 1797742535734,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjYxNTIyZTI2MTEyYTBjZDE4YzQzY2Qud2VicA&s=_7rP3eYZQ6CPa7baC1ElyoCDAAoX45qR",
       "tag": "Anime baru"
     }
   ],
