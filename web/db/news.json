@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fad2977ec2",
+      "type": "anime",
+      "title": "Anime baru: Kiko-chan Smile",
+      "body": "Kiko-chan Smile sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kiko-chan-smile-sub-indo",
+      "ts": 1797870936515,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTNiMWNmYTNhZTkzNWViYzZkNTBhNmYud2VicA&s=b6iBfxX3NjRESpMwHHpUuVHn-XSOsE_Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6becb81ac7",
       "type": "anime",
       "title": "Anime baru: Lady Jewelpet",
@@ -5096,16 +5106,6 @@
       "href": "/anime/mu-shen-ji-5-zt7gbq",
       "ts": 1797768053143,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDE3MS00dUtIWWlQc3RRMHQuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "95358899d1",
-      "type": "anime",
-      "title": "Anime baru: Soul Land 2: The Peerless Tang Clan",
-      "body": "Soul Land 2: The Peerless Tang Clan sudah tersedia, tonton sekarang!",
-      "href": "/anime/soul-land-2-the-peerless-tang-clan-rked7d",
-      "ts": 1797768051319,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY4My1JTXV2SUVDZFpOQmgucG5n",
       "tag": "Anime baru"
     }
   ],
