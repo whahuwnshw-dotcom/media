@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "73fd9dab0a",
+      "type": "anime",
+      "title": "Anime baru: AMON: Devilman Mokushiroku",
+      "body": "AMON: Devilman Mokushiroku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amon-devilman-mokushiroku-ova-sub-indo",
+      "ts": 1797850535776,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmFkNzMxMmY0YjgyYTJkODhkNmM3ZDIud2VicA&s=4RjMCXNP-xldH3UusAGT3gsiGGm5ZQyv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e9c768af3",
       "type": "anime",
       "title": "Anime baru: AMNESIA OVA",
@@ -5070,16 +5080,6 @@
       "href": "/anime-indo/n/kimikiss-pure-rouge-special-sub-indo",
       "ts": 1797743440183,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzY5OWUxOWRmNGM4YWNhZGM5NzQ3NmMud2VicA&s=QLaV7Yj1yBC7qaUWVCzLwcNX3I4PwvEF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6a4ededd18",
-      "type": "anime",
-      "title": "Anime baru: Zhu Xian",
-      "body": "Zhu Xian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
-      "ts": 1797743438460,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
       "tag": "Anime baru"
     }
   ],
