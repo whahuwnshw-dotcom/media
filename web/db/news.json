@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a0f17a1ea",
+      "type": "anime",
+      "title": "Anime baru: Minami no Niji no Lucy",
+      "body": "Minami no Niji no Lucy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/minami-no-niji-no-lucy-sub-indo",
+      "ts": 1797887738730,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTE2YmViMGRlMTJhNTJkZDNjZjY4MGUud2VicA&s=xRNnhojYnZvjVGA3fmddIaKUXGtxXoP1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "408c13532f",
       "type": "anime",
       "title": "Anime baru: Watashi to Watashi: Futari no Lotte",
@@ -5091,16 +5101,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1794076422856-w9sjzjk6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "b62525e65a",
-      "type": "anime",
-      "title": "Anime baru: Harbor Light Monogatari: Fashion Lala yori",
-      "body": "Harbor Light Monogatari: Fashion Lala yori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/harbor-light-monogatari-fashion-lala-yori-ova-sub-indo",
-      "ts": 1797779449271,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmE3MWRlZmMyYzZjYTYzY2Y1MDRmOTQud2VicA&s=cC9_4MivL8cZb4wHSM1pozbuOFmx12cO",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
