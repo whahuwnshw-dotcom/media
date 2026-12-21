@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "48af20c65a",
+      "type": "anime",
+      "title": "Anime baru: Kyoukai no Rinne 3",
+      "body": "Kyoukai no Rinne 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyoukai-no-rinne-season-3-sub-indo",
+      "ts": 1797883537582,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NThmOWU1Yzg1NTJhMjdmY2E0ZjRjY2QuanBn&s=NgfRHQGx1O9IPNHyJLK6ODoNeUxGLi61",
+      "tag": "Anime baru"
+    },
+    {
       "id": "286c30ea28",
       "type": "anime",
       "title": "Anime baru: Rockman.EXE Stream",
@@ -5094,16 +5104,6 @@
       "ts": 1797778535614,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNzJmZWJjNzNmMDc0OWJmMzYyNzVmODU2ZTdjMDdlYTAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "978d925cad",
-      "type": "anime",
-      "title": "Anime baru: Makasete Iruka!",
-      "body": "Makasete Iruka! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/makasete-iruka-ova-sub-indo",
-      "ts": 1797778243639,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjA4N2FhZDJmNDI5YjY0YThhODU3NjEud2VicA&s=76U9-MaAj-rkA9Qwlk3FLkLlF7b-yZG6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
