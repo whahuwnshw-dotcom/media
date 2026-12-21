@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7b1b71ac6",
+      "type": "anime",
+      "title": "Anime baru: Tanoshii Moomin Ikka",
+      "body": "Tanoshii Moomin Ikka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tanoshii-moomin-ikka-sub-indo",
+      "ts": 1797862839240,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjM1Yzg1NjMxNWJlMDg1ZWMzYjVkY2Uud2VicA&s=SpIg0Re9wSTR_f2XmCqwzS1y19aiiwPG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2d0b180bf3",
       "type": "anime",
       "title": "Anime baru: Mazinger Z",
@@ -5089,16 +5099,6 @@
       "href": "/anime-indo/n/izumo-ova-sub-indo",
       "ts": 1797758438439,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjFkZjU1NjdkYmFlNDYwZTg1YjNhM2Uud2VicA&s=zrpdjCuihFGbBZ73YKRBbIboTljCSmcR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9f2f6d1123",
-      "type": "anime",
-      "title": "Anime baru: Boku no Oldies wa All Color",
-      "body": "Boku no Oldies wa All Color sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/boku-no-oldies-wa-all-color-ova-sub-indo",
-      "ts": 1797758141972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMmFkOWVhZjYwNzQxNjFlZDA4MWRlNGEud2VicA&s=O4S4pBpWevJGqrtgzf-ztppGS3VmFmzt",
       "tag": "Anime baru"
     }
   ],
