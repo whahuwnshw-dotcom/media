@@ -1,6 +1,21 @@
 [
   {
     "userId": "1797683192871",
+    "id": "video|n3-330|43023",
+    "scope": "video",
+    "key": "n3-330",
+    "ep": "43023",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 244,
+    "duration": 1403,
+    "label": "",
+    "href": "",
+    "updatedAt": 1797856141050
+  },
+  {
+    "userId": "1797683192871",
     "id": "video|n3-330|42434",
     "scope": "video",
     "key": "n3-330",
@@ -13,20 +28,5 @@
     "label": "",
     "href": "",
     "updatedAt": 1797856140788
-  },
-  {
-    "userId": "1797683192871",
-    "id": "video|n3-330|43023",
-    "scope": "video",
-    "key": "n3-330",
-    "ep": "43023",
-    "chapter": "",
-    "page": 0,
-    "off": 0,
-    "time": 197,
-    "duration": 1403,
-    "label": "",
-    "href": "",
-    "updatedAt": 1797856109421
   }
 ]
