@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b9005f706",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797860740551,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9cccb289f7",
       "type": "anime",
       "title": "Anime baru: Kodomo no Omocha",
@@ -5081,16 +5091,6 @@
       "href": "/anime/mission-yozakura-family-season-2-part-2-2j6ftb",
       "ts": 1797756338559,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1Ny1PUk5YVkVCQ2pYYXouanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a094bdcf8f",
-      "type": "anime",
-      "title": "Anime baru: Zhui Xu 2nd Season",
-      "body": "Zhui Xu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
-      "ts": 1797756045301,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
       "tag": "Anime baru"
     }
   ],
