@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bf0e4e7d8c",
+      "type": "anime",
+      "title": "Anime baru: Maburaho",
+      "body": "Maburaho sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maburaho-sub-indo",
+      "ts": 1797882338872,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmI4Y2M0ODIzYWVlYmE2NTExMTdiZmIuanBn&s=pyAjsUTYbBuzBvaItLIIOv1eCkU-oAX_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58f49269d9",
       "type": "anime",
       "title": "Anime baru: Senjou no Valkyria",
@@ -5093,16 +5103,6 @@
       "ts": 1797777640357,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMGNlNzQyZWUxNzk4MzM0ZDE4NmM5NWNhNTBmM2NiNTYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "c43778522b",
-      "type": "anime",
-      "title": "Anime baru: MINKY MOMO in Tabidachi no Eki",
-      "body": "MINKY MOMO in Tabidachi no Eki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minky-momo-in-tabidachi-no-eki-ova-sub-indo",
-      "ts": 1797777336038,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYmQwYzNlZTMwOTQwMTQ0YTA1OWY5ZjEud2VicA&s=c7dYLHAs9sX-RxihquX6VkZbvehC4gJf",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
