@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "286c30ea28",
+      "type": "anime",
+      "title": "Anime baru: Rockman.EXE Stream",
+      "body": "Rockman.EXE Stream sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rockman-exe-stream-sub-indo",
+      "ts": 1797883535743,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzdlZmZkZjVkYzJiMDU1Mzc2ZmUwMWEud2VicA&s=IvOuvWv2snmWLdxyeYzq-TjNbcGkH2BK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "86b7fd93b8",
       "type": "anime",
       "title": "Baru tayang: Mahou Shoujo Ikusei Keikaku: Restart",
@@ -5093,16 +5103,6 @@
       "href": "/anime-indo/n/makasete-iruka-ova-sub-indo",
       "ts": 1797778243639,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjA4N2FhZDJmNDI5YjY0YThhODU3NjEud2VicA&s=76U9-MaAj-rkA9Qwlk3FLkLlF7b-yZG6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "13aa8ff011",
-      "type": "anime",
-      "title": "Anime baru: TANK CHAIR",
-      "body": "TANK CHAIR sudah tersedia, tonton sekarang!",
-      "href": "/anime/tank-chair-k5rhp2",
-      "ts": 1797778241941,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTQ5OS1TMHNXRnJDcGZ0ODUuanBn",
       "tag": "Anime baru"
     }
   ],
