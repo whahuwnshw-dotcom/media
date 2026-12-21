@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|drama:s4.7706233220282569735",
+    "scope": "last",
+    "key": "drama:s4.7706233220282569735",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/drama/watch/s4.7706233220282569735/1",
+    "updatedAt": 1797878671579
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-1149|14673",
     "scope": "video",
     "key": "n3-1149",
