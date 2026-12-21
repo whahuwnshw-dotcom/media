@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "307fc7fa5a",
+      "type": "anime",
+      "title": "Anime baru: Fate/strange Fake TVCM",
+      "body": "Fate/strange Fake TVCM sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fate-strange-fake-tvcm-special-sub-indo",
+      "ts": 1797837340597,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDQ0MGVjNDQzZTI3MWI2N2QyNDhkYWIud2VicA&s=jywxWiEUqUtOEm-lA-g03S9C4EAT5KVO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "adba127e1c",
       "type": "anime",
       "title": "Anime baru: Guangyin Zhi Wai",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/zhan-shen-fanchen-shen-yu-ona-sub-indo",
       "ts": 1797733845318,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRlZmJkMDUxZmQxZGJlYjM4NmJhYTYud2VicA&s=sKs1eduQVzzBBo4PJ7YwfbLccMoq1MzA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "89567af9cd",
-      "type": "anime",
-      "title": "Anime baru: éphémère",
-      "body": "éphémère sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ephemere-ona-sub-indo",
-      "ts": 1797733240219,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2U5YzJiMzk1YWRjNWViNDA1Yzc1ODAud2VicA&s=lT_UNlRADynS9xYJVDZwGmtEPgJ_S9nd",
       "tag": "Anime baru"
     }
   ],
