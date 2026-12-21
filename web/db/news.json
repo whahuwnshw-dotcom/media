@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2808a51633",
+      "type": "anime",
+      "title": "Anime baru: Amefuri Kozou",
+      "body": "Amefuri Kozou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amefuri-kozou-ova-sub-indo",
+      "ts": 1797851739234,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Zjc2YjIyMzJhMzMyMzU0MzAwOWU0ZGIud2VicA&s=0oRHreBYVzMkrc2Kz7lMWV3Zr6f25j89",
+      "tag": "Anime baru"
+    },
+    {
       "id": "02aef7ecdd",
       "type": "drama",
       "title": "Drama baru: Running Man Episode 832",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/kaze-no-matasaburou-ova-sub-indo",
       "ts": 1797745238389,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGZkM2JhMDc3OWYwNmM1N2ZkODgzOTEud2VicA&s=b80DbEh7qIwieBLXN2AQJGXhckwqRsdV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e42c0c37d3",
-      "type": "anime",
-      "title": "Anime baru: Cure Miracle to Mofurun no Mahou Lesson",
-      "body": "Cure Miracle to Mofurun no Mahou Lesson sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cure-miracle-to-mofurun-no-mahou-lesson-special-sub-indo",
-      "ts": 1797744643775,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTBmMTM2ODAxYzlkODE0NTU3NzUzYzQud2VicA&s=jUDQdUZFEa_Iu4DcNpZDfD4Maoxbf6Ok",
       "tag": "Anime baru"
     }
   ],
