@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47caac98a0",
+      "type": "anime",
+      "title": "Anime baru: Katekyou Hitman REBORN!",
+      "body": "Katekyou Hitman REBORN! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/katekyo-hitman-reborn-sub-indo",
+      "ts": 1797830439699,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmViZDE3ZjdlNjM0MGQzMDYxZjljNmEucG5n&s=zKQgges7ktOEU2B5_KAg6-uhuCEnE8f-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "318e331b36",
       "type": "anime",
       "title": "Anime baru: Girls und Panzer: Taiyaki War!",
@@ -5078,16 +5088,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "0d3677bf26",
-      "type": "anime",
-      "title": "Anime baru: PROJECT A-KO 2: Daitokuji Zaibatsu no Inbou",
-      "body": "PROJECT A-KO 2: Daitokuji Zaibatsu no Inbou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/project-a-ko-2-daitokuji-zaibatsu-no-inbou-ova-sub-indo",
-      "ts": 1797726335718,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjM5ODI0YzEzMGY1Y2Y1YzY2OWI3NTEud2VicA&s=dC1hxeut79gTen0GymCbmsY-Clwk8s2_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
