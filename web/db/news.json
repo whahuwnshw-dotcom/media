@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "50e6c150aa",
+      "type": "anime",
+      "title": "Anime baru: Aoki Honoo",
+      "body": "Aoki Honoo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aoki-honoo-ova-sub-indo",
+      "ts": 1797847841087,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjkzZjFiMjM0ZTk0NDdkZDNmN2I2YTAud2VicA&s=q970BOY1A8MBzc736DYzoK7TEKS4daSh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "51447e6c03",
       "type": "anime",
       "title": "Anime baru: Sousei no Onmyouji",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/cooking-papa-sub-indo",
       "ts": 1797741943227,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTZjMDdkOTAyOGU0NGMyYzMzNmMyMmIud2VicA&s=XPSl25r38FUYsPpWu4wg-iZSQCcVE0Vs",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3b90300b78",
-      "type": "anime",
-      "title": "Anime baru: AIKa ZERO",
-      "body": "AIKa ZERO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aika-zero-sub-indo",
-      "ts": 1797741640507,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTFhOWZlNmMxNjdhZDNlNjJjZjAwMWMuanBn&s=1PFGaZ2M4_menmMOVuKwuCiLyiraN2Zz",
       "tag": "Anime baru"
     }
   ],
