@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "661d01855e",
+      "type": "komik",
+      "title": "Komik baru: Hu Tao Becomes a Surgeon",
+      "body": "Hu Tao Becomes a Surgeon Chapter 69 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/hu-tao-becomes-a-surgeon?src=komikstation",
+      "ts": 1797811582866,
+      "thumb": "https://komikstation.org/wp-content/uploads/2025/09/Hu-Tao-Becomes-a-Surgeon-210x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 69"
+    },
+    {
       "id": "1960164b01",
       "type": "komik",
       "title": "Komik baru: I’m a Super Rich Guy, So It’s Reasonable For Me to Be a Scumbag",
@@ -5092,16 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "6e8ba23dab",
-      "type": "anime",
-      "title": "Anime baru: Yishi Du Zun 2nd Season",
-      "body": "Yishi Du Zun 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
-      "ts": 1797717039221,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
