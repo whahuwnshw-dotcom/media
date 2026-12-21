@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "922420bb13",
+      "type": "anime",
+      "title": "Anime baru: Choujikuu Robo MEGURU",
+      "body": "Choujikuu Robo MEGURU sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/choujikuu-robo-meguru-ova-sub-indo",
+      "ts": 1797834643330,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDE4Y2Q1NTljMzE4MjliNjZjMTk4YmQud2VicA&s=kHI1T0WP8E2IHkFR2EIMPpVEY5aXlDeV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5165e9e6fc",
       "type": "anime",
       "title": "Anime baru: Ginga Eiyuu Densetsu",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/gall-force-the-revolution-ova-sub-indo",
       "ts": 1797731140135,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDQwNGNmNGZiNjBlNTgzNDIyYTAzMmQud2VicA&s=VhMm_sHI7ANiohLvSoNoUm3cCvrmcIVA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "51b3016af1",
-      "type": "anime",
-      "title": "Anime baru: Star Detective Precure!",
-      "body": "Star Detective Precure! sudah tersedia, tonton sekarang!",
-      "href": "/anime/star-detective-precure-tnmgxs",
-      "ts": 1797731138078,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjk1Ny1meFpHZ0pUdndYelAuanBn",
       "tag": "Anime baru"
     }
   ],
