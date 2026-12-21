@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7bb0e8535a",
+      "type": "anime",
+      "title": "Anime baru: Kigyou Senshi YAMAZAKI: LONG DISTANCE CALL",
+      "body": "Kigyou Senshi YAMAZAKI: LONG DISTANCE CALL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kigyou-senshi-yamazaki-long-distance-call-ova-sub-indo",
+      "ts": 1797819637293,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzhkZWY0ZDkzNTQxMjllODViNjMxN2Yud2VicA&s=cVnaSpv2RvWn_1JOJ5v907ZO8Ah316Cg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "63b182bc86",
       "type": "anime",
       "title": "Anime baru: Kowarekake no Orgel",
@@ -5081,17 +5091,6 @@
       "ts": 1797720938390,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JhMWI4M2ZjYzVhNThiNzFiMjM2ZDkucG5n&s=6k_D7FkNYTRMncJPuIdq28YsipK-UO7w",
       "tag": "Anime baru"
-    },
-    {
-      "id": "cefae8ecaa",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797720641168,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
