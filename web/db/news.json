@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f8906fcc2",
+      "type": "anime",
+      "title": "Anime baru: Cheburashka Arere?",
+      "body": "Cheburashka Arere? sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cheburashka-arere-sub-indo",
+      "ts": 1797888335946,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTExNjg3NTg4MzQwNWZjYzY1NjZjZGUud2VicA&s=H46TPUJLcx5IEwzFLx0UiWOjzSjwa5R1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "23e1d3d3e3",
       "type": "anime",
       "title": "Anime baru: Tate no Yuusha no Nariagari",
@@ -5090,16 +5100,6 @@
       "ts": 1797779744278,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGZhNDg0MThmNDQwOTcxMDY1MzFjZGQud2VicA&s=frxstp05UVNoOaEB6O7a8UbrLabAWQLG",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ad345df36f",
-      "type": "komik",
-      "title": "Komik baru: High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
-      "body": "High Martial Arts: Genius Is Only the Threshold to Meeting Me! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/high-martial-arts-genius-is-only-the-threshold-to-meeting-me",
-      "ts": 1797779742564,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstSGlnaC1NYXJ0aWFsLUFydHMtR2VuaXVzLUlzLU9ubHktdGhlLVRocmVzaG9sZC10by1NZWV0aW5nLU1lLTEtMjEyeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
