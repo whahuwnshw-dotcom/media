@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "436deb0aa2",
+      "type": "anime",
+      "title": "Anime baru: PSYREN",
+      "body": "PSYREN sudah tersedia, tonton sekarang!",
+      "href": "/anime/psyren-9qpamm",
+      "ts": 1797864935829,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDAxMS1qNDVSWm9xWWJkWksuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "309ca4c68e",
       "type": "drama",
       "title": "Drama baru: Mission: Mompossible Episode 54",
@@ -5092,17 +5102,6 @@
       "ts": 1797761442340,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTFmMjlmMGYzZjk2MTg4MWJlMjliODAud2VicA&s=5mfXTx7bUcAHKVOSKwjcl_tlGsOP0t9R",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2a77b10b38",
-      "type": "anime",
-      "title": "Baru tayang: Meitantei Precure",
-      "body": "Meitantei Precure Episode 27 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2418",
-      "ts": 1797760849719,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 27"
     }
   ],
   "seen": {
