@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e69c534827",
+      "type": "anime",
+      "title": "Anime baru: Speed Grapher",
+      "body": "Speed Grapher sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/speed-grapher-sub-indo",
+      "ts": 1797891641918,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGEyYzk5YzE5YzFkNGYyYWRmMzA2ZTgucG5n&s=gfGysCwuX6nG3BhcSkhHh6fBEHynBlN3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c12f8136ba",
       "type": "anime",
       "title": "Anime baru: Vampire Miyu (TV)",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/rezero-kara-hajimeru-isekai-seikatsu-memory-snow-sub-indo",
       "ts": 1797781238303,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2ZhYzdlYWFkMWRhMTQwNDZjOWJjZTIuanBn&s=YBbFbyij7ER192F9sHGJQTTVuVCrj7ig",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "66323ba4c2",
-      "type": "anime",
-      "title": "Anime baru: Kenritsu Chikyuu Boueigun",
-      "body": "Kenritsu Chikyuu Boueigun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kenritsu-chikyuu-boueigun-ova-sub-indo",
-      "ts": 1797780935771,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2VjYWRjMDcxNWI3ZDcxZTIyMzcyYWEud2VicA&s=DvHDxAuWQBULfgj74myCNxTZ7XgmrMsq",
       "tag": "Anime baru"
     }
   ],
