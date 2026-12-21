@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8aac357f9e",
+      "type": "anime",
+      "title": "Anime baru: Maison Ikkoku",
+      "body": "Maison Ikkoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maison-ikkoku-sub-indo",
+      "ts": 1797861646793,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmRjMjQwZGNmYjAxZjFjZGM1YTM5YmIud2VicA&s=_6dwHOTq_ciCQOGnq3iCTEsj7jb1fd7E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfd454e227",
       "type": "drama",
       "title": "Drama baru: Movie Sister (2026) WEBDL",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/joker-game-kuroneko-yoru-no-bouken-special-sub-indo",
       "ts": 1797757538449,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjNjYjQ4MmM2OTcxZWIzYWFhMTEwNGQud2VicA&s=UmSl55YdgUrJZR_NygcZ1MkS06_KC-O0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "feb03b31d5",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797757536649,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
       "tag": "Anime baru"
     }
   ],
