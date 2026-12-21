@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6becb81ac7",
+      "type": "anime",
+      "title": "Anime baru: Lady Jewelpet",
+      "body": "Lady Jewelpet sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lady-jewelpet-sub-indo",
+      "ts": 1797870646005,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTEwMzhmODY5NDdkMGIxOWE1OGRjZDcud2VicA&s=Zh0lCxsOjDxJnO4zg4ksOY7OhU2xarwO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ba222c860",
       "type": "anime",
       "title": "Anime baru: Phantom: Requiem for the Phantom",
@@ -5097,16 +5107,6 @@
       "ts": 1797768051319,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY4My1JTXV2SUVDZFpOQmgucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "60bb6a174b",
-      "type": "komik",
-      "title": "Komik baru: Isekai de Haishin Katsudou wo Shitara Tairyou no Yandere Shinja wo Umidashite Shimatta K",
-      "body": "Isekai de Haishin Katsudou wo Shitara Tairyou no Yandere Shinja wo Umidashite Shimatta Ken sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/isekai-de-haishin-katsudou-wo-shitara-tairyou-no-yandere-shinja-wo-umidashite-shimatta-ken",
-      "ts": 1797768049608,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI1MTY4NS9lY2VhOTA1YS0xOWE3LTQ0NGMtYTQwNS02NzIxZTk4NWY5ZjUva29taWstaXNla2FpLWRlLWhhaXNoaW4ta2F0c3Vkb3Utd28tc2hpdGFyYS10YWlyeW91LW5vLXlhbmRlcmUtc2hpbmphLXdvLXVtaWRhc2hpdGUtc2hpbWF0dGEta2VuLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
