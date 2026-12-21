@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "727aff6ed1",
+      "type": "anime",
+      "title": "Anime baru: Zettai Karen Children",
+      "body": "Zettai Karen Children sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zettai-karen-children-sub-indo",
+      "ts": 1797868853493,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjk4NWYwNDAwY2MyYmU1MDNjYzY3ZDEud2VicA&s=hTC8h-T49-bJLn2hE5Vnw08Q18odNt0X",
+      "tag": "Anime baru"
+    },
+    {
       "id": "feca3c50c0",
       "type": "komik",
       "title": "Komik baru: One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exa",
@@ -5095,16 +5105,6 @@
       "href": "/anime-indo/n/happy-lesson-the-final-ova-sub-indo",
       "ts": 1797765342110,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjNmNWM5NmM4OGY4YjY0OWY5MWQ2ODMud2VicA&s=LrkCJE3xytXqUeQZ3fDKt6aLsrKPKKiu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "144ef6332d",
-      "type": "anime",
-      "title": "Anime baru: Zhu Xian",
-      "body": "Zhu Xian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
-      "ts": 1797765340457,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
       "tag": "Anime baru"
     }
   ],
