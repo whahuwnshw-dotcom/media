@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a4e04cbd1",
+      "type": "anime",
+      "title": "Anime baru: Tantei Gakuen Q",
+      "body": "Tantei Gakuen Q sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tantei-gakuen-q-sub-indo",
+      "ts": 1797852043549,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWY0ODE1MmMwZjc3YTRjMjQ5NDdkZmUucG5n&s=ztU796sp6CkVcr6v-jy1TF2pmkuK55Zd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6415d88264",
       "type": "anime",
       "title": "Anime baru: Amagi Brilliant Park: Nonbirishiteiru Hima ga Nai!",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/clannad-mou-hitotsu-no-sekai-tomoyo-hen-ova-sub-indo",
       "ts": 1797745838610,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MmZkOTI3YmZkMWQ0YjEzMDM1ZTc3Mzcud2VicA&s=ACSzFPGFBKT_srUMHQVY8ozOHV2_r8CB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c7a7c1d7bd",
-      "type": "anime",
-      "title": "Anime baru: Zhu Xian",
-      "body": "Zhu Xian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
-      "ts": 1797745539645,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
       "tag": "Anime baru"
     }
   ],
