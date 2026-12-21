@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "60363bfdde",
+      "type": "komik",
+      "title": "Komik baru: Disastrous Necromancer",
+      "body": "Disastrous Necromancer sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/399370-disastrous-necromancer",
+      "ts": 1797855340862,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDYvS29taWstRGlzYXN0cm91cy1OZWNyb21hbmNlci0yMzZ4MzEzLmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ee40306647",
       "type": "komik",
       "title": "Komik baru: Home Plate Villain",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/bokura-mangaka-tokiwasou-monogatari-special-sub-indo",
       "ts": 1797750641720,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mM2IxNzI3ODkxNTg5ZDE1NTI2Y2ZkNGEud2VicA&s=gYxL3UvYy5c3xU7Z3gCLzI0CwDp0aR0f",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c6dfc042f7",
-      "type": "anime",
-      "title": "Anime baru: Zhui Xu 2nd Season",
-      "body": "Zhui Xu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
-      "ts": 1797750639872,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
       "tag": "Anime baru"
     }
   ],
