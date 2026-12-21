@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "447244d03b",
+      "type": "anime",
+      "title": "Anime baru: Soukou Kihei Votoms",
+      "body": "Soukou Kihei Votoms sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soukou-kihei-votoms-sub-indo",
+      "ts": 1797870043707,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWExYzY3ZTUyNWVkOGE2MTk4M2Q5Zjkud2VicA&s=ZBw3CZn_JhFDjICn6ufFtI-7WLZ-hGTl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7f9a6d3917",
       "type": "komik",
       "title": "Komik baru: The Novel’s Extra",
@@ -5096,16 +5106,6 @@
       "href": "/komik/d-rank-adventurer-invited-by-a-brave-party-and-the-stalking-princess",
       "ts": 1797767739765,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE1NzI0MS9jNTM4NjE5MC05MjVhLTQ2NjItYTQ4MS1hNDFlNWU1YTRlZTMva29taWstZC1yYW5rLWFkdmVudHVyZXItaW52aXRlZC1ieS1hLWJyYXZlLXBhcnR5LWFuZC10aGUtc3RhbGtpbmctcHJpbmNlc3MtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ed86674fb1",
-      "type": "komik",
-      "title": "Komik baru: Debut or Die",
-      "body": "Debut or Die sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/debut-or-die",
-      "ts": 1797767737926,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvS29taWstRGVidXQtb3ItRGllLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
