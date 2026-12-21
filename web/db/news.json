@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "482c710ce1",
+      "type": "anime",
+      "title": "Anime baru: Nihon Animator Mihonichi",
+      "body": "Nihon Animator Mihonichi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nihon-animator-mihonichi-ona-sub-indo",
+      "ts": 1797884735921,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzk0MTA2MTgzMTQ3NDRjMjZjMTJlZjUud2VicA&s=wWTmDxUqmyAwamEmcRvaR_XS5audTe5S",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e41b4834a9",
       "type": "anime",
       "title": "Anime baru: Tokimeki Tonight",
@@ -5093,16 +5103,6 @@
       "ts": 1797778851126,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
       "tag": "Anime baru"
-    },
-    {
-      "id": "da7fc72c35",
-      "type": "anime",
-      "title": "Baru tayang: Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "body": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6601",
-      "ts": 1797778849358,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM1ZGMxMDM4MzNkYjk1MTA3N2EwMGE5ZWU0NDVhMjIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
