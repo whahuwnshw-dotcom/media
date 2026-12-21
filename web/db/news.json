@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "055891cdb0",
+      "type": "anime",
+      "title": "Anime baru: Witch Watch",
+      "body": "Witch Watch sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/witch-watch-sub-indo",
+      "ts": 1797894339264,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDQ1Y2M0NTUzMzUzYmQzYmIxY2I0OTYuanBn&s=CUZe2jNwothPqkxaC47pQbPJ-HAfYJYP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "79e80f2409",
       "type": "anime",
       "title": "Anime baru: Kaoru Hana wa Rin to Saku",
@@ -5087,16 +5097,6 @@
       "ts": 1797783340917,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGU0MmEyZTQwMDhjZDlhY2YyZTU4NDExNmI1NGZiMzcuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "ebfca50175",
-      "type": "anime",
-      "title": "Anime baru: My Girlfriend's Friend",
-      "body": "My Girlfriend's Friend sudah tersedia, tonton sekarang!",
-      "href": "/anime/my-girlfriend-s-friend-ew6fk3",
-      "ts": 1797783338649,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMTg3Ny15V1EycjdYbVd2RzYuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
