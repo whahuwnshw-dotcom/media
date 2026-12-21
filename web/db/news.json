@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c139f2448f",
+      "type": "anime",
+      "title": "Anime baru: Seirei no Moribito",
+      "body": "Seirei no Moribito sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seirei-no-moribito-sub-indo",
+      "ts": 1797895844025,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDc4NWE4MWY4YTRlZGQ1NzAyNmU4ZWQud2VicA&s=tEWYZO9fzvVD_bhQHOp5VNb12tSqCom3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "729a6862a3",
       "type": "anime",
       "title": "Anime baru: Gakuen Babysitters",
@@ -5087,16 +5097,6 @@
       "ts": 1797784840865,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWY2YWNlMjg1M2E4MDZiMWM2ZGZjNGEzM2E1ZGU1NDUuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "354439f1e6",
-      "type": "anime",
-      "title": "Anime baru: Kaijuu 8-gou: Hoshina no Kyuujitsu",
-      "body": "Kaijuu 8-gou: Hoshina no Kyuujitsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaijuu-8-gou-hoshina-no-kyuujitsu-special-sub-indo",
-      "ts": 1797784535903,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjljYzUwNGU5N2U0YjA5OTA3MzEzODMud2VicA&s=hQixz4POGsKtp4wq3cWcjMGgAhci_Vvm",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
