@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6c6ef7a430",
+      "type": "anime",
+      "title": "Anime baru: Mai-HiME Specials",
+      "body": "Mai-HiME Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mai-hime-specials-special-sub-indo",
+      "ts": 1797888642559,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2I0NWJmZmRhMjkzN2EyMTU2ZDZiNjAud2VicA&s=5YkFp6e5PQBzFc95tpoyTuwdZsjXLYsx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b567f6d493",
       "type": "drama",
       "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
@@ -5088,17 +5098,6 @@
       "href": "/anime-indo/x/2786",
       "ts": 1797780040516,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622742169-re4l18hm.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "73231a2508",
-      "type": "anime",
-      "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
-      "body": "Aoki Denshou: Welsh & Shedar Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3272",
-      "ts": 1797779746023,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1794076422856-w9sjzjk6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
     }
