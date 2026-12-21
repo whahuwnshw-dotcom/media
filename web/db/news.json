@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "97e3e43827",
+      "type": "anime",
+      "title": "Baru tayang: Psyren",
+      "body": "Psyren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6565",
+      "ts": 1797865535919,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNmVkNDhmY2MyYWI1YzExZTBmZjhmZDQ2MjViNWZjZTcuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "69b9d3145d",
       "type": "anime",
       "title": "Baru tayang: PSYREN",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/koiko-no-mainichi-ova-sub-indo",
       "ts": 1797762644087,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2YzODAxMjY2NzEwM2Y2OWUwMzRkZDcud2VicA&s=ztJVLoERZ7uGVeMxeChCkfeLAYMUaaTx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d61e7bffc6",
-      "type": "anime",
-      "title": "Anime baru: Gall Force: New Era",
-      "body": "Gall Force: New Era sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gall-force-new-era-ova-sub-indo",
-      "ts": 1797762335473,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDA2Nzg0N2Y4ZjliY2NlOWU2YTQyZTAud2VicA&s=O_-c361X7yWaq7NMGRBvSDzmXsckHBTs",
       "tag": "Anime baru"
     }
   ],
