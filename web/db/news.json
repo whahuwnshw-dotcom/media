@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54dcd2908f",
+      "type": "anime",
+      "title": "Anime baru: BLEACH: memories in the rain",
+      "body": "BLEACH: memories in the rain sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bleach-memories-in-the-rain-special-sub-indo",
+      "ts": 1797839735371,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Y2UyYTBiNzIzYjQ2YWYzZTI0NjU2Zjcud2VicA&s=llexNp3QSd31MeWwXMywcnLHHJPnKcQ_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "28e5473e17",
       "type": "anime",
       "title": "Anime baru: Code Geass: Hangyaku no Lelouch Picture Drama - Kiseki no Anniversary",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/zhen-dao-ge-specials-ona-sub-indo",
       "ts": 1797735645625,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzU1NGEwYTVmZTZmNjNjMjUzNTBlYmIud2VicA&s=kYOWA_z78SXJua5AlITP4xTnPGOdsWfL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7f5c405c8f",
-      "type": "anime",
-      "title": "Anime baru: Aki-Sora",
-      "body": "Aki-Sora sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aki-sora-sub-indo",
-      "ts": 1797735335748,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjdkMDFhMzg0OGYyMWFkYWI2YTM2NzguanBn&s=y01e58ZyUZtutQCFh0qsKB-bRLDKeeds",
       "tag": "Anime baru"
     }
   ],
