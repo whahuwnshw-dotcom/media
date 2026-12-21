@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "33c1c83622",
+      "type": "anime",
+      "title": "Anime baru: Last Exile",
+      "body": "Last Exile sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/last-exile-sub-indo",
+      "ts": 1797896135709,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGFkNzQyZjE3MmRjOWJlNjY4NTBiNjUud2VicA&s=I-eJfVPX350wE0Nv0WxlhHexrVKu5bqQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1be4ca0d7a",
       "type": "anime",
       "title": "Anime baru: Shoujo Shuumatsu Ryokou",
@@ -5086,17 +5096,6 @@
       "ts": 1797785138497,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZGRhNGEyMzkzMzk3ZGQwZTA3ZDBkYTgyY2U3MjEwZGQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "1f49f58b07",
-      "type": "anime",
-      "title": "Anime baru: Dragon Ball Super: Beerus",
-      "body": "Dragon Ball Super: Beerus Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2783",
-      "ts": 1797784844292,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
