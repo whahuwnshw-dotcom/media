@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fdfd255bce",
+      "type": "anime",
+      "title": "Baru tayang: Mahou no Shimai Lulutto Lilly Part 2",
+      "body": "Mahou no Shimai Lulutto Lilly Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6647",
+      "ts": 1797835840437,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvN2QyNmUxM2MyMDQ1ZTczMGJjMDVlODBlMGJiMDY5ZTEuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e1888e0a09",
       "type": "anime",
       "title": "Anime baru: Flying Witch Petit Special",
@@ -5068,16 +5078,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1789877789243-gehkqnxc.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 5"
-    },
-    {
-      "id": "6d82e2c42a",
-      "type": "anime",
-      "title": "Anime baru: Gall Force 3: Stardust War",
-      "body": "Gall Force 3: Stardust War sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gall-force-3-stardust-war-ova-sub-indo",
-      "ts": 1797732047442,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMGNhMGI0NmI4Mjk5ODJmYjEzODVkY2Qud2VicA&s=WDjAoPwI6lDlq5etC2LcfqOzJ2ksWTm7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
