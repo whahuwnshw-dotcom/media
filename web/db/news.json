@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8978c90c4",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam AGE",
+      "body": "Kidou Senshi Gundam AGE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-age-sub-indo",
+      "ts": 1797875444605,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NjY3MjIwYzhhZmU2YjI4MzE4NTY0NjUud2VicA&s=RLvj444jFWDv663q9hUQ5rORfC8Og2ud",
+      "tag": "Anime baru"
+    },
+    {
       "id": "524cc109a4",
       "type": "anime",
       "title": "Anime baru: MAGICAL GIRL RAISING PROJECT restart",
@@ -5095,16 +5105,6 @@
       "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
       "ts": 1797771335646,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b27a52d5a1",
-      "type": "anime",
-      "title": "Anime baru: Saezuru Tori wa Habatakanai: Don't stay gold",
-      "body": "Saezuru Tori wa Habatakanai: Don't stay gold sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saezuru-tori-wa-habatakanai-don-t-stay-gold-ova-sub-indo",
-      "ts": 1797771038203,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Njg2MWVkOTRjYjFjMjU2N2E0ODYxMWUud2VicA&s=3q0h3bkpy6c_b95QkxnFOTjjGevbg-zd",
       "tag": "Anime baru"
     }
   ],
