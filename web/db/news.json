@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "aec2ee63ca",
+      "type": "drama",
+      "title": "Drama baru: World Dice Tour Season 4 Episode 9",
+      "body": "World Dice Tour Season 4 Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.world-dice-tour-season-4",
+      "ts": 1797827137501,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795007879-2839-y6WmJB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 9"
+    },
+    {
       "id": "2b26d4d175",
       "type": "anime",
       "title": "Anime baru: HUNTER×HUNTER Pilot-ban",
@@ -5077,17 +5088,6 @@
       "ts": 1797724541285,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTI5NGVmOWI4YjA1NTljZjU0YzViZGEud2VicA&s=nL5JGGzOy2Me-Pp9fHnLLlN1WhkMBKne",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3125f06f74",
-      "type": "donghua",
-      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
-      "body": "Yong Sheng: Qizhuang Shanhe Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3703",
-      "ts": 1797724240788,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
