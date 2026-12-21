@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fd5b775b80",
+      "type": "anime",
+      "title": "Anime baru: Issho ni Training: TRAINING WITH HINAKO",
+      "body": "Issho ni Training: TRAINING WITH HINAKO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/issho-ni-training-training-with-hinako-ova-sub-indo",
+      "ts": 1797824438296,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2VhMWY4ZGM4M2FjZTRjNjliY2VkNTkud2VicA&s=yK0sU0L9u_eE48303Y4XWGPWXNG2gEW8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d94776492c",
       "type": "anime",
       "title": "Anime baru: Hana to Shounen",
@@ -5076,17 +5086,6 @@
       "ts": 1797722437855,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjU1N2ZhNTlhMzA1OTdiYjU1MGIxZDQud2VicA&s=n9nEaU1cEQeFRHQtx7b-8xduzXMY1zMc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f74c03379e",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797722146548,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
