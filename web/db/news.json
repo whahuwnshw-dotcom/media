@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8573288bec",
+      "type": "anime",
+      "title": "Anime baru: Hanyou no Yashahime",
+      "body": "Hanyou no Yashahime sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanyou-no-yashahime-sub-indo",
+      "ts": 1797890735778,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDJmOTAyZTYxMTZjMDVmOGIyNTU0MjAucG5n&s=h6R3bUQpFfpCYc90uVRj6Ql4OoEJ6zIP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c67d049f74",
       "type": "anime",
       "title": "Anime baru: Toaru Kagaku no Railgun",
@@ -5088,16 +5098,6 @@
       "ts": 1797780651460,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTQyNi0wbkJnVFY5QnJjSm4uanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "650a739245",
-      "type": "komik",
-      "title": "Komik baru: Stand-in Hero",
-      "body": "Stand-in Hero sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/stand-in-hero",
-      "ts": 1797780649816,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU3Vic3RpdHV0ZS1IZXJvLTIyMHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
