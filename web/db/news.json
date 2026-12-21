@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a9de2ed5d",
+      "type": "anime",
+      "title": "Anime baru: Dr. STONE: SCIENCE FUTURE Part 3",
+      "body": "Dr. STONE: SCIENCE FUTURE Part 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dr-stone-science-future-part-3-sub-indo",
+      "ts": 1797893443334,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzZjOTU2MTE3MjZlMmFhZWZhN2IyY2YuanBn&s=NEuq2LDx8vTseW5SqBgn_rRqHDi67bSr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54b7f87176",
       "type": "anime",
       "title": "Anime baru: Souten Kouro",
@@ -5088,16 +5098,6 @@
       "ts": 1797782453095,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzdhNTkyYWNjOWRjZGM0NzU1YzA2ZTcud2VicA&s=3fkkm94JZ998TT0AudhcP6BZZiElsRoJ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3140b6ba05",
-      "type": "anime",
-      "title": "Baru tayang: Wan Jie Du Zun",
-      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6171",
-      "ts": 1797782451281,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
