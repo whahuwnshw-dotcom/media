@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa9cb1b3fa",
+      "type": "anime",
+      "title": "Anime baru: Mahoutsukai no Yome",
+      "body": "Mahoutsukai no Yome sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
+      "ts": 1797892540037,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=KjgMg1rFQL7OwF0_4CWoqxt__FDmBdvp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8c74c89455",
       "type": "anime",
       "title": "Anime baru: Uchuu Senkan Yamato 2",
@@ -5088,16 +5098,6 @@
       "ts": 1797782136486,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWI4ZTcyMTg1NDdmM2M3YzIwNzBmZjk5ODBlNTUwOWIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "6b8063eb3d",
-      "type": "anime",
-      "title": "Anime baru: Kishin Houkou Demonbane",
-      "body": "Kishin Houkou Demonbane sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kishin-houkou-demonbane-ova-sub-indo",
-      "ts": 1797781837377,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTE1OWViYjAyODAxYTZmN2I2NmRiYTMud2VicA&s=L-rD7a89MOzLeOS-eHWippp9M4DAx-1d",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
