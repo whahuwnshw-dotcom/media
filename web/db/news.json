@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "28fe293b6e",
+      "type": "anime",
+      "title": "Anime baru: 1-Pound no Fukuin",
+      "body": "1-Pound no Fukuin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/1-pound-no-fukuin-ova-sub-indo",
+      "ts": 1797855344529,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGI3YzQ0MzBlOWE1NTdlNTcwNmExOWEud2VicA&s=DT9T6ZzD7VpKK7WEyi_uF8tS47KKx3qn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1da90e9df",
       "type": "komik",
       "title": "Komik baru: Beast Tamer Evolution",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/gokukoku-no-brynhildr-ova-sub-indo",
       "ts": 1797751535505,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWI5YTZiODViZWZiYTdjOWMxYzg3YTMud2VicA&s=yjyIJdk3ZzU0omNtlSNdPKwtEPmLi50m",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2ac572dda9",
-      "type": "anime",
-      "title": "Anime baru: Btooom!: Bakusatsu Digest",
-      "body": "Btooom!: Bakusatsu Digest sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/btooom-bakusatsu-digest-sub-indo",
-      "ts": 1797750938235,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODE2YTZlMTVlMTQ5ZDU4YmFkNmY0MWQud2VicA&s=vEPQe4QV-4RA-j1w3xedHEOHyumR1cFz",
       "tag": "Anime baru"
     }
   ],
