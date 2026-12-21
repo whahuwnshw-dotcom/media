@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "33807b5a9a",
+      "type": "anime",
+      "title": "Anime baru: Kanamewo",
+      "body": "Kanamewo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanamewo-ona-sub-indo",
+      "ts": 1797822335514,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY1NGE2NzMxNzljMzJmNTI1ZGQ4Mzcud2VicA&s=zRooZZtm8kTWFvEAd2adAXrR0FRMVauT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "17328478a7",
       "type": "anime",
       "title": "Anime baru: Hell Target",
@@ -5078,17 +5088,6 @@
       "ts": 1797721538363,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWQ5NWNjMmY4YzE1MmVkYTZhZjYyZjIud2VicA&s=AH2yBwKxozJ9c7nPKmHswaQfpWv0Gr6b",
       "tag": "Anime baru"
-    },
-    {
-      "id": "dbb5b75391",
-      "type": "anime",
-      "title": "Baru tayang: #Zombie Sagashitemasu",
-      "body": "#Zombie Sagashitemasu Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2944",
-      "ts": 1797721254285,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
