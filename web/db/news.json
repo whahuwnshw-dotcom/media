@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "da335b1638",
+      "type": "anime",
+      "title": "Anime baru: Phi Brain: Kami no Puzzle",
+      "body": "Phi Brain: Kami no Puzzle sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/phi-brain-kami-no-puzzle-sub-indo",
+      "ts": 1797878445857,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWY0ZDkxZDRmMTE1NTc3MTBiMjA0ZTcucG5n&s=1IpbMOXh7kArpFdNQpZIKGsBobBz-qeV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75b66211ab",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam",
@@ -5095,16 +5105,6 @@
       "ts": 1797775247004,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZDViOWNlODc0ODIwZGZhYmY2OWVjY2Uud2VicA&s=XmOZWsiaEPKNO5N3bKdAQYImrxLPDWqR",
       "tag": "Anime baru"
-    },
-    {
-      "id": "68f7d854c9",
-      "type": "anime",
-      "title": "Baru tayang: Guangyin Zhi Wai 2",
-      "body": "Guangyin Zhi Wai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6574",
-      "ts": 1797775245232,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
