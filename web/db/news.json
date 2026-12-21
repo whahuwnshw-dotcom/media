@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ab09cc8eb",
+      "type": "anime",
+      "title": "Anime baru: Shinzou Ningen Casshern",
+      "body": "Shinzou Ningen Casshern sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinzou-ningen-casshern-sub-indo",
+      "ts": 1797883838563,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODgyYmIzYTVmM2FjYTU4MTQ4MTRkZDQud2VicA&s=VzCSftfjGbFMJhMzV8wU1NOz5m3TU2ty",
+      "tag": "Anime baru"
+    },
+    {
       "id": "48af20c65a",
       "type": "anime",
       "title": "Anime baru: Kyoukai no Rinne 3",
@@ -5094,16 +5104,6 @@
       "ts": 1797778537367,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NWRmODYxMjE5Nzg3NjFkZjhlM2UzNTEud2VicA&s=L1BycAjRd4slZepQC2b-runFCUIEpYd8",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1eca5d7f75",
-      "type": "anime",
-      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6610",
-      "ts": 1797778535614,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNzJmZWJjNzNmMDc0OWJmMzYyNzVmODU2ZTdjMDdlYTAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
