@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2fc6e6b96a",
+      "type": "anime",
+      "title": "Anime baru: Karuizawa Syndrome",
+      "body": "Karuizawa Syndrome sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karuizawa-syndrome-ova-sub-indo",
+      "ts": 1797816037264,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDQ1YjFhNjgwNDg5MDFiMjI1ZGVhNTUud2VicA&s=UlYebnVmulqVtm1a6shu7u_QpgyisUtT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "784a5c4e22",
       "type": "anime",
       "title": "Anime baru: Miss Monochrome: MANAGER",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/final-fantasy-ova-sub-indo",
       "ts": 1797719445675,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU4Nzg0YWNmMTk0NDM4YmIzYTgzYjYud2VicA&s=rGGSJbWu1hu4FT2zA5oAI5AbkyVCUTlG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a9e2fb09cf",
-      "type": "anime",
-      "title": "Anime baru: Yuan Long",
-      "body": "Yuan Long sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
-      "ts": 1797719443944,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=EA9fiivmG6kHU6rF3WhNIn9k2kq4xlI7",
       "tag": "Anime baru"
     }
   ],
