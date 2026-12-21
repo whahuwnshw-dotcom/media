@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "009fd75ac0",
+      "type": "anime",
+      "title": "Anime baru: Haiyoru! Nyaruani: Remember My Love(craft-sensei) Special",
+      "body": "Haiyoru! Nyaruani: Remember My Love(craft-sensei) Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haiyoru-nyaruani-remember-my-love-craft-sensei-special-sub-indo",
+      "ts": 1797828936263,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDVjNjQ4MGM5YTQyMzUyMDhlZDM0ZWMud2VicA&s=nnRaNcz2NJmvRquxSw6jNH3yX_p7r-3p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61a02e8728",
       "type": "anime",
       "title": "Anime baru: Greed",
@@ -5079,17 +5089,6 @@
       "ts": 1797726037994,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2JmNjQ1MTM5ZGM2NjJiMDQ2MDZlYTUuanBn&s=KzOlue9_b9nGRMF_q-zot-7aH59W5DoU",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2d7bfc9eba",
-      "type": "donghua",
-      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
-      "body": "Yong Sheng: Qizhuang Shanhe Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3703",
-      "ts": 1797725748913,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
