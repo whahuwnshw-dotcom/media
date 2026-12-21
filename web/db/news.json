@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b1e73468c",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Ghoul",
+      "body": "Tokyo Ghoul sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
+      "ts": 1797894938117,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "18c3974763",
       "type": "anime",
       "title": "Anime baru: Kyoukaisenjou no Horizon",
@@ -5086,16 +5096,6 @@
       "href": "/anime/renegade-immortal-f7cdsg",
       "ts": 1797783935180,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY1My0xd0hiQ1Z2QUJHT3IucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "095104c174",
-      "type": "anime",
-      "title": "Anime baru: KICKS AND PUNK",
-      "body": "KICKS AND PUNK sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kicks-and-punk-ona-sub-indo",
-      "ts": 1797783639079,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2IyNTM0NjkxNGE3Njc4ZDNkYTY5NGEud2VicA&s=p48mKPkHww_waM1Rq7YkrukvAX9MdO7f",
       "tag": "Anime baru"
     }
   ],
