@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "95d6de0d03",
+      "type": "drama",
+      "title": "Drama baru: Hari cerai aku ambil alih grup",
+      "body": "Hari cerai aku ambil alih grup Episode 139 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7706233220282569735",
+      "ts": 1797853244217,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/9e94bfd23ab840cc9fb995375f06c45a~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a1f151c7&x-expires=1797937200&x-signature=jRaVDLXvghCckcXFuxxNMi2dvXA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 139"
+    },
+    {
       "id": "16d4263863",
       "type": "anime",
       "title": "Anime baru: Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
@@ -5074,16 +5085,6 @@
       "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
       "ts": 1797747338312,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "13eb1b1519",
-      "type": "anime",
-      "title": "Anime baru: Inuki Kanako Zekkyou Collection: Gakkou ga Kowai!",
-      "body": "Inuki Kanako Zekkyou Collection: Gakkou ga Kowai! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/inuki-kanako-zekkyou-collection-gakkou-ga-kowai-ova-sub-indo",
-      "ts": 1797747041758,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjI2OGExNTkyMjFhNTc5Y2JkMWJmMDgud2VicA&s=cxsiL3mDuftIVE5TEx1mERCdppdNX7s2",
       "tag": "Anime baru"
     }
   ],
