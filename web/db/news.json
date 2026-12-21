@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "21a3542218",
+      "type": "anime",
+      "title": "Anime baru: Lupin III: Part II",
+      "body": "Lupin III: Part II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lupin-iii-part-ii-sub-indo",
+      "ts": 1797857140401,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzkyYjc3MzYxZTMxMmJhOGFkNmVkOWYud2VicA&s=M-kLBUUDomsON9YaBpouN22u_F6pmyZF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d1e965028",
       "type": "anime",
       "title": "Baru tayang: Tunshi Xingkong 4th Season",
@@ -5076,16 +5086,6 @@
       "ts": 1797754237718,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4ODgwNy9kNjZkMDgyZC1hNGFjLTRiNjAtOWY2Ny0yNGI2ZjA2M2QyNzcva29taWsta2luaW5hdHRlcnUtaGl0by1nYS1vdG9rby1qeWFuYWthdHRhLTIyNXgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "704ee319dd",
-      "type": "anime",
-      "title": "Anime baru: Kuroshitsuji: Book of Murder",
-      "body": "Kuroshitsuji: Book of Murder sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroshitsuji-book-of-murder-ova-sub-indo",
-      "ts": 1797753941152,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjRlY2ExMDg4ZDI2NGU5NWU0NTczZGEud2VicA&s=gr_r2nTeaJTJMBUEDTbn-3-DCuEsmJN8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
