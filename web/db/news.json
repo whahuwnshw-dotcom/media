@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1dec8919bf",
+      "type": "anime",
+      "title": "Anime baru: Mairimashita! Iruma-kun",
+      "body": "Mairimashita! Iruma-kun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mairimashita-iruma-kun-sub-indo",
+      "ts": 1797889540712,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODE3NjliZTM3OWZkMmIxODFiNWJmOTMuanBn&s=UnsSdxHRSy4U5T4Cmc62MEWXzybMPSSj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dbc70af00b",
       "type": "anime",
       "title": "Anime baru: Ninja Slayer from Animation",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/zichuan-ona-sub-indo",
       "ts": 1797780343205,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b48cb51c4f",
-      "type": "anime",
-      "title": "Anime baru: Hanayaka Nari, Waga Ichizoku: Kinetograph",
-      "body": "Hanayaka Nari, Waga Ichizoku: Kinetograph sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hanayaka-nari-waga-ichizoku-kinetograph-ova-sub-indo",
-      "ts": 1797780341331,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzhlYmE4MzIyNTczYjg2MDgxZTUwODEud2VicA&s=yxp2zQV4ypvvoR6yjWqgw2TEW-ZjGcJx",
       "tag": "Anime baru"
     }
   ],
