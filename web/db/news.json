@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1be4ca0d7a",
+      "type": "anime",
+      "title": "Anime baru: Shoujo Shuumatsu Ryokou",
+      "body": "Shoujo Shuumatsu Ryokou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shoujo-shuumatsu-ryokou-sub-indo",
+      "ts": 1797895847642,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWYxZjllZjgyZmI2YTZhNDM0YTBkZjUucG5n&s=Kg4U-HUnyUoFgsFeLMWdVD5aGn6oiYGy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10a3ba4d56",
       "type": "anime",
       "title": "Anime baru: Kuroko no Basket",
@@ -5087,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "0ab2a35188",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797784842542,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
