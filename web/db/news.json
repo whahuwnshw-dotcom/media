@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "54e4069d76",
+      "type": "drama",
+      "title": "Drama baru: Family Register Episode 99",
+      "body": "Family Register Episode 99 Episode 99 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.family-register",
+      "ts": 1797864339046,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 99"
+    },
+    {
       "id": "3786a11566",
       "type": "anime",
       "title": "Anime baru: Xian Zun Naiba Dang Zhuixu",
@@ -5089,16 +5100,6 @@
       "href": "/anime-indo/n/honoo-no-tenkousei-ova-sub-indo",
       "ts": 1797760535479,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjMxYzRlZmQxMWE2YmEzMTJkMWY3ZDAud2VicA&s=MaMKCVFbRoEJgtFTf8h1RmKtjCeDjgmo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c505bb888f",
-      "type": "anime",
-      "title": "Anime baru: Holy Knight",
-      "body": "Holy Knight sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/holy-knight-ova-sub-indo",
-      "ts": 1797760240379,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2QyMDU4MzI2NGM2YTk5YmRmY2U1Mjkud2VicA&s=yLnJEiWto28Wlx9ic0eWZjRM3SEWkHx-",
       "tag": "Anime baru"
     }
   ],
