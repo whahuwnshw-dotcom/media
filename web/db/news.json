@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6162bbe8cc",
+      "type": "anime",
+      "title": "Baru tayang: TANK CHAIR",
+      "body": "TANK CHAIR Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2958",
+      "ts": 1797811598632,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791155039122-9k9yxcas.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "ebb0a15060",
       "type": "anime",
       "title": "Baru tayang: Ojisan wa Kawaii Mono ga Osuki.",
@@ -5091,17 +5102,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791113899303-kkx9gsvd.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "d2ccaf8e48",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797717651641,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
