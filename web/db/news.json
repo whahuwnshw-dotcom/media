@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dbbbe797c9",
+      "type": "komik",
+      "title": "Komik baru: Second Life of the Trade King",
+      "body": "Second Life of the Trade King sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/second-life-of-the-trade-king",
+      "ts": 1797869741968,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMi83NDgyMTZlNy1jMzA2LTQyNTMtYWNlNi1kZDg4YmVkNmRiYzUva29taWstc2Vjb25kLWxpZmUtb2YtdGhlLXRyYWRlLWtpbmctMjM2eDMwNy5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "76fcdce3b5",
       "type": "anime",
       "title": "Anime baru: JoJo no Kimyou na Bouken (TV)",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
       "ts": 1797766839947,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3566254029",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797766838247,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
       "tag": "Anime baru"
     }
   ],
