@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bff3df02d8",
+      "type": "drama",
+      "title": "Drama baru: Menjual diriku pada Raja Raksasa Es",
+      "body": "Menjual diriku pada Raja Raksasa Es Episode 39 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7716842299313804306",
+      "ts": 1797811593115,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/4069f8eabc0e43f2965238d23ff3806b~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=c0489207&x-expires=1797897600&x-signature=iYRLbtxo%2BzbsyEoi8Ccj1%2FM6%2FfY%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 39"
+    },
+    {
       "id": "ec00816e77",
       "type": "drama",
       "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
@@ -5089,17 +5100,6 @@
       "ts": 1797717648266,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Mzg0MzcwMGEyYzgzNjBkOTE3ZTVkODIud2VicA&s=74WmmITVXML21WmSMzafdsAofXwDwwwD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e3737bab1e",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797717342203,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
