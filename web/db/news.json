@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6367f7fd1f",
+      "type": "komik",
+      "title": "Komik baru: Equation Without Error",
+      "body": "Equation Without Error sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/equation-without-error",
+      "ts": 1797875736264,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstQW4tRXF1YXRpb24tV2l0aG91dC1Xcm9uZy1BbnN3ZXJzLTIzNngzMDQucG5n",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c8978c90c4",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam AGE",
@@ -5095,16 +5105,6 @@
       "href": "/anime-indo/n/quiz-magic-academy-the-original-animation-ova-sub-indo",
       "ts": 1797771645343,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODg0NzZiYjc1Zjc3ZTg3ODhlYTMzNzkud2VicA&s=HBZVWec2ibmOEns0tXDXdh0GPVwA2SDv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e097be5af",
-      "type": "anime",
-      "title": "Anime baru: Zuihou De Zhaohuan Shi",
-      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
-      "ts": 1797771335646,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
       "tag": "Anime baru"
     }
   ],
