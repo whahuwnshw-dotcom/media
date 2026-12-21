@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "adba127e1c",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797837338716,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a6efdd8a75",
       "type": "anime",
       "title": "Anime baru: Eureka Seven AO: Jungfrau no Hanabana-tachi",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/ephemere-ona-sub-indo",
       "ts": 1797733240219,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2U5YzJiMzk1YWRjNWViNDA1Yzc1ODAud2VicA&s=lT_UNlRADynS9xYJVDZwGmtEPgJ_S9nd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "92e8f5d251",
-      "type": "anime",
-      "title": "Anime baru: Shizukanaru Don: Yakuza Side Story",
-      "body": "Shizukanaru Don: Yakuza Side Story sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shizukanaru-don-yakuza-side-story-ova-sub-indo",
-      "ts": 1797732938329,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGFiOGJmZmQ1MTExZTAzNzQzNTgyM2Iud2VicA&s=sGjTS2SioL8_OmAD_dDfiQ2nUhooJnv0",
       "tag": "Anime baru"
     }
   ],
