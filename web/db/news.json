@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54f60fd18e",
+      "type": "anime",
+      "title": "Anime baru: Oreca Battle",
+      "body": "Oreca Battle sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/oreca-battle-sub-indo",
+      "ts": 1797874536299,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMWZiN2Q5MDYxYjQ5ODIzYzE4OGNmOWIud2VicA&s=wCuZK3V-UQg63QcjXQ50B8xE30hcJVzG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "db47899492",
       "type": "anime",
       "title": "Anime baru: HUGtto! Precure",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/shinsei-galverse-ona-sub-indo",
       "ts": 1797770438332,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjY4MDg5OWZkNzQ0ODEzNDY3ZjM2NGIud2VicA&s=jwM0dWKMGrsINJoBDxPEut7D8r1tTtf1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1f92bcf934",
-      "type": "anime",
-      "title": "Anime baru: Zichuan: Yincang Hudong Ju",
-      "body": "Zichuan: Yincang Hudong Ju sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-yincang-hudong-ju-ona-sub-indo",
-      "ts": 1797770137536,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzk5NjZmNjhhZTBlMDA1NzQyNGNhNTkud2VicA&s=JBkOYGGvECUQOBqSRRKu6--OyBKAcn1e",
       "tag": "Anime baru"
     }
   ],
