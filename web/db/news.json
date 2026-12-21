@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "adb2668003",
+      "type": "komik",
+      "title": "Komik baru: Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
+      "body": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+      "ts": 1797853837783,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzNy8yNGQxODg4OC1jZTg5LTQ5NTctYjNmMi03ZmRiZjg1YzBjN2Mva29taWstZGFpZ2FrdS1kZS1pY2hpYmFuLWthd2FpaS1zZW5wYWktd28tdGFzdWtldGFyYS1ub21pLXRvbW9kYWNoaS1uaS1uYXR0YS1oYW5hc2hpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f94eaeebc0",
       "type": "drama",
       "title": "Drama baru: Dijual ke koboi miskin di hari nikah",
@@ -5077,17 +5087,6 @@
       "ts": 1797749138909,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWRhNzM4ODU3MDgzNWRmN2U1YjE1M2Eud2VicA&s=t6nP-4kRWaui8FJzqGakV1BQ2VXmJ-ZV",
       "tag": "Anime baru"
-    },
-    {
-      "id": "aa5f9554fb",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 24 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797748844791,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
