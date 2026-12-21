@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "628a84cd80",
+      "type": "anime",
+      "title": "Anime baru: Azumanga WEB Daiou",
+      "body": "Azumanga WEB Daiou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/azumanga-web-daiou-ona-sub-indo",
+      "ts": 1797846040544,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNmY1M2MxOTI0MGMzMDg3MWIwNDI4MmYud2VicA&s=26-OE5BSILldsMUzZhpFGTFeBX-Rr0RC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "390c8f6449",
       "type": "drama",
       "title": "Drama baru: Kapten hoki yang benci aku adalah pacar onlineku",
@@ -5068,16 +5078,6 @@
       "body": "Zhengjing Shao Zhu De Xingfu Shenghuo sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/zhengjing-shao-zhu-de-xingfu-shenghuo-ona-sub-indo",
       "ts": 1797741336164,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWY0M2VjZDgzYjM3ODMzNzBiNjlhMjgud2VicA&s=NKWkp6WVnPpSJqBgLhER3kzwxRmgSS2_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0b408c6405",
-      "type": "anime",
-      "title": "Anime baru: Zhengjing Shao Zhu De Xingfu Shenghuo",
-      "body": "Zhengjing Shao Zhu De Xingfu Shenghuo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhengjing-shao-zhu-de-xingfu-shenghuo-ona-sub-indo",
-      "ts": 1797740737138,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWY0M2VjZDgzYjM3ODMzNzBiNjlhMjgud2VicA&s=NKWkp6WVnPpSJqBgLhER3kzwxRmgSS2_",
       "tag": "Anime baru"
     }
