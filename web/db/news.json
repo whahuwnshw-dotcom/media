@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5054d8258e",
+      "type": "drama",
+      "title": "Drama baru: Kebangkitan sisik emas",
+      "body": "Kebangkitan sisik emas Episode 59 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719369660478673921",
+      "ts": 1797820244703,
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=9b0ff748&x-expires=1797904800&x-signature=Bc%2BjMedVk0jqSg8UonI%2BR3xqPTA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 59"
+    },
+    {
       "id": "83c5b1c199",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam UC: episode EX - Hyakunen no Kodoku",
@@ -5081,16 +5092,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 6"
-    },
-    {
-      "id": "874127e098",
-      "type": "anime",
-      "title": "Anime baru: Yuan Long",
-      "body": "Yuan Long sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
-      "ts": 1797720940169,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=EA9fiivmG6kHU6rF3WhNIn9k2kq4xlI7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
