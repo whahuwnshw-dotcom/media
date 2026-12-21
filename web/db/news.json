@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aeb85547f2",
+      "type": "anime",
+      "title": "Anime baru: Akuemon",
+      "body": "Akuemon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/akuemon-ova-sub-indo",
+      "ts": 1797852643943,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjMwN2RiOGI3YjZjODMwMWQ0ZGY5ZjYud2VicA&s=JmUlkeE_5kJ1iuifgb4eKtTMi1ZW4c83",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a4e04cbd1",
       "type": "anime",
       "title": "Anime baru: Tantei Gakuen Q",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
       "ts": 1797746135389,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c63c222247",
-      "type": "anime",
-      "title": "Anime baru: CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen",
-      "body": "CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/clannad-mou-hitotsu-no-sekai-tomoyo-hen-ova-sub-indo",
-      "ts": 1797745838610,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MmZkOTI3YmZkMWQ0YjEzMDM1ZTc3Mzcud2VicA&s=ACSzFPGFBKT_srUMHQVY8ozOHV2_r8CB",
       "tag": "Anime baru"
     }
   ],
