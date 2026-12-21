@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b69b87719",
+      "type": "anime",
+      "title": "Anime baru: Urusei Yatsura",
+      "body": "Urusei Yatsura sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/urusei-yatsura-sub-indo",
+      "ts": 1797855942151,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTdiYjViMTU0N2I2MGEwZmYyODMxNGMud2VicA&s=DKJukfcOQlGBXFyW50GiR35UBunhkImO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "33934ab31d",
       "type": "komik",
       "title": "Komik baru: The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
@@ -5076,16 +5086,6 @@
       "ts": 1797753645924,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MTYxNS9lYWRkYTA1Zi1mMzA4LTQ1YzYtYmZmOC1mNzgwYWJkNTY4MzMva29taWsta29zaGFrdS1uby10c3VraWJpdG8tb3NzYW4teW9uYW9zaGktdGFiaS1kZS1oYXJlbS10by1uYXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7914ea0535",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi SD Gundam Mk-II",
-      "body": "Kidou Senshi SD Gundam Mk-II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-sd-gundam-mk-ii-ova-sub-indo",
-      "ts": 1797753037233,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOTg0MDZiNzdjNjc3YjkxZjg0ZmQ5MjAud2VicA&s=EDfGbTV9Sb1UqRH8puXjXbIjn09pFBCE",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
