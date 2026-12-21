@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d208162bba",
+      "type": "komik",
+      "title": "Komik baru: Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
+      "body": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+      "ts": 1797853250888,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzNy8yNGQxODg4OC1jZTg5LTQ5NTctYjNmMi03ZmRiZjg1YzBjN2Mva29taWstZGFpZ2FrdS1kZS1pY2hpYmFuLWthd2FpaS1zZW5wYWktd28tdGFzdWtldGFyYS1ub21pLXRvbW9kYWNoaS1uaS1uYXR0YS1oYW5hc2hpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "203d3d10d8",
       "type": "komik",
       "title": "Komik baru: The Assassin Hero’s Astra Path",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/jewelpet-attack-chance-ona-sub-indo",
       "ts": 1797747939229,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTBiOGIzNTZlMzBkZDliMmI4YTBiY2Mud2VicA&s=m6_Emx1dmSXW0nCT21VhSjShjSA8l25H",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4313a706c0",
-      "type": "anime",
-      "title": "Anime baru: Zhu Xian: Zuizhong Ji",
-      "body": "Zhu Xian: Zuizhong Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
-      "ts": 1797747936166,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
       "tag": "Anime baru"
     }
   ],
