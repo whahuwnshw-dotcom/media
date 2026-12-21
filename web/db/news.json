@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65aff538c4",
+      "type": "anime",
+      "title": "Anime baru: Inazuma Eleven",
+      "body": "Inazuma Eleven sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inazuma-eleven-sub-indo",
+      "ts": 1797833745575,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWE5YzFlYmQ4YjBhODA0NjA4MWU3YzgucG5n&s=n9bJ-sH7FzDMAg0NUobovf-638G8sf73",
+      "tag": "Anime baru"
+    },
+    {
       "id": "968694fccc",
       "type": "anime",
       "title": "Anime baru: Full Metal Panic! The Second Raid: Zenyasai - Scene 00",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/yishi-du-zun-season-2-ona-sub-indo",
       "ts": 1797729942811,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ1MzlhYmY4ZTZlMGZhMDAxMWJhNjYud2VicA&s=2PKE17wBcby04KMVz4_Wiek-kAJvQ_4E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f78ec0a84c",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam 0083: Stardust Memory - Uchuu no Kagerou",
-      "body": "Kidou Senshi Gundam 0083: Stardust Memory - Uchuu no Kagerou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-0083-stardust-memory-uchuu-no-kagerou-special-sub-indo",
-      "ts": 1797729637287,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjczMDlkNDljOGRkMGMyOGNmODU2MGEud2VicA&s=cWNkVAGfNKdFSbJ0QcVxt8XUgN9QvwGO",
       "tag": "Anime baru"
     }
   ],
