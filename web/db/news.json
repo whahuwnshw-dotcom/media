@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8bc19d55f0",
+      "type": "drama",
+      "title": "Drama baru: Hari cerai aku ambil alih grup",
+      "body": "Hari cerai aku ambil alih grup Episode 139 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7706233220282569735",
+      "ts": 1797853254326,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/9e94bfd23ab840cc9fb995375f06c45a~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a1f151c7&x-expires=1797937200&x-signature=jRaVDLXvghCckcXFuxxNMi2dvXA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 139"
+    },
+    {
       "id": "c7426666ea",
       "type": "anime",
       "title": "Anime baru: Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
@@ -5077,16 +5088,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 22"
-    },
-    {
-      "id": "9a08160a48",
-      "type": "anime",
-      "title": "Anime baru: Hiyokoi",
-      "body": "Hiyokoi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hiyokoi-special-sub-indo",
-      "ts": 1797748535623,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTU4MTcwYjk3NmIyNDIyNWY2NDE2MzQud2VicA&s=52cPizLTJiBfHlmw5kapN36Ro8nP3K3m",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
