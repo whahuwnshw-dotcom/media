@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fa607df544",
+      "type": "drama",
+      "title": "Drama baru: Kebangkitan sisik emas",
+      "body": "Kebangkitan sisik emas Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719369660478673921",
+      "ts": 1797896438124,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=3be75ad5&x-expires=1797980400&x-signature=Du1tq084jBC%2FW25P9e8GM9pkAiY%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "4643772f79",
       "type": "anime",
       "title": "Anime baru: K: RETURN OF KINGS",
@@ -5085,16 +5096,6 @@
       "href": "/anime-indo/n/idol-fight-suchie-pai-2-ova-sub-indo",
       "ts": 1797785735808,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTZjYTRkZTE5ODc2MDA1NmNmOWM3ZWUud2VicA&s=Y_4QGUOUCceW71MUTmgxncBZVogalkQX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c78b90e879",
-      "type": "anime",
-      "title": "Anime baru: Juuza Engi: Engetsu Sangokuden - Gaiden Youzhou Genya",
-      "body": "Juuza Engi: Engetsu Sangokuden - Gaiden Youzhou Genya sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/juuza-engi-engetsu-sangokuden-gaiden-youzhou-genya-ova-sub-indo",
-      "ts": 1797785439892,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2MzNzkyMmM5YjBhODJmZDkwNmQwYTUud2VicA&s=ydR2o4wPycKnx8GtUm_nS7kKPfiJJQQz",
       "tag": "Anime baru"
     }
   ],
