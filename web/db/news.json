@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e5d96f9f13",
+      "type": "anime",
+      "title": "Anime baru: Pocket Monsters (2019)",
+      "body": "Pocket Monsters (2019) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pocket-monsters-2019-sub-indo",
+      "ts": 1797858644762,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Njk0NDVjZjdlNTAxMDMwOWNmNGUyZWYud2VicA&s=UPGh62hp8FjygHwHZFx17r_hPoKNUi1Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5bc161c66e",
       "type": "anime",
       "title": "Anime baru: So What's Wrong with Getting Reborn as a Goblin?",
@@ -5078,16 +5088,6 @@
       "href": "/komik/zeros-rite-the-vengeance-contractor",
       "ts": 1797755445381,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA2OS85ZTEzMGUyZC1mMjE1LTQxZjMtYTNmMy0wYzdhZjYxN2I2NTYva29taWstemVyb3Mtcml0ZS10aGUtdmVuZ2VhbmNlLWNvbnRyYWN0b3ItMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "60be5d165b",
-      "type": "komik",
-      "title": "Komik baru: Yotaka-kun Chi no Rokushimai",
-      "body": "Yotaka-kun Chi no Rokushimai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/yotaka-kun-chi-no-rokushimai",
-      "ts": 1797755443733,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3MS9iODkwM2E0Ni0yMzIxLTQwN2EtOTRhZi1kYmRiMzYyNzVhZGMva29taWsteW90YWthLWt1bi1jaGktbm8tcm9rdXNoaW1haS0yMzZ4MTI0LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
