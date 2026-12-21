@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1797858749290,
+      "ip": "103.120.170.101",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "video",
+        "ref": "https://komik2-ten.vercel.app/donghua/x/330/43794",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
+        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+        "cty": "ID",
+        "city": "Cikarang",
+        "xff": "103.120.170.101"
+      }
+    },
+    {
       "t": 1797858745372,
       "ip": "103.120.170.101",
       "dev": "0f1f794230475f121d6d06fa8c4577e8",
@@ -9935,38 +9965,6 @@
         "cty": "US",
         "city": "San Jose",
         "xff": "54.183.149.156"
-      }
-    },
-    {
-      "t": 1797811691678,
-      "ip": "13.57.148.235",
-      "dev": "b703d53b6e1eef6db7a9d9ac220dbdc1",
-      "site": "komik2-bfhc7p17a-branpedias-projects-878fde53.vercel.app",
-      "path": "/api/auth/handshake",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "POST",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "org": "https://komik2-bfhc7p17a-branpedias-projects-878fde53.vercel.app",
-        "ref": "https://komik2-bfhc7p17a-branpedias-projects-878fde53.vercel.app/",
-        "ver": "2",
-        "dv": "b703d53b…(32)",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
-        "cty": "US",
-        "city": "San Jose",
-        "xff": "13.57.148.235"
       }
     }
   ],
