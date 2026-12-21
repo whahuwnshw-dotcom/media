@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57458522b1",
+      "type": "anime",
+      "title": "Anime baru: Oishinbo",
+      "body": "Oishinbo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/oishinbo-sub-indo",
+      "ts": 1797865537868,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjRlN2FjMGE0ZDdmOTcwOTY1NzA5MDAud2VicA&s=yKdB133kECBSy1LtN2vTkbnDme269y1M",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97e3e43827",
       "type": "anime",
       "title": "Baru tayang: Psyren",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/zichuan-ona-sub-indo",
       "ts": 1797762647330,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "88c78065bb",
-      "type": "anime",
-      "title": "Anime baru: Koiko no Mainichi",
-      "body": "Koiko no Mainichi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koiko-no-mainichi-ova-sub-indo",
-      "ts": 1797762644087,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2YzODAxMjY2NzEwM2Y2OWUwMzRkZDcud2VicA&s=ztJVLoERZ7uGVeMxeChCkfeLAYMUaaTx",
       "tag": "Anime baru"
     }
   ],
