@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c12f8136ba",
+      "type": "anime",
+      "title": "Anime baru: Vampire Miyu (TV)",
+      "body": "Vampire Miyu (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-miyu-tv-sub-indo",
+      "ts": 1797891640205,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDY3NWUyMWMzN2YxOTM3NzY3N2I5NjAud2VicA&s=Fuw-zO08fb4lgE9qgnw_5-gwG-ZAlyrl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8968fa330a",
       "type": "anime",
       "title": "Anime baru: Rockman.EXE Beast+",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/kenritsu-chikyuu-boueigun-ova-sub-indo",
       "ts": 1797780935771,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2VjYWRjMDcxNWI3ZDcxZTIyMzcyYWEud2VicA&s=DvHDxAuWQBULfgj74myCNxTZ7XgmrMsq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e812a90f91",
-      "type": "anime",
-      "title": "Anime baru: Kiss wa Me ni Shite",
-      "body": "Kiss wa Me ni Shite sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kiss-wa-me-ni-shite-ova-sub-indo",
-      "ts": 1797780654899,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjlmMGIxMTgxNzRlNDdiOTg4NjcwZDIud2VicA&s=rADGvcLIspOfWJ6zHe_iX1d0bXRlygrM",
       "tag": "Anime baru"
     }
   ],
