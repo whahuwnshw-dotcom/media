@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2241cc1efe",
+      "type": "anime",
+      "title": "Baru tayang: Tensei Goblin dakedo Shitsumon Aru?",
+      "body": "Tensei Goblin dakedo Shitsumon Aru? Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2967",
+      "ts": 1797858049756,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791256445439-3wl5xl6s.png",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "3d6eb64ab0",
       "type": "anime",
       "title": "Anime baru: Kindaichi Shounen no Jikenbo (TV)",
@@ -5076,16 +5087,6 @@
       "ts": 1797754544520,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4OTEyMy0wc2VjWEVMSWhrSVcuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "835e72ec37",
-      "type": "komik",
-      "title": "Komik baru: Mermaid Trap",
-      "body": "Mermaid Trap sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/mermaid-trap",
-      "ts": 1797754542690,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2OTM3Ny9mNTQ0ZTI2ZC03ZTg2LTQyNzctOTY4Zi05MzFiNmYyMGZiMWYva29taWstbWVybWFpZC10cmFwLTIxOXgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
