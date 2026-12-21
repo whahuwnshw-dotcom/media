@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7fb69467fb",
+      "type": "donghua",
+      "title": "Donghua baru: Yi Zhan Cangqiong",
+      "body": "Yi Zhan Cangqiong Episode 22 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3203",
+      "ts": 1797859247219,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 22"
+    },
+    {
       "id": "9ceae1f4dd",
       "type": "anime",
       "title": "Baru tayang: Tensei Goblin dakedo Shitsumon Aru?",
@@ -5079,16 +5090,6 @@
       "ts": 1797755735593,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3NS8xNjY5NjcyNy02ZTNlLTQ3NjYtYTY3ZC0xMWM1OGNkYmNiNDIva29taWstdGhlLWZsYXdlZC1rbmlnaHQtcmV0dXJucy13aXRoLXRoZS1wb3dlci1vZi10aGUtcGhvZW5peC0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "67f31d6ece",
-      "type": "anime",
-      "title": "Anime baru: Zhui Xu 2nd Season",
-      "body": "Zhui Xu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
-      "ts": 1797755448859,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
