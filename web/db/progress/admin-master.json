@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+    "scope": "comic",
+    "key": "daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+    "ep": "",
+    "chapter": "daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi-chapter-1",
+    "page": 6,
+    "off": 0.41,
+    "time": 0,
+    "duration": 0,
+    "label": "Komik\n              Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi Chapter 1",
+    "href": "/chapter/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi-chapter-1?comic=daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+    "chs": "{\"daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi-chapter-1\":[6,41,1797853828465]}",
+    "updatedAt": 1797853830407
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2911|35346",
     "scope": "video",
     "key": "n3-2911",
