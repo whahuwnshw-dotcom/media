@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f7586f6c94",
+      "type": "komik",
+      "title": "Komik baru: Invincible Mumu",
+      "body": "Invincible Mumu Chapter 11 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/invincible-mumu?src=komikstation",
+      "ts": 1797811574362,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Invincible-Mumu-212x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 11"
+    },
+    {
       "id": "83460e7818",
       "type": "komik",
       "title": "Komik baru: The Necromancer Family’s Young Heir",
@@ -5090,17 +5101,6 @@
       "ts": 1797716738491,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTk5YTdmNWRlZjlmOWRiMzQ3NjI3MTEud2VicA&s=6tKr_9MtRlQkJCiegeKMBEXaB_UbEQAQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2a5069f06b",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797716442179,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
