@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4eecd9ad19",
+      "type": "anime",
+      "title": "Anime baru: Kimera",
+      "body": "Kimera sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimera-ova-sub-indo",
+      "ts": 1797818735660,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk2MzMxZGNmZTY5OWFlNTNhZDVmYzAud2VicA&s=Uc6jF1DT70jWikkHRBAHbqWyMDpEzfrG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c5b38ce86e",
       "type": "anime",
       "title": "Anime baru: Mahou Tsukai Tai! vs. Shamanic Princess",
@@ -5082,17 +5092,6 @@
       "ts": 1797720639389,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDM4MDVjMDg5ODAwMjFkNDg4NGUxZGEud2VicA&s=AK5dKw_OlTKgK7rEnZOYyKSIdfuMacD3",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9f33df5faf",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 4 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797720344038,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
