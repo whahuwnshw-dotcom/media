@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44116d27f0",
+      "type": "anime",
+      "title": "Anime baru: Shen Wu Tianzun",
+      "body": "Shen Wu Tianzun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shen-wu-tianzun-ona-sub-indo",
+      "ts": 1797861936974,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTZkZjUwOGRkYzkzMTMxZjY2YTJhMmEud2VicA&s=835D73CpnIaM1CmPLu7yvIefz0JaYiBf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f4689a677",
       "type": "donghua",
       "title": "Baru tayang: Renegade Immortal",
@@ -5089,16 +5099,6 @@
       "href": "/anime/aoashi-season-2-w2wfmh",
       "ts": 1797758140306,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5MTc4OC1YQzZGMjRMZFg2YTQuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "caa0cb0e97",
-      "type": "anime",
-      "title": "Anime baru: Ace of the Diamond act II -Second Season-",
-      "body": "Ace of the Diamond act II -Second Season- sudah tersedia, tonton sekarang!",
-      "href": "/anime/ace-of-the-diamond-act-ii-second-season-ntbtfp",
-      "ts": 1797758138418,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1OC1EM0JQSmFxYXdMeFMucG5n",
       "tag": "Anime baru"
     }
   ],
