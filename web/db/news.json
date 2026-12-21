@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef91a6209f",
+      "type": "anime",
+      "title": "Anime baru: Princess Tutu",
+      "body": "Princess Tutu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/princess-tutu-sub-indo",
+      "ts": 1797895239891,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTQ3Yzc2MjM4ZGM0ZGZkMTliZmVlYzYud2VicA&s=Df8o9C3gcqBYV4RAy22zLeA6mT7bAbkB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6c21787067",
       "type": "anime",
       "title": "Anime baru: Yama no Susume",
@@ -5087,16 +5097,6 @@
       "ts": 1797784242578,
       "thumb": "/api/img/aHR0cHM6Ly9pbWFnZS50bWRiLm9yZy90L3AvdzYwMF9hbmRfaDkwMF9mYWNlL3hEOGJDWEdsd0M5OG1GcThtRHlCMTVnclV0cy5qcGc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "470933b502",
-      "type": "anime",
-      "title": "Baru tayang: Dragon Ball Super: Beerus",
-      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6494",
-      "ts": 1797783937010,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
