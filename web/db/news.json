@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "18c3974763",
+      "type": "anime",
+      "title": "Anime baru: Kyoukaisenjou no Horizon",
+      "body": "Kyoukaisenjou no Horizon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyoukaisenjou-no-horizon-sub-indo",
+      "ts": 1797894642548,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YThmZDdiNTI5NDYwNzk4ZDQyYTM4MGIuanBn&s=P-hEBcUNDGTuaZ6Epm_poPAxmwlfIqyE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "49ae31920e",
       "type": "anime",
       "title": "Anime baru: Inuyasha: Kanketsu-hen",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/kicks-and-punk-ona-sub-indo",
       "ts": 1797783639079,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2IyNTM0NjkxNGE3Njc4ZDNkYTY5NGEud2VicA&s=p48mKPkHww_waM1Rq7YkrukvAX9MdO7f",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e2aaf129ed",
-      "type": "anime",
-      "title": "Anime baru: Handsome na Kanojo",
-      "body": "Handsome na Kanojo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/handsome-na-kanojo-ova-sub-indo",
-      "ts": 1797783342749,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZWUxZWNhMDBhMjM5MjY1MzQ1MmY4MGYud2VicA&s=vH2S9woR_6yx9AmXATkl_olHeJM9EODF",
       "tag": "Anime baru"
     }
   ],
