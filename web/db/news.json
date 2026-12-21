@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ea566c7bc",
+      "type": "komik",
+      "title": "Komik baru: The Returned C-Rank Tank Won’t Die!",
+      "body": "The Returned C-Rank Tank Won’t Die! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/807679-the-returned-c-rank-tank-wont-die",
+      "ts": 1797870340888,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1NDk0Ni9kN2Y4YTE3Yy00OWVlLTQxM2YtOTgxMS1lN2I5NDE3NGE4MjMva29taWstdGhlLXJldHVybmVkLWMtcmFuay10YW5rLXdvbnQtZGllLTIxMngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7e4cc943b5",
       "type": "komik",
       "title": "Komik baru: The Third Generation Of Chaebols That Dominate",
@@ -5097,16 +5107,6 @@
       "ts": 1797768046107,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMTExMy83YmJhMmUxMy03MDU4LTQ3M2UtOWIzNy04OGY2MjdlMDJkODYva29taWstanVuam91LWd5YXJ1LXdhLWthbm9qby1qYW5haS1uby1uaS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ee261aaa4f",
-      "type": "anime",
-      "title": "Anime baru: The Supergal",
-      "body": "The Supergal sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-supergal-ova-sub-indo",
-      "ts": 1797767741583,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTk5NzMxYjBmZjE0ZDI2OTcwZGVjZTcud2VicA&s=8tVygTyYtENVto2_HN8g1R0HNDNSTI4P",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
