@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c243faa68a",
+      "type": "komik",
+      "title": "Komik baru: Kuro Neko no Akuyaku Reijou: Saitei Maryoku desu ga, Saikyou no Kenjutsu de Shokoku Man'",
+      "body": "Kuro Neko no Akuyaku Reijou: Saitei Maryoku desu ga, Saikyou no Kenjutsu de Shokoku Man'yuu Shichaimasu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kuro-neko-no-akuyaku-reijou-saitei-maryoku-desu-ga-saikyou-no-kenjutsu-de-shokoku-manyuu-shichaimasu",
+      "ts": 1797869745753,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMwNi9mMjI4OTcyYS1hNDVkLTQ3Y2MtODkxMC01N2JhODBkNGRhNTQva29taWsta3Vyby1uZWtvLW5vLWFrdXlha3UtcmVpam91LXNhaXRlaS1tYXJ5b2t1LWRlc3UtZ2Etc2Fpa3lvdS1uby1rZW5qdXRzdS1kZS1zaG9rb2t1LW1hbnl1dS1zaGljaGFpbWFzdS0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "519ef9c611",
       "type": "komik",
       "title": "Komik baru: One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exa",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/hametsu-no-mars-ova-sub-indo",
       "ts": 1797767324121,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzlkZWJjZGQ0NWU1ZjdmN2E5NDYxNmEud2VicA&s=CYz03S3dk_UeHy_WTOA-uCDc1q15gXSV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d17fbf6745",
-      "type": "anime",
-      "title": "Anime baru: Hand Maid Mai",
-      "body": "Hand Maid Mai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hand-maid-mai-ova-sub-indo",
-      "ts": 1797767137794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDM4YTk0Yjk4MTk0NzEyNmExMGQ5MTkud2VicA&s=CEQSCOE9Y2iuVF0W7OxyeEQzJNUi_IA-",
       "tag": "Anime baru"
     }
   ],
