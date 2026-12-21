@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fe605d09f0",
+      "type": "donghua",
+      "title": "Baru tayang: Lingjing Xingzhe",
+      "body": "Lingjing Xingzhe Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3202",
+      "ts": 1797858055386,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605506061-hlpai0kx.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 3"
+    },
+    {
       "id": "2241cc1efe",
       "type": "anime",
       "title": "Baru tayang: Tensei Goblin dakedo Shitsumon Aru?",
@@ -5076,16 +5087,6 @@
       "href": "/anime-indo/n/kuttsukiboshi-ova-sub-indo",
       "ts": 1797754546241,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGFkYjgxMzlmYjc4ZGYwYTQ0MWQ1MWQud2VicA&s=woZHHuj0oOlLVBi5aATs_BNftl0QAmtv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "248ceaf822",
-      "type": "anime",
-      "title": "Anime baru: Blue Box Season 2",
-      "body": "Blue Box Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/blue-box-season-2-3m552p",
-      "ts": 1797754544520,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4OTEyMy0wc2VjWEVMSWhrSVcuanBn",
       "tag": "Anime baru"
     }
   ],
