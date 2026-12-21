@@ -513,5 +513,19 @@
     "from": "admin-master",
     "text": "@KomikBot hi",
     "at": 1797878495257
+  },
+  {
+    "id": "mxxmfxcsbjx7",
+    "from": "bot-komik",
+    "text": "Maaf, AI-nya sedang tidak bisa dihubungi. Coba lagi sebentar lagi ya. (admin: DeepChat HTTP 500 {\"error\":\"Something went wrong. Please try again.\",\"code\":\"internal_error\"})",
+    "at": 1797878505628,
+    "reply": {
+      "id": "mxxmfpcpfp9s",
+      "from": "admin-master",
+      "text": "@KomikBot hi"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
