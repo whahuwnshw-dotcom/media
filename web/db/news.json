@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5bc161c66e",
+      "type": "anime",
+      "title": "Anime baru: So What's Wrong with Getting Reborn as a Goblin?",
+      "body": "So What's Wrong with Getting Reborn as a Goblin? sudah tersedia, tonton sekarang!",
+      "href": "/anime/so-what-s-wrong-with-getting-reborn-as-a-goblin-5ykheh",
+      "ts": 1797858640905,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTIxOS0zeWhLbFJ4MExYM3AuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "926febedaa",
       "type": "anime",
       "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
@@ -5078,16 +5088,6 @@
       "href": "/komik/yotaka-kun-chi-no-rokushimai",
       "ts": 1797755443733,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3MS9iODkwM2E0Ni0yMzIxLTQwN2EtOTRhZi1kYmRiMzYyNzVhZGMva29taWsteW90YWthLWt1bi1jaGktbm8tcm9rdXNoaW1haS0yMzZ4MTI0LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1124d94625",
-      "type": "komik",
-      "title": "Komik baru: The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
-      "body": "The Troublemaker Daughter of the Grand Duke Wants To Live Alone sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
-      "ts": 1797755441997,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3My9kNzRlNTE0Yi0wOGNjLTQyOTEtOWEwMy1hZDU4MDRjYzk0OWUva29taWstdGhlLXRyb3VibGVtYWtlci1kYXVnaHRlci1vZi10aGUtZ3JhbmQtZHVrZS13YW50cy10by1saXZlLWFsb25lLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
