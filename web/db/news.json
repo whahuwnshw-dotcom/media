@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d9865412ca",
+      "type": "anime",
+      "title": "Anime baru: Poyopoyo Kansatsu Nikki",
+      "body": "Poyopoyo Kansatsu Nikki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/poyopoyo-kansatsu-nikki-sub-indo",
+      "ts": 1797869145270,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YmMzY2NiN2UxNjEyMmU0MDRiYWZlNGIud2VicA&s=HjWdUy46xCeI_CXw8VkPqdyrDKKUtadq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a92a046e63",
       "type": "komik",
       "title": "Komik baru: Tensei Nanmin Shoujo wa Shimin-ken wo 0 Kara Mezashite Hatarakimasu! Part 2",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zichuan-ona-sub-indo",
       "ts": 1797766246528,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cf641de310",
-      "type": "anime",
-      "title": "Anime baru: Ao no Exorcist: Kyoto Fujouou-hen OVA",
-      "body": "Ao no Exorcist: Kyoto Fujouou-hen OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-no-exorcist-kyoto-fujouou-hen-ova-sub-indo",
-      "ts": 1797766244374,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGVkNDdmODE4Nzk2YWUzOTg4ZDFhNDgud2VicA&s=pt6B4V3AHELT-b5ZqnJeKcY5NfPvI_Ge",
       "tag": "Anime baru"
     }
   ],
