@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "951c74ab33",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh! Duel Monsters",
+      "body": "Yu☆Gi☆Oh! Duel Monsters sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-duel-monsters-sub-indo",
+      "ts": 1797856840334,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTkxYTM0NzY1ODczMGU3MjQ2MjhhNDAud2VicA&s=DfiZ0jXryidVND0kuieRnxQbWTJyzFLX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "feeac8dd98",
       "type": "anime",
       "title": "Anime baru: Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -5075,16 +5085,6 @@
       "href": "/komik/399370-disastrous-necromancer",
       "ts": 1797753939471,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDYvS29taWstRGlzYXN0cm91cy1OZWNyb21hbmNlci0yMzZ4MzEzLmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a79a62790e",
-      "type": "komik",
-      "title": "Komik baru: Houkago, Bokura wa Uchuu ni Madou",
-      "body": "Houkago, Bokura wa Uchuu ni Madou sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/houkago-bokura-wa-uchuu-ni-madou",
-      "ts": 1797753937796,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1MTk1NS82ZGNiMWM2MS02NmUyLTQ4MzYtOGI1OC1lMzgwZmNlNTNhMjgva29taWstaG91a2Fnby1ib2t1cmEtd2EtdWNodXUtbmktbWFkb3UtMjI1eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
