@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0160fd2fa0",
+      "type": "komik",
+      "title": "Komik baru: Kuno Chiyo the Precog",
+      "body": "Kuno Chiyo the Precog sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kuno-chiyo-the-precog",
+      "ts": 1797811568757,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjE5NS80NDQwMmMwMi1jMDMwLTQ5NjQtODUyYi1hODc3MTE5ZTExYzMva29taWsta3Vuby1jaGl5by10aGUtcHJlY29nLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "2aeffa3d01",
       "type": "anime",
       "title": "Anime baru: Cheer Danshi!! Recap",
@@ -5091,17 +5101,6 @@
       "ts": 1797716438749,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNzhlYmQ0MTI3NjdlMjJjZTQ0MmM3MjEud2VicA&s=54cBEJ72UkWPC8hN3MzOSwqQY67JaBPX",
       "tag": "Anime baru"
-    },
-    {
-      "id": "da8b01a7c0",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797716139216,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
