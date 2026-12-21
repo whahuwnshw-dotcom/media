@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3182dfff7f",
+      "type": "anime",
+      "title": "Anime baru: BLEACH: The Sealed Sword Frenzy",
+      "body": "BLEACH: The Sealed Sword Frenzy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bleach-the-sealed-sword-frenzy-special-sub-indo",
+      "ts": 1797840335558,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjQ3MDM3OTU3YTQ1MjgxZWQwM2E0NTAud2VicA&s=4an1Yz6GbN-4pj4dC2ZetSdDeP9fFAXN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "80301b8703",
       "type": "donghua",
       "title": "Donghua baru: Lingwu Continent Episode 243 Subtitle Indonesia",
@@ -5068,16 +5078,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1775395398142-b6r8pn4i.webp",
       "tag": "Baru tayang",
       "ep": "Episode 2"
-    },
-    {
-      "id": "e82326e7df",
-      "type": "anime",
-      "title": "Anime baru: Otohime CONNECTION",
-      "body": "Otohime CONNECTION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/otohime-connection-ova-sub-indo",
-      "ts": 1797735649074,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzljMzY5YzM1MTFjZTliNGJiMGY1NjUud2VicA&s=WrMdO5eIeNiaElSG8QYGpQvklDusqQXB",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
