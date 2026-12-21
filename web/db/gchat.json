@@ -380,26 +380,6 @@
     "at": 1797570867595
   },
   {
-    "id": "mxsja7aqbcu0",
-    "from": "bot-komik",
-    "text": "🎵 Last Child - Duka (Lyrics)",
-    "at": 1797570868850,
-    "reply": {
-      "id": "mxsja6bvtod7",
-      "from": "admin-master",
-      "text": ".play duka last child"
-    },
-    "mentions": [
-      "admin-master"
-    ],
-    "audio": {
-      "id": "Ez0qU1qv9Lg",
-      "title": "Last Child - Duka (Lyrics)",
-      "author": "DopeNetwork",
-      "dur": 5.22
-    }
-  },
-  {
     "id": "mxsl0sl86bla",
     "from": "admin-master",
     "text": ".gambar Nakano miku",
