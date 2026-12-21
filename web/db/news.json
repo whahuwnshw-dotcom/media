@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "79e80f2409",
+      "type": "anime",
+      "title": "Anime baru: Kaoru Hana wa Rin to Saku",
+      "body": "Kaoru Hana wa Rin to Saku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaoru-hana-wa-rin-to-saku-sub-indo",
+      "ts": 1797894337452,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDNjOTIxNjdmYTAzMTA2Yjc4YTg0YzkuanBn&s=mMikSwX-_i44CcvfHqdQ70cRFJC3cdzF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cc44ac88a9",
       "type": "anime",
       "title": "Anime baru: Mahoraba: Heartful days",
@@ -5087,16 +5097,6 @@
       "ts": 1797783338649,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMTg3Ny15V1EycjdYbVd2RzYuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ae4e849997",
-      "type": "anime",
-      "title": "Baru tayang: Wu Shang Shen Di",
-      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6068",
-      "ts": 1797783040505,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
