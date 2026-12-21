@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc44ac88a9",
+      "type": "anime",
+      "title": "Anime baru: Mahoraba: Heartful days",
+      "body": "Mahoraba: Heartful days sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoraba-heartful-days-sub-indo",
+      "ts": 1797894335651,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzUyOTc2Yjk4YzRhMTQxOWViNzRjN2Iud2VicA&s=uutqYort-_cV6N-C8AkpH1cIPwOsuHtV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b4d0783977",
       "type": "anime",
       "title": "Anime baru: Tongling Fei",
@@ -5087,16 +5097,6 @@
       "ts": 1797783040505,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "7798f4f555",
-      "type": "anime",
-      "title": "Anime baru: From Far Away",
-      "body": "From Far Away sudah tersedia, tonton sekarang!",
-      "href": "/anime/from-far-away-2zcgzs",
-      "ts": 1797783038631,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTQ2My1ZeGsycTEwUlhnZzguanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
