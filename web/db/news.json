@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "08c0c73aa8",
+      "type": "anime",
+      "title": "Anime baru: B.B. Fish",
+      "body": "B.B. Fish sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/b-b-fish-ova-sub-indo",
+      "ts": 1797844538836,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjBiMjUxNWFhYzBiY2E5ZTNkMzYxODgud2VicA&s=g2ENcNnfjkIG-VqigAugip14oM9JMEXr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "722b717cec",
       "type": "drama",
       "title": "Drama baru: Movie The Cat in the Hat (2026) WEBDL",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/zhengjing-shao-zhu-de-xingfu-shenghuo-ona-sub-indo",
       "ts": 1797740138794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWY0M2VjZDgzYjM3ODMzNzBiNjlhMjgud2VicA&s=NKWkp6WVnPpSJqBgLhER3kzwxRmgSS2_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0f58bfea2f",
-      "type": "anime",
-      "title": "Anime baru: Bungaku Shoujo: Memoire",
-      "body": "Bungaku Shoujo: Memoire sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungaku-shoujo-memoire-sub-indo",
-      "ts": 1797739841039,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTNjZjE3NDVjOTE2MTIwZmYwZDVmNGYuanBn&s=JxDR48y3O1ucSOOHv0p4xfVNCzeoATEL",
       "tag": "Anime baru"
     }
   ],
