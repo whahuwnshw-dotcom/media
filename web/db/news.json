@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "55f4b0cfe3",
+      "type": "anime",
+      "title": "Anime baru: Fire Tripper",
+      "body": "Fire Tripper sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fire-tripper-ova-sub-indo",
+      "ts": 1797833445498,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzgwZWU2ODc2N2QwMTU0MTEzNDRmYTgud2VicA&s=AKVZC3HNCdyDL7kJrItk23qgcrFET2ck",
+      "tag": "Anime baru"
+    },
+    {
       "id": "72b73590ca",
       "type": "komik",
       "title": "Komik baru: Player Who Returned 10,000 Years Later",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/monogatari-no-aru-satou-ona-sub-indo",
       "ts": 1797728448513,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzUyNGJhODc5NGU4NWQwZGFkYmFhNWUud2VicA&s=1-nIbewYlTnL-GWtFga0k2CQvNnkAojy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "679edb2a3a",
-      "type": "anime",
-      "title": "Anime baru: Tobe! Isami",
-      "body": "Tobe! Isami sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tobe-isami-sub-indo",
-      "ts": 1797728138542,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZWZjOWNkOTBmODhlOGFiYWVhMWI0MmQud2VicA&s=9ZL4PYp78Gg7hxC8Y_vz1VGO787fNQBi",
       "tag": "Anime baru"
     }
   ],
