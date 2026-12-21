@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c394ed74ad",
+      "type": "anime",
+      "title": "Anime baru: Shin Kidou Senki Gundam Wing",
+      "body": "Shin Kidou Senki Gundam Wing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shin-kidou-senki-gundam-wing-sub-indo",
+      "ts": 1797876336507,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzYzMzM0MzdjNDZmNWQ1ZTYzMTRkMjAud2VicA&s=BJjUH8VDtSu-uYgZbLfUJ1fzaIx4T3if",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15ee197983",
       "type": "anime",
       "title": "Anime baru: Suite Precure♪",
@@ -5093,17 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1773539398240-vtslfg7w.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 172"
-    },
-    {
-      "id": "92ca61dd74",
-      "type": "donghua",
-      "title": "Donghua baru: Huowang",
-      "body": "Huowang Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3665",
-      "ts": 1797772238460,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
