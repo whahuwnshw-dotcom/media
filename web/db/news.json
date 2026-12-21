@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed5ebd934f",
+      "type": "komik",
+      "title": "Komik baru: Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
+      "body": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+      "ts": 1797857735926,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3Nzk5NS9kYjU4NTg5MC04NWUxLTRhYzgtODliNi02OGIyOTE3ZDlmYzQva29taWstaXNla2FpLW5pLWtpdGEtbWl0YWktZGFrZWRvLWlrYW4tc3VyZWJhLXlvaS1uby1kYXJvdS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ca95327d3b",
       "type": "anime",
       "title": "Anime baru: Kingdom",
@@ -5075,16 +5085,6 @@
       "href": "/komik/sangeki",
       "ts": 1797754539189,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxMTUwOC9lOWQyZjFlNi01NjJjLTRhMmYtOGU2MS1mMzE3MGQ0NzE3M2Qva29taWstc2FuZ2VraS0yMTh4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f8108ff59b",
-      "type": "komik",
-      "title": "Komik baru: Kicked Out by the Club Without Knowing I Regressed",
-      "body": "Kicked Out by the Club Without Knowing I Regressed sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kicked-out-by-the-club-without-knowing-i-regressed",
-      "ts": 1797754239505,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODcwOS9lMzRlZDYwNC1jZjNiLTQzOWItYjg2Zi1jZjBlZGQ3OGE2N2Iva29taWsta2lja2VkLW91dC1ieS10aGUtY2x1Yi13aXRob3V0LWtub3dpbmctaS1yZWdyZXNzZWQtMjIweDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
