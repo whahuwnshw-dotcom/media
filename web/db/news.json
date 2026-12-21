@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c383cb4a71",
+      "type": "drama",
+      "title": "Drama baru: Signal Season 2 Episode 6",
+      "body": "Signal Season 2 Episode 6 Episode 6 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.signal-season-2",
+      "ts": 1797873343419,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Signal-Season-2-2026.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 6"
+    },
+    {
       "id": "8fbe156847",
       "type": "anime",
       "title": "Anime baru: Yuusha-Ou GaoGaiGar",
@@ -5096,16 +5107,6 @@
       "href": "/anime-indo/n/tensei-akujo-no-kuro-rekishi-ova-sub-indo",
       "ts": 1797769538372,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTIzM2FiYzZmZWRjZTk4MDE5MzAzMzQud2VicA&s=szXAouQll-42wHdhVp88lLCVqmraDPXd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "56dc8e26b6",
-      "type": "anime",
-      "title": "Anime baru: Zichuan: Yincang Hudong Ju",
-      "body": "Zichuan: Yincang Hudong Ju sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-yincang-hudong-ju-ona-sub-indo",
-      "ts": 1797769536698,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzk5NjZmNjhhZTBlMDA1NzQyNGNhNTkud2VicA&s=JBkOYGGvECUQOBqSRRKu6--OyBKAcn1e",
       "tag": "Anime baru"
     }
   ],
