@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a6d5077b3f",
+      "type": "drama",
+      "title": "Drama baru: Lost10 Episode 10 END",
+      "body": "Lost10 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.lost10",
+      "ts": 1797826840095,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792859786-7618-VB0EYv_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "bc276c5672",
       "type": "drama",
       "title": "Drama baru: My Genie Secretary Episode 15",
@@ -5077,16 +5088,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 16"
-    },
-    {
-      "id": "39b8801eda",
-      "type": "anime",
-      "title": "Anime baru: Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA",
-      "body": "Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsuki-wa-higashi-ni-hi-wa-nishi-ni-operation-sanctuary-ova-sub-indo",
-      "ts": 1797723939696,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU2MWYyYTY5M2NkMmJhMzA1YzQ3YzIud2VicA&s=CS9vwNOD8_p8ZR88vXQcqSBNRtOpepZa",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
