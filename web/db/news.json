@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e9c768af3",
+      "type": "anime",
+      "title": "Anime baru: AMNESIA OVA",
+      "body": "AMNESIA OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amnesia-ova-sub-indo",
+      "ts": 1797849938541,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWI5NTVlNzU0YmQ5MDcxMTZkZTkyZWMud2VicA&s=WNbhfKDKakj0G-kd21bNqlQhUippoixM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27c28b07e7",
       "type": "anime",
       "title": "Anime baru: Amanchu! Yakusoku no Natsu to Atarashii Omoide no Koto",
@@ -5071,17 +5081,6 @@
       "ts": 1797743438460,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "64c202b3c4",
-      "type": "donghua",
-      "title": "Baru tayang: Battle Through the Heavens Season 5",
-      "body": "Battle Through the Heavens Season 5 Episode 173 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/327",
-      "ts": 1797742850083,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1775230150117-u18g3jl0.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 173"
     }
   ],
   "seen": {
