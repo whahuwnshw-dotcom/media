@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0caadc8d0b",
+      "type": "anime",
+      "title": "Anime baru: Mahou Shoujo Ikusei Keikaku: Restart",
+      "body": "Mahou Shoujo Ikusei Keikaku: Restart Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2523",
+      "ts": 1797883248842,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783190278429-k0o90109.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "62251902f5",
       "type": "drama",
       "title": "Drama baru: Kebangkitan sisik emas",
@@ -5092,17 +5103,6 @@
       "ts": 1797778240151,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNTg5Ni1FbHJWOG9WQXN1YXguanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1eb8031b04",
-      "type": "drama",
-      "title": "Drama baru: Movie Son of the Mask (2005) BluRay",
-      "body": "Movie Son of the Mask (2005) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-son-of-the-mask-2005-bluray",
-      "ts": 1797777938262,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797777533-2385-MV5BMTIxNzA5NzIzOV5BMl5BanBnXkFtZTcwOTc5NzcyMQ@@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
