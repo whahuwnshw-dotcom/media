@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bc276c5672",
+      "type": "drama",
+      "title": "Drama baru: My Genie Secretary Episode 15",
+      "body": "My Genie Secretary Episode 15 Episode 15 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.my-genie-secretary",
+      "ts": 1797826838289,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788499982-4442-mORRPJ_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 15"
+    },
+    {
       "id": "a750472fe6",
       "type": "drama",
       "title": "Drama baru: Tantara Episode 15",
@@ -5076,17 +5087,6 @@
       "ts": 1797723939696,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTU2MWYyYTY5M2NkMmJhMzA1YzQ3YzIud2VicA&s=CS9vwNOD8_p8ZR88vXQcqSBNRtOpepZa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "805977f0ff",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 15 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797723641780,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 15"
     }
   ],
   "seen": {
