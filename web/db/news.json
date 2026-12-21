@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b567f6d493",
+      "type": "drama",
+      "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
+      "body": "Diklaim tunangan mafia kakak perempuannya Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719319479338996744",
+      "ts": 1797888337716,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=2ec01681&x-expires=1797973200&x-signature=DqPB0qEAWWbMXmZHdoL%2BfFbiOyU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "9f8906fcc2",
       "type": "anime",
       "title": "Anime baru: Cheburashka Arere?",
@@ -5090,16 +5101,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1794076422856-w9sjzjk6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "868898f408",
-      "type": "anime",
-      "title": "Anime baru: Kono Danshi, Sekika ni Nayandemasu.",
-      "body": "Kono Danshi, Sekika ni Nayandemasu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-danshi-sekika-ni-nayandemasu-ova-sub-indo",
-      "ts": 1797779744278,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGZhNDg0MThmNDQwOTcxMDY1MzFjZGQud2VicA&s=frxstp05UVNoOaEB6O7a8UbrLabAWQLG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
