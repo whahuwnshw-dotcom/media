@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc2d45da1f",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797835538114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "830b82ed94",
       "type": "anime",
       "title": "Anime baru: Dirty Pair no Ooshoubu: Nolandia no Nazo",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/zhan-shen-fanchen-shen-yu-ona-sub-indo",
       "ts": 1797731735388,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRlZmJkMDUxZmQxZGJlYjM4NmJhYTYud2VicA&s=sKs1eduQVzzBBo4PJ7YwfbLccMoq1MzA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6dbda34d8d",
-      "type": "anime",
-      "title": "Anime baru: Giant Robo: Prologue-hen",
-      "body": "Giant Robo: Prologue-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/giant-robo-prologue-hen-special-sub-indo",
-      "ts": 1797731439441,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMTEwZjM4NjZiYzZkZDc3YTQxZjMyZjIud2VicA&s=d1CK1McjulYAWm-3wEsjnOhtAJjeVR_t",
       "tag": "Anime baru"
     }
   ],
