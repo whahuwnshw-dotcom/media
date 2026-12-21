@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd1fe9dbc8",
+      "type": "anime",
+      "title": "Anime baru: Gundam Build Fighters",
+      "body": "Gundam Build Fighters sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-build-fighters-sub-indo",
+      "ts": 1797893141140,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2NmY2FkMjQ0MzhlMWY2MDJkMzBjMjYuanBn&s=3_SpGWLP76y2cPCSqZgkboKKppVr6e8u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bf46b21f51",
       "type": "anime",
       "title": "Anime baru: Kidou Tenshi Angelic Layer",
@@ -5087,16 +5097,6 @@
       "href": "/anime/dragon-ball-super-beerus-h6nckc",
       "ts": 1797782447857,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjgxNC1QVlZ6UmJmMUlRcGUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e7560a4b2c",
-      "type": "anime",
-      "title": "Anime baru: Sakura Capsule",
-      "body": "Sakura Capsule sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sakura-capusule-sub-indo",
-      "ts": 1797782140010,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZThkZWVhMmM2N2ZhYjM1MjVhMzkxZTYucG5n&s=mONpUhZwbkwdNzaOAG3ab_EWTztAoMqO",
       "tag": "Anime baru"
     }
   ],
