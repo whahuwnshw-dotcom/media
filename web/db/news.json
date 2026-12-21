@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76fcdce3b5",
+      "type": "anime",
+      "title": "Anime baru: JoJo no Kimyou na Bouken (TV)",
+      "body": "JoJo no Kimyou na Bouken (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-tv-sub-indo",
+      "ts": 1797869438334,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmEzZmFkZWNlMDYyMTRkYzUzMWQwZTUuanBn&s=nlLn1NwSaMObXFpgQQ1ASs06GJNxpfvq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "538dda754d",
       "type": "anime",
       "title": "Anime baru: K-ON!! S2",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zichuan-ona-sub-indo",
       "ts": 1797766838247,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e997af5543",
-      "type": "anime",
-      "title": "Anime baru: Akane Maniax",
-      "body": "Akane Maniax sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akane-maniax-ova-sub-indo",
-      "ts": 1797766535603,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTEyNGI5ZTk0NzQ4MWQ3ZTQyNjM4ZjMud2VicA&s=S7Ey26AblUUgAo67oP28j4ke8Rca78xe",
       "tag": "Anime baru"
     }
   ],
