@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "998177c0d7",
+      "type": "anime",
+      "title": "Anime baru: Heartcatch Precure!",
+      "body": "Heartcatch Precure! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/heartcatch-precure-sub-indo",
+      "ts": 1797872741842,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjI3ZDA2NzE4NzA4YmEyZDFlMmZiYjcud2VicA&s=RrtlDgqf8IzhGe-45dEZ8Oedj3GtqAIl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "13b8284cc2",
       "type": "anime",
       "title": "Anime baru: SD Gundam Sangokuden Brave Battle Warriors",
@@ -5097,16 +5107,6 @@
       "ts": 1797768944537,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjBkZGUwNWE2MzExM2ZmNTZmNTBiNDQud2VicA&s=XENjfJ3E1Swsp93-J3p5MQJeKqU7-Ec2",
       "tag": "Anime baru"
-    },
-    {
-      "id": "407754135e",
-      "type": "komik",
-      "title": "Komik baru: Agent Reborn",
-      "body": "Agent Reborn sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/agent-reborn",
-      "ts": 1797768942715,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MzI3NC9mODhlYTRlMS1lZDUyLTQ1MjYtOTk5ZC05YzY0NGY3NTU2MTYva29taWstYWdlbnQtcmVib3JuLTIyNXgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
