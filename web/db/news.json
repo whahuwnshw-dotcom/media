@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ad545b3bf",
+      "type": "anime",
+      "title": "Anime baru: Wagaya no Oinari-sama.",
+      "body": "Wagaya no Oinari-sama. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wagaya-no-oinari-sama-sub-indo",
+      "ts": 1797887740809,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGNmYmU4YzYzOTNlMDIyOTA0YmU4ZDcucG5n&s=GREeVapw_brsJ2b8gXPFDmR8y4GB6AxM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a0f17a1ea",
       "type": "anime",
       "title": "Anime baru: Minami no Niji no Lucy",
@@ -5090,17 +5100,6 @@
       "ts": 1797779739094,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstTXktSGVhbGluZy1Ta2lsbC1DYW4tQ29weS1Bbnl0aGluZy1zby1JLUNvbnF1ZXJlZC10aGUtQWJ5c3MtMjM2eDMxNS5wbmc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "70b4cb3a66",
-      "type": "anime",
-      "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
-      "body": "Aoki Denshou: Welsh & Shedar Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3272",
-      "ts": 1797779451106,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1794076422856-w9sjzjk6.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
