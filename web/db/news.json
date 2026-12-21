@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d30d9e333a",
+      "type": "anime",
+      "title": "Anime baru: Baa-cha no Kingyo",
+      "body": "Baa-cha no Kingyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baa-cha-no-kingyo-ona-sub-indo",
+      "ts": 1797845135730,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjc0ZmMzMWNmMjM0M2E4NWQ2NTQ0NWMud2VicA&s=NjJiKua9viOkTu7LoBlyOZI1lyWky4S0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "08c0c73aa8",
       "type": "anime",
       "title": "Anime baru: B.B. Fish",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/lily-c-a-t-ova-sub-indo",
       "ts": 1797740140591,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTA0MWM0OTNhMTc2YWE3NDU3MzNiZGQud2VicA&s=2TW1Tu3O1y1A24BpbcEIPhla8LBEzXet",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d0525d4915",
-      "type": "anime",
-      "title": "Anime baru: Zhengjing Shao Zhu De Xingfu Shenghuo",
-      "body": "Zhengjing Shao Zhu De Xingfu Shenghuo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhengjing-shao-zhu-de-xingfu-shenghuo-ona-sub-indo",
-      "ts": 1797740138794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWY0M2VjZDgzYjM3ODMzNzBiNjlhMjgud2VicA&s=NKWkp6WVnPpSJqBgLhER3kzwxRmgSS2_",
       "tag": "Anime baru"
     }
   ],
