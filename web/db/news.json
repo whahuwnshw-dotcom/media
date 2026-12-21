@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d1da90e9df",
+      "type": "komik",
+      "title": "Komik baru: Beast Tamer Evolution",
+      "body": "Beast Tamer Evolution sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/beast-tamer-evolution",
+      "ts": 1797855342714,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvQmVhc3QtVGFtZXItRXZvbHV0aW9uLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "60363bfdde",
       "type": "komik",
       "title": "Komik baru: Disastrous Necromancer",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/btooom-bakusatsu-digest-sub-indo",
       "ts": 1797750938235,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODE2YTZlMTVlMTQ5ZDU4YmFkNmY0MWQud2VicA&s=vEPQe4QV-4RA-j1w3xedHEOHyumR1cFz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "19fc1b0d22",
-      "type": "anime",
-      "title": "Anime baru: Bokura Mangaka: Tokiwasou Monogatari",
-      "body": "Bokura Mangaka: Tokiwasou Monogatari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bokura-mangaka-tokiwasou-monogatari-special-sub-indo",
-      "ts": 1797750641720,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mM2IxNzI3ODkxNTg5ZDE1NTI2Y2ZkNGEud2VicA&s=gYxL3UvYy5c3xU7Z3gCLzI0CwDp0aR0f",
       "tag": "Anime baru"
     }
   ],
