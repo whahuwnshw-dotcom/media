@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "057e31c3d8",
+      "type": "komik",
+      "title": "Komik baru: Don't Act Like We're Strangers",
+      "body": "Don't Act Like We're Strangers sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/dont-act-like-were-strangers",
+      "ts": 1797875738039,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Nzk4NC8xZDEwYjMyNy05ZWYyLTQ3YWQtOTY1MS1kYzVhZTJhNGI1YmQva29taWstZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6367f7fd1f",
       "type": "komik",
       "title": "Komik baru: Equation Without Error",
@@ -5096,16 +5106,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 26"
-    },
-    {
-      "id": "496c15ded1",
-      "type": "anime",
-      "title": "Anime baru: Quiz Magic Academy: The Original Animation",
-      "body": "Quiz Magic Academy: The Original Animation sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/quiz-magic-academy-the-original-animation-ova-sub-indo",
-      "ts": 1797771645343,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODg0NzZiYjc1Zjc3ZTg3ODhlYTMzNzkud2VicA&s=HBZVWec2ibmOEns0tXDXdh0GPVwA2SDv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
