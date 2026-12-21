@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ca14332b10",
+      "type": "anime",
+      "title": "Anime baru: Zhu Xian: Zuizhong Ji",
+      "body": "Zhu Xian: Zuizhong Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
+      "ts": 1797813938482,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "db94bf2e59",
       "type": "anime",
       "title": "Anime baru: Meitantei Conan: 30-gou Satsujin Jiken",
@@ -5089,16 +5099,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "45bda84950",
-      "type": "anime",
-      "title": "Anime baru: Genshiken OVA",
-      "body": "Genshiken OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/genshiken-ova-sub-indo",
-      "ts": 1797718239113,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MThkOTg3NTJlMTczZTk1MGY4MTMzOWQud2VicA&s=H6uX1km81D0tDXZOZWSjC_CZaTYDwgjX",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
