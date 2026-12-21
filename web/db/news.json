@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "212ed56236",
+      "type": "komik",
+      "title": "Komik baru: The Reborn Little Girl Won’t Give Up",
+      "body": "The Reborn Little Girl Won’t Give Up Chapter 73.1 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-reborn-little-girl-wont-give-up?src=komikstation",
+      "ts": 1797827443375,
+      "thumb": "https://komikstation.org/wp-content/uploads/2021/01/49489-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 73.1"
+    },
+    {
       "id": "d61963f59c",
       "type": "drama",
       "title": "Drama baru: The Institute Season 2 Episode 8 END",
@@ -5078,17 +5089,6 @@
       "ts": 1797724848634,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGZkMDRjZGM1YTgxNWFlYWI1OGI3N2Eud2VicA&s=B4P2jR1WYD9xELREA8ZIR3eJG6GWn_gN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "736a01114d",
-      "type": "donghua",
-      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
-      "body": "Yong Sheng: Qizhuang Shanhe Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3703",
-      "ts": 1797724542992,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
