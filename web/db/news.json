@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "24d115fdb0",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 16",
+      "body": "Liao Zhai Episode 16 Episode 16 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1797860746618,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 16"
+    },
+    {
       "id": "c311aa7c0b",
       "type": "drama",
       "title": "Drama baru: Love on the Menu Episode 38",
@@ -5083,16 +5094,6 @@
       "href": "/anime-indo/n/bokutachi-wa-benkyou-ga-dekinai-chapel-no-kane-wa-x-wo-shukufuku-suru-ova-sub-indo",
       "ts": 1797756935547,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDUzNzI3MTZjZGVmMzcxNTA2M2E3YmMud2VicA&s=nY12209D0oM49Rm4tNGlHutxrrT9DYE7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b2e2a7cd02",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Shiawase na Kekkon Tokubetsu-hen",
-      "body": "Watashi no Shiawase na Kekkon Tokubetsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-tokubetsu-hen-sub-indo",
-      "ts": 1797756638230,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMjE0OWE4NjkwNDljYmY4ZjNjZDdkODcud2VicA&s=CUmO5ut5qyHEFOzSq2xOC1XnCWVfDEkT",
       "tag": "Anime baru"
     }
   ],
