@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9184a9426d",
+      "type": "anime",
+      "title": "Anime baru: Go Go Toraemon",
+      "body": "Go Go Toraemon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/go-go-toraemon-ova-sub-indo",
+      "ts": 1797811586355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGYwMjExYjY4NTE1MTVlMDA3OWU0M2Yud2VicA&s=fEoOkNgR7FycABXIJmoJFf92omveU5y_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bffce8a893",
       "type": "anime",
       "title": "Anime baru: Little Shark's Day Out Season 2",
@@ -5091,17 +5101,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/03/The-Villain-Wants-to-Live-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 76"
-    },
-    {
-      "id": "bf819559d0",
-      "type": "komik",
-      "title": "Komik baru: Wasn’t I the Female Lead of a Regret Novel?",
-      "body": "Wasn’t I the Female Lead of a Regret Novel? Chapter 36 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/wasnt-i-the-female-lead-of-a-regret-novel?src=komikstation",
-      "ts": 1797717335150,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/10/Wasnt-I-the-Female-Lead-of-a-Regret-Novel-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 36"
     }
   ],
   "seen": {
