@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6c03f07c23",
+      "type": "anime",
+      "title": "Anime baru: Umineko no Naku Koro ni Specials",
+      "body": "Umineko no Naku Koro ni Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/umineko-no-naku-koro-ni-specials-special-sub-indo",
+      "ts": 1797890135872,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZGQ4NDEyNTkwNDM3NzNkY2NhYTJhOWYud2VicA&s=nxA-Aez2Aq81SOJKZKKAR0GKCCMM9u_t",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1dec8919bf",
       "type": "anime",
       "title": "Anime baru: Mairimashita! Iruma-kun",
@@ -5088,16 +5098,6 @@
       "ts": 1797780645084,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzc4ODA2L2Q5YWI1ZWU1LWE1NzMtNGI1NC1hYTkwLWI0Y2IzNTRhOGFmYi9rb21pay10aGUtcmVib3JuLWxpdHRsZS1naXJsLXdvbnQtZ2l2ZS11cC0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ac9b3b9e84",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797780343205,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
