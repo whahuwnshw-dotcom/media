@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3f70dbb231",
+      "type": "anime",
+      "title": "Anime baru: Seisenshi Dunbine",
+      "body": "Seisenshi Dunbine sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seisenshi-dunbine-sub-indo",
+      "ts": 1797869747699,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmU5MDNmNDEyYzRjMmNiOWFlNWMwYzcud2VicA&s=Ka8XRvKQQx4nDCMaqlfm-xZDY0M-9llu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c243faa68a",
       "type": "komik",
       "title": "Komik baru: Kuro Neko no Akuyaku Reijou: Saitei Maryoku desu ga, Saikyou no Kenjutsu de Shokoku Man'",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zichuan-ona-sub-indo",
       "ts": 1797767325962,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dc394a3a96",
-      "type": "anime",
-      "title": "Anime baru: Hametsu no Mars",
-      "body": "Hametsu no Mars sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hametsu-no-mars-ova-sub-indo",
-      "ts": 1797767324121,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzlkZWJjZGQ0NWU1ZjdmN2E5NDYxNmEud2VicA&s=CYz03S3dk_UeHy_WTOA-uCDc1q15gXSV",
       "tag": "Anime baru"
     }
   ],
