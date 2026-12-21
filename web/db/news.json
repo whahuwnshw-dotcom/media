@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44c0a46009",
+      "type": "anime",
+      "title": "Anime baru: .hack//G.U. Returner",
+      "body": ".hack//G.U. Returner sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hack-g-u-returner-sub-indo",
+      "ts": 1797829246909,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWY3ZmNkZWE0YTRjYThlNGI2M2Q0MGUuanBn&s=bDL83bx7MtdJV7dr3RRpXtdM0pvY6N-y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "009fd75ac0",
       "type": "anime",
       "title": "Anime baru: Haiyoru! Nyaruani: Remember My Love(craft-sensei) Special",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/yun-shen-buzhi-meng-special-zhu-ming-zhi-yi-ona-sub-indo",
       "ts": 1797726039640,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTgxOTcwMzY5YmM2ZTJlZDRhMzBlZjQud2VicA&s=L4zayvUkCFxV-KIImTCLGN69Jz6RRf1k",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1d6903829b",
-      "type": "anime",
-      "title": "Anime baru: Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches",
-      "body": "Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/renmei-kuugun-koukuu-mahou-ongakutai-luminous-witches-sub-indo",
-      "ts": 1797726037994,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2JmNjQ1MTM5ZGM2NjJiMDQ2MDZlYTUuanBn&s=KzOlue9_b9nGRMF_q-zot-7aH59W5DoU",
       "tag": "Anime baru"
     }
   ],
