@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5198a6458",
+      "type": "anime",
+      "title": "Anime baru: Youkai Watch",
+      "body": "Youkai Watch sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/youkai-watch-sub-indo",
+      "ts": 1797856249576,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZTIxNWVjNzJiNGJjN2Q1YzZmNDk2M2Mud2VicA&s=EUv76eHkci_R8ghVjSvBMji1j3yps0tJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b37ba8635",
       "type": "komik",
       "title": "Komik baru: The Ultimate of All Ages",
@@ -5076,16 +5086,6 @@
       "ts": 1797753651478,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDc3MDcyZWQzM2IzMmZmYWZiODQ3YTUud2VicA&s=RKF8mkw1oDm-i0Ll1SuojyuTlHl5t-5c",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b974474a88",
-      "type": "komik",
-      "title": "Komik baru: My Disciples Are All Big Villains",
-      "body": "My Disciples Are All Big Villains sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/my-disciples-are-all-big-villains",
-      "ts": 1797753649578,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMzYwMi82Mjg2NDNhZC0wMTA4LTQ2NjItOGRmNS01YjBhMjg2MGQ0ZjYva29taWstbXktZGlzY2lwbGVzLWFyZS1hbGwtYmlnLXZpbGxhaW5zLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
