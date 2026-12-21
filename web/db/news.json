@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2753293db0",
+      "type": "donghua",
+      "title": "Baru tayang: Yi Zhan Cangqiong",
+      "body": "Yi Zhan Cangqiong Episode 21 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3203",
+      "ts": 1797858058903,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 21"
+    },
+    {
       "id": "fe605d09f0",
       "type": "donghua",
       "title": "Baru tayang: Lingjing Xingzhe",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/kite-liberator-sub-indo",
       "ts": 1797754837202,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjhhZDI3OTcwZDU0Mzc0MmNkN2RhYzkucG5n&s=qRUyyhy1Tzk6-DcIPAy0CAxHkAY4qqEA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b789f92082",
-      "type": "anime",
-      "title": "Anime baru: Kuttsukiboshi",
-      "body": "Kuttsukiboshi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuttsukiboshi-ova-sub-indo",
-      "ts": 1797754546241,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGFkYjgxMzlmYjc4ZGYwYTQ0MWQ1MWQud2VicA&s=woZHHuj0oOlLVBi5aATs_BNftl0QAmtv",
       "tag": "Anime baru"
     }
   ],
