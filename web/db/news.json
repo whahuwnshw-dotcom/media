@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd0d165e96",
+      "type": "anime",
+      "title": "Anime baru: Zoids",
+      "body": "Zoids sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zoids-sub-indo",
+      "ts": 1797839138347,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82N2RiZGVkOWQ4ZWEzYzhhOTFlMzFkYTIuanBn&s=U2EvDSTUrpzbwtHZy3iFZ_Pt_GhWoHgT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e644eb3af6",
       "type": "anime",
       "title": "Anime baru: Guangyin Zhi Wai",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/zhen-dao-ge-ona-sub-indo",
       "ts": 1797735039957,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MjhjMGM1ZmVmZTcxMmM3NWE0NTU3NDUud2VicA&s=mAj5gMY-RpsNionG4L9sBwGWVkXU4y0S",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bf1d204c1f",
-      "type": "anime",
-      "title": "Anime baru: Prayers",
-      "body": "Prayers sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/prayers-ova-sub-indo",
-      "ts": 1797735038209,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYmNhYTRiZGUzYTMxZDM2NGQyZTRkYzMud2VicA&s=areB35zoPPR4slxZY-ojdcqBiJCi_Wa8",
       "tag": "Anime baru"
     }
   ],
