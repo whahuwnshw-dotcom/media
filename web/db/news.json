@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf4ca8e538",
+      "type": "komik",
+      "title": "Komik baru: Invincible Mumu",
+      "body": "Invincible Mumu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/invincible-mumu",
+      "ts": 1797833438702,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzA5MS9kODdlYjA2MC1jOGVlLTQ3MWUtODJkNi00YTBmM2QxZDhlNDYva29taWstaW52aW5jaWJsZS1tdW11LTIzNngzMDguanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "003b895205",
       "type": "komik",
       "title": "Komik baru: There Is No Sejong in My Joseon",
@@ -5069,17 +5079,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 18"
-    },
-    {
-      "id": "a957ee2d92",
-      "type": "anime",
-      "title": "Anime baru: Magical★Explorer",
-      "body": "Magical★Explorer Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2955",
-      "ts": 1797727541607,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791113899303-kkx9gsvd.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
