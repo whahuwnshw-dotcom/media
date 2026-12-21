@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68188cd07a",
+      "type": "komik",
+      "title": "Komik baru: Winning With Drawings",
+      "body": "Winning With Drawings sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/winning-with-drawings",
+      "ts": 1797833144817,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTEyMi80MjQ1NjQxNy0xODU2LTQ3OTUtOWVjMy1iY2NhODQzZDJmZjEva29taWstd2lubmluZy13aXRoLWRyYXdpbmdzLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "e699e07d31",
       "type": "komik",
       "title": "Komik baru: The Weakest Awakened Rises Through Slime Synthesis",
@@ -5071,16 +5081,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "c1d4a5e5bd",
-      "type": "anime",
-      "title": "Anime baru: Nine 2: Koibito Sengen",
-      "body": "Nine 2: Koibito Sengen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nine-2-koibito-sengen-special-sub-indo",
-      "ts": 1797727538068,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Nzk2Njg0OGMyNjU3YWI3MDI1YzUyYzcud2VicA&s=eyu-R427_oCv-2FNq6oQM0LhwYTzZERJ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
