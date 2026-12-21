@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7684e0f668",
+      "type": "anime",
+      "title": "Anime baru: PSYREN",
+      "body": "PSYREN Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2790",
+      "ts": 1797866738085,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "fb68ac7fda",
       "type": "anime",
       "title": "Anime baru: NINKU",
@@ -5095,16 +5106,6 @@
       "href": "/anime-indo/n/kasei-ryodan-dna-sights-999-9-ova-sub-indo",
       "ts": 1797764137675,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWFlYmFiZjBlZDc3YjJmODUwNDhlYTEud2VicA&s=qw0YVkQI_vFU-0nG747CFwIODrH-_6wJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a329816f44",
-      "type": "anime",
-      "title": "Anime baru: Ao Ashi Season 2",
-      "body": "Ao Ashi Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
-      "ts": 1797764135876,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjM1Y2Q4OGFlZGJhZDQ2ZTkyMzdhZWIuanBn&s=5VQkSaNQeiCoPNYUZsQ6tIc9rfpfnAcg",
       "tag": "Anime baru"
     }
   ],
