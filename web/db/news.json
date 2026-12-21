@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d2f5c0c82",
+      "type": "komik",
+      "title": "Komik baru: The Genius Who Sees Through the World",
+      "body": "The Genius Who Sees Through the World sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-genius-who-sees-through-the-world",
+      "ts": 1797856243879,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvS29taWstVGhlLUdlbml1cy1XaG8tU2Vlcy1UaHJvdWdoLXRoZS1Xb3JsZC0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "1b69b87719",
       "type": "anime",
       "title": "Anime baru: Urusei Yatsura",
@@ -5075,16 +5085,6 @@
       "href": "/komik/393629-99-wooden-stick",
       "ts": 1797753647814,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE3NDY1MS8wMTRmMjM1Yi03NGViLTRiZGQtYTRhMC03YzJmMjE4YWU2NDgva29taWstOTktd29vZGVuLXN0aWNrLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "fb6ad9234f",
-      "type": "komik",
-      "title": "Komik baru: Koshaku no Tsukibito Ossan, Yonaoshi Tabi de Harem to Naru",
-      "body": "Koshaku no Tsukibito Ossan, Yonaoshi Tabi de Harem to Naru sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/koshaku-no-tsukibito-ossan-yonaoshi-tabi-de-harem-to-naru",
-      "ts": 1797753645924,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MTYxNS9lYWRkYTA1Zi1mMzA4LTQ1YzYtYmZmOC1mNzgwYWJkNTY4MzMva29taWsta29zaGFrdS1uby10c3VraWJpdG8tb3NzYW4teW9uYW9zaGktdGFiaS1kZS1oYXJlbS10by1uYXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
