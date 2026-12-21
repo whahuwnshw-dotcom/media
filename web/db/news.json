@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bcb725bfcb",
+      "type": "anime",
+      "title": "Anime baru: Line Town",
+      "body": "Line Town sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/line-town-sub-indo",
+      "ts": 1797885638372,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDI2NGQ4MGU3ZWQzOGE1NGYyNTFiNzgud2VicA&s=yTep0cpADjAnfDid3lzBFGlmu2qfjGfg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff1f558f9b",
       "type": "anime",
       "title": "Anime baru: Nijiiro Days",
@@ -5091,17 +5101,6 @@
       "ts": 1797778856518,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791819710217-8rv25us6.jpg",
       "tag": "Baru tayang",
-      "ep": "Episode 11"
-    },
-    {
-      "id": "899c777970",
-      "type": "anime",
-      "title": "Anime baru: Diamond no Ace act II -Second Season- Cour 2",
-      "body": "Diamond no Ace act II -Second Season- Cour 2 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3037",
-      "ts": 1797778854767,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791819710217-8rv25us6.jpg",
-      "tag": "Anime baru",
       "ep": "Episode 11"
     }
   ],
