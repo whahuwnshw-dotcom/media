@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "003629afe9",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797832845917,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a8faf530a7",
       "type": "anime",
       "title": "Anime baru: Full Metal Panic! The Second Raid: Wari to Hima na Sentaichou no Ichinichi",
@@ -5073,17 +5083,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711323452-odkkbrqm.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 20"
-    },
-    {
-      "id": "8e179be434",
-      "type": "donghua",
-      "title": "Donghua baru: Zeri Feisheng",
-      "body": "Zeri Feisheng Episode 17 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3695",
-      "ts": 1797727244150,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797697661138-djh50tqb.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 17"
     }
   ],
   "seen": {
