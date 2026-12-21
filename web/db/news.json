@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fea5a77a93",
+      "type": "komik",
+      "title": "Komik baru: I Really Don’t Want to Learn Forbidden Spells",
+      "body": "I Really Don’t Want to Learn Forbidden Spells sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-really-dont-want-to-learn-forbidden-spells",
+      "ts": 1797870038218,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODM5NC9jYWIxOWU0MC03ZjE1LTQzMWUtODAwMi1hMWEzYTY4OTAzZTQva29taWstaS1yZWFsbHktZG9udC13YW50LXRvLWxlYXJuLWZvcmJpZGRlbi1zcGVsbHMtMjM2eDMxNi5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3f70dbb231",
       "type": "anime",
       "title": "Anime baru: Seisenshi Dunbine",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
       "ts": 1797767327743,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a44dc24eb",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797767325962,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
       "tag": "Anime baru"
     }
   ],
