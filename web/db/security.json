@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1797813262387,
+      "ip": "114.79.6.87",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/web/avatar_admin-master_1794667530697",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "image",
+        "ref": "https://komik2-ten.vercel.app/komik",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.6.87"
+      }
+    },
+    {
       "t": 1797813177491,
       "ip": "114.79.6.87",
       "dev": "bf77f164b36a964ba15e5c625d0c32de",
