@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "867fa316e3",
+      "type": "anime",
+      "title": "Anime baru: Nobunaga no Shinobi",
+      "body": "Nobunaga no Shinobi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nobunaga-no-shinobi-sub-indo",
+      "ts": 1797895535572,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jY2ZhNWMwZDlmMTRmMzk3NTVhY2MxODYud2VicA&s=93Y1o7a-UyVtw8DEYrgBXlZGtYJ9x_Bk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ef91a6209f",
       "type": "anime",
       "title": "Anime baru: Princess Tutu",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/kanojo-ga-flag-wo-oraretara-ova-sub-indo",
       "ts": 1797784245556,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWYwODgxNTgxYTg2OGFmMmI0MzQ1M2Eud2VicA&s=MYzKCD6Bwg7_iZWwM09lflYaiA7Xttm8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fab4103fda",
-      "type": "anime",
-      "title": "Anime baru: I'm Dating a Dark Summoner",
-      "body": "I'm Dating a Dark Summoner sudah tersedia, tonton sekarang!",
-      "href": "/anime/i-m-dating-a-dark-summoner-zxn3gz",
-      "ts": 1797784242578,
-      "thumb": "/api/img/aHR0cHM6Ly9pbWFnZS50bWRiLm9yZy90L3AvdzYwMF9hbmRfaDkwMF9mYWNlL3hEOGJDWEdsd0M5OG1GcThtRHlCMTVnclV0cy5qcGc",
       "tag": "Anime baru"
     }
   ],
