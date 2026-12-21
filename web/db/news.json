@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d991a34440",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1797832238711,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0296a72d3b",
       "type": "anime",
       "title": "Anime baru: Generation of Chaos",
@@ -5075,16 +5085,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791663734982-dg340fur.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "5410243c37",
-      "type": "anime",
-      "title": "Anime baru: Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi",
-      "body": "Yun Shen Buzhi Meng Special: Zhu Ming Zhi Yi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yun-shen-buzhi-meng-special-zhu-ming-zhi-yi-ona-sub-indo",
-      "ts": 1797727240682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTgxOTcwMzY5YmM2ZTJlZDRhMzBlZjQud2VicA&s=L4zayvUkCFxV-KIImTCLGN69Jz6RRf1k",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
