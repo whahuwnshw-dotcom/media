@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "20e7708bc2",
+      "type": "anime",
+      "title": "Anime baru: Bakuretsu Tenshi: Infinity",
+      "body": "Bakuretsu Tenshi: Infinity sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bakuretsu-tenshi-infinity-ova-sub-indo",
+      "ts": 1797843336550,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTY0YTUzNzY4Yzk5MDJmMTBiYWYwZDQud2VicA&s=gtd6UPg10FRX-6lEvprkZr7yRjnWlqNg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0042f90fa7",
       "type": "anime",
       "title": "Anime baru: Bero-dashi Chonma",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/mahou-no-princess-minky-momo-yume-no-naka-no-rondo-ova-sub-indo",
       "ts": 1797737735588,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjIxZjdjMWI4Nzk2ZTA1NGRmNjZmZjMud2VicA&s=7Vl2XeLvl77s12pnOHHGSgHi1pR4dBJ-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "359f9aa92f",
-      "type": "anime",
-      "title": "Anime baru: Mikosuri Han-Gekijou",
-      "body": "Mikosuri Han-Gekijou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mikosuri-han-gekijou-ova-sub-indo",
-      "ts": 1797737443893,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMWY5MTEyNTIxZDE3NGU4YTBlNGM1NTUud2VicA&s=SpD9FD36E9olu8Yxw5ZNBqSmVQ6kd0vh",
       "tag": "Anime baru"
     }
   ],
