@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a594e7c0f6",
+      "type": "anime",
+      "title": "Anime baru: Gakuen Utopia Manabi Straight! Special",
+      "body": "Gakuen Utopia Manabi Straight! Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gakuen-utopia-manabi-straight-special-sub-indo",
+      "ts": 1797832849159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2Y0ZGEyNjllZDkyM2M1MDM5OWIwMTMud2VicA&s=Mnsionrf1gu3zZffyFJbFKgZDfy7kKs_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "003629afe9",
       "type": "anime",
       "title": "Anime baru: Guangyin Zhi Wai",
@@ -5072,17 +5082,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 16"
-    },
-    {
-      "id": "9b33b59214",
-      "type": "donghua",
-      "title": "Donghua baru: Li Ba Shanhe Xi Zitang",
-      "body": "Li Ba Shanhe Xi Zitang Episode 20 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3704",
-      "ts": 1797727245870,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711323452-odkkbrqm.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
