@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cbf9cb279f",
+      "type": "anime",
+      "title": "Anime baru: Toushou Daimos",
+      "body": "Toushou Daimos sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toushou-daimos-sub-indo",
+      "ts": 1797878136239,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTQxODBmOThhNWRjNzk4OTMzMDUzYjQud2VicA&s=4EHUt0bKbw87aL7XGd42pY9EvXnYBIpJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "73143447c8",
       "type": "anime",
       "title": "Anime baru: Log Horizon",
@@ -5094,16 +5104,6 @@
       "href": "/anime-indo/n/cang-yuan-tu-3-ona-sub-indo",
       "ts": 1797774641126,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2FlZDI3YzIzMDQ4OTg0M2JmNmIzMTkud2VicA&s=c6sne2iT0zjdHdGr1si96mQ97IO_5dkT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a90bfe5649",
-      "type": "anime",
-      "title": "Anime baru: Neko ni Naritai Tamagawa-kun",
-      "body": "Neko ni Naritai Tamagawa-kun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/neko-ni-naritai-tamagawa-kun-special-sub-indo",
-      "ts": 1797774639329,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2YwYmE2Y2NiYTY1Mzk2NjRkZWY2YTEud2VicA&s=GDs5hP1G-UJAXEDVRPDLrW7klGRkxbz2",
       "tag": "Anime baru"
     }
   ],
