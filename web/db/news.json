@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30446d76a1",
+      "type": "anime",
+      "title": "Anime baru: Hotaru Kagayaku",
+      "body": "Hotaru Kagayaku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hotaru-kagayaku-ova-sub-indo",
+      "ts": 1797827449044,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZmVlMDk2OWYxOTk1MTBmYmU4MDE4NWUud2VicA&s=FRkAiLGFvu1fUE6aZINW06CrNwmPdUMu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1594a21fb8",
       "type": "komik",
       "title": "Komik baru: The Heavenly Demon Wrecks the Tower",
@@ -5079,17 +5089,6 @@
       "ts": 1797725439289,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNWYwNWUxNDBmNWE4MTFmYzJhODEwYjcud2VicA&s=zoxapnrbsmnkAl6bXshSi1filx8Ipv9H",
       "tag": "Anime baru"
-    },
-    {
-      "id": "addf8532dd",
-      "type": "donghua",
-      "title": "Donghua baru: Yong Sheng: Qizhuang Shanhe",
-      "body": "Yong Sheng: Qizhuang Shanhe Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3703",
-      "ts": 1797725135217,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
