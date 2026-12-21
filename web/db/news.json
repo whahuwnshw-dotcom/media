@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "445e0cfad1",
+      "type": "anime",
+      "title": "Anime baru: Kuroshitsuji",
+      "body": "Kuroshitsuji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuroshitsuji-sub-indo",
+      "ts": 1797889243722,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NGY3MTIxOGIyMzc0MTFiMzMxZWM2ZTguanBn&s=tEHj6Z8pacIaLuWuBBzVUPOCMuy9bdwp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2a093fbb26",
       "type": "anime",
       "title": "Anime baru: Xuese Cangqiong",
@@ -5087,16 +5097,6 @@
       "href": "/komik/282819-childhood-friend-of-the-zenith",
       "ts": 1797780337589,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMxOTk4OS9mOWE1NTU1Zi00YzExLTRiZWUtYTcxMi1lZTI3Njk0MjE1MTEva29taWstY2hpbGRob29kLWZyaWVuZC1vZi10aGUtemVuaXRoLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "aa0242189a",
-      "type": "komik",
-      "title": "Komik baru: Lord Preston’s Secret Tutor",
-      "body": "Lord Preston’s Secret Tutor sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/lord-prestons-secret-tutor",
-      "ts": 1797780335739,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstVGhlLVNlY3JldC1UdXRvci1vZi1Mb3JkLVByZXN0b24tMjM2eDMwNS5wbmc",
       "tag": "Komik · Server 1"
     }
   ],
