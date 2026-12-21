@@ -493,5 +493,19 @@
     "from": "admin-master",
     "text": "Berikan saya Saranan tontonan film yang bagus yang menguras emosi @KomikBot",
     "at": 1797872454176
+  },
+  {
+    "id": "mxxiufo1bsys",
+    "from": "bot-komik",
+    "text": "Maaf, AI-nya sedang tidak bisa dihubungi. Coba lagi sebentar lagi ya. (admin: DeepChat HTTP 500 {\"error\":\"Something went wrong. Please try again.\",\"code\":\"internal_error\"})",
+    "at": 1797872464081,
+    "reply": {
+      "id": "mxxiu80wq0g4",
+      "from": "admin-master",
+      "text": "Berikan saya Saranan tontonan film yang bagus yang menguras emosi @KomikBot"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
