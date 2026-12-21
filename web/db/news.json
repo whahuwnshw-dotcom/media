@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e48d5b6bf3",
+      "type": "anime",
+      "title": "Anime baru: Yume no Crayon Oukoku",
+      "body": "Yume no Crayon Oukoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yume-no-crayon-oukoku-sub-indo",
+      "ts": 1797864641009,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjQxMjE5MGU2MmMyOTQ5YzQ5MWQxZDAud2VicA&s=BP-z4sI-57JB2acwYO2mRS3a5Q_bIeSn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54e4069d76",
       "type": "drama",
       "title": "Drama baru: Family Register Episode 99",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/ao-no-hako-season-2-sub-indo",
       "ts": 1797760537176,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDE0ZWNjOWIyODg2MTllMDNiZGRhM2IuanBn&s=nZ-BkAHmqPIDRUXOHpw3YpHn3VWUyAjg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1e97a39293",
-      "type": "anime",
-      "title": "Anime baru: Honoo no Tenkousei",
-      "body": "Honoo no Tenkousei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/honoo-no-tenkousei-ova-sub-indo",
-      "ts": 1797760535479,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjMxYzRlZmQxMWE2YmEzMTJkMWY3ZDAud2VicA&s=MaMKCVFbRoEJgtFTf8h1RmKtjCeDjgmo",
       "tag": "Anime baru"
     }
   ],
