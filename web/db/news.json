@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "71bf48f9ed",
+      "type": "anime",
+      "title": "Anime baru: Skip Beat!",
+      "body": "Skip Beat! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/skip-beat-sub-indo",
+      "ts": 1797883842313,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIwZWFlNTMzMmE5OTcxZDJiOTMxOTAucG5n&s=wB5dBfn5EVUG0QQ9sVHeNabNYSIo5I71",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ab09cc8eb",
       "type": "anime",
       "title": "Anime baru: Shinzou Ningen Casshern",
@@ -5094,16 +5104,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789609537906-wa756uuc.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "7ba6b60e29",
-      "type": "anime",
-      "title": "Anime baru: Mahjong Hishou-den Naki no Ryuu: Hiryuu no Shou",
-      "body": "Mahjong Hishou-den Naki no Ryuu: Hiryuu no Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahjong-hishou-den-naki-no-ryuu-hiryuu-no-shou-ova-sub-indo",
-      "ts": 1797778537367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NWRmODYxMjE5Nzg3NjFkZjhlM2UzNTEud2VicA&s=L1BycAjRd4slZepQC2b-runFCUIEpYd8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
