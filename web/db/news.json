@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6778578245",
+      "type": "anime",
+      "title": "Anime baru: Slayers NEXT",
+      "body": "Slayers NEXT sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/slayers-next-sub-indo",
+      "ts": 1797896737941,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWFjMDhiZmNlMDU3NTc0MzdjNTI4ZmEud2VicA&s=zwFMPZpE2OFPPZEGNUK8J4hC4gkQ1fMb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fa607df544",
       "type": "drama",
       "title": "Drama baru: Kebangkitan sisik emas",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
       "ts": 1797785737565,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bd6b33ef52",
-      "type": "anime",
-      "title": "Anime baru: Idol Fight Suchie-Pai 2",
-      "body": "Idol Fight Suchie-Pai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/idol-fight-suchie-pai-2-ova-sub-indo",
-      "ts": 1797785735808,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTZjYTRkZTE5ODc2MDA1NmNmOWM3ZWUud2VicA&s=Y_4QGUOUCceW71MUTmgxncBZVogalkQX",
       "tag": "Anime baru"
     }
   ],
