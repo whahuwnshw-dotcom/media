@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "309ca4c68e",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 54",
+      "body": "Mission: Mompossible Episode 54 Episode 54 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1797864644889,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 54"
+    },
+    {
       "id": "9ad3c8c8bc",
       "type": "drama",
       "title": "Drama baru: Movie Samakdo (2026) WEBDL",
@@ -5092,16 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 27"
-    },
-    {
-      "id": "fa9034ab2b",
-      "type": "anime",
-      "title": "Anime baru: Iron Man: Rise of Technovore",
-      "body": "Iron Man: Rise of Technovore sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/iron-man-rise-of-technovore-ova-sub-indo",
-      "ts": 1797760847915,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWIyNWRlODUzOWI0YTI4NDU4YmRjMTAud2VicA&s=LhyV6aVov0JPJWtv4OiOxuXUdSVbjBcP",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
