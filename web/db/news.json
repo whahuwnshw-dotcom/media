@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8565e6ef4",
+      "type": "anime",
+      "title": "Anime baru: Gintama: Dai Hanseikai",
+      "body": "Gintama: Dai Hanseikai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gintama-dai-hanseikai-special-sub-indo",
+      "ts": 1797814238325,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmU0ZTM0MTAzOTUwOTQ1MGZmM2FmMDgud2VicA&s=fDtHPmTIUB5HwljXMSbfofLRrW4ZF6hG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ab2522cc5",
       "type": "anime",
       "title": "Anime baru: Gall Force 2: Destruction",
@@ -5088,16 +5098,6 @@
       "ts": 1797718841115,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjNiZWU4MWM5MjMwMDAzYWFlY2JmZDEuanBn&s=SaIQAD4maKT4CV9Z91YNugYorWty0UB7",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bcd3fafd7f",
-      "type": "anime",
-      "title": "Baru tayang: Aoki Denshou Welsh & Shedar",
-      "body": "Aoki Denshou Welsh & Shedar sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6656",
-      "ts": 1797718839360,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1NmU2MjBlZGRkMzc3ZjcxNzgyYWI2OTViOTZlMmQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
