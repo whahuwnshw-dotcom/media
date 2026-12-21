@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88ddb83d16",
+      "type": "anime",
+      "title": "Anime baru: Gensou Maden Saiyuuki",
+      "body": "Gensou Maden Saiyuuki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensou-maden-saiyuuki-sub-indo",
+      "ts": 1797875138083,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzZkNTk0Y2UyMjEyMjMyZjkxMGZiYmEud2VicA&s=pVdSkW91WBPLttYrvOUhICbTvYI4p-Lz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b1d3ce1f5c",
       "type": "anime",
       "title": "Anime baru: Little Busters!",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
       "ts": 1797770740402,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "33634181d8",
-      "type": "anime",
-      "title": "Anime baru: Zuihou De Zhaohuan Shi",
-      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
-      "ts": 1797770738618,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
       "tag": "Anime baru"
     }
   ],
