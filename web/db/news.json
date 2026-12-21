@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "308ca59384",
+      "type": "anime",
+      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru?",
+      "body": "Tensei Goblin dakedo Shitsumon Aru? Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2967",
+      "ts": 1797863138699,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791256445439-3wl5xl6s.png",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "687178f6c6",
       "type": "anime",
       "title": "Anime baru: Gekitou! Crush Gear TURBO",
@@ -5088,17 +5099,6 @@
       "ts": 1797759042768,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDYwOWU0OTQyMTM3MzA5ZjY3MTA4ZDg0YWE3ZDA4MmMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "55fc234a25",
-      "type": "film",
-      "title": "Film baru: Beetlejuice Beetlejuice (2024)",
-      "body": "Beetlejuice Beetlejuice (2024) Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3710",
-      "ts": 1797758739949,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1797758621834-t5hqay65.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
