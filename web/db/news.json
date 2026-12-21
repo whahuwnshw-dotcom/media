@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b37ba8635",
+      "type": "komik",
+      "title": "Komik baru: The Ultimate of All Ages",
+      "body": "The Ultimate of All Ages sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-ultimate-of-all-ages",
+      "ts": 1797856247507,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExMjkzOC8xOWE0Y2U5MC1kZWU2LTRkZWItYWMzYy0yMzg0NTljNzQyYTkva29taWstdGhlLXVsdGltYXRlLW9mLWFsbC1hZ2VzLTIzNngzMTYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8d2f5c0c82",
       "type": "komik",
       "title": "Komik baru: The Genius Who Sees Through the World",
@@ -5075,16 +5085,6 @@
       "href": "/komik/my-disciples-are-all-big-villains",
       "ts": 1797753649578,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMzYwMi82Mjg2NDNhZC0wMTA4LTQ2NjItOGRmNS01YjBhMjg2MGQ0ZjYva29taWstbXktZGlzY2lwbGVzLWFyZS1hbGwtYmlnLXZpbGxhaW5zLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e445fc0cd2",
-      "type": "komik",
-      "title": "Komik baru: +99 Wooden Stick",
-      "body": "+99 Wooden Stick sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/393629-99-wooden-stick",
-      "ts": 1797753647814,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzE3NDY1MS8wMTRmMjM1Yi03NGViLTRiZGQtYTRhMC03YzJmMjE4YWU2NDgva29taWstOTktd29vZGVuLXN0aWNrLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
