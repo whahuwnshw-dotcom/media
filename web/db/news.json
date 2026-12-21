@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2d0b180bf3",
+      "type": "anime",
+      "title": "Anime baru: Mazinger Z",
+      "body": "Mazinger Z sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mazinger-z-sub-indo",
+      "ts": 1797862539114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTQ0ZmEwNDZkMTE1MjQxNWM4YzBkNTQud2VicA&s=wxyq7lvYe7AIHsXBQbkxhKsWSl-oiqgB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44116d27f0",
       "type": "anime",
       "title": "Anime baru: Shen Wu Tianzun",
@@ -5089,16 +5099,6 @@
       "href": "/anime-indo/n/boku-no-oldies-wa-all-color-ova-sub-indo",
       "ts": 1797758141972,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMmFkOWVhZjYwNzQxNjFlZDA4MWRlNGEud2VicA&s=O4S4pBpWevJGqrtgzf-ztppGS3VmFmzt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d57ae3bd54",
-      "type": "anime",
-      "title": "Anime baru: Aoashi Season 2",
-      "body": "Aoashi Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/aoashi-season-2-w2wfmh",
-      "ts": 1797758140306,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5MTc4OC1YQzZGMjRMZFg2YTQuanBn",
       "tag": "Anime baru"
     }
   ],
