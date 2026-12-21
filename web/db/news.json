@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "003b895205",
+      "type": "komik",
+      "title": "Komik baru: There Is No Sejong in My Joseon",
+      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/there-is-no-sejong-in-my-joseon",
+      "ts": 1797833146563,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "68188cd07a",
       "type": "komik",
       "title": "Komik baru: Winning With Drawings",
@@ -5070,17 +5080,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791113899303-kkx9gsvd.jpg",
       "tag": "Anime baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "3191719347",
-      "type": "anime",
-      "title": "Anime baru: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore w",
-      "body": "Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.~ Episode 12 sudah ters",
-      "href": "/anime-indo/x/2950",
-      "ts": 1797727539867,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
