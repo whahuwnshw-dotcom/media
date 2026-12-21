@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "87391aa93a",
+      "type": "anime",
+      "title": "Anime baru: Ranma 1/2",
+      "body": "Ranma 1/2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ranma-%25C2%25BD-sub-indo",
+      "ts": 1797831640082,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODJhYTY0MGRiYzRkZDU1NDNiYjYxMDMucG5n&s=vVn9qHm5p3oorDzyHNwuCdT0IKmJ2gHD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "18e074fe5d",
       "type": "anime",
       "title": "Anime baru: Gdleen",
@@ -5076,16 +5086,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711255199-mmrisee5.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "589278d22e",
-      "type": "anime",
-      "title": "Anime baru: Outlanders",
-      "body": "Outlanders sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/outlanders-ova-sub-indo",
-      "ts": 1797726935853,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmUxYmFhYmRkZWRiMzRjMzk2NmViYTAud2VicA&s=U5xkyVLdzzMS9tlqhB0sI7wIL1vq0gEK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
