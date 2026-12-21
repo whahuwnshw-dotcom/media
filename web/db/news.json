@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ba745c2853",
+      "type": "anime",
+      "title": "Anime baru: Subete ga F ni Naru: THE PERFECT INSIDER",
+      "body": "Subete ga F ni Naru: THE PERFECT INSIDER sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/subete-ga-f-ni-naru-the-perfect-insider-sub-indo",
+      "ts": 1797896739705,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjRlMzUzMzFkNmJmMjU3NzQyMmI2ODcuanBn&s=-yLckiUeZXBwlpFGLAqFLY-ySrbyCyq5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6778578245",
       "type": "anime",
       "title": "Anime baru: Slayers NEXT",
@@ -5087,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1777197678941-1pxodkp9.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 156"
-    },
-    {
-      "id": "140e2f9f51",
-      "type": "anime",
-      "title": "Anime baru: Daxia Shou Mu Ren",
-      "body": "Daxia Shou Mu Ren sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
-      "ts": 1797785737565,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=Ov1SJFTYNcvq-mveWkeU4C9pg9s1pdj8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
