@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51447e6c03",
+      "type": "anime",
+      "title": "Anime baru: Sousei no Onmyouji",
+      "body": "Sousei no Onmyouji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousei-no-onmyouji-sub-indo",
+      "ts": 1797847251127,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NWU4NGM4YjAzZGE2M2VlYWI3ZWVhZTEuanBn&s=znGloODjD8nfChv_FxFF3MJcXrfefJf-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "830505e173",
       "type": "anime",
       "title": "Anime baru: Arcade Gamer Fubuki: Tokebetsu-hen - Kabe no Mukou no Paradise",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/aika-zero-sub-indo",
       "ts": 1797741640507,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTFhOWZlNmMxNjdhZDNlNjJjZjAwMWMuanBn&s=1PFGaZ2M4_menmMOVuKwuCiLyiraN2Zz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b0de1b5cb7",
-      "type": "anime",
-      "title": "Anime baru: KIZUNA",
-      "body": "KIZUNA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kizuna-ova-sub-indo",
-      "ts": 1797741638760,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMGFiN2Q5MzgyYWI1OTllZDQyMmMzNWMud2VicA&s=fdiutjU0th4noxarEmFNIcKAroxFUVtE",
       "tag": "Anime baru"
     }
   ],
