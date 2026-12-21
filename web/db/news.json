@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68bf33aaea",
+      "type": "komik",
+      "title": "Komik baru: DANDADAN",
+      "body": "DANDADAN sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/962548-dandadan",
+      "ts": 1797875739868,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEwNDg0NS83ZDdlZDViMy1lNDI5LTQ5NjUtYmEyZi1kZWI0YmMzNmYzZDQva29taWstZGFuZGFkYW4tMjAzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "057e31c3d8",
       "type": "komik",
       "title": "Komik baru: Don't Act Like We're Strangers",
@@ -5095,17 +5105,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 5"
-    },
-    {
-      "id": "804cfb0afb",
-      "type": "donghua",
-      "title": "Baru tayang: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
-      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2393",
-      "ts": 1797771648680,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
