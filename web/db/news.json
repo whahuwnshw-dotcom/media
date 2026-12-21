@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f7718f2d28",
+      "type": "anime",
+      "title": "Anime baru: Battle Fighters Garou Densetsu",
+      "body": "Battle Fighters Garou Densetsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fatal-fury-legend-of-the-hungry-wolf-sub-indo",
+      "ts": 1797817539915,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWI4YzIxYzZmMzZmMzlmMDIyNzMxZmEuanBn&s=jOQ7Gvt9wmMqm1zuSogVTm1PNGa6xBst",
+      "tag": "Anime baru"
+    },
+    {
       "id": "551f553797",
       "type": "anime",
       "title": "Anime baru: Karakuri no Kimi",
@@ -5083,17 +5093,6 @@
       "ts": 1797720339274,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmYxYjg2NGJlYzhmOTE4YzJjYmFkZTQud2VicA&s=ONm3Ec_v_rfCkxz9T8VRERiLyx4T8t08",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5be3922196",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797720038779,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
