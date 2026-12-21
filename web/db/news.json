@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bffce8a893",
+      "type": "anime",
+      "title": "Anime baru: Little Shark's Day Out Season 2",
+      "body": "Little Shark's Day Out Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/little-shark-s-day-out-season-2-dqxhjb",
+      "ts": 1797811584671,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDI2OS1mVFI0aXlWalRIaUMucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "661d01855e",
       "type": "komik",
       "title": "Komik baru: Hu Tao Becomes a Surgeon",
@@ -5092,17 +5102,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/10/Wasnt-I-the-Female-Lead-of-a-Regret-Novel-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 36"
-    },
-    {
-      "id": "b387c13138",
-      "type": "donghua",
-      "title": "Donghua baru: Xie Wang Zhui Qi 3: Shen Nu Guilai",
-      "body": "Xie Wang Zhui Qi 3: Shen Nu Guilai Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3562",
-      "ts": 1797717040951,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1796700093402-qbvrzdvs.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
