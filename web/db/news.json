@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "feca3c50c0",
+      "type": "komik",
+      "title": "Komik baru: One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exa",
+      "body": "One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exam! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/one-skeleton-per-second-i-unleashed-the-undead-calamity-during-the-college-entrance-exam",
+      "ts": 1797868851477,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMC80NzMyODc4MC05ODEwLTQ1MDQtODg4My0yOTRiZTA2ZTVhMTAva29taWstb25lLXNrZWxldG9uLXBlci1zZWNvbmQtaS11bmxlYXNoZWQtdGhlLXVuZGVhZC1jYWxhbWl0eS1kdXJpbmctdGhlLWNvbGxlZ2UtZW50cmFuY2UtZXhhbS0yMTJ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "883a30bb7e",
       "type": "komik",
       "title": "Komik baru: Second Life of the Trade King",
@@ -5095,16 +5105,6 @@
       "href": "/anime-indo/n/zhu-xian-ona-sub-indo",
       "ts": 1797765340457,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmE0ZmEwMzdlNDg0MTkzMzBhZDU5YjYud2VicA&s=p7GX-zoqkZteA_iOCFSbUoIyEOKqQNLD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18d88a4846",
-      "type": "anime",
-      "title": "Anime baru: Zichuan",
-      "body": "Zichuan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zichuan-ona-sub-indo",
-      "ts": 1797765338529,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDhkZjA3ZTVjOTM5NTNiY2NlODk1ZTUud2VicA&s=xakM9XFdAMqBYArJwdPSYKht3LP331DG",
       "tag": "Anime baru"
     }
   ],
