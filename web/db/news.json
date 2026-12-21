@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d87aacaf20",
+      "type": "anime",
+      "title": "Anime baru: Kidou Shinseiki Gundam X",
+      "body": "Kidou Shinseiki Gundam X sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-shinseiki-gundam-x-sub-indo",
+      "ts": 1797855644322,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9iNzEwYjc3Ny02ZTkyLWExOTItMjZiMy1hYzY5YzgyYTg2ODUud2VicA&s=XCcX-4kTuAjPUdZTWmf0WvIhExjSxVPp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97e4237039",
       "type": "komik",
       "title": "Komik baru: Meccha Shoukan Sareta Ken",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/zhui-xu-season-2-ona-sub-indo",
       "ts": 1797752143246,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjI2Y2I1MGYwMjQ5MDFlOTYwY2Q2ZmMud2VicA&s=Br3BgahEX2Zz7ICw_Q2A4norwQFuJj5I",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8ad65b4d0d",
-      "type": "anime",
-      "title": "Anime baru: BORUTO: NARUTO THE MOVIE - Naruto ga Hokage ni Natta Hi",
-      "body": "BORUTO: NARUTO THE MOVIE - Naruto ga Hokage ni Natta Hi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/boruto-naruto-the-movie-naruto-ga-hokage-ni-natta-hi-special-sub-indo",
-      "ts": 1797752141510,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmI2ZmZkYmJjMDdiODQ2YzVlMTIzN2Yud2VicA&s=IS63zifk6bBTDPvbmAM_GVGGlPvL_xrw",
       "tag": "Anime baru"
     }
   ],
