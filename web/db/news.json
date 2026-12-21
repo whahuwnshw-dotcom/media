@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aae501bc9e",
+      "type": "anime",
+      "title": "Anime baru: Hi no Tori: Uchuu-hen",
+      "body": "Hi no Tori: Uchuu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hi-no-tori-uchuu-hen-ova-sub-indo",
+      "ts": 1797825335693,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjg0OTQzNjc3ZTBiNDNjMWYwZTQwY2Qud2VicA&s=Jf5_PV5yjr61S7s7aI-r6Z4YY9c8GHEp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8c1cc96c6",
       "type": "anime",
       "title": "Anime baru: IT'S MY LIFE",
@@ -5075,17 +5085,6 @@
       "ts": 1797722737203,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGZkMDRjZGM1YTgxNWFlYWI1OGI3N2Eud2VicA&s=B4P2jR1WYD9xELREA8ZIR3eJG6GWn_gN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "429ce64a09",
-      "type": "donghua",
-      "title": "Donghua baru: Shanhe Jian Xin",
-      "body": "Shanhe Jian Xin Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3702",
-      "ts": 1797722439565,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
