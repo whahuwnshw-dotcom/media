@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2ae8aed053",
+      "type": "anime",
+      "title": "Anime baru: Azusa, Otetsudai Shimasu!",
+      "body": "Azusa, Otetsudai Shimasu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/azusa-otetsudai-shimasu-special-sub-indo",
+      "ts": 1797844238507,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGRkNzYwODAyNWIxYjdmZmRiZDAyZDAud2VicA&s=wSuYQdSKMCGlSSFUksiuyDYANMr-Ia_s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "39c431fead",
       "type": "drama",
       "title": "Drama baru: Movie Other (2025) WEBRip",
@@ -5068,16 +5078,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774331960596-wofndg26.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 20"
-    },
-    {
-      "id": "5bf22a67e7",
-      "type": "anime",
-      "title": "Anime baru: Bishoujo Yuugekitai Battle Skipper",
-      "body": "Bishoujo Yuugekitai Battle Skipper sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bishoujo-yuugekitai-battle-skipper-ova-sub-indo",
-      "ts": 1797739249720,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMWEzZjY2N2ZmZTc3ZDNmOGY0N2QxMWMud2VicA&s=AJ9RlA2jYJBebeWrmPFNV7pEjSw8Df1F",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
