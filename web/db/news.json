@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54b7f87176",
+      "type": "anime",
+      "title": "Anime baru: Souten Kouro",
+      "body": "Souten Kouro sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/souten-kouro-sub-indo",
+      "ts": 1797893441372,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMjQ3ZGExZTU4MjVkNzZkZDM1ZTA3MDcud2VicA&s=Rw9zn8OFhri0Wz_Quo4MFcrd0xzJTq0i",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6d5e5c342b",
       "type": "anime",
       "title": "Anime baru: Log Horizon 2",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/detail/6171",
       "ts": 1797782451281,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "252c5e93e2",
-      "type": "anime",
-      "title": "Baru tayang: Lian Qi Shi Wan Nian",
-      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6128",
-      "ts": 1797782449575,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
       "tag": "Baru tayang"
     }
   ],
