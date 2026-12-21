@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b041953132",
+      "type": "anime",
+      "title": "Anime baru: Issho ni Sleeping: SLEEPING WITH HINAKO",
+      "body": "Issho ni Sleeping: SLEEPING WITH HINAKO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/issho-ni-sleeping-sleeping-with-hinako-ova-sub-indo",
+      "ts": 1797823536189,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjMwMzA1MDFhMzQ2NmY5OTM3NzBlMTIud2VicA&s=uOdxO3BGspF6lbcscfHGYzWLIy5JTzUY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1cd93392bc",
       "type": "anime",
       "title": "Anime baru: Ginga Tansa 2100-nen Border Planet",
@@ -5078,16 +5088,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797711205120-fbxc1kuh.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "25599e6df6",
-      "type": "anime",
-      "title": "Anime baru: Bu Mie Shen Wang",
-      "body": "Bu Mie Shen Wang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bu-mie-shen-wang-ona-sub-indo",
-      "ts": 1797721841510,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjhlOWMyOGVlZjc4Y2I0ODUwYWU2ZTMud2VicA&s=EE6YvwrNid1RelXAn9HqSZRF_0BrsSie",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
