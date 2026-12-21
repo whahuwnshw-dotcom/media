@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f54c907564",
+      "type": "komik",
+      "title": "Komik baru: Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
+      "body": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+      "ts": 1797853240522,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzNy8yNGQxODg4OC1jZTg5LTQ5NTctYjNmMi03ZmRiZjg1YzBjN2Mva29taWstZGFpZ2FrdS1kZS1pY2hpYmFuLWthd2FpaS1zZW5wYWktd28tdGFzdWtldGFyYS1ub21pLXRvbW9kYWNoaS1uaS1uYXR0YS1oYW5hc2hpLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "51ab5430f0",
       "type": "komik",
       "title": "Komik baru: The Assassin Hero’s Astra Path",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
       "ts": 1797746737199,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4cfc759440",
-      "type": "anime",
-      "title": "Anime baru: Ippon Bouchou Mantarou",
-      "body": "Ippon Bouchou Mantarou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ippon-bouchou-mantarou-ova-sub-indo",
-      "ts": 1797746735554,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDJjNTNlZjdiYjc2NzU4M2NlZTNiYzUud2VicA&s=U-BejVAqQlO3mEqs3JiBpiSj7j2OlEs9",
       "tag": "Anime baru"
     }
   ],
