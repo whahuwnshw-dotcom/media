@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "11237ef5bf",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 15",
+      "body": "Liao Zhai Episode 15 Episode 15 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1797860440602,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 15"
+    },
+    {
       "id": "41710d75e8",
       "type": "anime",
       "title": "Anime baru: Warau Salesman",
@@ -5080,16 +5091,6 @@
       "ts": 1797756041958,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzI0NWM3OTU4MGViYmYwYjliNzUyMDRiZWM5MGFlM2EuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "c316b510ad",
-      "type": "komik",
-      "title": "Komik baru: Yotaka-kun Chi no Rokushimai",
-      "body": "Yotaka-kun Chi no Rokushimai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/yotaka-kun-chi-no-rokushimai",
-      "ts": 1797756040288,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3MS9iODkwM2E0Ni0yMzIxLTQwN2EtOTRhZi1kYmRiMzYyNzVhZGMva29taWsteW90YWthLWt1bi1jaGktbm8tcm9rdXNoaW1haS0yMzZ4MTI0LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
