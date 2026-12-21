@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "db47899492",
+      "type": "anime",
+      "title": "Anime baru: HUGtto! Precure",
+      "body": "HUGtto! Precure sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hugtto-precure-sub-indo",
+      "ts": 1797874246338,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWRjYzMwNzNmOWIyY2QzMzkxZWZlNWEud2VicA&s=BCF8JS4fKQwf3F-s6tz3i2cWLXnSgWiP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c04a9d3ff",
       "type": "anime",
       "title": "Anime baru: Psyren",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/zichuan-yincang-hudong-ju-ona-sub-indo",
       "ts": 1797770137536,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzk5NjZmNjhhZTBlMDA1NzQyNGNhNTkud2VicA&s=JBkOYGGvECUQOBqSRRKu6--OyBKAcn1e",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "914df18cbf",
-      "type": "anime",
-      "title": "Anime baru: Zuihou De Zhaohuan Shi",
-      "body": "Zuihou De Zhaohuan Shi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zuihou-de-zhaohuan-shi-ona-sub-indo",
-      "ts": 1797770135820,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGIzZTE1MDBhZWM4ZjhhYjAxY2EwMzIud2VicA&s=tM_5DpY0jeBDPyDRX6oDsxb3CpUvlC7o",
       "tag": "Anime baru"
     }
   ],
