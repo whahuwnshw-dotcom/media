@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "926febedaa",
+      "type": "anime",
+      "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6566",
+      "ts": 1797858335609,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1M2QyZGZmNjJjYjNkNzQ0MDU5YmVhMjdlNzlkMDguanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "d962d1ceeb",
       "type": "donghua",
       "title": "Baru tayang: Ling Wu Dalu",
@@ -5079,16 +5089,6 @@
       "ts": 1797755441997,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3My9kNzRlNTE0Yi0wOGNjLTQyOTEtOWEwMy1hZDU4MDRjYzk0OWUva29taWstdGhlLXRyb3VibGVtYWtlci1kYXVnaHRlci1vZi10aGUtZ3JhbmQtZHVrZS13YW50cy10by1saXZlLWFsb25lLTIyM3gzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "10f2925c67",
-      "type": "anime",
-      "title": "Anime baru: Black Magic M-66",
-      "body": "Black Magic M-66 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/black-magic-m-66-ova-sub-indo",
-      "ts": 1797755136352,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2M0OGYxZDlmNTMzZTc4N2EzM2FjOWQud2VicA&s=kYhMOJEKA-pnuDtfiP1UIqtrvuZVlXjf",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
