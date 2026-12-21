@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df8331a5ac",
+      "type": "komik",
+      "title": "Komik baru: Bizzare Restaurant",
+      "body": "Bizzare Restaurant sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/bizzare-restaurant",
+      "ts": 1797833741943,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIxNTc5My83ZmZhY2MwMi02ZTUyLTQ4YTctYWZiZS0wMDQ0NDQwOTM1YWMva29taWstYml6emFyZS1yZXN0YXVyYW50LTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "79de19ca22",
       "type": "komik",
       "title": "Komik baru: Beethoven Reborn",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/gall-force-chikyuu-shou-ova-sub-indo",
       "ts": 1797729341623,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YWY0NTdhZDczODA3ZTg0Yzc5MDAyZDMud2VicA&s=TGn63CyuR-nmDE2HCmc3FUmUnXRubibl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "55f40f5487",
-      "type": "anime",
-      "title": "Anime baru: A-Ko The VS",
-      "body": "A-Ko The VS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/a-ko-the-vs-ova-sub-indo",
-      "ts": 1797729037168,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MmQwODViZjkyMzA0N2YzY2Y2YzQxODMud2VicA&s=xO502tslAOL_8LWdt72tEjEkIM6D4hJi",
       "tag": "Anime baru"
     }
   ],
