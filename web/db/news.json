@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d4bf3cc7c",
+      "type": "anime",
+      "title": "Anime baru: Onii-sama e...",
+      "body": "Onii-sama e... sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onii-sama-e-sub-indo",
+      "ts": 1797881443775,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTlkNmRhNjc3ODRiZDA0OGUwOTZjNmEud2VicA&s=OAKPh2Ju4mgG0Y3cj39QbPcIXaD9JuEQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "352196e113",
       "type": "anime",
       "title": "Anime baru: Hyouge Mono",
@@ -5092,16 +5102,6 @@
       "href": "/anime-indo/n/murenase-seton-gakuen-ex-juu-joshi-tachi-no-yuzame-chuuihou-special-sub-indo",
       "ts": 1797776737540,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDA0NTg5NGNkNTlhMWZmNDA2YzA0MDAud2VicA&s=eUfQg4GGttT46SoEzMZa46SMSrwPkQ1E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f1e6ae1571",
-      "type": "anime",
-      "title": "Anime baru: Battle Spirits: Saga Brave",
-      "body": "Battle Spirits: Saga Brave sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/battle-spirits-saga-brave-ona-sub-indo",
-      "ts": 1797776438355,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGUxY2RkYmU0NTFjNjQ1MGQxNTBjMWYud2VicA&s=Bzzqbnn_8EPMQ3-vW2C4yA3QfLUT_Uyu",
       "tag": "Anime baru"
     }
   ],
