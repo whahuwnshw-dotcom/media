@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "97b0296c2a",
+      "type": "anime",
+      "title": "Anime baru: Non Non Biyori: Repeat",
+      "body": "Non Non Biyori: Repeat sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/non-non-biyori-repeat-sub-indo",
+      "ts": 1797938737782,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYWQxMDc3MDZiZDQ0ZjhhMzAyM2RlYmUucG5n&s=vmXZF5Z62_LLltM5EcuQHItTHmLMdARd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "47da6ed8d4",
       "type": "anime",
       "title": "Anime baru: ReLIFE",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/qin-shi-ming-yue-tian-xing-jiu-ge-sub-indo",
       "ts": 1797841540220,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDYyZjA5YzNjMmYxNmMzZGVmMDlkYjYuanBn&s=IygFBmvvJ7mQ6zx1BmBYJ1hlikCgpI06",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "483ca2532e",
-      "type": "anime",
-      "title": "Anime baru: Battle Fighters Garou Densetsu 2",
-      "body": "Battle Fighters Garou Densetsu 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/battle-fighters-garou-densetsu-2-ova-sub-indo",
-      "ts": 1797841536829,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMTA3ZjVlODU1MjcyZTViYTYyZDc3NzAud2VicA&s=kr2hF_MQt2riz6y_sjlkWYi1E5muf-ZR",
       "tag": "Anime baru"
     }
   ],
