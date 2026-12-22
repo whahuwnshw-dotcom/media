@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ae450be9a",
+      "type": "anime",
+      "title": "Anime baru: Inu x Boku SS",
+      "body": "Inu x Boku SS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inu-x-boku-ss-sub-indo",
+      "ts": 1797942335989,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDVmNTliMmE3Zjg2NGEwOTA2OTI2OTIuanBn&s=5-paYVrLnrztxcfRlkKRGSy1n4luO9pt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d7a1e08c2e",
       "type": "anime",
       "title": "Anime baru: Senki Zesshou Symphogear XV",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/sousei-no-onmyouji-sub-indo",
       "ts": 1797847251127,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NWU4NGM4YjAzZGE2M2VlYWI3ZWVhZTEuanBn&s=znGloODjD8nfChv_FxFF3MJcXrfefJf-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "830505e173",
-      "type": "anime",
-      "title": "Anime baru: Arcade Gamer Fubuki: Tokebetsu-hen - Kabe no Mukou no Paradise",
-      "body": "Arcade Gamer Fubuki: Tokebetsu-hen - Kabe no Mukou no Paradise sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/arcade-gamer-fubuki-tokebetsu-hen-kabe-no-mukou-no-paradise-special-sub-indo",
-      "ts": 1797847249319,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzQ4OTlhN2JlNmFhNzgwZjQ1MjczNmEud2VicA&s=EKoHwCBvtUNViwKKyFjkUgZihqdpocYZ",
       "tag": "Anime baru"
     }
   ],
