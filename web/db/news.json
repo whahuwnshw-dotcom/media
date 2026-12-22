@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f11b539c9f",
+      "type": "anime",
+      "title": "Anime baru: Panyo Panyo Di Gi Charat",
+      "body": "Panyo Panyo Di Gi Charat sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/panyo-panyo-di-gi-charat-sub-indo",
+      "ts": 1797948642567,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDRjMDQxNGM5NTE0MjVjOGMyYzM3ZDguanBn&s=YFcPIL4mKJk1_RN_-Zb1k0kRMm2zghZP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "558f07bb7a",
       "type": "anime",
       "title": "Anime baru: Teekyuu",
@@ -5057,16 +5067,6 @@
       "href": "/komik/beast-tamer-evolution",
       "ts": 1797855342714,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvQmVhc3QtVGFtZXItRXZvbHV0aW9uLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "60363bfdde",
-      "type": "komik",
-      "title": "Komik baru: Disastrous Necromancer",
-      "body": "Disastrous Necromancer sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/399370-disastrous-necromancer",
-      "ts": 1797855340862,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDYvS29taWstRGlzYXN0cm91cy1OZWNyb21hbmNlci0yMzZ4MzEzLmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
