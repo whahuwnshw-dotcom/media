@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d74b0b55e5",
+      "type": "anime",
+      "title": "Anime baru: Sekirei: Pure Engagement",
+      "body": "Sekirei: Pure Engagement sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sekirei-pure-engagement-sub-indo",
+      "ts": 1797941137584,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZjBiYjgwZjY0NGY3YmQ2ZDFiNmExOWIucG5n&s=--uDYsZaBwNMbxuZYKiyZR1bo6xj8icV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d4193a3b4d",
       "type": "anime",
       "title": "Anime baru: Servant x Service",
@@ -5060,17 +5070,6 @@
       "ts": 1797844538836,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjBiMjUxNWFhYzBiY2E5ZTNkMzYxODgud2VicA&s=g2ENcNnfjkIG-VqigAugip14oM9JMEXr",
       "tag": "Anime baru"
-    },
-    {
-      "id": "722b717cec",
-      "type": "drama",
-      "title": "Drama baru: Movie The Cat in the Hat (2026) WEBDL",
-      "body": "Movie The Cat in the Hat (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-cat-in-the-hat-2026-webdl",
-      "ts": 1797844244214,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843910-6035-MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
