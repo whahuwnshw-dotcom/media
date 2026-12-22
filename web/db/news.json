@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "21a5505076",
+      "type": "komik",
+      "title": "Komik baru: Memory Diver",
+      "body": "Memory Diver sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/memory-diver",
+      "ts": 1797960651258,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MDc3NC85YWZhZmI1MS0yNTcyLTQ0ZWEtYjhkYS00ZTJjMGY5MWJkZWQva29taWstbWVtb3J5LWRpdmVyLTIyMHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "b1e7bb1fb4",
       "type": "anime",
       "title": "Anime baru: Nisemonogatari",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/nagi-no-asukara-sub-indo",
       "ts": 1797868238765,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDQ3ZmM2NTZhMWIxN2I3ZjlkMWVkOWMucG5n&s=2R5MJyJ25vumTrWuEPkAtg32xAL0MsWV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b75c72d301",
-      "type": "anime",
-      "title": "Anime baru: Pretty Rhythm: Dear My Future",
-      "body": "Pretty Rhythm: Dear My Future sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pretty-rhythm-dear-my-future-sub-indo",
-      "ts": 1797867637720,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTg5Y2FhNjE2ZGY3OGI4MTRkZjQ3NGIud2VicA&s=7ZU6KvJLKrUk7dCEKwEQSEtU5fM7wBH5",
       "tag": "Anime baru"
     }
   ],
