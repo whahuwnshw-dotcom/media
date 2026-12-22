@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c90fb24060",
+      "type": "anime",
+      "title": "Anime baru: Saiki Kusuo no Ψ-nan: Ψ-shidou-hen",
+      "body": "Saiki Kusuo no Ψ-nan: Ψ-shidou-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saiki-kusuo-no-%25CF%2588-nan-%25CF%2588-shidou-hen-sub-indo",
+      "ts": 1797977135679,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGEzMWI5YTYyOGFmNjY3ZjE1YThiMDkuanBn&s=s01urG59-4VuURX0AywwG4ZJIell4OpM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "037573600c",
       "type": "anime",
       "title": "Anime baru: Kenzen Robo Daimidaler Mini OVAs",
@@ -5044,16 +5054,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791803232-6976-m0BxAQ_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 11"
-    },
-    {
-      "id": "20d714530b",
-      "type": "anime",
-      "title": "Anime baru: Kidou Keisatsu Patlabor ON TELEVISION",
-      "body": "Kidou Keisatsu Patlabor ON TELEVISION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-keisatsu-patlabor-on-television-sub-indo",
-      "ts": 1797877237532,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDFhZjRiZjVkYWVjOGRjMTU2NWJlYTkud2VicA&s=tYxP5mEWZTz7BuzaFxZceK2qe3yIG_q3",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
