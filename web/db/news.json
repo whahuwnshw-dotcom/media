@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "50c1b779f0",
+      "type": "anime",
+      "title": "Anime baru: Outbreak Company",
+      "body": "Outbreak Company sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/outbreak-company-sub-indo",
+      "ts": 1797955538053,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWM0ZGViODFiN2M4MTlhMTFjZWQ4ZTMuanBn&s=ql9_StT81zE2LMTCEivRYTRMUtZYVCoo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "649e4afab2",
       "type": "anime",
       "title": "Anime baru: Uchouten Kazoku 2",
@@ -5062,16 +5072,6 @@
       "ts": 1797858640905,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwOTIxOS0zeWhLbFJ4MExYM3AuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "926febedaa",
-      "type": "anime",
-      "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6566",
-      "ts": 1797858335609,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYmQ1M2QyZGZmNjJjYjNkNzQ0MDU5YmVhMjdlNzlkMDguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
