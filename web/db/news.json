@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4136623d00",
+      "type": "komik",
+      "title": "Komik baru: Roguish Guard in a Medieval Fantasy",
+      "body": "Roguish Guard in a Medieval Fantasy sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/119010-roguish-guard-in-a-medieval-fantasy",
+      "ts": 1797963039137,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNjEzNi9hNjYxMTFjZC1mMzg4LTRlODUtOTJhYi1lZjZiYmE2OWYyZDUva29taWstcm9ndWlzaC1ndWFyZC1pbi1hLW1lZGlldmFsLWZhbnRhc3ktMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a73a1d7b01",
       "type": "anime",
       "title": "Anime baru: Net-juu no Susume",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/kaichou-wa-maid-sama-sub-indo",
       "ts": 1797872091350,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTE3YTZjMWZiNjhkNDdlOTgzYzFmY2EucG5n&s=NIAyDRfFFRJUfry5I60IWrXC70pIhyt1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e2c13135f",
-      "type": "anime",
-      "title": "Anime baru: Les Misérables: Shoujo Cosette",
-      "body": "Les Misérables: Shoujo Cosette sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/les-miserables-shoujo-cosette-sub-indo",
-      "ts": 1797871837986,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzA5Nzk4MmIzYjE3Y2Q4YzUxMTc2YzMud2VicA&s=JyEThuwUNT4zFI7NrU4z6x-sAEMLdRM9",
       "tag": "Anime baru"
     }
   ],
