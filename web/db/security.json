@@ -3,6 +3,31 @@
   "devices": [],
   "log": [
     {
+      "t": 1797905549369,
+      "ip": "54.164.222.86",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/preferences",
+      "ua": "vercel-cron/1.0",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "ua": "vercel-cron/1.0",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "54.164.222.86"
+      }
+    },
+    {
       "t": 1797905435831,
       "ip": "18.208.171.131",
       "dev": "",
