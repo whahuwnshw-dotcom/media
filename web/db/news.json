@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6c2295bca1",
+      "type": "anime",
+      "title": "Anime baru: WORKING!!",
+      "body": "WORKING!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/working-sub-indo",
+      "ts": 1797941738827,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjUxYTQ0NTZhZmE1MzJlNGUzYzJkMzYuanBn&s=fzY3UwjqqGwlhOVkzLvrJSv8BxCHliVC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f031add1f9",
       "type": "anime",
       "title": "Anime baru: Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
@@ -5061,16 +5071,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/abb430550a384ff59cae6381e0846e72~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=42c1ff1d&x-expires=1797930000&x-signature=wae2yumBKrrfFRWfF%2FyWiJvvhkU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 45"
-    },
-    {
-      "id": "3c320b36a7",
-      "type": "anime",
-      "title": "Anime baru: Inazuma Eleven GO: Chrono Stone",
-      "body": "Inazuma Eleven GO: Chrono Stone sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/inazuma-eleven-go-chrono-stone-sub-indo",
-      "ts": 1797845739522,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGZhNjkzNzY3ODhmNDRmYjg4MTc5NWEuanBn&s=gABzXnHAufw1H4O46Vahg665k7RRP72F",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
