@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9d0e9f2ba9",
+      "type": "anime",
+      "title": "Anime baru: Runway de Waratte",
+      "body": "Runway de Waratte sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/runway-de-waratte-sub-indo",
+      "ts": 1797958241231,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ODc4ZDA4ODA5MzQzMDE0MmU4MjBkOTQucG5n&s=5CK7_KYl9ARAAUFCD8dHezHZIHgdvwJ8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9242c38c95",
       "type": "anime",
       "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/mazinger-z-sub-indo",
       "ts": 1797862539114,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTQ0ZmEwNDZkMTE1MjQxNWM4YzBkNTQud2VicA&s=wxyq7lvYe7AIHsXBQbkxhKsWSl-oiqgB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44116d27f0",
-      "type": "anime",
-      "title": "Anime baru: Shen Wu Tianzun",
-      "body": "Shen Wu Tianzun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shen-wu-tianzun-ona-sub-indo",
-      "ts": 1797861936974,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YTZkZjUwOGRkYzkzMTMxZjY2YTJhMmEud2VicA&s=835D73CpnIaM1CmPLu7yvIefz0JaYiBf",
       "tag": "Anime baru"
     }
   ],
