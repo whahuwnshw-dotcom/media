@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d507ce9fab",
+      "type": "komik",
+      "title": "Komik baru: 30 Years Have Passed Since The Prologue",
+      "body": "30 Years Have Passed Since The Prologue sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/30-years-have-passed-since-the-prologue",
+      "ts": 1797976853553,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMzA5MC9kNmRjMGVmMi1lZjM4LTRjNjgtYjI4Yi0wOTQ0OGQ4ZjRiY2Iva29taWstMzAteWVhcnMtaGF2ZS1wYXNzZWQtc2luY2UtdGhlLXByb2xvZ3VlLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "43c23667e5",
       "type": "komik",
       "title": "Komik baru: Academy’s Genius Swordmaster",
@@ -5045,17 +5055,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "4fbfe0a07b",
-      "type": "anime",
-      "title": "Anime baru: Kanata kara",
-      "body": "Kanata kara Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2980",
-      "ts": 1797876342218,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791328346831-roirbbiu.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
