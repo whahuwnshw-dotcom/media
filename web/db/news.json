@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0f6d44647c",
+      "type": "drama",
+      "title": "Drama baru: New Year Blues (2021)",
+      "body": "New Year Blues (2021) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.new-year-blues-2021",
+      "ts": 1797931237894,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797931034-5076-MV5BNWQ2ZjliYmMtZTMyOS00Mzk5LTk0ZjItYTZmYzVhMzc5MzZjXkEyXkFqcGc@._V1_QL75_UY562_CR70380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "a0eb2be31e",
       "type": "drama",
       "title": "Drama baru: 1 Night 2 Days Season 4 Episode 354",
@@ -5056,16 +5067,6 @@
       "href": "/komik/707394-player-who-returned-10000-years-later",
       "ts": 1797833443698,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjIvMDgvS29taWstUGxheWVyLVdoby1SZXR1cm5lZC0xMDAwMC1ZZWFycy1MYXRlci0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "86dc49344f",
-      "type": "komik",
-      "title": "Komik baru: Noble Lady Reformation Guide",
-      "body": "Noble Lady Reformation Guide sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/noble-lady-reformation-guide",
-      "ts": 1797833441817,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5NzA4My9mYzQ0MDVhNi00MjQ2LTQyN2MtYWRlYi0xNDk3MDBmMmJjYzAva29taWstbm9ibGUtbGFkeS1yZWZvcm1hdGlvbi1ndWlkZS0yMjF4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
