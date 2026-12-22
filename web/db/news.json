@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f86c6000d3",
+      "type": "anime",
+      "title": "Anime baru: Nia Liston: The Merciless Maiden",
+      "body": "Nia Liston: The Merciless Maiden sudah tersedia, tonton sekarang!",
+      "href": "/anime/nia-liston-the-merciless-maiden-kx98qv",
+      "ts": 1797945038123,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjk0OS00SFlJM1l1UDBlTEkucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f6e2ae7111",
       "type": "anime",
       "title": "Anime baru: Shin Chuuka Ichiban!",
@@ -5055,17 +5065,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796654911-2037-MV5BN2VlOTY1NzYtM2NlZi00OWZiLWE4ZGItNTViZTVmZmRlOTI3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 832"
-    },
-    {
-      "id": "1787386e90",
-      "type": "drama",
-      "title": "Drama baru: Chef and My Fridge Season 2 Episode 98",
-      "body": "Chef and My Fridge Season 2 Episode 98 Episode 98 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.chef-and-my-fridge-season-2",
-      "ts": 1797851139680,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1790588128-7264-KpvpR8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 98"
     }
   ],
   "seen": {
