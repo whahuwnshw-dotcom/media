@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7901d1fec8",
+      "type": "komik",
+      "title": "Komik baru: There Is No Sejong in My Joseon",
+      "body": "There Is No Sejong in My Joseon Chapter 16 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/there-is-no-sejong-in-my-joseon?src=komikstation",
+      "ts": 1797900342045,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/10/There-Is-No-Sejong-in-My-Joseon-207x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 16"
+    },
+    {
       "id": "0d74a107b0",
       "type": "komik",
       "title": "Komik baru: Unbeknownst to Me, I Am Secretly Dating the Emperor",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/heatguy-j-special-sub-indo",
       "ts": 1797789038160,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWI5NjUwNzI5NGI4ZDkzYjE0ZDdiNGIud2VicA&s=d-J4JHAgUuSKTDsoJg_ohstc_qy-rzW-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aeff5b73c9",
-      "type": "anime",
-      "title": "Anime baru: Ni Tian Zhizun",
-      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ni-tian-zhizun-ona-sub-indo",
-      "ts": 1797788746365,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmNmYmQ1NTczNTBhYjE1ZmJiODFhNzQud2VicA&s=QvPn5Ycmn6RoJq3Dae9Ox_kfIZr-_hQl",
       "tag": "Anime baru"
     }
   ],
