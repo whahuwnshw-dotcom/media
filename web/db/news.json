@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "53126890f1",
+      "type": "komik",
+      "title": "Komik baru: Omniscient Reader’s Viewpoint",
+      "body": "Omniscient Reader’s Viewpoint sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/151515-omniscient-readers-viewpoint",
+      "ts": 1797962452143,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstT21uaXNjaWVudC1SZWFkZXJzLVZpZXdwb2ludC0yMjN4MzE5LnBuZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ce60c2a55c",
       "type": "komik",
       "title": "Komik baru: Dukedom’s Legendary Prodigy",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/ouran-koukou-host-club-sub-indo",
       "ts": 1797870940571,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzBiODU3NmNkNDUwYzM3ZTI0ZmM1NDEuanBn&s=TEswudVBHobkaSRUIp7_mdcYL-3kclGx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ddec85ed4",
-      "type": "anime",
-      "title": "Anime baru: Major S4",
-      "body": "Major S4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/major-s4-sub-indo",
-      "ts": 1797870938570,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTgxNTY4MjY5MzYyZWRiMDFkMmI2NjQucG5n&s=qowHGpY1OJrMMAQpI8K2Y8JyMhzs4SnP",
       "tag": "Anime baru"
     }
   ],
