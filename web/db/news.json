@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f0b21ba4c7",
+      "type": "anime",
+      "title": "Baru tayang: Choujun! Choujou-senpai",
+      "body": "Choujun! Choujou-senpai Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2974",
+      "ts": 1797951650713,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305879219-xmp4415p.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "86704323f3",
       "type": "anime",
       "title": "Anime baru: Tenki no Ko",
@@ -5060,16 +5071,6 @@
       "ts": 1797856243879,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvS29taWstVGhlLUdlbml1cy1XaG8tU2Vlcy1UaHJvdWdoLXRoZS1Xb3JsZC0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1b69b87719",
-      "type": "anime",
-      "title": "Anime baru: Urusei Yatsura",
-      "body": "Urusei Yatsura sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/urusei-yatsura-sub-indo",
-      "ts": 1797855942151,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTdiYjViMTU0N2I2MGEwZmYyODMxNGMud2VicA&s=DKJukfcOQlGBXFyW50GiR35UBunhkImO",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
