@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3ff68fc8ad",
+      "type": "drama",
+      "title": "Drama baru: The Guangzhou Age Episode 13",
+      "body": "The Guangzhou Age Episode 13 Episode 13 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.the-guangzhou-age",
+      "ts": 1797949844527,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 13"
+    },
+    {
       "id": "8f2ac16876",
       "type": "drama",
       "title": "Drama baru: The Guangzhou Age Episode 12",
@@ -5058,16 +5069,6 @@
       "href": "/komik/momose-akira-no-hatsukoi-hatan-chuu",
       "ts": 1797855640624,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzIwMC8yYTZjYzJiOS03ZTc0LTQ2ZTItYjMyYy0zMjhmNDFhOGQ0MDgva29taWstbW9tb3NlLWFraXJhLW5vLWhhdHN1a29pLWhhdGFuLWNodXUtMjAzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "61121230fd",
-      "type": "komik",
-      "title": "Komik baru: Mood Disorder",
-      "body": "Mood Disorder sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/mood-disorder",
-      "ts": 1797855638843,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDgvS29taWstTW9vZC1EaXNvcmRlci0yMzZ4MzE1LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
