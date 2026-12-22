@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8bc90de9c5",
+      "type": "anime",
+      "title": "Anime baru: Toradora!",
+      "body": "Toradora! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toradora-sub-indo",
+      "ts": 1797914439919,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDlmNWVhMzUyYzA5NGU0ODA3YjQ4OWUuanBn&s=pMQEh0DaCITFcm58-2y6-LdeONCcLA7u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1cd6030f9b",
       "type": "anime",
       "title": "Anime baru: Igano Kabamaru",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/mahou-tsukai-tai-vs-shamanic-princess-ova-sub-indo",
       "ts": 1797818445501,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGUxMGMzMjUxYzQ1MzhmYWE1MjAwOWYud2VicA&s=lEUaHliUQ6bBbOq4eVqGAQjuGnhS6bl8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "841158bbd8",
-      "type": "anime",
-      "title": "Anime baru: Karasu Tengu Kabuto: Ougon no Me no Kemono",
-      "body": "Karasu Tengu Kabuto: Ougon no Me no Kemono sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/karasu-tengu-kabuto-ougon-no-me-no-kemono-ova-sub-indo",
-      "ts": 1797818135453,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzcyNGUzYzc5NzBmOWFiOTU3NDhiZTcud2VicA&s=yhGZL9TPp6mcm2zcgn3GuzgJpz0evHwV",
       "tag": "Anime baru"
     }
   ],
