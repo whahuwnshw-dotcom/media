@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "229e29d729",
+      "type": "anime",
+      "title": "Anime baru: Yami Shibai",
+      "body": "Yami Shibai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-shibai-sub-indo",
+      "ts": 1797924337036,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYzNmZlNGZiZGE4MDNmYzNiZGM5YjYud2VicA&s=Y5dDG68_Y-qVfdItbBaias_inuVBM56u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df803cad9e",
       "type": "anime",
       "title": "Anime baru: THE GOD OF HIGH SCHOOL",
@@ -5057,16 +5067,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 7"
-    },
-    {
-      "id": "30446d76a1",
-      "type": "anime",
-      "title": "Anime baru: Hotaru Kagayaku",
-      "body": "Hotaru Kagayaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hotaru-kagayaku-ova-sub-indo",
-      "ts": 1797827449044,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZmVlMDk2OWYxOTk1MTBmYmU4MDE4NWUud2VicA&s=FRkAiLGFvu1fUE6aZINW06CrNwmPdUMu",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
