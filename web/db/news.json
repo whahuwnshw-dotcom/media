@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "335de184b5",
+      "type": "anime",
+      "title": "Anime baru: Yoru no Yatterman",
+      "body": "Yoru no Yatterman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yoru-no-yatterman-sub-indo",
+      "ts": 1797948052624,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2UzNzBjZjY5ZWM5ZjkwMGY3Njc2MGUuanBn&s=WM-FScpFbB7h1RjEdPiepjqWIHamt4IU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ea58aaf12",
       "type": "anime",
       "title": "Anime baru: Tokyo ESP",
@@ -5056,16 +5066,6 @@
       "ts": 1797855038680,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzOS9kNTlhZTJhNC02YzdkLTQzODUtODJjNC1iYWZjMWYzNjZhYjQva29taWstdGhlLWFzc2Fzc2luLWhlcm9zLWFzdHJhLXBhdGgtMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "923491ba11",
-      "type": "anime",
-      "title": "Anime baru: \"Eiyuu\" Kaitai",
-      "body": "\"Eiyuu\" Kaitai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/eiyuu-kaitai-ova-sub-indo",
-      "ts": 1797854737521,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWM4NDA3MmI0NzA3NzQ1ZmIyMTU1OTYud2VicA&s=kBSeq_n1esppPJJ_Q35HeEbOJHtEBJB-",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
