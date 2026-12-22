@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d75bfb8d3d",
+      "type": "anime",
+      "title": "Anime baru: Sankarea",
+      "body": "Sankarea sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sankarea-sub-indo-3",
+      "ts": 1797898239960,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOTFjNDRkMGZlNzY4ODhhNGQ4ODQzYTgucG5n&s=C_rJWdxz8HanS2pwCfTPw3-iJFVJJ2RL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d515f7e600",
       "type": "anime",
       "title": "Anime baru: Kanojo, Okarishimasu 4th Season",
@@ -5083,17 +5093,6 @@
       "ts": 1797787535964,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2RkNTVjN2MwMGY3YjQ1ZjJjNWRmOTcud2VicA&s=UdtcMAeywYRTfGCSRLUFlhTiPRqoiXux",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f5cb591065",
-      "type": "drama",
-      "title": "Drama baru: Good Partner Season 2 Episode 10",
-      "body": "Good Partner Season 2 Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.good-partner-season-2",
-      "ts": 1797787245829,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795190936-9600-zvByNJ_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
