@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4cae8135be",
+      "type": "drama",
+      "title": "Drama baru: Avengers: Doomsday (2026)",
+      "body": "Avengers: Doomsday (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.avengers-doomsday-2026",
+      "ts": 1797930943224,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797930884-3059-MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "7b5da04b50",
       "type": "anime",
       "title": "Anime baru: Yurumates 3D",
@@ -5054,16 +5065,6 @@
       "href": "/komik/invincible-mumu",
       "ts": 1797833438702,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzA5MS9kODdlYjA2MC1jOGVlLTQ3MWUtODJkNi00YTBmM2QxZDhlNDYva29taWstaW52aW5jaWJsZS1tdW11LTIzNngzMDguanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "003b895205",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1797833146563,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
