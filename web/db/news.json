@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f001118a04",
+      "type": "anime",
+      "title": "Anime baru: Nami yo Kiitekure",
+      "body": "Nami yo Kiitekure sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nami-yo-kiitekure-sub-indo",
+      "ts": 1797954936442,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDI4NzE5MzNkYjMzODkzNTA0OTI4NGUucG5n&s=7NJJUAsMymJ5FaQIh2TTKEoJEfnQOys_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d42cd8225d",
       "type": "anime",
       "title": "Anime baru: Ranma1/2 3rd Season",
@@ -5064,16 +5074,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791256445439-3wl5xl6s.png",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "3d6eb64ab0",
-      "type": "anime",
-      "title": "Anime baru: Kindaichi Shounen no Jikenbo (TV)",
-      "body": "Kindaichi Shounen no Jikenbo (TV) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kindaichi-shounen-no-jikenbo-tv-sub-indo",
-      "ts": 1797858047630,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDU2YTU3MDY1NWVkYWZmN2ZmNGFmNGQud2VicA&s=CCw6zk0-tZ1G14jzbaBLSeAyNqR9rv0L",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
