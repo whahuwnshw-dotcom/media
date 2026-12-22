@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "23523e000a",
+      "type": "komik",
+      "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
+      "body": "Tatsumigahara-san no Ai Kara wa Nigerarenai sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
+      "ts": 1797976240275,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "b33efa8026",
       "type": "komik",
       "title": "Komik baru: Ota-kun ni dake Yasashisugiru Ayame-san",
@@ -5045,16 +5055,6 @@
       "href": "/komik/962548-dandadan",
       "ts": 1797875739868,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEwNDg0NS83ZDdlZDViMy1lNDI5LTQ5NjUtYmEyZi1kZWI0YmMzNmYzZDQva29taWstZGFuZGFkYW4tMjAzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "057e31c3d8",
-      "type": "komik",
-      "title": "Komik baru: Don't Act Like We're Strangers",
-      "body": "Don't Act Like We're Strangers sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/dont-act-like-were-strangers",
-      "ts": 1797875738039,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Nzk4NC8xZDEwYjMyNy05ZWYyLTQ3YWQtOTY1MS1kYzVhZTJhNGI1YmQva29taWstZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
