@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5fc6264d89",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 19",
+      "body": "Liao Zhai Episode 19 Episode 19 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1797945642254,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 19"
+    },
+    {
       "id": "d748d23d89",
       "type": "anime",
       "title": "Anime baru: Zatsu Tabi: That's Journey",
@@ -5053,16 +5064,6 @@
       "ts": 1797853238727,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzOS9kNTlhZTJhNC02YzdkLTQzODUtODJjNC1iYWZjMWYzNjZhYjQva29taWstdGhlLWFzc2Fzc2luLWhlcm9zLWFzdHJhLXBhdGgtMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a6e3c31111",
-      "type": "anime",
-      "title": "Anime baru: Aldnoah.Zero: Ame no Danshou - The Penultimate Truth",
-      "body": "Aldnoah.Zero: Ame no Danshou - The Penultimate Truth sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aldnoah-zero-ame-no-danshou-the-penultimate-truth-ova-sub-indo",
-      "ts": 1797852935936,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjdhMzU5NTE5MDQ1ZDRkNGU3MjkyYTMud2VicA&s=BID82SerUm4GhNM8SyC9uTry3fbR-IcO",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
