@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "58ce3617ad",
+      "type": "anime",
+      "title": "Anime baru: Robotics;Notes",
+      "body": "Robotics;Notes sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/roboticsnotes-sub-indo",
+      "ts": 1797915339329,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDM2MWVjMGRhYTIzNDc2ZmY3Mjc0YzQuanBn&s=FYHIJqcwKJppTh7xoZQ4NVzFfV4VmKI3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61bb14d9d5",
       "type": "anime",
       "title": "Anime baru: Inazuma Eleven: Ares no Tenbin",
@@ -5068,16 +5078,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 668"
-    },
-    {
-      "id": "9593640a11",
-      "type": "anime",
-      "title": "Anime baru: Kennel Tokorozawa",
-      "body": "Kennel Tokorozawa sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kennel-tokorozawa-ova-sub-indo",
-      "ts": 1797820534666,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZWNhZDhlOWU0MjBiOTE5YzNkOTQzZWUud2VicA&s=JarhZhcw_AtRA2juMfJhy7G7RfejzxGT",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
