@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb6164219d",
+      "type": "anime",
+      "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo!",
+      "body": "Kono Subarashii Sekai ni Shukufuku wo! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-sub-indo",
+      "ts": 1797961246821,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWRiNGE3M2VmMDc3YTQ2NDJmN2I3OGUucG5n&s=Cz6WmYSd36AgNaZcIPUnxXUryoNDMdcs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f9d451600",
       "type": "komik",
       "title": "Komik baru: King Account At The Start",
@@ -5044,16 +5054,6 @@
       "ts": 1797869741968,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMi83NDgyMTZlNy1jMzA2LTQyNTMtYWNlNi1kZDg4YmVkNmRiYzUva29taWstc2Vjb25kLWxpZmUtb2YtdGhlLXRyYWRlLWtpbmctMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "76fcdce3b5",
-      "type": "anime",
-      "title": "Anime baru: JoJo no Kimyou na Bouken (TV)",
-      "body": "JoJo no Kimyou na Bouken (TV) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-tv-sub-indo",
-      "ts": 1797869438334,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmEzZmFkZWNlMDYyMTRkYzUzMWQwZTUuanBn&s=nlLn1NwSaMObXFpgQQ1ASs06GJNxpfvq",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
