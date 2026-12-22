@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a90926e526",
+      "type": "anime",
+      "title": "Anime baru: Kakushigoto",
+      "body": "Kakushigoto sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kakushigoto-sub-indo",
+      "ts": 1797956141523,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTEwZTNlMjVkM2RhNzVlODY1OTdmOTQuanBn&s=92CYhnKPjYMHdovnAxrqnTgs6jUcbBwu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3bec5cfc44",
       "type": "anime",
       "title": "Anime baru: Youjo Senki",
@@ -5064,16 +5074,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 15"
-    },
-    {
-      "id": "41710d75e8",
-      "type": "anime",
-      "title": "Anime baru: Warau Salesman",
-      "body": "Warau Salesman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/warau-salesman-sub-indo",
-      "ts": 1797860138949,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTZmYzVmZWU4MGViMmRlNGU4ZmEwMWYud2VicA&s=RxEdrQhEDq6q1k2QhtOlPJZeUxueF2hb",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
