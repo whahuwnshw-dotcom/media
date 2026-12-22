@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e90f4c1ffe",
+      "type": "anime",
+      "title": "Anime baru: Dragon’s Dogma",
+      "body": "Dragon’s Dogma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-s-dogma-ona-sub-indo",
+      "ts": 1797930647656,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTA2NjdiMGRmM2UxNTE4ZjQyZGRiYzAud2VicA&s=9PD-6Ycc3NJYNCxuqOpkQ2hCpKo8hHTX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1facd8e7ed",
       "type": "anime",
       "title": "Baru tayang: Lian Qi Shi Wan Nian",
@@ -5055,16 +5065,6 @@
       "ts": 1797833143080,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Mzk1Ny80ZWJjZGI0OC0zMjI1LTRhNjQtYjQ3YS1jMDk4MTIyNzIzNTEva29taWstdGhlLXdlYWtlc3QtYXdha2VuZWQtcmlzZXMtdGhyb3VnaC1zbGltZS1zeW50aGVzaXMtMjI2eDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a594e7c0f6",
-      "type": "anime",
-      "title": "Anime baru: Gakuen Utopia Manabi Straight! Special",
-      "body": "Gakuen Utopia Manabi Straight! Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gakuen-utopia-manabi-straight-special-sub-indo",
-      "ts": 1797832849159,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2Y0ZGEyNjllZDkyM2M1MDM5OWIwMTMud2VicA&s=Mnsionrf1gu3zZffyFJbFKgZDfy7kKs_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
