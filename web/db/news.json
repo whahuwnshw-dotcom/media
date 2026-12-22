@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5f44c90507",
+      "type": "anime",
+      "title": "Anime baru: Tantei Opera Milky Holmes Dai 2 Maku",
+      "body": "Tantei Opera Milky Holmes Dai 2 Maku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tantei-opera-milky-holmes-dai-2-maku-sub-indo",
+      "ts": 1797955253410,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODRmZTU0NjFmNzY0OGQyYmE1ZWU2NDEuanBn&s=UVILb8i-Hy0nV0MaV-wrQ5ss_f7H9Szh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce715fae95",
       "type": "anime",
       "title": "Anime baru: Isekai Shokudou",
@@ -5061,17 +5071,6 @@
       "ts": 1797858062450,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793610030858-la68crbj.jpg",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "2753293db0",
-      "type": "donghua",
-      "title": "Baru tayang: Yi Zhan Cangqiong",
-      "body": "Yi Zhan Cangqiong Episode 21 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3203",
-      "ts": 1797858058903,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 21"
     }
   ],
   "seen": {
