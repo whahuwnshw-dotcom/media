@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1a414f25f",
+      "type": "anime",
+      "title": "Anime baru: Strange+",
+      "body": "Strange+ sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/strange-sub-indo",
+      "ts": 1797920735788,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzg0NDBjNjE1MDJjY2QwMjRkZTEyMDUud2VicA&s=FKxw0tyH1MK5aQtg9YPIpvcwOBHsAUWd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c56a2b24da",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam-san",
@@ -5063,17 +5073,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/Just-Human-Friends-2026.webp?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "a6d5077b3f",
-      "type": "drama",
-      "title": "Drama baru: Lost10 Episode 10 END",
-      "body": "Lost10 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.lost10",
-      "ts": 1797826840095,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792859786-7618-VB0EYv_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
