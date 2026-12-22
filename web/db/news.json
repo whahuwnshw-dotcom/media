@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3f25f1280a",
+      "type": "anime",
+      "title": "Anime baru: Sidonia no Kishi",
+      "body": "Sidonia no Kishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sidonia-no-kishi-sub-indo",
+      "ts": 1797925238416,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmYxYzhhOTlkZTEwNTY0ZjVlZWRhY2Qud2VicA&s=tN6rOES1-3WyYQ4KjIxe-cqeZ5j_Zs-i",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3415af9505",
       "type": "anime",
       "title": "Anime baru: Cheng Ye Xiao He",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/greed-ova-sub-indo",
       "ts": 1797828339704,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGExMzliNTUzMTlmNjQ5OGJmMDA2OGUud2VicA&s=Rk6JIuW92FaMkFtHqsQCCPVhqDbOtQwG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "58bde67780",
-      "type": "anime",
-      "title": "Anime baru: Hataraku Saibou: Kaze Shoukougun",
-      "body": "Hataraku Saibou: Kaze Shoukougun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hataraku-saibou-kaze-shoukougun-special-sub-indo",
-      "ts": 1797828038091,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWRhOTI4NDAyMDg5N2Y0NmJjZGYxNGMud2VicA&s=guZhai9R5m0dzF6HCwfJVpXRbvFy2ivM",
       "tag": "Anime baru"
     }
   ],
