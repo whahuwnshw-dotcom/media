@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ce60c2a55c",
+      "type": "komik",
+      "title": "Komik baru: Dukedom’s Legendary Prodigy",
+      "body": "Dukedom’s Legendary Prodigy sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/dukedoms-legendary-prodigy",
+      "ts": 1797962450068,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE4MzMyNi9jNjY1ZGE4OS0xNTNkLTQwYTQtYjAyNS1mN2YzODFlNWY4ZDkva29taWstZHVrZWRvbXMtbGVnZW5kYXJ5LXByb2RpZ3ktMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "92ab81ea1d",
       "type": "komik",
       "title": "Komik baru: Ochikobore Datta Ani Ga Jitsuha Saikyou: Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen ",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/major-s4-sub-indo",
       "ts": 1797870938570,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTgxNTY4MjY5MzYyZWRiMDFkMmI2NjQucG5n&s=qowHGpY1OJrMMAQpI8K2Y8JyMhzs4SnP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fad2977ec2",
-      "type": "anime",
-      "title": "Anime baru: Kiko-chan Smile",
-      "body": "Kiko-chan Smile sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kiko-chan-smile-sub-indo",
-      "ts": 1797870936515,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTNiMWNmYTNhZTkzNWViYzZkNTBhNmYud2VicA&s=b6iBfxX3NjRESpMwHHpUuVHn-XSOsE_Z",
       "tag": "Anime baru"
     }
   ],
