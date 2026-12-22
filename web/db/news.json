@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4abf68d983",
+      "type": "anime",
+      "title": "Anime baru: Radiant 2",
+      "body": "Radiant 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/radiant-2-sub-indo",
+      "ts": 1797908452267,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDBhODJkMWM5ZTBkMDJiZGZiOWY2MTAuanBn&s=FSbg6VpQlw9MUWmwK-jHzOjb_h0Hy0ZJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "139d66b19e",
       "type": "anime",
       "title": "Anime baru: Toaru Majutsu no Index II",
@@ -5074,16 +5084,6 @@
       "href": "/komik/367309-the-necromancer-familys-young-heir",
       "ts": 1797811572590,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1MDM0MC83NmNhNmFlZS0zNzhmLTQwYTktYmRlZC04ZTdiMmUwMmQ4MDQva29taWstdGhlLW5lY3JvbWFuY2VyLWZhbWlseXMteW91bmctaGVpci0yMjF4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7d78a2ca56",
-      "type": "komik",
-      "title": "Komik baru: Renai Shoshinsha na Yankee Joshi no Manga",
-      "body": "Renai Shoshinsha na Yankee Joshi no Manga sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/renai-shoshinsha-na-yankee-joshi-no-manga",
-      "ts": 1797811570495,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjE5My9iOTc4NTRkYy0wMjZmLTRhNDEtOGJkYS0yMDZhYWVkMTY1MDgva29taWstcmVuYWktc2hvc2hpbnNoYS1uYS15YW5rZWUtam9zaGktbm8tbWFuZ2EtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
