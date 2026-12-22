@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "23437d7ab7",
+      "type": "anime",
+      "title": "Anime baru: Shin Tennis no Ouji-sama OVA vs. Genius 10",
+      "body": "Shin Tennis no Ouji-sama OVA vs. Genius 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shin-tennis-no-ouji-sama-vs-genius-10-sub-indo",
+      "ts": 1797961545829,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzJjN2ExZTQzMzgxMjBiOGM3NmUyNTEucG5n&s=qN_f856AcwHgIsLeiLqtgeIJ-VcolNyh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "398bca2dd1",
       "type": "anime",
       "title": "Anime baru: Wu Liuqi: Zui Qiang Faxingshi",
@@ -5043,16 +5053,6 @@
       "href": "/komik/god-of-martial-arts",
       "ts": 1797870040040,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0NTg1L2Y4MDI2NjhhLWU0MjQtNDkyOS04NmNmLTFjMjAxOTMxZTdhMC9rb21pay1nb2Qtb2YtbWFydGlhbC1hcnRzLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "fea5a77a93",
-      "type": "komik",
-      "title": "Komik baru: I Really Don’t Want to Learn Forbidden Spells",
-      "body": "I Really Don’t Want to Learn Forbidden Spells sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-really-dont-want-to-learn-forbidden-spells",
-      "ts": 1797870038218,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODM5NC9jYWIxOWU0MC03ZjE1LTQzMWUtODAwMi1hMWEzYTY4OTAzZTQva29taWstaS1yZWFsbHktZG9udC13YW50LXRvLWxlYXJuLWZvcmJpZGRlbi1zcGVsbHMtMjM2eDMxNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
