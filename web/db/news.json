@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "520ed6be70",
+      "type": "anime",
+      "title": "Anime baru: Super Psychic Policeman Chojo",
+      "body": "Super Psychic Policeman Chojo sudah tersedia, tonton sekarang!",
+      "href": "/anime/super-psychic-policeman-chojo-a9daqw",
+      "ts": 1797951038626,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMDI5NC1FNktJZ2tGYUpPZkcuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cd4979a9e5",
       "type": "anime",
       "title": "Anime baru: Battle Spirits [Re] Zekkai No Ku",
@@ -5060,16 +5070,6 @@
       "ts": 1797855644322,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9iNzEwYjc3Ny02ZTkyLWExOTItMjZiMy1hYzY5YzgyYTg2ODUud2VicA&s=XCcX-4kTuAjPUdZTWmf0WvIhExjSxVPp",
       "tag": "Anime baru"
-    },
-    {
-      "id": "97e4237039",
-      "type": "komik",
-      "title": "Komik baru: Meccha Shoukan Sareta Ken",
-      "body": "Meccha Shoukan Sareta Ken sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/284443-meccha-shoukan-sareta-ken",
-      "ts": 1797855642533,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstTWVjY2hhLVNob3VrYW4tU2FyZXRhLUtlbi0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
