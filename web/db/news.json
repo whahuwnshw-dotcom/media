@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88ddf53145",
+      "type": "anime",
+      "title": "Anime baru: Tegami Bachi REVERSE",
+      "body": "Tegami Bachi REVERSE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tegami-bachi-reverse-sub-indo",
+      "ts": 1797915335652,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTE0YzI2N2Q3YmJhZmMyMjNmZWRiYzAud2VicA&s=t9qkdaemgpPQPiuS-rkmgSMg9D4wC8W3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f3c2eb1bf4",
       "type": "anime",
       "title": "Anime baru: GIANT KILLING",
@@ -5069,16 +5079,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=9b0ff748&x-expires=1797904800&x-signature=Bc%2BjMedVk0jqSg8UonI%2BR3xqPTA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 59"
-    },
-    {
-      "id": "83c5b1c199",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam UC: episode EX - Hyakunen no Kodoku",
-      "body": "Kidou Senshi Gundam UC: episode EX - Hyakunen no Kodoku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-uc-episode-ex-hyakunen-no-kodoku-special-sub-indo",
-      "ts": 1797820243028,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGY3OWM5ZDllY2ZkMzc0ZjA5NWY5NzYud2VicA&s=-6lHPjbqor1pdvoevStzC4rvvf1j_uI5",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
