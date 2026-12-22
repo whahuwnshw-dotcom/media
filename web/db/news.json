@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2e206eb337",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam: Tekketsu no Orphans",
+      "body": "Kidou Senshi Gundam: Tekketsu no Orphans sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-tekketsu-no-orphans-sub-indo",
+      "ts": 1797904238222,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDE5YjJhZWFlOWYxNWU2NDY1M2ZlMjQud2VicA&s=AT2SXNQ6kNcmJulakPSL60qbM6JUKyQe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6f35657b40",
       "type": "anime",
       "title": "Anime baru: Seitokai Yakuindomo S2＊",
@@ -5077,16 +5087,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/8662a888e1f44a7ebd2bccaa692d1217~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=52a188a7&x-expires=1797876000&x-signature=hq4LUvbpmJIvxMxUXaWeZFn4hi8%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 80"
-    },
-    {
-      "id": "e54070e7b0",
-      "type": "anime",
-      "title": "Anime baru: Fumoon",
-      "body": "Fumoon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fumoon-special-sub-indo",
-      "ts": 1797791735762,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTdiMGZlNzUyNDgwZWUxZjFlYjBmMmEud2VicA&s=bhFqFNrmLXqgchXzYCnOW9dwgH5_kZxC",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
