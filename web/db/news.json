@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b04daa942d",
+      "type": "anime",
+      "title": "Anime baru: Watashi ni Tenshi ga Maiorita!",
+      "body": "Watashi ni Tenshi ga Maiorita! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-ni-tenshi-ga-maiorita-sub-indo-1",
+      "ts": 1797903642486,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2Y0ZDczZTI1NTdjYmFkMmMxNDg2YTQucG5n&s=d3wnr7g4WBkjbrdRsEdiytVyWmKLeXac",
+      "tag": "Anime baru"
+    },
+    {
       "id": "31c1df36c3",
       "type": "anime",
       "title": "Anime baru: Utawarerumono: Itsuwari no Kamen",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
       "ts": 1797791442999,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b4e7f7789d",
-      "type": "anime",
-      "title": "Anime baru: Hakumei no Tsubasa EXPANSION: Hoshi no Matsuri",
-      "body": "Hakumei no Tsubasa EXPANSION: Hoshi no Matsuri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakumei-no-tsubasa-expansion-hoshi-no-matsuri-ona-sub-indo",
-      "ts": 1797791136112,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDhkZmIxNjFlZTE5NzEzNTE0ZjA4YTgud2VicA&s=rYlM_rR-US0fVFS67Qsp51Ig8Bv-2XFc",
       "tag": "Anime baru"
     }
   ],
