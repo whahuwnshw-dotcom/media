@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6de0f8a262",
+      "type": "anime",
+      "title": "Anime baru: Kanon (2006)",
+      "body": "Kanon (2006) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanon-2006-sub-indo",
+      "ts": 1797930340760,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWVkYzViZGQ1YTliYzAzNjY3MWMwNTkud2VicA&s=S11gH6RjEIXgj4YBJCoyZo7_0kZ2cUJ5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9bd1694531",
       "type": "anime",
       "title": "Baru tayang: Wu Shang Shen Di",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
       "ts": 1797832238711,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0296a72d3b",
-      "type": "anime",
-      "title": "Anime baru: Generation of Chaos",
-      "body": "Generation of Chaos sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/generation-of-chaos-ova-sub-indo",
-      "ts": 1797831937760,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjJmM2RhMDM5OGUyNzYwM2FiMjYzYmQud2VicA&s=s9R7Qxfc3nSc6OPWRcQYs9sRA54zsGaQ",
       "tag": "Anime baru"
     }
   ],
