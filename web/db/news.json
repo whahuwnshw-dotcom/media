@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "120ef05f6e",
+      "type": "anime",
+      "title": "Anime baru: Kill la Kill",
+      "body": "Kill la Kill sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kill-la-kill-sub-indo",
+      "ts": 1797912639986,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c4730c2d23",
       "type": "anime",
       "title": "Anime baru: Shounen Ashibe: GO! GO! Goma-chan 4",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/mellow-ova-sub-indo",
       "ts": 1797814846403,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWNlYTQ4YmY4NjA5ZTBlZjUwZTExYmIud2VicA&s=HFZUmSxzl_i8E-NI3E-6Jti3RO1lunfz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c77fdd8442",
-      "type": "anime",
-      "title": "Anime baru: Code:Realize: Sousei no Himegimi - Set a thief to catch a thief",
-      "body": "Code:Realize: Sousei no Himegimi - Set a thief to catch a thief sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/coderealize-sousei-no-himegimi-set-a-thief-to-catch-a-thief-sub-indo",
-      "ts": 1797814240038,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzY5NjRiYTdiNjA5YmZkNTZmZTFkNjQuanBn&s=qngvHaNiSd1zIeprwfzDWH80BjXAm0DY",
       "tag": "Anime baru"
     }
   ],
