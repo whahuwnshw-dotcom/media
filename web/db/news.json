@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b90557c3f",
+      "type": "anime",
+      "title": "Anime baru: Kyouran Reijou Nia Liston",
+      "body": "Kyouran Reijou Nia Liston sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
+      "ts": 1797951338886,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4c46a7eaa6",
       "type": "anime",
       "title": "Anime baru: Suikoden",
@@ -5059,16 +5069,6 @@
       "href": "/komik/the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
       "ts": 1797855940174,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjA3My9kNzRlNTE0Yi0wOGNjLTQyOTEtOWEwMy1hZDU4MDRjYzk0OWUva29taWstdGhlLXRyb3VibGVtYWtlci1kYXVnaHRlci1vZi10aGUtZ3JhbmQtZHVrZS13YW50cy10by1saXZlLWFsb25lLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "efb13bf2b4",
-      "type": "komik",
-      "title": "Komik baru: The Villain Protects the Lady",
-      "body": "The Villain Protects the Lady sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-villain-protects-the-lady",
-      "ts": 1797855938163,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
