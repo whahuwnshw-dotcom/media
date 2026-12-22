@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "987903cc09",
+      "type": "anime",
+      "title": "Anime baru: Rozen Maiden",
+      "body": "Rozen Maiden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rozen-maiden-sub-indo",
+      "ts": 1797952543316,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDcyNjBiZTAxNjAxZjk4ZGE5M2E2YTIucG5n&s=V6h3wfPDrpZfBbnDgByj0VeeT_a7QHFP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cdfe122324",
       "type": "anime",
       "title": "Baru tayang: Choujun! Choujou-senpai",
@@ -5060,17 +5070,6 @@
       "ts": 1797856535847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYjU3ZWZjYjdkYWYwYzFiZWIxOTkzYTIuanBn&s=Wz4snSTyAcKvnbsyc4b_kOfidIXTDuDk",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e626015a1d",
-      "type": "anime",
-      "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2780",
-      "ts": 1797856251368,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
