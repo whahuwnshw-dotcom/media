@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5dd867011a",
+      "type": "anime",
+      "title": "Anime baru: Karakai Jouzu no Takagi-san 2",
+      "body": "Karakai Jouzu no Takagi-san 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karakai-jouzu-no-takagi-san-2-sub-indo",
+      "ts": 1797955843569,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTJhNGFlMjMwMzk5YzkyNTA4NzAxYzUuanBn&s=fh451BTLyP6PojeXL_9lEk-Ktd-8qPjc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24b337fca7",
       "type": "donghua",
       "title": "Donghua baru: God of War Alliance Episode 25 Subtitle Indonesia",
@@ -5065,16 +5075,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 22"
-    },
-    {
-      "id": "9ceae1f4dd",
-      "type": "anime",
-      "title": "Baru tayang: Tensei Goblin dakedo Shitsumon Aru?",
-      "body": "Tensei Goblin dakedo Shitsumon Aru? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6622",
-      "ts": 1797859245253,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOThlZjZlZmI2OWVhZDU3NWM2MjMyZThjYzYxZmM5ZWEuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
