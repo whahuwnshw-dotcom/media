@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c285e23c98",
+      "type": "anime",
+      "title": "Anime baru: 16bit Sensation: Another Layer",
+      "body": "16bit Sensation: Another Layer sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/16bit-sensation-another-layer-sub-indo",
+      "ts": 1797922238661,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTk5YjQ5NTJlOWZhZGY3NWYwMjc1NjAuanBn&s=njazt8a1APnS05naiRHzLzkEQAPSghGb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "64e67c5fe8",
       "type": "anime",
       "title": "Anime baru: Tales of Zestiria the Cross 2",
@@ -5061,17 +5071,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794741722-1191-MV5BNzNhYzM1ZDQtYzNiYi00Y2NhLWEyMDYtNDU4MGE1YzM0YWQ4XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "aec2ee63ca",
-      "type": "drama",
-      "title": "Drama baru: World Dice Tour Season 4 Episode 9",
-      "body": "World Dice Tour Season 4 Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.world-dice-tour-season-4",
-      "ts": 1797827137501,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795007879-2839-y6WmJB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
