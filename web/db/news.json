@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8b53437393",
+      "type": "anime",
+      "title": "Anime baru: Shaonian Jinyiwei",
+      "body": "Shaonian Jinyiwei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaonian-jinyiwei-sub-indo",
+      "ts": 1797937536309,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk2NDNhNTJjNjkwMjNmNzllNmRjNjkuanBn&s=GtwnQwR5a05n2gSeez8Ll9jqACrRaxji",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8e68b9a5eb",
       "type": "anime",
       "title": "Anime baru: To Heart: Remember My Memories",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/code-geass-hangyaku-no-lelouch-picture-drama-kiseki-no-anniversary-special-sub-indo",
       "ts": 1797839438840,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzBiNDQ2YzE3YTg0OTFhOWMwMzg2ZGEud2VicA&s=sWveaUsD8m4e2jhzLdmy6lUYB_8rKw1G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bd0d165e96",
-      "type": "anime",
-      "title": "Anime baru: Zoids",
-      "body": "Zoids sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zoids-sub-indo",
-      "ts": 1797839138347,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82N2RiZGVkOWQ4ZWEzYzhhOTFlMzFkYTIuanBn&s=U2EvDSTUrpzbwtHZy3iFZ_Pt_GhWoHgT",
       "tag": "Anime baru"
     }
   ],
