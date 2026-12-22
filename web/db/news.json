@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "00e1adac88",
+      "type": "anime",
+      "title": "Anime baru: Love Lab",
+      "body": "Love Lab sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/love-lab-sub-indo",
+      "ts": 1797941442442,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDI3NDgwYzU1M2Q0ZGYwMGVmYWMwYjcucG5n&s=xxAv6k5ljXHwbZGGDGOrWZDeM7709V_h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d013aeed0a",
       "type": "donghua",
       "title": "Donghua baru: Yi Nian Yong Heng Season 4 Episode 25 Subtitle Indonesia",
@@ -5060,16 +5070,6 @@
       "href": "/anime-indo/n/ashiaraiyashiki-no-juunin-tachi-ova-sub-indo",
       "ts": 1797845736161,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDc2ZTM4M2ExZjA3MTRkYjg3YzQ2NDEud2VicA&s=MlumTJXV6pFv4gkJfMGbb91L7BohV28N",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d30d9e333a",
-      "type": "anime",
-      "title": "Anime baru: Baa-cha no Kingyo",
-      "body": "Baa-cha no Kingyo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baa-cha-no-kingyo-ona-sub-indo",
-      "ts": 1797845135730,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjc0ZmMzMWNmMjM0M2E4NWQ2NTQ0NWMud2VicA&s=NjJiKua9viOkTu7LoBlyOZI1lyWky4S0",
       "tag": "Anime baru"
     }
   ],
