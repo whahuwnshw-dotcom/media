@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1cdb68ef3f",
+      "type": "anime",
+      "title": "Anime baru: Noragami",
+      "body": "Noragami sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/noragami-sub-indo",
+      "ts": 1797933040618,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODM5NzQyMzkwOTM5MTNmZTc0NGE2ZGYuanBn&s=dK_XuPa5o9gP-hGNk-0D5MsuWvBMR5y5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ddd0219026",
       "type": "anime",
       "title": "Anime baru: WHITE ALBUM",
@@ -5062,16 +5072,6 @@
       "href": "/anime-indo/n/ginga-eiyuu-densetsu-sub-indo",
       "ts": 1797834339954,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWY4OWZjMjAwNmVlOTBjMDI4ZDdjMzkucG5n&s=2XFr_Yg7b8eicr9HDs1BkPp0XyAi2Ccq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "032eab166c",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797834337869,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
       "tag": "Anime baru"
     }
   ],
