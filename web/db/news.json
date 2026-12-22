@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "398bca2dd1",
+      "type": "anime",
+      "title": "Anime baru: Wu Liuqi: Zui Qiang Faxingshi",
+      "body": "Wu Liuqi: Zui Qiang Faxingshi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cike-wu-liuqi-season-2-sub-indo",
+      "ts": 1797961543930,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDUyMjJkNDAxMTU0NmFmMjQyNzNhODAuanBn&s=vN0tg5CY_FJ3dl-tKA0e7F1AH9-NmfrV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f4a4842e0",
       "type": "komik",
       "title": "Komik baru: Return of the Top Player",
@@ -5044,16 +5054,6 @@
       "ts": 1797870038218,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODM5NC9jYWIxOWU0MC03ZjE1LTQzMWUtODAwMi1hMWEzYTY4OTAzZTQva29taWstaS1yZWFsbHktZG9udC13YW50LXRvLWxlYXJuLWZvcmJpZGRlbi1zcGVsbHMtMjM2eDMxNi5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3f70dbb231",
-      "type": "anime",
-      "title": "Anime baru: Seisenshi Dunbine",
-      "body": "Seisenshi Dunbine sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seisenshi-dunbine-sub-indo",
-      "ts": 1797869747699,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmU5MDNmNDEyYzRjMmNiOWFlNWMwYzcud2VicA&s=Ka8XRvKQQx4nDCMaqlfm-xZDY0M-9llu",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
