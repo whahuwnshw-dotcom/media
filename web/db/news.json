@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f1d535fc2b",
+      "type": "anime",
+      "title": "Anime baru: Nurarihyon no Mago",
+      "body": "Nurarihyon no Mago sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nurarihy0n-no-mago-sub-indo",
+      "ts": 1797914441727,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDU0NGE0NmFhZmM4YmM2ZjJlMjczNzguanBn&s=wEDIm3nHB1OMAR9pZiVqYTKH6eaO0rh-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8bc90de9c5",
       "type": "anime",
       "title": "Anime baru: Toradora!",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/kimera-ova-sub-indo",
       "ts": 1797818735660,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk2MzMxZGNmZTY5OWFlNTNhZDVmYzAud2VicA&s=Uc6jF1DT70jWikkHRBAHbqWyMDpEzfrG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c5b38ce86e",
-      "type": "anime",
-      "title": "Anime baru: Mahou Tsukai Tai! vs. Shamanic Princess",
-      "body": "Mahou Tsukai Tai! vs. Shamanic Princess sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-tsukai-tai-vs-shamanic-princess-ova-sub-indo",
-      "ts": 1797818445501,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGUxMGMzMjUxYzQ1MzhmYWE1MjAwOWYud2VicA&s=lEUaHliUQ6bBbOq4eVqGAQjuGnhS6bl8",
       "tag": "Anime baru"
     }
   ],
