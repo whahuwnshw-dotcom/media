@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "86e25af045",
+      "type": "komik",
+      "title": "Komik baru: Infinite Evolution Starting From Zero",
+      "body": "Infinite Evolution Starting From Zero sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/infinite-evolution-starting-from-zero",
+      "ts": 1797960344859,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDY2NC9hMGZlMzZjNC02NTlhLTQzOWItYTA3My1mODgxYjRhMGQ4NTEva29taWstaW5maW5pdGUtZXZvbHV0aW9uLXN0YXJ0aW5nLWZyb20temVyby0yMzZ4MzE2LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "91230b9e1a",
       "type": "komik",
       "title": "Komik baru: Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kish",
@@ -5047,17 +5057,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1790689914-5864-Ar3VbL_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "09ddc9e717",
-      "type": "drama",
-      "title": "Drama baru: Extraordinary Attorney Minami Episode 10",
-      "body": "Extraordinary Attorney Minami Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.extraordinary-attorney-minami",
-      "ts": 1797866442819,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792427244-5648-ONgm0y_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
