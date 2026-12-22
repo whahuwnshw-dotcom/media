@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f1aae2f5b",
+      "type": "anime",
+      "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka Part 2",
+      "body": "Chitose-kun wa Ramune Bin no Naka Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chitose-kun-wa-ramune-bin-no-naka-part-2-sub-indo",
+      "ts": 1797974438160,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTYyNDI2ZGI1ZWVkYWY2YzgyNjJlMzgud2VicA&s=TxzwD68_FcmHS-k2BZulcbpSsZYFASs-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "928ccc97f3",
       "type": "anime",
       "title": "Anime baru: To Heart Omake",
@@ -5046,16 +5056,6 @@
       "ts": 1797875736264,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstQW4tRXF1YXRpb24tV2l0aG91dC1Xcm9uZy1BbnN3ZXJzLTIzNngzMDQucG5n",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c8978c90c4",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam AGE",
-      "body": "Kidou Senshi Gundam AGE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-age-sub-indo",
-      "ts": 1797875444605,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NjY3MjIwYzhhZmU2YjI4MzE4NTY0NjUud2VicA&s=RLvj444jFWDv663q9hUQ5rORfC8Og2ud",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
