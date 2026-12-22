@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d32ebed4fe",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam 00 2nd Season",
+      "body": "Kidou Senshi Gundam 00 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-00-season-2-sub-indo",
+      "ts": 1797912937948,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OWRjMWYzMzA3MzY4YTAwMWYyZTYyZjgud2VicA&s=3pywcZEEU_EHOHR9SDWyD0SrMHooXo37",
+      "tag": "Anime baru"
+    },
+    {
       "id": "120ef05f6e",
       "type": "anime",
       "title": "Anime baru: Kill la Kill",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/memories-off-5-togireta-film-the-animation-ova-sub-indo",
       "ts": 1797815135533,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODY1NDc5ODIwZTVhNWE5MDAyN2IyNTYud2VicA&s=R_k3e-JG4nnryjLQCcnDkF2I5dfk0nf3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "16df8eec15",
-      "type": "anime",
-      "title": "Anime baru: Mellow",
-      "body": "Mellow sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mellow-ova-sub-indo",
-      "ts": 1797814846403,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWNlYTQ4YmY4NjA5ZTBlZjUwZTExYmIud2VicA&s=HFZUmSxzl_i8E-NI3E-6Jti3RO1lunfz",
       "tag": "Anime baru"
     }
   ],
