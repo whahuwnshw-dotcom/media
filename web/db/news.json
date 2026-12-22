@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df803cad9e",
+      "type": "anime",
+      "title": "Anime baru: THE GOD OF HIGH SCHOOL",
+      "body": "THE GOD OF HIGH SCHOOL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-god-of-high-school-sub-indo",
+      "ts": 1797924038193,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWRhMDFjZWE0MTFmNTNkYjZjNjMyNjAud2VicA&s=k-Oa7Sk00HaQwuZt_Mx-SbcH5lz4bukj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f6ae21fa61",
       "type": "anime",
       "title": "Anime baru: Soukou Kihei Votoms: Pailsen Files",
@@ -5057,17 +5067,6 @@
       "ts": 1797827449044,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZmVlMDk2OWYxOTk1MTBmYmU4MDE4NWUud2VicA&s=FRkAiLGFvu1fUE6aZINW06CrNwmPdUMu",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1594a21fb8",
-      "type": "komik",
-      "title": "Komik baru: The Heavenly Demon Wrecks the Tower",
-      "body": "The Heavenly Demon Wrecks the Tower Chapter 23 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-heavenly-demon-wrecks-the-tower?src=komikstation",
-      "ts": 1797827447311,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/The-Heavenly-Demon-Wrecks-the-Tower-225x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 23"
     }
   ],
   "seen": {
