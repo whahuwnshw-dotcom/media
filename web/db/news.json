@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fce914d3c9",
+      "type": "anime",
+      "title": "Anime baru: Shinreigari: Ghost Hound",
+      "body": "Shinreigari: Ghost Hound sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinreigari-ghost-hound-sub-indo",
+      "ts": 1797917735768,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2U2YzE2MzU1N2Y1MTEyZTJlZTRkOGYud2VicA&s=O0FJH3fIM7iGwv5mNKsC1ce-g8tfSSxg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "85e057ec45",
       "type": "komik",
       "title": "Komik baru: Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
@@ -5066,17 +5076,6 @@
       "ts": 1797825649794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOGZkMTQxYWM2YjVkYjhjNjM2MWNlMmUud2VicA&s=8jmCFjd5RDQe8YjGQ-I63ZqksTZ1Yarh",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fecf0dde9e",
-      "type": "donghua",
-      "title": "Donghua baru: One Slash to the Heavens Episode 23 Subtitle Indonesia",
-      "body": "One Slash to the Heavens Episode 23 Subtitle Indonesia Episode 23 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/one-slash-to-the-heavens-episode-23-subtitle-indonesia",
-      "ts": 1797825647860,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/One-Slash-to-the-Heavens.webp",
-      "tag": "Donghua",
-      "ep": "Episode 23"
     }
   ],
   "seen": {
