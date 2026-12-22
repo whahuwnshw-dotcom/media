@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1eb6875a01",
+      "type": "anime",
+      "title": "Anime baru: WORKING!!",
+      "body": "WORKING!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/working-bd-sub-indo-2",
+      "ts": 1797941743131,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjUxYTQ0NTZhZmE1MzJlNGUzYzJkMzYuanBn&s=fzY3UwjqqGwlhOVkzLvrJSv8BxCHliVC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "400f1f1a4f",
       "type": "anime",
       "title": "Anime baru: WORKING!!",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/digimon-beatbreak-sub-indo",
       "ts": 1797846042440,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzA1NzM1NmEzNjkxYjY2ZTlmMjdjMGQuanBn&s=MM3Y4y3LH8lqAnismsyPDGBJwGTXVgIu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "628a84cd80",
-      "type": "anime",
-      "title": "Anime baru: Azumanga WEB Daiou",
-      "body": "Azumanga WEB Daiou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/azumanga-web-daiou-ona-sub-indo",
-      "ts": 1797846040544,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNmY1M2MxOTI0MGMzMDg3MWIwNDI4MmYud2VicA&s=26-OE5BSILldsMUzZhpFGTFeBX-Rr0RC",
       "tag": "Anime baru"
     }
   ],
