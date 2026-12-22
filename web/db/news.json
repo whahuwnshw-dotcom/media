@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1e6498a892",
+      "type": "anime",
+      "title": "Anime baru: 16bit Sensation: Another Layer",
+      "body": "16bit Sensation: Another Layer sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/16bit-sensation-another-layer-sub-indo",
+      "ts": 1797906337309,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTk5YjQ5NTJlOWZhZGY3NWYwMjc1NjAuanBn&s=njazt8a1APnS05naiRHzLzkEQAPSghGb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8ac4af82b",
       "type": "anime",
       "title": "Anime baru: Rikei ga Koi ni Ochita no de Shoumei shitemita.",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/dragon-s-heaven-ova-sub-indo",
       "ts": 1797795940578,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjZjNmMyMjY0ZTdjZDY1ZGEwYmIxOGEud2VicA&s=WF6oT0VJ_J3KUrZSRtRdAn6Dcw8NrMmY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "158e7888fd",
-      "type": "anime",
-      "title": "Anime baru: Finder no Hyouteki",
-      "body": "Finder no Hyouteki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/finder-no-hyouteki-ova-sub-indo",
-      "ts": 1797795637657,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODhhNjY5NTUyMzQwZWY3OWJmNDM3NTQud2VicA&s=tdPw2aNkuNa_yOILOOc9mNQ2JWVeUvAp",
       "tag": "Anime baru"
     }
   ],
