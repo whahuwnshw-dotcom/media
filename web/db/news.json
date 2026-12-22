@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d4193a3b4d",
+      "type": "anime",
+      "title": "Anime baru: Servant x Service",
+      "body": "Servant x Service sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/servant-x-service-sub-indo",
+      "ts": 1797941135700,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZmU2ZTZkYzRkM2VlNTFkZGNjZDcxNDcucG5n&s=jNtibbJk71dKjm8s3FFwU8JC6vBJdCwJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c601f66a07",
       "type": "anime",
       "title": "Anime baru: GJ-bu",
@@ -5059,17 +5069,6 @@
       "href": "/drama/detail/s3.movie-the-cat-in-the-hat-2026-webdl",
       "ts": 1797844244214,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843910-6035-MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "4c8b702837",
-      "type": "drama",
-      "title": "Drama baru: Movie Unit 234 (2024) BluRay",
-      "body": "Movie Unit 234 (2024) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-unit-234-2024-bluray",
-      "ts": 1797844242185,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797844079-2759-MV5BNmM3NWQ3ZmEtZDU2OS00YTg5LWFkZDItNjkwNmNjMWNlNThjXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
