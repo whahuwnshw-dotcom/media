@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "29cfc1f93c",
+      "type": "komik",
+      "title": "Komik baru: Lookism: Big Deal",
+      "body": "Lookism: Big Deal sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/lookism-big-deal",
+      "ts": 1797978041609,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTQ1OS9kYTEzZTQ5Mi04NGVmLTRiNTItYmE1Yy1jNjQ4YThjMjYwMDEva29taWstbG9va2lzbS1iaWctZGVhbC0yMzZ4MzA3LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c90fb24060",
       "type": "anime",
       "title": "Anime baru: Saiki Kusuo no Ψ-nan: Ψ-shidou-hen",
@@ -5043,17 +5053,6 @@
       "ts": 1797877535856,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2M2MzhlMzljYWJkYjgxN2EwMzlkOGQud2VicA&s=1OHazEjQO2CiGOBZ-RxxKvwHJcTL6dBP",
       "tag": "Anime baru"
-    },
-    {
-      "id": "00fd5b0f71",
-      "type": "drama",
-      "title": "Drama baru: The Wonder Coach Season 2 Episode 11",
-      "body": "The Wonder Coach Season 2 Episode 11 Episode 11 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-wonder-coach-season-2",
-      "ts": 1797877239300,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791803232-6976-m0BxAQ_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
