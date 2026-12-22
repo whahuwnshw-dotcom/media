@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c15128ee0c",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 5 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1797962458418,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 5"
+    },
+    {
       "id": "0fb0bd4235",
       "type": "komik",
       "title": "Komik baru: The Saint Levels Up Through Necromancy",
@@ -5045,16 +5056,6 @@
       "href": "/anime-indo/n/higurashi-no-naku-koro-ni-sub-indo",
       "ts": 1797871544296,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjM3Yjc5YmM3MTk3Njc3MmU0Y2MxMDYuanBn&s=w-jQe-FbBdJNtbA4XevN5WKRTo_tm_I4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "54513fc2b7",
-      "type": "anime",
-      "title": "Anime baru: Red Baron",
-      "body": "Red Baron sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/red-baron-sub-indo",
-      "ts": 1797871542255,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjUyMGJhMGY3MmNhNDcyOThlYTAzYTgud2VicA&s=oOnhRSKqUuNb4IAPpF4FaJ_6s32aMLu5",
       "tag": "Anime baru"
     }
   ],
