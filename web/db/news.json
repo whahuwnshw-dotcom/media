@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "debd4afa2f",
+      "type": "drama",
+      "title": "Drama baru: Mayfair Witches Season 3",
+      "body": "Mayfair Witches Season 3 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mayfair-witches-season-3",
+      "ts": 1797945940124,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797945862-4628-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "76fb80a832",
       "type": "anime",
       "title": "Anime baru: Teekyuu 3",
@@ -5054,16 +5065,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/9e94bfd23ab840cc9fb995375f06c45a~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a1f151c7&x-expires=1797937200&x-signature=jRaVDLXvghCckcXFuxxNMi2dvXA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 139"
-    },
-    {
-      "id": "16d4263863",
-      "type": "anime",
-      "title": "Anime baru: Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
-      "body": "Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akagami-no-shirayuki-hime-nandemonai-takaramono-kono-page-ova-sub-indo",
-      "ts": 1797853242457,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzZjMmRkZDNlNzQxYWRhOTYzNTMxZGUud2VicA&s=8BgmTC6Z7aGsDdkKZCdu7muFfwW-152J",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
