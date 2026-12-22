@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d748d23d89",
+      "type": "anime",
+      "title": "Anime baru: Zatsu Tabi: That's Journey",
+      "body": "Zatsu Tabi: That's Journey sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zatsu-tabi-thats-journey-sub-indo",
+      "ts": 1797945640086,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzFkMDRkMTc2MmNjMWFjZGU4MTgxMWQuanBn&s=kxKON6LWbP-ymxeF7OirH4e_WS-w-vXa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7766ebb57",
       "type": "anime",
       "title": "Baru tayang: Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Kare",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/aldnoah-zero-ame-no-danshou-the-penultimate-truth-ova-sub-indo",
       "ts": 1797852935936,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjdhMzU5NTE5MDQ1ZDRkNGU3MjkyYTMud2VicA&s=BID82SerUm4GhNM8SyC9uTry3fbR-IcO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aeb85547f2",
-      "type": "anime",
-      "title": "Anime baru: Akuemon",
-      "body": "Akuemon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akuemon-ova-sub-indo",
-      "ts": 1797852643943,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjMwN2RiOGI3YjZjODMwMWQ0ZGY5ZjYud2VicA&s=JmUlkeE_5kJ1iuifgb4eKtTMi1ZW4c83",
       "tag": "Anime baru"
     }
   ],
