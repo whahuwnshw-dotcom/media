@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8862096a8",
+      "type": "anime",
+      "title": "Anime baru: Val x Love",
+      "body": "Val x Love sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/val-x-love-sub-indo",
+      "ts": 1797947139453,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWZkZmRlZjAxMzRiNWRmYTQ2NTI2YmQuanBn&s=gd9tlxgee7zzW_zj-JygdVavBmQdm0Sr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "95ef40f385",
       "type": "drama",
       "title": "Drama baru: The Guangzhou Age Episode 8",
@@ -5056,16 +5066,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
       "tag": "Donghua",
       "ep": "Episode 577"
-    },
-    {
-      "id": "a5a890c043",
-      "type": "anime",
-      "title": "Anime baru: 100-mannen Chikyuu no Tabi: Bander Book",
-      "body": "100-mannen Chikyuu no Tabi: Bander Book sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/100-mannen-chikyuu-no-tabi-bander-book-special-sub-indo",
-      "ts": 1797853839621,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDRmNzY0Zjc1NTkxYjMxZjkyMzBjNjYud2VicA&s=f77IAhUnT-Y4_2YPn2XsSvBh0XqomwxZ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
