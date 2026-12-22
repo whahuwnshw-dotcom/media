@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "417ebcd0b1",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh! ZEXAL",
+      "body": "Yu☆Gi☆Oh! ZEXAL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-zexal-sub-indo",
+      "ts": 1797926735771,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWNkN2ZkNDk4NzUzZWI4Y2VmNDc1ZWMud2VicA&s=aGKMwdiEezAOe2rgujZLu-alLh8d9umH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b1658ddb65",
       "type": "anime",
       "title": "Anime baru: Busou Shinki",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/gravity-daze-the-animation-ouverture-ova-sub-indo",
       "ts": 1797829536531,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTM4N2E5MDdkYmUyMGIzZWYxZGE0ZDYud2VicA&s=rwhnoLgNFZUDieUXRgtfP4zft-OOShgz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44c0a46009",
-      "type": "anime",
-      "title": "Anime baru: .hack//G.U. Returner",
-      "body": ".hack//G.U. Returner sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hack-g-u-returner-sub-indo",
-      "ts": 1797829246909,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWY3ZmNkZWE0YTRjYThlNGI2M2Q0MGUuanBn&s=bDL83bx7MtdJV7dr3RRpXtdM0pvY6N-y",
       "tag": "Anime baru"
     }
   ],
