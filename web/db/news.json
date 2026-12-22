@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3bec5cfc44",
+      "type": "anime",
+      "title": "Anime baru: Youjo Senki",
+      "body": "Youjo Senki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/youjo-senki-sub-indo",
+      "ts": 1797956138982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2MyYjE2Nzk3MzE4ZmQ1YmRjNDU5MzkucG5n&s=VoYmo2uzXNHBL78EKjq5pt9iR9W-ZSfW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c919e96a6",
       "type": "anime",
       "title": "Anime baru: Kanata no Astra",
@@ -5063,16 +5073,6 @@
       "href": "/anime-indo/n/warau-salesman-sub-indo",
       "ts": 1797860138949,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTZmYzVmZWU4MGViMmRlNGU4ZmEwMWYud2VicA&s=RxEdrQhEDq6q1k2QhtOlPJZeUxueF2hb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "24a0214341",
-      "type": "anime",
-      "title": "Anime baru: Time Bokan Series: Yatterman",
-      "body": "Time Bokan Series: Yatterman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/time-bokan-series-yatterman-sub-indo",
-      "ts": 1797859843507,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYmQ2YzI1ODI5ZTBhYWY0OTViNzFhYjUud2VicA&s=o4c_YrdGPiQVoLl4x0-43x9DOS0c_plG",
       "tag": "Anime baru"
     }
   ],
