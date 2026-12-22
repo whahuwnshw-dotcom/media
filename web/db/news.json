@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1ec17674ab",
+      "type": "anime",
+      "title": "Anime baru: Nijuu Mensou no Musume",
+      "body": "Nijuu Mensou no Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nijuu-mensou-no-musume-sub-indo",
+      "ts": 1797915038035,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDAzMzg5NDVhODY2YjExNmMzNmE0Y2Uud2VicA&s=yMX12effXrjP6IpeUyDCb11FGLvxQ3Y2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f1d535fc2b",
       "type": "anime",
       "title": "Anime baru: Nurarihyon no Mago",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/kowarekake-no-orgel-ova-sub-indo",
       "ts": 1797819338161,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWVjZDU4MmJlNjk1ZTYzNWVjMjRhODIud2VicA&s=OoH5I2bcxwXg1qY5bNWnDX_gY41Ei6uS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4eecd9ad19",
-      "type": "anime",
-      "title": "Anime baru: Kimera",
-      "body": "Kimera sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimera-ova-sub-indo",
-      "ts": 1797818735660,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk2MzMxZGNmZTY5OWFlNTNhZDVmYzAud2VicA&s=Uc6jF1DT70jWikkHRBAHbqWyMDpEzfrG",
       "tag": "Anime baru"
     }
   ],
