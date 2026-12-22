@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "945843c6d0",
+      "type": "anime",
+      "title": "Anime baru: Michiko to Hatchin",
+      "body": "Michiko to Hatchin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/michiko-to-hatchin-sub-indo",
+      "ts": 1797929438380,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWIxYzE3MTAyOGNjODhmMTI3ZTYxYzUud2VicA&s=hTx5JIz2gYdbBOTMeQ7sHMhYuj_Ti9LJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8fdb08531b",
       "type": "anime",
       "title": "Anime baru: Fujimoto Tatsuki 17-26",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/ginga-no-uo-ursa-minor-blue-ova-sub-indo",
       "ts": 1797831335571,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWExMGJiNzBkYjdhODUwMzY2NmUxOGYud2VicA&s=tvuiWhh7cQOVsp0iE5H_2zmiMM_Sbb6z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e90794ae98",
-      "type": "anime",
-      "title": "Anime baru: Gintama: Jump Festa 2015 Special",
-      "body": "Gintama: Jump Festa 2015 Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gintama-jump-festa-2015-special-sub-indo",
-      "ts": 1797830736544,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzQwZDdkMjkzNWQyNjgyNjQ2OWQzYmYud2VicA&s=tzxyX-0mFEIy8lSeUvK5r_73UEYnKUBL",
       "tag": "Anime baru"
     }
   ],
