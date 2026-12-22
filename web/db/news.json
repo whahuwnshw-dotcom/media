@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30619ccfae",
+      "type": "anime",
+      "title": "Anime baru: Seikon no Qwaser",
+      "body": "Seikon no Qwaser sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikon-no-qwaser-sub-indo",
+      "ts": 1797906935179,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzM5MTY1YjIzYWUwZjVlZDJlMzJjZmMud2VicA&s=BxY5HQPPoNi94fCi219-16V6qKeccvtX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bea21556c5",
       "type": "anime",
       "title": "Anime baru: Time Bokan: Gyakushuu no San-Akunin",
@@ -5074,16 +5084,6 @@
       "href": "/komik/majo-no-ending-note",
       "ts": 1797796539011,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNDAyMy83YzA0MmFjMC1hNTNiLTRjYmQtOTQwMC00NzJiZDRjYWYxMWYva29taWstbWFqby1uby1lbmRpbmctbm90ZS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "05733b241b",
-      "type": "komik",
-      "title": "Komik baru: Spy X Family",
-      "body": "Spy X Family sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/924567-spy-x-family",
-      "ts": 1797796537172,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstU1BZRkFNSUxZLTIwM3gzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
