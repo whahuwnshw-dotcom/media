@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e8ac4af82b",
+      "type": "anime",
+      "title": "Anime baru: Rikei ga Koi ni Ochita no de Shoumei shitemita.",
+      "body": "Rikei ga Koi ni Ochita no de Shoumei shitemita. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rikekoi-sub-indo",
+      "ts": 1797906335563,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTVhYjkwZTA5YWI5Njc2ZDAzMGU2OTgucG5n&s=JCscStSqjr1i1qrgvD_znArKsvebijnM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e2f20cc68",
       "type": "anime",
       "title": "Anime baru: Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no ",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/finder-no-hyouteki-ova-sub-indo",
       "ts": 1797795637657,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODhhNjY5NTUyMzQwZWY3OWJmNDM3NTQud2VicA&s=tdPw2aNkuNa_yOILOOc9mNQ2JWVeUvAp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7660cfcea",
-      "type": "anime",
-      "title": "Anime baru: GAL Otoko Sengen",
-      "body": "GAL Otoko Sengen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gal-otoko-sengen-sub-indo",
-      "ts": 1797795336190,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWRhN2NhOTAyOGMyZGQ3NDQwZWUyNmIud2VicA&s=bl4nnObU7iJxl_Tf-LQTitSsccsd5kjt",
       "tag": "Anime baru"
     }
   ],
