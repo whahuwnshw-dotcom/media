@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "95ef40f385",
+      "type": "drama",
+      "title": "Drama baru: The Guangzhou Age Episode 8",
+      "body": "The Guangzhou Age Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.the-guangzhou-age",
+      "ts": 1797946843686,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "4cd40416a2",
       "type": "anime",
       "title": "Anime baru: Reikenzan: Eichi e no Shikaku",
@@ -5055,16 +5066,6 @@
       "ts": 1797853839621,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDRmNzY0Zjc1NTkxYjMxZjkyMzBjNjYud2VicA&s=f77IAhUnT-Y4_2YPn2XsSvBh0XqomwxZ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "adb2668003",
-      "type": "komik",
-      "title": "Komik baru: Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
-      "body": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
-      "ts": 1797853837783,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzNy8yNGQxODg4OC1jZTg5LTQ5NTctYjNmMi03ZmRiZjg1YzBjN2Mva29taWstZGFpZ2FrdS1kZS1pY2hpYmFuLWthd2FpaS1zZW5wYWktd28tdGFzdWtldGFyYS1ub21pLXRvbW9kYWNoaS1uaS1uYXR0YS1oYW5hc2hpLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
