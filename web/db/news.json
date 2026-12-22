@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d42d17df7",
+      "type": "anime",
+      "title": "Anime baru: Tasogare Otome x Amnesia",
+      "body": "Tasogare Otome x Amnesia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tasogare-otome-x-amnesia-sub-indo",
+      "ts": 1797956742016,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2QxMzQ5YjcxNjc3YzEwY2VlYmYzOWIuanBn&s=Sc6Y3zCroX9bGt8qO-wQuBBz22nYmxwT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ef0354c75",
       "type": "anime",
       "title": "Anime baru: Karakai Jouzu no Takagi-san",
@@ -5062,16 +5072,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/The-Substitute-2026.webp?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "6b9005f706",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797860740551,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
