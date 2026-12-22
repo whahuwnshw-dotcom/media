@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b33efa8026",
+      "type": "komik",
+      "title": "Komik baru: Ota-kun ni dake Yasashisugiru Ayame-san",
+      "body": "Ota-kun ni dake Yasashisugiru Ayame-san sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/ota-kun-ni-dake-yasashisugiru-ayame-san",
+      "ts": 1797975042240,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjUyNi81ODg4NGJjMS1hZDc1LTQwOTEtYjE1Yy03Mjg3OWRiODg1MjEva29taWstb3RhLWt1bi1uaS1kYWtlLXlhc2FzaGlzdWdpcnUtYXlhbWUtc2FuLTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "9f1aae2f5b",
       "type": "anime",
       "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -5045,16 +5055,6 @@
       "href": "/komik/dont-act-like-were-strangers",
       "ts": 1797875738039,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2Nzk4NC8xZDEwYjMyNy05ZWYyLTQ3YWQtOTY1MS1kYzVhZTJhNGI1YmQva29taWstZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy0yMjB4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "6367f7fd1f",
-      "type": "komik",
-      "title": "Komik baru: Equation Without Error",
-      "body": "Equation Without Error sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/equation-without-error",
-      "ts": 1797875736264,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstQW4tRXF1YXRpb24tV2l0aG91dC1Xcm9uZy1BbnN3ZXJzLTIzNngzMDQucG5n",
       "tag": "Komik · Server 1"
     }
   ],
