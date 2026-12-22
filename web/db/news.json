@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8cd1310707",
+      "type": "anime",
+      "title": "Anime baru: Tsurezure Children",
+      "body": "Tsurezure Children sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsurezure-children-sub-indo",
+      "ts": 1797958540791,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDg0NTNiNThiMGIwOWY1MjM3NWUzMjIuanBn&s=Go4TyNWVs00Op-MXTZBdHBHq7XDWdT4o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5b24d2cd12",
       "type": "anime",
       "title": "Anime baru: Hai to Gensou no Grimgar",
@@ -5054,17 +5064,6 @@
       "href": "/anime-indo/x/2780",
       "ts": 1797863140620,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "308ca59384",
-      "type": "anime",
-      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru?",
-      "body": "Tensei Goblin dakedo Shitsumon Aru? Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2967",
-      "ts": 1797863138699,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791256445439-3wl5xl6s.png",
       "tag": "Anime baru",
       "ep": "Episode 12"
     }
