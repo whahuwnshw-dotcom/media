@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "03b72dd1de",
+      "type": "anime",
+      "title": "Baru tayang: Wan Jie Du Zun",
+      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6171",
+      "ts": 1797930637979,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "6de0f8a262",
       "type": "anime",
       "title": "Anime baru: Kanon (2006)",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/full-metal-panic-the-second-raid-wari-to-hima-na-sentaichou-no-ichinichi-ova-sub-indo",
       "ts": 1797832535864,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGU4YmVmZDcxNmQyYzNkMjdmOGYyYTkud2VicA&s=uuppU1KQNzrm0FgzhOWswhW3MuE7_ajC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d991a34440",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797832238711,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
       "tag": "Anime baru"
     }
   ],
