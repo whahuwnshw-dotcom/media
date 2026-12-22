@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "13890c97a3",
+      "type": "anime",
+      "title": "Anime baru: CITY THE ANIMATION",
+      "body": "CITY THE ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/city-the-animation-sub-indo",
+      "ts": 1797902737103,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmQwOGEyYWIyZjMxZDEyOWVmZjM3OGEuanBn&s=2hItnWoZ00p-Mkuf8lsoONouhrCB2ZNR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c809b376a1",
       "type": "anime",
       "title": "Anime baru: Sono Bisque Doll wa Koi wo Suru Season 2",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/grappler-baki-ova-sub-indo",
       "ts": 1797790238720,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTAxODAyMTMyODZlM2IzOTc4Njg0MGEud2VicA&s=ng-gel3yL-Z2C-SyUPxWQKn8V5aXcdd-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d373b322ae",
-      "type": "anime",
-      "title": "Anime baru: Higurashi no Naku Koro ni: Nekogoroshi-hen",
-      "body": "Higurashi no Naku Koro ni: Nekogoroshi-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/higurashi-no-naku-koro-ni-nekogoroshi-hen-special-sub-indo",
-      "ts": 1797789939884,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTk1YTNhZTY2MjFlOTE5NTI4MTllOTMud2VicA&s=jOAR5nTQchF3lZ0K6aMlGPnMDdSR3SSq",
       "tag": "Anime baru"
     }
   ],
