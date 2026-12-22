@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "4d0ee30d38",
+      "type": "anime",
+      "title": "Anime baru: Wind a Breath of Heart",
+      "body": "Wind a Breath of Heart sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wind-a-breath-of-heart-bd-sub-indo",
+      "ts": 1797933042524,
+      "tag": "Anime baru"
+    },
+    {
       "id": "1cdb68ef3f",
       "type": "anime",
       "title": "Anime baru: Noragami",
@@ -5062,16 +5071,6 @@
       "href": "/anime-indo/n/choujikuu-robo-meguru-ova-sub-indo",
       "ts": 1797834643330,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDE4Y2Q1NTljMzE4MjliNjZjMTk4YmQud2VicA&s=kHI1T0WP8E2IHkFR2EIMPpVEY5aXlDeV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5165e9e6fc",
-      "type": "anime",
-      "title": "Anime baru: Ginga Eiyuu Densetsu",
-      "body": "Ginga Eiyuu Densetsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ginga-eiyuu-densetsu-sub-indo",
-      "ts": 1797834339954,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWY4OWZjMjAwNmVlOTBjMDI4ZDdjMzkucG5n&s=2XFr_Yg7b8eicr9HDs1BkPp0XyAi2Ccq",
       "tag": "Anime baru"
     }
   ],
