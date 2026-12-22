@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0e5ad618b9",
+      "type": "anime",
+      "title": "Baru tayang: Battle Spirits [Re] ZEKKAI NO KU",
+      "body": "Battle Spirits [Re] ZEKKAI NO KU Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2975",
+      "ts": 1797953446716,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791306085442-bqhbj0ci.webp",
+      "tag": "Baru tayang",
+      "ep": "Episode 10"
+    },
+    {
       "id": "6a4112443f",
       "type": "anime",
       "title": "Baru tayang: Battle Spirits [Re]: Zekkai no Kuu",
@@ -5060,16 +5071,6 @@
       "ts": 1797857140401,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzkyYjc3MzYxZTMxMmJhOGFkNmVkOWYud2VicA&s=M-kLBUUDomsON9YaBpouN22u_F6pmyZF",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3d1e965028",
-      "type": "anime",
-      "title": "Baru tayang: Tunshi Xingkong 4th Season",
-      "body": "Tunshi Xingkong 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5897",
-      "ts": 1797857138536,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvM2Q1MGUxODcyZTIyZTkyZTc4NThjZWQzYjRjMmExYTAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
