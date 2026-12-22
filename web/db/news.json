@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5eb1b52262",
+      "type": "anime",
+      "title": "Anime baru: The Third: Aoi Hitomi no Shoujo",
+      "body": "The Third: Aoi Hitomi no Shoujo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-third-aoi-hitomi-no-shoujo-sub-indo",
+      "ts": 1797909337929,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTU4NWI2ZDg4ZmFmYmMxNDU3ODIxYTcud2VicA&s=coQxqMt4XmPJHJCn6UXw_APQOjlSrUcS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f201685909",
       "type": "anime",
       "title": "Anime baru: Pumpkin Scissors",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/given-uragawa-no-sonzai-ova-sub-indo",
       "ts": 1797811587958,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjk5NmUyZTQ5ZjIyZmU4NDQyOGJiMzkud2VicA&s=H7mary4HEY6h1m7wiFqJBr1tulcRt4nv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9184a9426d",
-      "type": "anime",
-      "title": "Anime baru: Go Go Toraemon",
-      "body": "Go Go Toraemon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/go-go-toraemon-ova-sub-indo",
-      "ts": 1797811586355,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGYwMjExYjY4NTE1MTVlMDA3OWU0M2Yud2VicA&s=fEoOkNgR7FycABXIJmoJFf92omveU5y_",
       "tag": "Anime baru"
     }
   ],
