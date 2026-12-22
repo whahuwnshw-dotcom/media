@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d72a573877",
+      "type": "anime",
+      "title": "Anime baru: Shouwa Ahozoushi Akanuke Ichiban!",
+      "body": "Shouwa Ahozoushi Akanuke Ichiban! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shouwa-ahozoushi-akanuke-ichiban-sub-indo",
+      "ts": 1797908448428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ5ZTMzMzQwMTc2MzYwNDRmZDI4ZTUud2VicA&s=WsQ766HQK8hjt0gc25FVOYfYEx3Hztb8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "507d277d30",
       "type": "anime",
       "title": "Anime baru: Hyouka",
@@ -5075,16 +5085,6 @@
       "ts": 1797811568757,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjE5NS80NDQwMmMwMi1jMDMwLTQ5NjQtODUyYi1hODc3MTE5ZTExYzMva29taWsta3Vuby1jaGl5by10aGUtcHJlY29nLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2aeffa3d01",
-      "type": "anime",
-      "title": "Anime baru: Cheer Danshi!! Recap",
-      "body": "Cheer Danshi!! Recap sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cheer-danshi-recap-sub-indo",
-      "ts": 1797796854176,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYWVhMDI1Mjk1ZTBkMDUwYTlkMmRhYjYud2VicA&s=O_9hu2kbUk04uEualUtSr4dPdT1D9DwS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
