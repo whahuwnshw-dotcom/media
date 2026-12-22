@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0a465d4a2",
+      "type": "komik",
+      "title": "Komik baru: The Little Sprout Who Bloomed in the Villainous Duke's Family",
+      "body": "The Little Sprout Who Bloomed in the Villainous Duke's Family sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-little-sprout-who-bloomed-in-the-villainous-dukes-family",
+      "ts": 1797960945479,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUJhYnktU3Byb3V0LUJsb29taW5nLWluLXRoZS1WaWxsYWlub3VzLUR1a2VzLUZhbWlseS0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "038de4f099",
       "type": "komik",
       "title": "Komik baru: The Villain's Household Is a Dream Workplace",
@@ -5045,16 +5055,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1783568685039-ho4c5vfx.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "727aff6ed1",
-      "type": "anime",
-      "title": "Anime baru: Zettai Karen Children",
-      "body": "Zettai Karen Children sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zettai-karen-children-sub-indo",
-      "ts": 1797868853493,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjk4NWYwNDAwY2MyYmU1MDNjYzY3ZDEud2VicA&s=hTC8h-T49-bJLn2hE5Vnw08Q18odNt0X",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
