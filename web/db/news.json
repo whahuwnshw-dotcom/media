@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "902f088f99",
+      "type": "anime",
+      "title": "Anime baru: Hibike! Euphonium",
+      "body": "Hibike! Euphonium sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hibike-euphonium-sub-indo",
+      "ts": 1797936038297,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTNjOTcxNWIxMTU2ZDJmMGFlOThiMWQuanBn&s=jL73ngrCJy3cnnW1Rnxtu-se4yd5V4QD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a4c8771db",
       "type": "drama",
       "title": "Drama baru: Only Murders in the Building Season 6 Episode 5",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/digimon-savers-agumon-gaomon-lalamon-bakuretsu-jougai-last-battle-special-sub-indo",
       "ts": 1797838536359,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNTljZmU0OWE5MDlhYTYxZjU5NDU3YTIud2VicA&s=73E2vtq2Lh4iwAH-xvuktCdz7uwg4R95",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9aba05d040",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797837937361,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
       "tag": "Anime baru"
     }
   ],
