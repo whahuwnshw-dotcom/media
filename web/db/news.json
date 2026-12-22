@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed53afd71d",
+      "type": "anime",
+      "title": "Anime baru: Hourou Musuko",
+      "body": "Hourou Musuko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hourou-musuko-sub-indo",
+      "ts": 1797960348682,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMWIxMGYxZDFhM2RlZTY1MDk5NjlkMTQucG5n&s=dquANTwTeR-yxyWvgqxZUA1_XOsCc8zj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "60d1514be6",
       "type": "komik",
       "title": "Komik baru: Houkago no Idol ni wa Himitsu ga aru",
@@ -5046,16 +5056,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
       "tag": "Anime baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "fb68ac7fda",
-      "type": "anime",
-      "title": "Anime baru: NINKU",
-      "body": "NINKU sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ninku-sub-indo",
-      "ts": 1797866735928,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzBlMzM4MDdhN2U4YTkxMmVkMDNiYTgud2VicA&s=UTwPdpa6r9_moMSvENnCR7USlQQG6Tcv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
