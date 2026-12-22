@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5d8fc9be9",
+      "type": "anime",
+      "title": "Baru tayang: Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "body": "Shiotaiou no Satou-san ga Ore ni dake Amai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6598",
+      "ts": 1797949237617,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTAxNGI1ZWEzZWYwZWViOTg1N2FlMjBjMzAyMjUzZTEuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "f11b539c9f",
       "type": "anime",
       "title": "Anime baru: Panyo Panyo Di Gi Charat",
@@ -5058,16 +5068,6 @@
       "ts": 1797855344529,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGI3YzQ0MzBlOWE1NTdlNTcwNmExOWEud2VicA&s=DT9T6ZzD7VpKK7WEyi_uF8tS47KKx3qn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d1da90e9df",
-      "type": "komik",
-      "title": "Komik baru: Beast Tamer Evolution",
-      "body": "Beast Tamer Evolution sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/beast-tamer-evolution",
-      "ts": 1797855342714,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvQmVhc3QtVGFtZXItRXZvbHV0aW9uLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
