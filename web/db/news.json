@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2417c3a76d",
+      "type": "anime",
+      "title": "Anime baru: Kyoufu Collector",
+      "body": "Kyoufu Collector Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3024",
+      "ts": 1797954638983,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791663734982-dg340fur.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "59298952c2",
       "type": "anime",
       "title": "Anime baru: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -5062,16 +5073,6 @@
       "ts": 1797857737844,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDg1YjdhNDE5NDA0NzlkMTA4NmM1Yzcud2VicA&s=kkESEW1RKznnTkHfUxcrIJvBbf8JABNJ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ed5ebd934f",
-      "type": "komik",
-      "title": "Komik baru: Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
-      "body": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
-      "ts": 1797857735926,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3Nzk5NS9kYjU4NTg5MC04NWUxLTRhYzgtODliNi02OGIyOTE3ZDlmYzQva29taWstaXNla2FpLW5pLWtpdGEtbWl0YWktZGFrZWRvLWlrYW4tc3VyZWJhLXlvaS1uby1kYXJvdS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
