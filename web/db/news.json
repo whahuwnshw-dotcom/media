@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd65d5eae5",
+      "type": "anime",
+      "title": "Anime baru: Kobayashi-san Chi no Maidragon",
+      "body": "Kobayashi-san Chi no Maidragon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kobayashi-san-chi-no-maidragon-sub-indo",
+      "ts": 1797934840315,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDcxYzI5MmNjYWEzOTE5NDI2ZjY2ZWIucG5n&s=zMuK6xHaS7qRFzWhRkMkh7E-uYgl8vFn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ad2294c220",
       "type": "drama",
       "title": "Drama baru: Movie Ramayana: Rise of a Legend (2026) EXTENDED WEBDL",
@@ -5064,16 +5074,6 @@
       "href": "/anime-indo/n/fate-strange-fake-tvcm-special-sub-indo",
       "ts": 1797837340597,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDQ0MGVjNDQzZTI3MWI2N2QyNDhkYWIud2VicA&s=jywxWiEUqUtOEm-lA-g03S9C4EAT5KVO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "adba127e1c",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797837338716,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
       "tag": "Anime baru"
     }
   ],
