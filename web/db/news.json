@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "507d277d30",
+      "type": "anime",
+      "title": "Anime baru: Hyouka",
+      "body": "Hyouka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hyouka-sub-indo",
+      "ts": 1797907841587,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNWU5ZTJjODJhM2RhYmEzMDA0OGNiNDguanBn&s=5BTuuc3nuGfQDDDq-zEeqid4Gz0CoqxC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f3516b5872",
       "type": "anime",
       "title": "Anime baru: Mushrambo",
@@ -5075,16 +5085,6 @@
       "ts": 1797796854176,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYWVhMDI1Mjk1ZTBkMDUwYTlkMmRhYjYud2VicA&s=O_9hu2kbUk04uEualUtSr4dPdT1D9DwS",
       "tag": "Anime baru"
-    },
-    {
-      "id": "71690f9219",
-      "type": "komik",
-      "title": "Komik baru: Ascension: From Water Spirit to Deity",
-      "body": "Ascension: From Water Spirit to Deity sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/ascension-from-water-spirit-to-deity",
-      "ts": 1797796852333,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1MTQ0Ni8wNmE4NzBhYy1jNzA1LTQ2ODEtOTBlOS02OGI1MGYxY2Y2ZTAva29taWstYXNjZW5zaW9uLWZyb20td2F0ZXItc3Bpcml0LXRvLWRlaXR5LTIzNngzMTUuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
