@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "02deb0c5c9",
+      "type": "komik",
+      "title": "Komik baru: The Baby Raises a Villain",
+      "body": "The Baby Raises a Villain sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-baby-raises-a-villain",
+      "ts": 1797961843245,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstVGhlLUJhYnktUmFpc2VzLWEtVmlsbGFpbi0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "eede888b61",
       "type": "komik",
       "title": "Komik baru: The Crazy Villain Comes to His Sanity",
@@ -5044,16 +5054,6 @@
       "ts": 1797870043707,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWExYzY3ZTUyNWVkOGE2MTk4M2Q5Zjkud2VicA&s=ZBw3CZn_JhFDjICn6ufFtI-7WLZ-hGTl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7f9a6d3917",
-      "type": "komik",
-      "title": "Komik baru: The Novel’s Extra",
-      "body": "The Novel’s Extra sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/214767-the-novels-extra",
-      "ts": 1797870041799,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjIvMDUvS29taWstVGhlLU5vdmVscy1FeHRyYS0yMzZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
