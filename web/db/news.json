@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a73a1d7b01",
+      "type": "anime",
+      "title": "Anime baru: Net-juu no Susume",
+      "body": "Net-juu no Susume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/net-juu-no-susume-sub-indo",
+      "ts": 1797962743078,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWJkNjkyYTY5ZWRhNjQ2MGNiMzg3NDMuanBn&s=0PeI6FdUzLLHShw_PUrvBdU5J4X6k7tN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c15128ee0c",
       "type": "komik",
       "title": "Komik baru: Zombie Prison",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/les-miserables-shoujo-cosette-sub-indo",
       "ts": 1797871837986,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzA5Nzk4MmIzYjE3Y2Q4YzUxMTc2YzMud2VicA&s=JyEThuwUNT4zFI7NrU4z6x-sAEMLdRM9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7993879acb",
-      "type": "anime",
-      "title": "Anime baru: Higurashi no Naku Koro ni",
-      "body": "Higurashi no Naku Koro ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/higurashi-no-naku-koro-ni-sub-indo",
-      "ts": 1797871544296,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjM3Yjc5YmM3MTk3Njc3MmU0Y2MxMDYuanBn&s=w-jQe-FbBdJNtbA4XevN5WKRTo_tm_I4",
       "tag": "Anime baru"
     }
   ],
