@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "063083dfd3",
+      "type": "anime",
+      "title": "Anime baru: Recorder to Randoseru Mi★",
+      "body": "Recorder to Randoseru Mi★ sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/recorder-to-randoseru-mi-sub-indo",
+      "ts": 1797959136471,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTFmNzkzY2ZiMTY5OWE1ZGU2MzVjZjUucG5n&s=QogMnLc38C9ZMQkfuS4gny5WsOTGvliR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "13bcc0aa41",
       "type": "anime",
       "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
@@ -5055,17 +5065,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 54"
-    },
-    {
-      "id": "9ad3c8c8bc",
-      "type": "drama",
-      "title": "Drama baru: Movie Samakdo (2026) WEBDL",
-      "body": "Movie Samakdo (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-samakdo-2026-webdl",
-      "ts": 1797864643051,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797864451-9523-oQkKdk_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
