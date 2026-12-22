@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "28f8ef9174",
+      "type": "anime",
+      "title": "Anime baru: Little Shark's Day Out Season 2",
+      "body": "Little Shark's Day Out Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/little-shark-s-day-out-season-2-dqxhjb",
+      "ts": 1797967535649,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDI2OS1mVFI0aXlWalRIaUMucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e2eb9a85df",
       "type": "anime",
       "title": "Anime baru: JoJo no Kimyou na Bouken",
@@ -5046,16 +5056,6 @@
       "ts": 1797875439090,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgzNC9kNTYzODc2YS05NzE2LTRiOGYtYjM3Yi1iN2VlNDQ2MjJjY2Eva29taWstdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "88ddb83d16",
-      "type": "anime",
-      "title": "Anime baru: Gensou Maden Saiyuuki",
-      "body": "Gensou Maden Saiyuuki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensou-maden-saiyuuki-sub-indo",
-      "ts": 1797875138083,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzZkNTk0Y2UyMjEyMjMyZjkxMGZiYmEud2VicA&s=pVdSkW91WBPLttYrvOUhICbTvYI4p-Lz",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
