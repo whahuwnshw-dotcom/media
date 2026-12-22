@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f3c2eb1bf4",
+      "type": "anime",
+      "title": "Anime baru: GIANT KILLING",
+      "body": "GIANT KILLING sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/giant-killing-sub-indo",
+      "ts": 1797915041647,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDk3ZDAzNjJjODE3Yjc0MzZiYzhkMDMuanBn&s=XBMZaf2i0r89ogZB2DIDfO698eX03o-B",
+      "tag": "Anime baru"
+    },
+    {
       "id": "340b6cc654",
       "type": "anime",
       "title": "Anime baru: Zetsuen no Tempest",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/kidou-senshi-gundam-uc-episode-ex-hyakunen-no-kodoku-special-sub-indo",
       "ts": 1797820243028,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGY3OWM5ZDllY2ZkMzc0ZjA5NWY5NzYud2VicA&s=-6lHPjbqor1pdvoevStzC4rvvf1j_uI5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7bb0e8535a",
-      "type": "anime",
-      "title": "Anime baru: Kigyou Senshi YAMAZAKI: LONG DISTANCE CALL",
-      "body": "Kigyou Senshi YAMAZAKI: LONG DISTANCE CALL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kigyou-senshi-yamazaki-long-distance-call-ova-sub-indo",
-      "ts": 1797819637293,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzhkZWY0ZDkzNTQxMjllODViNjMxN2Yud2VicA&s=cVnaSpv2RvWn_1JOJ5v907ZO8Ah316Cg",
       "tag": "Anime baru"
     }
   ],
