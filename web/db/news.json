@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "abd3539570",
+      "type": "anime",
+      "title": "Anime baru: Ruri no Houseki",
+      "body": "Ruri no Houseki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ruri-no-houseki-sub-indo",
+      "ts": 1797898840087,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTAwYTM3YTNjZjFhNWYxNGZjYWMzN2UuanBn&s=LZz5RxlqzIxr_5WBAw-MsdAoMnHXGMO7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d187d61b86",
       "type": "anime",
       "title": "Anime baru: Slayers",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/mu-shen-ji-ona-sub-indo",
       "ts": 1797788137970,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTBkZDEwMmFmMDc5MmUyZDU0YTQ5MTIud2VicA&s=p00lI8QiSyayenP_fXb0ymOSs3CajGtD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e7340d4b69",
-      "type": "anime",
-      "title": "Anime baru: Ichigeki Sacchuu!! Hoihoi-san",
-      "body": "Ichigeki Sacchuu!! Hoihoi-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ichigeki-sacchuu-hoihoi-san-ova-sub-indo",
-      "ts": 1797788136214,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzQxODRmOTczMzIzYTkxYmU0N2MzN2Iud2VicA&s=eRZk53DMC5PkaubejmIL5hHoN0kpBLoH",
       "tag": "Anime baru"
     }
   ],
