@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3f9d451600",
+      "type": "komik",
+      "title": "Komik baru: King Account At The Start",
+      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/king-account-at-the-start",
+      "ts": 1797961244883,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "6a93986211",
       "type": "komik",
       "title": "Komik baru: Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-tv-sub-indo",
       "ts": 1797869438334,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmEzZmFkZWNlMDYyMTRkYzUzMWQwZTUuanBn&s=nlLn1NwSaMObXFpgQQ1ASs06GJNxpfvq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "538dda754d",
-      "type": "anime",
-      "title": "Anime baru: K-ON!! S2",
-      "body": "K-ON!! S2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/k-on-s2-sub-indo",
-      "ts": 1797869147070,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU2NzY3OWZiZjE4MWFlMTA1Yjg4MmEucG5n&s=yQ1oQPp4XOY_AxAu1Lx_a_gf7nIei-0Y",
       "tag": "Anime baru"
     }
   ],
