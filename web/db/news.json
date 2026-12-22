@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "31b41d19bd",
+      "type": "anime",
+      "title": "Anime baru: Higashi no Eden",
+      "body": "Higashi no Eden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/higashi-no-eden-sub-indo",
+      "ts": 1797899737240,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWFmOWUyNTUwOGUxZTYwZTIyMTZiNzEucG5n&s=_p-e7HoWkEwHFF9husT-up6L4n6k0JKG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "33331c6472",
       "type": "anime",
       "title": "Anime baru: THE Big O",
@@ -5077,17 +5087,6 @@
       "ts": 1797788744497,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2JhZjVlMzIyY2RjMGFmMDQxYWE2OTgud2VicA&s=4nl1TikhON1PqhTx6Oi2icS0qE9jh1ou",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f78401f0ad",
-      "type": "komik",
-      "title": "Komik baru: Winning With Drawings",
-      "body": "Winning With Drawings Chapter 18 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/winning-with-drawings?src=komikstation",
-      "ts": 1797788742677,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Winning-With-Drawings-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 18"
     }
   ],
   "seen": {
