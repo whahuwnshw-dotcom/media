@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76fb80a832",
+      "type": "anime",
+      "title": "Anime baru: Teekyuu 3",
+      "body": "Teekyuu 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/teekyuu-3-sub-indo",
+      "ts": 1797945938199,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWY3MTQyMTA2ZmY3YjBjYjIzYzg4MGMuanBn&s=oacHuud1BYjVCp23Ho1fRX-bP1_H8A5J",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5995fac290",
       "type": "anime",
       "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
@@ -5054,16 +5064,6 @@
       "ts": 1797853242457,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzZjMmRkZDNlNzQxYWRhOTYzNTMxZGUud2VicA&s=8BgmTC6Z7aGsDdkKZCdu7muFfwW-152J",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f54c907564",
-      "type": "komik",
-      "title": "Komik baru: Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
-      "body": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
-      "ts": 1797853240522,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzNy8yNGQxODg4OC1jZTg5LTQ5NTctYjNmMi03ZmRiZjg1YzBjN2Mva29taWstZGFpZ2FrdS1kZS1pY2hpYmFuLWthd2FpaS1zZW5wYWktd28tdGFzdWtldGFyYS1ub21pLXRvbW9kYWNoaS1uaS1uYXR0YS1oYW5hc2hpLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
