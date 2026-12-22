@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "627981d8b5",
+      "type": "komik",
+      "title": "Komik baru: MookHyang – Dark Lady",
+      "body": "MookHyang – Dark Lady sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/619762-mookhyang-dark-lady",
+      "ts": 1797960050258,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQxODk3L2IwNTIxYzc5LWJmN2QtNDViMi1hOTU2LTRmODhlODQ2MTcyNi9rb21pay1tb29raHlhbmctZGFyay1sYWR5LTIyM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "c9fbe3d829",
       "type": "komik",
       "title": "Komik baru: Dustland",
@@ -5048,17 +5058,6 @@
       "ts": 1797866441038,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjM1MTUyZjRiNThmOTMwM2Q5MmVjODMud2VicA&s=gwclH5cuFt2Jkm-goGFhwyyGufUV9dGr",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6b33034028",
-      "type": "drama",
-      "title": "Drama baru: Crash Season 2 Episode 11",
-      "body": "Crash Season 2 Episode 11 Episode 11 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.crash-season-2",
-      "ts": 1797866139004,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841932-8858-5Qvk00_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
