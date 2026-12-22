@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a05ca9ea7",
+      "type": "anime",
+      "title": "Anime baru: Minami-ke: Okawari",
+      "body": "Minami-ke: Okawari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/minami-ke-okawari-sub-indo",
+      "ts": 1797937846197,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjcwNTljM2Q1YTQ3MzQ2ZmJiMTJkMGMucG5n&s=e3Gsgs1d3FwOH5uUGgJ57WfYAVsjwjVK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a3e6147f9f",
       "type": "anime",
       "title": "Anime baru: Quanzhi Gaoshou 2",
@@ -5066,16 +5076,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2024/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
       "tag": "Donghua",
       "ep": "Episode 243"
-    },
-    {
-      "id": "796b8506d5",
-      "type": "anime",
-      "title": "Anime baru: Shaman King",
-      "body": "Shaman King sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shaman-king-sub-indo",
-      "ts": 1797839737170,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzI5OWY5YWRhZmY3MDgxY2ZhNmViNTMucG5n&s=KcnK_DE9wEhzw1tESV6invUeE5yIYvaB",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
