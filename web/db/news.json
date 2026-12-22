@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "34013b64ac",
+      "type": "anime",
+      "title": "Anime baru: Gensou Suikoden",
+      "body": "Gensou Suikoden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensou-suikoden-sub-indo",
+      "ts": 1797960949336,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmNlMjE2NDhiZjZkNTZiMGZkN2VkOGMuanBn&s=B8UMi4I6XOFQQnWjzU5O0xm5g_tYkQHc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2e0a815d6",
       "type": "komik",
       "title": "Komik baru: Trauma Center: Surgeon Baek Kang-Hyeok",
@@ -5043,16 +5053,6 @@
       "href": "/komik/tensei-nanmin-shoujo-wa-shimin-ken-wo-0-kara-mezashite-hatarakimasu-part-2",
       "ts": 1797869143505,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxNC9jODk4YjFjYS0yMDNlLTQ2NjItYmIyNC00OThhNTJlMzRjNmMva29taWstdGVuc2VpLW5hbm1pbi1zaG91am8td2Etc2hpbWluLWtlbi13by0wLWthcmEtbWV6YXNoaXRlLWhhdGFyYWtpbWFzdS1wYXJ0LTItMjI1eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4b293eaa8c",
-      "type": "komik",
-      "title": "Komik baru: Menchantachi wa Koi Shiteru.",
-      "body": "Menchantachi wa Koi Shiteru. sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/menchantachi-wa-koi-shiteru",
-      "ts": 1797869141777,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMwOC82NzFhN2U5ZC01YTYwLTQxODUtYmJiMy1lNzVlOTBjNzFjNDIva29taWstbWVuY2hhbnRhY2hpLXdhLWtvaS1zaGl0ZXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
