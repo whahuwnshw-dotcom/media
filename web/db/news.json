@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d60b6e1572",
+      "type": "anime",
+      "title": "Anime baru: Senyuu.",
+      "body": "Senyuu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/senyuu",
+      "ts": 1797910245716,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8wNGQxYmM5Mi03ODA1LWQyMWMtZWZiZi01ZmNhYjY1YjE2ZmIud2VicA&s=1GyItKliIh6TAzb0_Ff239K_YNwXDQwa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54f07c299c",
       "type": "anime",
       "title": "Anime baru: X (TV)",
@@ -5070,17 +5080,6 @@
       "href": "/anime-indo/x/2786",
       "ts": 1797811596886,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622742169-re4l18hm.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "b70d9d47c6",
-      "type": "anime",
-      "title": "Baru tayang: Ao ashi Season 2",
-      "body": "Ao ashi Season 2 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2953",
-      "ts": 1797811595233,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791111775842-bnggy3ek.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
     }
