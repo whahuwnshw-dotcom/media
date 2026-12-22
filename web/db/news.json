@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e28e2bbf4e",
+      "type": "komik",
+      "title": "Komik baru: Kamen Rider W: Fuuto Tantei",
+      "body": "Kamen Rider W: Fuuto Tantei sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/kamen-rider-w-fuuto-tantei",
+      "ts": 1797978045417,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzgxNzk2L2JhYjQwZjBlLTljYTctNDQzZC1iNWQ3LTYyNzU1OWE5ZmYyNy9rb21pay1rYW1lbi1yaWRlci13LWZ1dXRvLXRhbnRlaS0yMjV4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "28d9a9bd30",
       "type": "komik",
       "title": "Komik baru: Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life - Hajimari no Machi de Wakeari ",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/toushou-daimos-sub-indo",
       "ts": 1797878136239,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTQxODBmOThhNWRjNzk4OTMzMDUzYjQud2VicA&s=4EHUt0bKbw87aL7XGd42pY9EvXnYBIpJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "73143447c8",
-      "type": "anime",
-      "title": "Anime baru: Log Horizon",
-      "body": "Log Horizon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/log-horizon-sub-indo-5",
-      "ts": 1797877538480,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTdjNWI4Y2JiOGM4MTQyZTdhNGZlYjEuanBn&s=EbrVc0MB76ltM6TeITbFXOf7jA-4n2Cq",
       "tag": "Anime baru"
     }
   ],
