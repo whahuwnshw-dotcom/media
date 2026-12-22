@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b32d799d1e",
+      "type": "komik",
+      "title": "Komik baru: Reincarnated as the Archduke’s Son",
+      "body": "Reincarnated as the Archduke’s Son sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/reincarnated-as-the-archdukes-son",
+      "ts": 1797916838577,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5Mzk4NS81NDdmMjNiMC0yMDRlLTQyMzItOWEzZC02ZDRkOWQ2NTc1ZWUva29taWstcmVpbmNhcm5hdGVkLWFzLXRoZS1hcmNoZHVrZXMtc29uLTIyMXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "59ec5d1598",
       "type": "anime",
       "title": "Anime baru: Diamond no Ace Second Season OVA",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/harukanaru-toki-no-naka-de-3-owarinaki-unmei-special-sub-indo",
       "ts": 1797822637775,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjZkNGRlYjY0OGQ3ODllMzdmMDFiMzgud2VicA&s=xLEN5LSetwbiNTsonw5xFm1Y9VgiC4kz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "33807b5a9a",
-      "type": "anime",
-      "title": "Anime baru: Kanamewo",
-      "body": "Kanamewo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kanamewo-ona-sub-indo",
-      "ts": 1797822335514,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY1NGE2NzMxNzljMzJmNTI1ZGQ4Mzcud2VicA&s=zRooZZtm8kTWFvEAd2adAXrR0FRMVauT",
       "tag": "Anime baru"
     }
   ],
