@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "14451749a6",
+      "type": "anime",
+      "title": "Anime baru: Majin Tantei Nougami Neuro",
+      "body": "Majin Tantei Nougami Neuro sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majin-tantei-nougami-neuro-sub-indo",
+      "ts": 1797917140873,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjhhM2QyYzFkZjg1ODJiN2Y1NTgyOTEud2VicA&s=Xn8fiuzvmfQy6OUmktTnDwpvY7SI3M-7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ccf6d80bf",
       "type": "komik",
       "title": "Komik baru: All Hail the Sect Leader",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/it-s-my-life-ova-sub-indo",
       "ts": 1797824738431,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjI4MDFlNjI2NDFkMGZhOTg1YzFjOGIud2VicA&s=Ib8PO8tVG-44xU-b149gDWus5_sA818m",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fd5b775b80",
-      "type": "anime",
-      "title": "Anime baru: Issho ni Training: TRAINING WITH HINAKO",
-      "body": "Issho ni Training: TRAINING WITH HINAKO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/issho-ni-training-training-with-hinako-ova-sub-indo",
-      "ts": 1797824438296,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2VhMWY4ZGM4M2FjZTRjNjliY2VkNTkud2VicA&s=yK0sU0L9u_eE48303Y4XWGPWXNG2gEW8",
       "tag": "Anime baru"
     }
   ],
