@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3eb7933af1",
+      "type": "anime",
+      "title": "Anime baru: Jujutsu Kaisen",
+      "body": "Jujutsu Kaisen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jujutsu-kaisen-sub-indo",
+      "ts": 1797906938736,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjU1NTY2NzQ1NGMyN2NjM2NlYmE0M2EuanBn&s=ZVjNJb02HevFP6e5eoPwJE3qv6bFjfRA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2af7159d6d",
       "type": "anime",
       "title": "Anime baru: Hataraku Maou-sama!",
@@ -5075,16 +5085,6 @@
       "ts": 1797796542562,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGRhYTY5ZjU1ZGEzYmRkNDY0M2QwYmYud2VicA&s=N-HiIau2RsnFsHnDomSd4qPpXQJBWCBN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9f5f025714",
-      "type": "komik",
-      "title": "Komik baru: Leveling With the Gods",
-      "body": "Leveling With the Gods sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/308020-leveling-with-the-gods",
-      "ts": 1797796540807,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEyNTMwMS9iY2MyYmVlZi02NjBkLTRkZDItOGRjMS03OTQ1ZWUyMTEwN2Yva29taWstbGV2ZWxpbmctd2l0aC10aGUtZ29kcy0yMzZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
