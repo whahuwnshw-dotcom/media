@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f71e4e2b4f",
+      "type": "komik",
+      "title": "Komik baru: Summon the Demon, For I am the Abyss",
+      "body": "Summon the Demon, For I am the Abyss Chapter 82 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/summon-the-demon-for-i-am-the-abyss?src=komikstation",
+      "ts": 1797962454243,
+      "thumb": "https://komikstation.org/wp-content/uploads/2025/04/Summon-the-Demon-For-I-Am-the-Abyss-226x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 82"
+    },
+    {
       "id": "53126890f1",
       "type": "komik",
       "title": "Komik baru: Omniscient Reader’s Viewpoint",
@@ -5043,16 +5054,6 @@
       "href": "/anime/tunshi-xingkong-4-mq7x97",
       "ts": 1797871540218,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2NjIxOS10UkVJYjVsNWh1VmUucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9d29418892",
-      "type": "anime",
-      "title": "Anime baru: Ouran Koukou Host Club",
-      "body": "Ouran Koukou Host Club sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ouran-koukou-host-club-sub-indo",
-      "ts": 1797870940571,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzBiODU3NmNkNDUwYzM3ZTI0ZmM1NDEuanBn&s=TEswudVBHobkaSRUIp7_mdcYL-3kclGx",
       "tag": "Anime baru"
     }
   ],
