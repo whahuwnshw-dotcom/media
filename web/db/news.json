@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b1658ddb65",
+      "type": "anime",
+      "title": "Anime baru: Busou Shinki",
+      "body": "Busou Shinki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/busou-shinki-sub-indo",
+      "ts": 1797926446090,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmE3OGRjOWFiODUzYjJmMjc2ODhhMTMud2VicA&s=H2yQYq-8uO_spD5agoKB2wdiWq0VWOvc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f7a99a3f02",
       "type": "anime",
       "title": "Anime baru: Hotel Inhumans",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/hack-g-u-returner-sub-indo",
       "ts": 1797829246909,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWY3ZmNkZWE0YTRjYThlNGI2M2Q0MGUuanBn&s=bDL83bx7MtdJV7dr3RRpXtdM0pvY6N-y",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "009fd75ac0",
-      "type": "anime",
-      "title": "Anime baru: Haiyoru! Nyaruani: Remember My Love(craft-sensei) Special",
-      "body": "Haiyoru! Nyaruani: Remember My Love(craft-sensei) Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haiyoru-nyaruani-remember-my-love-craft-sensei-special-sub-indo",
-      "ts": 1797828936263,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDVjNjQ4MGM5YTQyMzUyMDhlZDM0ZWMud2VicA&s=nnRaNcz2NJmvRquxSw6jNH3yX_p7r-3p",
       "tag": "Anime baru"
     }
   ],
