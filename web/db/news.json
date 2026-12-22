@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6696e8795",
+      "type": "anime",
+      "title": "Anime baru: Inuyashiki",
+      "body": "Inuyashiki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inuyashiki-sub-indo",
+      "ts": 1797960350563,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2ZkZGQ3OGUxYzMwY2Q2ZjY0OWI2NTAuanBn&s=ZB8U_K9-8Si2o7d_cpKIq_iklXyOEXQl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed53afd71d",
       "type": "anime",
       "title": "Anime baru: Hourou Musuko",
@@ -5045,17 +5055,6 @@
       "ts": 1797867336713,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjgyN2FjODZiYTU0NTcxZTkxZTk1YTkud2VicA&s=bjPiEtgjRAnTKjVEKkHdliHCg6Je-zt8",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7684e0f668",
-      "type": "anime",
-      "title": "Anime baru: PSYREN",
-      "body": "PSYREN Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2790",
-      "ts": 1797866738085,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
