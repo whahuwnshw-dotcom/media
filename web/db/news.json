@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d06e814f57",
+      "type": "anime",
+      "title": "Anime baru: Ooya-san wa Shishunki!",
+      "body": "Ooya-san wa Shishunki! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ooya-san-wa-shishunki-sub-indo",
+      "ts": 1797945339400,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjg4MzRiODlkOWRiNzkwOTA0MGQzMmIucG5n&s=z_UumsSc0iqBQAdHmeophn9roP6EDUAk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a22346a09",
       "type": "anime",
       "title": "Anime baru: NEET Kunoichi to Naze ka Dousei Hajimemashita",
@@ -5053,17 +5063,6 @@
       "ts": 1797852041518,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDNhNDcyNTU0MzNlYjJmNDE5ZDEzZTIud2VicA&s=ZKuTlDJ5OdfMMJ5kdlO2abUhu6e-84CG",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7cdb4a37fe",
-      "type": "donghua",
-      "title": "Donghua baru: Swallowed Star Episode 255 Subtitle Indonesia",
-      "body": "Swallowed Star Episode 255 Subtitle Indonesia Episode 255 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/swallowed-star-episode-255-subtitle-indonesia",
-      "ts": 1797852039280,
-      "thumb": "https://anichin.moe/wp-content/uploads/2020/11/Swallowed-Star-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 255"
     }
   ],
   "seen": {
