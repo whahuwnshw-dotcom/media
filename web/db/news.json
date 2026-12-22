@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "61bb14d9d5",
+      "type": "anime",
+      "title": "Anime baru: Inazuma Eleven: Ares no Tenbin",
+      "body": "Inazuma Eleven: Ares no Tenbin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inazuma-eleven-ares-no-tenbin-sub-indo",
+      "ts": 1797915337435,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTkyYjVjNDhkMGU5NzRjNWZlOWMwMjAuanBn&s=WfRIiMtgX1Iw-S4se3MXePH-JG2sLi5-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "88ddf53145",
       "type": "anime",
       "title": "Anime baru: Tegami Bachi REVERSE",
@@ -5068,17 +5078,6 @@
       "ts": 1797820534666,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZWNhZDhlOWU0MjBiOTE5YzNkOTQzZWUud2VicA&s=JarhZhcw_AtRA2juMfJhy7G7RfejzxGT",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5054d8258e",
-      "type": "drama",
-      "title": "Drama baru: Kebangkitan sisik emas",
-      "body": "Kebangkitan sisik emas Episode 59 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719369660478673921",
-      "ts": 1797820244703,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=9b0ff748&x-expires=1797904800&x-signature=Bc%2BjMedVk0jqSg8UonI%2BR3xqPTA%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 59"
     }
   ],
   "seen": {
