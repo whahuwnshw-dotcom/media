@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ff5ac523c9",
+      "type": "komik",
+      "title": "Komik baru: Rebirth: Monarch of the Dead",
+      "body": "Rebirth: Monarch of the Dead sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/rebirth-monarch-of-the-dead",
+      "ts": 1797917442533,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstUmViaXJ0aC1Nb25hcmNoLW9mLXRoZS1EZWFkLTIzNngzMDYuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "14451749a6",
       "type": "anime",
       "title": "Anime baru: Majin Tantei Nougami Neuro",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/hi-no-tori-uchuu-hen-ova-sub-indo",
       "ts": 1797825335693,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjg0OTQzNjc3ZTBiNDNjMWYwZTQwY2Qud2VicA&s=Jf5_PV5yjr61S7s7aI-r6Z4YY9c8GHEp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8c1cc96c6",
-      "type": "anime",
-      "title": "Anime baru: IT'S MY LIFE",
-      "body": "IT'S MY LIFE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/it-s-my-life-ova-sub-indo",
-      "ts": 1797824738431,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjI4MDFlNjI2NDFkMGZhOTg1YzFjOGIud2VicA&s=Ib8PO8tVG-44xU-b149gDWus5_sA818m",
       "tag": "Anime baru"
     }
   ],
