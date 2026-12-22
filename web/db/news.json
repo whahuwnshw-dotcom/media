@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eede888b61",
+      "type": "komik",
+      "title": "Komik baru: The Crazy Villain Comes to His Sanity",
+      "body": "The Crazy Villain Comes to His Sanity sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-crazy-villain-comes-to-his-sanity",
+      "ts": 1797961841197,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvS29taWstMjIzeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "23437d7ab7",
       "type": "anime",
       "title": "Anime baru: Shin Tennis no Ouji-sama OVA vs. Genius 10",
@@ -5043,16 +5053,6 @@
       "href": "/komik/214767-the-novels-extra",
       "ts": 1797870041799,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjIvMDUvS29taWstVGhlLU5vdmVscy1FeHRyYS0yMzZ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a5039e6119",
-      "type": "komik",
-      "title": "Komik baru: God of Martial Arts",
-      "body": "God of Martial Arts sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/god-of-martial-arts",
-      "ts": 1797870040040,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM0NTg1L2Y4MDI2NjhhLWU0MjQtNDkyOS04NmNmLTFjMjAxOTMxZTdhMC9rb21pay1nb2Qtb2YtbWFydGlhbC1hcnRzLTIzNngzMTYuanBn",
       "tag": "Komik · Server 1"
     }
   ],
