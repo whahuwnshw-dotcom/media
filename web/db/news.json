@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "24b337fca7",
+      "type": "donghua",
+      "title": "Donghua baru: God of War Alliance Episode 25 Subtitle Indonesia",
+      "body": "God of War Alliance Episode 25 Subtitle Indonesia Episode 25 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/god-of-war-alliance-episode-25-subtitle-indonesia",
+      "ts": 1797955839422,
+      "thumb": "https://anichin.moe/wp-content/uploads/2025/01/God-of-War-Alliance-Subtitle-Indonesia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 25"
+    },
+    {
       "id": "1701598a1c",
       "type": "drama",
       "title": "Drama baru: Iroha’s Love Runs Across Eras Episode 10 END",
@@ -5064,16 +5075,6 @@
       "ts": 1797859245253,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOThlZjZlZmI2OWVhZDU3NWM2MjMyZThjYzYxZmM5ZWEuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "afd5a77202",
-      "type": "anime",
-      "title": "Anime baru: PriPara",
-      "body": "PriPara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pripara-sub-indo",
-      "ts": 1797858939176,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNGExYTdkZGRmODM5MTlhYzQwOTkyN2Iud2VicA&s=lwmflILm8Jkblq_ChHhXaIhd_4R8A028",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
