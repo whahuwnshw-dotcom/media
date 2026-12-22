@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd4979a9e5",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits [Re] Zekkai No Ku",
+      "body": "Battle Spirits [Re] Zekkai No Ku sudah tersedia, tonton sekarang!",
+      "href": "/anime/battle-spirits-re-zekkai-no-ku-dhhjtj",
+      "ts": 1797950439516,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4Nzk5MC10TnlRUG1yOVRrWWkucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3ff68fc8ad",
       "type": "drama",
       "title": "Drama baru: The Guangzhou Age Episode 13",
@@ -5059,16 +5069,6 @@
       "href": "/komik/284443-meccha-shoukan-sareta-ken",
       "ts": 1797855642533,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstTWVjY2hhLVNob3VrYW4tU2FyZXRhLUtlbi0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "2607168229",
-      "type": "komik",
-      "title": "Komik baru: Momose Akira no Hatsukoi Hatan-chuu.",
-      "body": "Momose Akira no Hatsukoi Hatan-chuu. sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/momose-akira-no-hatsukoi-hatan-chuu",
-      "ts": 1797855640624,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyMzIwMC8yYTZjYzJiOS03ZTc0LTQ2ZTItYjMyYy0zMjhmNDFhOGQ0MDgva29taWstbW9tb3NlLWFraXJhLW5vLWhhdHN1a29pLWhhdGFuLWNodXUtMjAzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
