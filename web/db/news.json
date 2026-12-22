@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c24c87f4c1",
+      "type": "komik",
+      "title": "Komik baru: There Is No Sejong in My Joseon",
+      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/there-is-no-sejong-in-my-joseon",
+      "ts": 1797961240661,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "34013b64ac",
       "type": "anime",
       "title": "Anime baru: Gensou Suikoden",
@@ -5044,16 +5054,6 @@
       "ts": 1797869145270,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YmMzY2NiN2UxNjEyMmU0MDRiYWZlNGIud2VicA&s=HjWdUy46xCeI_CXw8VkPqdyrDKKUtadq",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a92a046e63",
-      "type": "komik",
-      "title": "Komik baru: Tensei Nanmin Shoujo wa Shimin-ken wo 0 Kara Mezashite Hatarakimasu! Part 2",
-      "body": "Tensei Nanmin Shoujo wa Shimin-ken wo 0 Kara Mezashite Hatarakimasu! Part 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tensei-nanmin-shoujo-wa-shimin-ken-wo-0-kara-mezashite-hatarakimasu-part-2",
-      "ts": 1797869143505,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxNC9jODk4YjFjYS0yMDNlLTQ2NjItYmIyNC00OThhNTJlMzRjNmMva29taWstdGVuc2VpLW5hbm1pbi1zaG91am8td2Etc2hpbWluLWtlbi13by0wLWthcmEtbWV6YXNoaXRlLWhhdGFyYWtpbWFzdS1wYXJ0LTItMjI1eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
