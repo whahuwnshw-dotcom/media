@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "043dc17782",
+      "type": "anime",
+      "title": "Anime baru: Kuroshitsuji II",
+      "body": "Kuroshitsuji II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuroshitsuji-ii-sub-indo",
+      "ts": 1797952238452,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDIyNDE0NjQxMTgwYjFjNGI4NDM1YWEucG5n&s=v8-wgFWPw06LvfV9i3v8TU8aQ9_JfNpt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0b21ba4c7",
       "type": "anime",
       "title": "Baru tayang: Choujun! Choujou-senpai",
@@ -5060,16 +5070,6 @@
       "href": "/komik/the-ultimate-of-all-ages",
       "ts": 1797856247507,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExMjkzOC8xOWE0Y2U5MC1kZWU2LTRkZWItYWMzYy0yMzg0NTljNzQyYTkva29taWstdGhlLXVsdGltYXRlLW9mLWFsbC1hZ2VzLTIzNngzMTYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8d2f5c0c82",
-      "type": "komik",
-      "title": "Komik baru: The Genius Who Sees Through the World",
-      "body": "The Genius Who Sees Through the World sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-genius-who-sees-through-the-world",
-      "ts": 1797856243879,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvS29taWstVGhlLUdlbml1cy1XaG8tU2Vlcy1UaHJvdWdoLXRoZS1Xb3JsZC0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
