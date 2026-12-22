@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "33ffa8ddab",
+      "type": "komik",
+      "title": "Komik baru: Ranker’s Return (Remake)",
+      "body": "Ranker’s Return (Remake) sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/299482-rankers-return-remake",
+      "ts": 1797976244078,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDcvS29taWstUmFua2Vycy1SZXR1cm4tUmVtYWtlLTIzNngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "cde8af8922",
       "type": "komik",
       "title": "Komik baru: Reborn as The Heavenly Demon",
@@ -5046,16 +5056,6 @@
       "ts": 1797875836701,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstTWFycmlhZ2UtUHJvdGVjdGlvbi1TY2FuZGFsLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "df58700493",
-      "type": "anime",
-      "title": "Anime baru: Jigoku Shoujo",
-      "body": "Jigoku Shoujo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jigoku-shoujo-sub-indo",
-      "ts": 1797875741687,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjFkMTkzOWNhNTNhNGVjMjZiNzRhMDIuanBn&s=hUQ7LeZ1dyjsYMLXXSro1AC40XmLa8Yk",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
