@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1fcf7f09b8",
+      "type": "komik",
+      "title": "Komik baru: Serim's Golden Rule",
+      "body": "Serim's Golden Rule sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/serims-golden-rule",
+      "ts": 1797961538332,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU2VyaW1zLUdvbGRlbi1SdWxlLTIyMHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "fb6164219d",
       "type": "anime",
       "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo!",
@@ -5043,16 +5053,6 @@
       "href": "/komik/one-skeleton-per-second-i-unleashed-the-undead-calamity-during-the-college-entrance-exam",
       "ts": 1797869743797,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMC80NzMyODc4MC05ODEwLTQ1MDQtODg4My0yOTRiZTA2ZTVhMTAva29taWstb25lLXNrZWxldG9uLXBlci1zZWNvbmQtaS11bmxlYXNoZWQtdGhlLXVuZGVhZC1jYWxhbWl0eS1kdXJpbmctdGhlLWNvbGxlZ2UtZW50cmFuY2UtZXhhbS0yMTJ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dbbbe797c9",
-      "type": "komik",
-      "title": "Komik baru: Second Life of the Trade King",
-      "body": "Second Life of the Trade King sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/second-life-of-the-trade-king",
-      "ts": 1797869741968,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMi83NDgyMTZlNy1jMzA2LTQyNTMtYWNlNi1kZDg4YmVkNmRiYzUva29taWstc2Vjb25kLWxpZmUtb2YtdGhlLXRyYWRlLWtpbmctMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
