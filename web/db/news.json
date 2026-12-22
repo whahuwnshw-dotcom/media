@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5b2ca3e555",
+      "type": "komik",
+      "title": "Komik baru: Deretai Kanojo no Uraomote",
+      "body": "Deretai Kanojo no Uraomote sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/deretai-kanojo-no-uraomote",
+      "ts": 1797917137365,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM2NzkwMS9mNWNkYjQxMS1mNDljLTRhNjctOGQ4Mi04OGJkNTlmZjQwYTUva29taWstZGVyZXRhaS1rYW5vam8tbm8tdXJhb21vdGUtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8877d3b784",
       "type": "komik",
       "title": "Komik baru: Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Lif",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/hana-to-shounen-ova-sub-indo",
       "ts": 1797824135845,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTMzMmRkZDliYjUzMzFhOGRlYWZmZjMud2VicA&s=zEW8xsBEM3-_gTWhTnuARrzJ8lOmdDq_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6bf0f76758",
-      "type": "anime",
-      "title": "Anime baru: Ar Tonelico: Sekai no Owari de Utai Tsuzukeru Shoujo",
-      "body": "Ar Tonelico: Sekai no Owari de Utai Tsuzukeru Shoujo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ar-tonelico-sekai-no-owari-de-utai-tsuzukeru-shoujo-sub-indo",
-      "ts": 1797823538117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzMzNjA4ZTU0YWIzNGY4NzE3OWRjZTEuanBn&s=WyG1UkuCQIAUfm0M2EJF9fzkOSTE0AJS",
       "tag": "Anime baru"
     }
   ],
