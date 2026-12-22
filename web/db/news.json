@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c46a7eaa6",
+      "type": "anime",
+      "title": "Anime baru: Suikoden",
+      "body": "Suikoden sudah tersedia, tonton sekarang!",
+      "href": "/anime/suikoden-rwsdd3",
+      "ts": 1797951335840,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NzMxNi1qdWNZQ29qVlRqU1kuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4b54943dad",
       "type": "anime",
       "title": "Anime baru: Sekirei",
@@ -5059,16 +5069,6 @@
       "href": "/komik/the-villain-protects-the-lady",
       "ts": 1797855938163,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "85b47799ad",
-      "type": "komik",
-      "title": "Komik baru: Zombie no Afureta Sekai Ore Dake ga Osowarenai",
-      "body": "Zombie no Afureta Sekai Ore Dake ga Osowarenai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/zombie-no-afureta-sekai-ore-dake-ga-osowarenai",
-      "ts": 1797855936215,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0OTY5OC9kYjcwNGFmMy1hNDllLTQyZWUtODdkNy1kZDIzYjQ4MTNmYTkva29taWstem9tYmllLW5vLWFmdXJldGEtc2VrYWktb3JlLWRha2UtZ2Etb3Nvd2FyZW5haS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
