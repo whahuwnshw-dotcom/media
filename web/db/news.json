@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9336d7119c",
+      "type": "komik",
+      "title": "Komik baru: Number One Star Instructor Master Baek",
+      "body": "Number One Star Instructor Master Baek sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/853527-number-one-star-instructor-master-baek",
+      "ts": 1797962139677,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0NTIxNS83YzRhMWUwMy0zZmI4LTRiMDAtYjFjNC04ZTg3M2Q0NTg5NjIva29taWstbnVtYmVyLW9uZS1zdGFyLWluc3RydWN0b3ItbWFzdGVyLWJhZWstMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "d84437ce8e",
       "type": "komik",
       "title": "Komik baru: Otome Game no Akuyaku Kizoku ni Tensei Shita node, Kane no Chikara de Main Heroine o Kat",
@@ -5043,16 +5053,6 @@
       "href": "/komik/427649-the-delusional-hunter-in-another-world",
       "ts": 1797870342742,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvS29taWstVGhlLURlbHVzaW9uYWwtSHVudGVyLWluLUFub3RoZXItV29ybGQtMjIweDMxOS5qcGVn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3ea566c7bc",
-      "type": "komik",
-      "title": "Komik baru: The Returned C-Rank Tank Won’t Die!",
-      "body": "The Returned C-Rank Tank Won’t Die! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/807679-the-returned-c-rank-tank-wont-die",
-      "ts": 1797870340888,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1NDk0Ni9kN2Y4YTE3Yy00OWVlLTQxM2YtOTgxMS1lN2I5NDE3NGE4MjMva29taWstdGhlLXJldHVybmVkLWMtcmFuay10YW5rLXdvbnQtZGllLTIxMngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
