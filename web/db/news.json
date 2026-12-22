@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "42d58577f2",
+      "type": "komik",
+      "title": "Komik baru: ATM Ojisan: Isekai de Mote-ki ga Tomaranai!",
+      "body": "ATM Ojisan: Isekai de Mote-ki ga Tomaranai! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
+      "ts": 1797959748353,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzgzMS9jZWRmY2Y0Zi0wNzQ3LTRlZjgtYmE5OS1mNWNiNTQzMjljY2Uva29taWstYXRtLW9qaXNhbi1pc2VrYWktZGUtbW90ZS1raS1nYS10b21hcmFuYWktMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "067add25c8",
       "type": "komik",
       "title": "Komik baru: 10,000-Fold Amplification: All My Skills Are Forbidden Spells",
@@ -5050,17 +5060,6 @@
       "ts": 1797865535919,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNmVkNDhmY2MyYWI1YzExZTBmZjhmZDQ2MjViNWZjZTcuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "69b9d3145d",
-      "type": "anime",
-      "title": "Baru tayang: PSYREN",
-      "body": "PSYREN Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2790",
-      "ts": 1797865252187,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
