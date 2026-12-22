@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1facd8e7ed",
+      "type": "anime",
+      "title": "Baru tayang: Lian Qi Shi Wan Nian",
+      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6128",
+      "ts": 1797930643761,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "0790d4c9d2",
       "type": "anime",
       "title": "Baru tayang: Wushen Zhuzai",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/gakuen-utopia-manabi-straight-special-sub-indo",
       "ts": 1797832849159,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2Y0ZGEyNjllZDkyM2M1MDM5OWIwMTMud2VicA&s=Mnsionrf1gu3zZffyFJbFKgZDfy7kKs_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "003629afe9",
-      "type": "anime",
-      "title": "Anime baru: Guangyin Zhi Wai",
-      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
-      "ts": 1797832845917,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
       "tag": "Anime baru"
     }
   ],
