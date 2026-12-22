@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1cd6030f9b",
+      "type": "anime",
+      "title": "Anime baru: Igano Kabamaru",
+      "body": "Igano Kabamaru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/igano-kabamaru-sub-indo",
+      "ts": 1797914438026,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmMwNzc1ODc5N2MxNDc5ZGE3ZDMyMjcud2VicA&s=EPUdXGKLC-WyMamZAwz4h7OJPBxQcT0F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e4b0715b81",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam 00",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/karasu-tengu-kabuto-ougon-no-me-no-kemono-ova-sub-indo",
       "ts": 1797818135453,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzcyNGUzYzc5NzBmOWFiOTU3NDhiZTcud2VicA&s=yhGZL9TPp6mcm2zcgn3GuzgJpz0evHwV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f7718f2d28",
-      "type": "anime",
-      "title": "Anime baru: Battle Fighters Garou Densetsu",
-      "body": "Battle Fighters Garou Densetsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fatal-fury-legend-of-the-hungry-wolf-sub-indo",
-      "ts": 1797817539915,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYWI4YzIxYzZmMzZmMzlmMDIyNzMxZmEuanBn&s=jOQ7Gvt9wmMqm1zuSogVTm1PNGa6xBst",
       "tag": "Anime baru"
     }
   ],
