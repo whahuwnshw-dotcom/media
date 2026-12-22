@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1d8057f32f",
+      "type": "anime",
+      "title": "Anime baru: One Outs",
+      "body": "One Outs sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-outs-sub-indo",
+      "ts": 1797912942075,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODlmM2YwODZhOWRlMWYyNTMyMDNjZGUucG5n&s=TYQ6UjegvJW_D7E9ocIH7dIDuQ1N4-_T",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f503a48bef",
       "type": "anime",
       "title": "Anime baru: Shokugeki no Souma: San no Sara",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/karuizawa-syndrome-ova-sub-indo",
       "ts": 1797816037264,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDQ1YjFhNjgwNDg5MDFiMjI1ZGVhNTUud2VicA&s=UlYebnVmulqVtm1a6shu7u_QpgyisUtT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "784a5c4e22",
-      "type": "anime",
-      "title": "Anime baru: Miss Monochrome: MANAGER",
-      "body": "Miss Monochrome: MANAGER sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/miss-monochrome-manager-ova-sub-indo",
-      "ts": 1797815438111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTU2MDk1OTNlZGJiZjgzZGRmYTA5YWUud2VicA&s=SH3oSQhga8sB4-uHigDcbET5Iu2VNcpy",
       "tag": "Anime baru"
     }
   ],
