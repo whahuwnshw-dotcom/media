@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "56ae6fb5c2",
+      "type": "anime",
+      "title": "Anime baru: Tonikaku Kawaii",
+      "body": "Tonikaku Kawaii sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tonikaku-kawaii-sub-indo",
+      "ts": 1797958857651,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2UzYjFmN2FjNDRkZjBiNzZlMzBjMzUuanBn&s=220ryrQ840VyXUUQGLU8JYl566IDiZzM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "016344ea69",
       "type": "anime",
       "title": "Anime baru: THE IDOLM@STER Cinderella Girls 2nd SEASON",
@@ -5055,16 +5065,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 99"
-    },
-    {
-      "id": "3786a11566",
-      "type": "anime",
-      "title": "Anime baru: Xian Zun Naiba Dang Zhuixu",
-      "body": "Xian Zun Naiba Dang Zhuixu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-zun-naiba-dang-zhuixu-ona-sub-indo",
-      "ts": 1797864043505,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wN2Y1NjYwN2ZlMzA0MzEyYWNkNjdkNDMud2VicA&s=Umlay3U5wFuR-5rQ-w3JVmto1QWiQddx",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
