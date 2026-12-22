@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fb42a6af1",
+      "type": "anime",
+      "title": "Anime baru: Kino no Tabi: the Beautiful World",
+      "body": "Kino no Tabi: the Beautiful World sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kino-no-tabi-the-beautiful-world-sub-indo",
+      "ts": 1797938442557,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmU5ODI2NjQ2ZDM4NmRiNTJhZGM3ZDQuanBn&s=msSo7xFhgz-cP1UEG-kdg08BTeOwLzWF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "583434a63a",
       "type": "donghua",
       "title": "Donghua baru: Shrouding the Heavens Episode 195 Subtitle Indonesia",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/zoids-wild-sub-indo",
       "ts": 1797840638805,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MmExODg0OGY5MjQzZjQ2MTRlNzM2MDkud2VicA&s=lUZwfSqex2NeirtGe5y6-B8XD527Lbay",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3182dfff7f",
-      "type": "anime",
-      "title": "Anime baru: BLEACH: The Sealed Sword Frenzy",
-      "body": "BLEACH: The Sealed Sword Frenzy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bleach-the-sealed-sword-frenzy-special-sub-indo",
-      "ts": 1797840335558,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZjQ3MDM3OTU3YTQ1MjgxZWQwM2E0NTAud2VicA&s=4an1Yz6GbN-4pj4dC2ZetSdDeP9fFAXN",
       "tag": "Anime baru"
     }
   ],
