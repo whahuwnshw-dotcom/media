@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2eb9a85df",
+      "type": "anime",
+      "title": "Anime baru: JoJo no Kimyou na Bouken",
+      "body": "JoJo no Kimyou na Bouken sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-sub-indo",
+      "ts": 1797966938372,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWEzMjc5MDEzNmIyZWU0OTc3NDljMGEuanBn&s=Sac41MNwoc0LXgGAi-2wJ9j0Dhlb0qHS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61c1cc9f43",
       "type": "anime",
       "title": "Anime baru: Mitsudomoe Zouryouchuu!",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/gensou-maden-saiyuuki-sub-indo",
       "ts": 1797875138083,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzZkNTk0Y2UyMjEyMjMyZjkxMGZiYmEud2VicA&s=pVdSkW91WBPLttYrvOUhICbTvYI4p-Lz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b1d3ce1f5c",
-      "type": "anime",
-      "title": "Anime baru: Little Busters!",
-      "body": "Little Busters! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/little-busters-sub-indo",
-      "ts": 1797874538120,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGVkMjVmY2I4MzM1MTBlOWQzYTk5MjcuanBn&s=AuL8MttG_RgA7ORRbxwYUop1c4xdUhMx",
       "tag": "Anime baru"
     }
   ],
