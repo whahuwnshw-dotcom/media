@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "58c3cd8848",
+      "type": "anime",
+      "title": "Anime baru: To Heart: Remember My Memories Specials",
+      "body": "To Heart: Remember My Memories Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/to-heart-remember-my-memories-specials-sub-indo",
+      "ts": 1797968438341,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9lNzUzYjY2Zi1mYjQ1LTRhNzMtZmNlZS04OTBjMGQzMTFkZDYud2VicA&s=HVOQ5mp4XiGZ4X1wqPZSBiruQO7Jfit0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "28f8ef9174",
       "type": "anime",
       "title": "Anime baru: Little Shark's Day Out Season 2",
@@ -5045,16 +5055,6 @@
       "href": "/komik/the-villain-protects-the-lady",
       "ts": 1797875440860,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTc3Ny9iMDMxNTE0Ni03YzU3LTRhNTEtYmE0OS0yNzY1ZWFkOTU2YTMva29taWstdGhlLXZpbGxhaW4tcHJvdGVjdHMtdGhlLWxhZHktMjM2eDMwNi5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "b877e93484",
-      "type": "komik",
-      "title": "Komik baru: The Strongest Family Has Arrived!",
-      "body": "The Strongest Family Has Arrived! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-strongest-family-has-arrived",
-      "ts": 1797875439090,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2ODgzNC9kNTYzODc2YS05NzE2LTRiOGYtYjM3Yi1iN2VlNDQ2MjJjY2Eva29taWstdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
