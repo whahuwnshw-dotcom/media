@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b54943dad",
+      "type": "anime",
+      "title": "Anime baru: Sekirei",
+      "body": "Sekirei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sekirei-sub-indo",
+      "ts": 1797951040670,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWI1N2NjMGE1NDcxZDk1MjBhNjc1NzkucG5n&s=gw0wBuQlUVsIC1Zfal6PumjrQTN9MmgZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "520ed6be70",
       "type": "anime",
       "title": "Anime baru: Super Psychic Policeman Chojo",
@@ -5060,16 +5070,6 @@
       "ts": 1797855936215,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0OTY5OC9kYjcwNGFmMy1hNDllLTQyZWUtODdkNy1kZDIzYjQ4MTNmYTkva29taWstem9tYmllLW5vLWFmdXJldGEtc2VrYWktb3JlLWRha2UtZ2Etb3Nvd2FyZW5haS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d87aacaf20",
-      "type": "anime",
-      "title": "Anime baru: Kidou Shinseiki Gundam X",
-      "body": "Kidou Shinseiki Gundam X sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-shinseiki-gundam-x-sub-indo",
-      "ts": 1797855644322,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9iNzEwYjc3Ny02ZTkyLWExOTItMjZiMy1hYzY5YzgyYTg2ODUud2VicA&s=XCcX-4kTuAjPUdZTWmf0WvIhExjSxVPp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
