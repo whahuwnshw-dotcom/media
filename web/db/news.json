@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0a4e2624be",
+      "type": "komik",
+      "title": "Komik baru: The Weakest Awakened Rises Through Slime Synthesis",
+      "body": "The Weakest Awakened Rises Through Slime Synthesis Chapter 25 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-weakest-awakened-rises-through-slime-synthesis?src=komikstation",
+      "ts": 1797900343812,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/The-Weakest-Awakened-Rises-Through-Slime-Synthesis-200x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 25"
+    },
+    {
       "id": "7901d1fec8",
       "type": "komik",
       "title": "Komik baru: There Is No Sejong in My Joseon",
@@ -5079,16 +5090,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 11"
-    },
-    {
-      "id": "5f7d823c48",
-      "type": "anime",
-      "title": "Anime baru: HeatGuy J Special",
-      "body": "HeatGuy J Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/heatguy-j-special-sub-indo",
-      "ts": 1797789038160,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWI5NjUwNzI5NGI4ZDkzYjE0ZDdiNGIud2VicA&s=d-J4JHAgUuSKTDsoJg_ohstc_qy-rzW-",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
