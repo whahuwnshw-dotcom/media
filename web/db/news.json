@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe985ecf06",
+      "type": "anime",
+      "title": "Anime baru: Yurumates 3D PLUS",
+      "body": "Yurumates 3D PLUS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yurumates-3d-plus-sub-indo",
+      "ts": 1797931536703,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODBjMTZmYjY3M2IyMzk4NTBkNDY1YTEuanBn&s=nGD9I0rGThgHCQycjNITZLGYbwb9zv4l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d95fa5ac44",
       "type": "drama",
       "title": "Drama baru: Movie Avengers: Doomsday (2026) CAMRip",
@@ -5059,16 +5069,6 @@
       "ts": 1797833738376,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvS29taWstRm9ydHVuZS1UZWxsaW5nLUxhZHktMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "55f4b0cfe3",
-      "type": "anime",
-      "title": "Anime baru: Fire Tripper",
-      "body": "Fire Tripper sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fire-tripper-ova-sub-indo",
-      "ts": 1797833445498,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzgwZWU2ODc2N2QwMTU0MTEzNDRmYTgud2VicA&s=AKVZC3HNCdyDL7kJrItk23qgcrFET2ck",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
