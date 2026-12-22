@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "85e057ec45",
+      "type": "komik",
+      "title": "Komik baru: Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
+      "body": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+      "ts": 1797917445646,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3Nzk5NS9kYjU4NTg5MC04NWUxLTRhYzgtODliNi02OGIyOTE3ZDlmYzQva29taWstaXNla2FpLW5pLWtpdGEtbWl0YWktZGFrZWRvLWlrYW4tc3VyZWJhLXlvaS1uby1kYXJvdS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "ff5ac523c9",
       "type": "komik",
       "title": "Komik baru: Rebirth: Monarch of the Dead",
@@ -5067,16 +5077,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/One-Slash-to-the-Heavens.webp",
       "tag": "Donghua",
       "ep": "Episode 23"
-    },
-    {
-      "id": "aae501bc9e",
-      "type": "anime",
-      "title": "Anime baru: Hi no Tori: Uchuu-hen",
-      "body": "Hi no Tori: Uchuu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hi-no-tori-uchuu-hen-ova-sub-indo",
-      "ts": 1797825335693,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjg0OTQzNjc3ZTBiNDNjMWYwZTQwY2Qud2VicA&s=Jf5_PV5yjr61S7s7aI-r6Z4YY9c8GHEp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
