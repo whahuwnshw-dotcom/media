@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "317e9f2826",
+      "type": "anime",
+      "title": "Anime baru: Koujo Denka no Kateikyoushi",
+      "body": "Koujo Denka no Kateikyoushi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koujo-denka-no-kateikyoushi-sub-indo",
+      "ts": 1797944136589,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjIzYWM0ZGE0NzUxYzFiZDY3ODM1MjQuanBn&s=ojR5FYLlAxgW-IUs-axeCM07ZpquilmR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7436803401",
       "type": "anime",
       "title": "Anime baru: SPACE PIRATE CAPTAIN HERLOCK: OUTSIDE LEGEND - The Endless Odyssey",
@@ -5057,16 +5067,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/11/1796035372-9701-ArBKNv_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "bafc8ad558",
-      "type": "anime",
-      "title": "Anime baru: Ame to Shoujo to Watashi no Tegami",
-      "body": "Ame to Shoujo to Watashi no Tegami sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ame-to-shoujo-to-watashi-no-tegami-ona-sub-indo",
-      "ts": 1797851136064,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDk5NmNlMTlmNDA3MjViOTNiZTZmMDgud2VicA&s=evKpOR8aBzMr1pIR8Gr9ShkQEllzUfPe",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
