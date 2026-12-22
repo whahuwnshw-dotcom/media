@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f7a99a3f02",
+      "type": "anime",
+      "title": "Anime baru: Hotel Inhumans",
+      "body": "Hotel Inhumans sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hotel-inhumans-sub-indo",
+      "ts": 1797925838109,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNiMjRhNTY3YmE0ZWQ0ODFkMzk5Y2Yud2VicA&s=jqJJsbpm1BBYnA6VIoTfK1vPwjswCbpr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f25f1280a",
       "type": "anime",
       "title": "Anime baru: Sidonia no Kishi",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/haiyoru-nyaruani-remember-my-love-craft-sensei-special-sub-indo",
       "ts": 1797828936263,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDVjNjQ4MGM5YTQyMzUyMDhlZDM0ZWMud2VicA&s=nnRaNcz2NJmvRquxSw6jNH3yX_p7r-3p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "61a02e8728",
-      "type": "anime",
-      "title": "Anime baru: Greed",
-      "body": "Greed sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/greed-ova-sub-indo",
-      "ts": 1797828339704,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGExMzliNTUzMTlmNjQ5OGJmMDA2OGUud2VicA&s=Rk6JIuW92FaMkFtHqsQCCPVhqDbOtQwG",
       "tag": "Anime baru"
     }
   ],
