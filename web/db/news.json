@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9f0e4fa590",
+      "type": "anime",
+      "title": "Anime baru: DARK MACHINE THE ANIMATION",
+      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2788",
+      "ts": 1797983141796,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "0b5cd73ab0",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam Thunderbolt 2",
@@ -5042,16 +5053,6 @@
       "href": "/anime-indo/n/major-2nd-tv-season-2-sub-indo",
       "ts": 1797879335827,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Yjk4ZWMxM2M4YjZjYzUxNDcwN2I3MjQuanBn&s=ku52ww1qqjILaFJiJnK960MDVdj4BlZR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "06dac7149c",
-      "type": "anime",
-      "title": "Anime baru: Wu Geng Ji 2",
-      "body": "Wu Geng Ji 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-geng-ji-2-ona-sub-indo",
-      "ts": 1797879039046,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzU2OGI2MmJjYTNjYmFlYzhkOThkNDEud2VicA&s=SpaAqjn69qVfkKnmAHchtNkZ7SwaeO9-",
       "tag": "Anime baru"
     }
   ],
