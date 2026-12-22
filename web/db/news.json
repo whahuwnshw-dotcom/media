@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b1a7cc4462",
+      "type": "anime",
+      "title": "Anime baru: Virtua Fighter",
+      "body": "Virtua Fighter sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/virtua-fighter-sub-indo",
+      "ts": 1797907537955,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjBhNDJjZTZiYmY5NzM4MDZkMWU4ZGMud2VicA&s=7kt2RO2g0aS3NqxhJe_HEYtm0GI7bFUw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c464324f6",
       "type": "anime",
       "title": "Anime baru: Uchouten Kazoku",
@@ -5074,16 +5084,6 @@
       "href": "/komik/from-child-actor-to-world-star",
       "ts": 1797796850551,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstRnJvbS1DaGlsZC1BY3Rvci10by1Xb3JsZC1TdGFyLTIyM3gzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9f9c413066",
-      "type": "komik",
-      "title": "Komik baru: Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning",
-      "body": "Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/global-superpowers-awakening-the-zixiao-divine-thunder-at-the-beginning",
-      "ts": 1797796847122,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM3MDY3NS81Y2VhMDQ1Ni0wZTFjLTRhYTUtYWYxYi1jY2JiMTA4NTE0MmIva29taWstZ2xvYmFsLXN1cGVycG93ZXJzLWF3YWtlbmluZy10aGUteml4aWFvLWRpdmluZS10aHVuZGVyLWF0LXRoZS1iZWdpbm5pbmctMjM2eDI5MC5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
