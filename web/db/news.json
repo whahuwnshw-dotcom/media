@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b5a7b48545",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh! VRAINS",
+      "body": "Yu☆Gi☆Oh! VRAINS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-vrains-sub-indo",
+      "ts": 1797901246822,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGIxMmE3MzMyMGIwYTIzZGNmZGRlNWMud2VicA&s=7qni4jTeV8wr2IzlPQf3vT6tGM4Yv4OP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7197882733",
       "type": "anime",
       "title": "Anime baru: Yu☆Gi☆Oh! ARC-V",
@@ -5079,16 +5089,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 12"
-    },
-    {
-      "id": "f86eeb0854",
-      "type": "anime",
-      "title": "Anime baru: Hokuto no Ken: LEGEND of HEROES",
-      "body": "Hokuto no Ken: LEGEND of HEROES sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hokuto-no-ken-legend-of-heroes-special-sub-indo",
-      "ts": 1797789336071,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2RiZTVkYmUwYzJhZmY3OWRkMTdlZDEud2VicA&s=gXbU6CIDFe_ZdpFEGsiMf2FzV01dorpf",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
