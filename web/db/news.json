@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b000f231e",
+      "type": "anime",
+      "title": "Anime baru: Tegami Bachi",
+      "body": "Tegami Bachi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tegami-bachi-sub-indo",
+      "ts": 1797905135533,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2U5N2YxOGI5YTljNmRmZGUxZjBhYTQud2VicA&s=QsvRPFFtq7DFxjWeCeU2Pfi1FHb69dCV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "77496c5e13",
       "type": "anime",
       "title": "Anime baru: Mugen no Ryvius",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/go-go-ackman-ova-sub-indo",
       "ts": 1797792339299,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjAzMjMyODU0N2QyM2VmYmI3Y2FlODAud2VicA&s=SeN21PEZofZFGkGE4RmzW2HeySm339pU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6a3d76e6ec",
-      "type": "anime",
-      "title": "Anime baru: Zhu Xian: Zuizhong Ji",
-      "body": "Zhu Xian: Zuizhong Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
-      "ts": 1797792040165,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
       "tag": "Anime baru"
     }
   ],
