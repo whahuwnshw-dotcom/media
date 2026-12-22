@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f6e2ae7111",
+      "type": "anime",
+      "title": "Anime baru: Shin Chuuka Ichiban!",
+      "body": "Shin Chuuka Ichiban! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shin-chuuka-ichiban-bd-sub-indo",
+      "ts": 1797944446729,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjQxNGFiZmNjMDkxMzY0NDk3MzQxOTUuanBn&s=L_JuFgjeTTBJA7M45Gh1UPay-8_JjfJ6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "317e9f2826",
       "type": "anime",
       "title": "Anime baru: Koujo Denka no Kateikyoushi",
@@ -5056,17 +5066,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1790588128-7264-KpvpR8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 98"
-    },
-    {
-      "id": "bbdb06e6bb",
-      "type": "drama",
-      "title": "Drama baru: The Village Barber Season 2 Episode 4",
-      "body": "The Village Barber Season 2 Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-village-barber-season-2",
-      "ts": 1797851137866,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/11/1796035372-9701-ArBKNv_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
