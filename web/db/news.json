@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d811c4af64",
+      "type": "anime",
+      "title": "Anime baru: Dekin no Mogura",
+      "body": "Dekin no Mogura sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dekin-no-mogura-sub-indo",
+      "ts": 1797919535973,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGI0NGQ2MzhlY2NlMDllNTZkOTFlYmQud2VicA&s=z5XqyySeVTDCcYf9d7rdZwRXijITKavi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c507e7154",
       "type": "drama",
       "title": "Drama baru: Di malam pengkhianatan, aku nikahi ayah tunanganku",
@@ -5065,17 +5075,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788499982-4442-mORRPJ_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 15"
-    },
-    {
-      "id": "a750472fe6",
-      "type": "drama",
-      "title": "Drama baru: Tantara Episode 15",
-      "body": "Tantara Episode 15 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.tantara",
-      "ts": 1797826542053,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
