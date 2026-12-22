@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d187d61b86",
+      "type": "anime",
+      "title": "Anime baru: Slayers",
+      "body": "Slayers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/slayers-sub-indo",
+      "ts": 1797898838351,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjI4NGM5OWMxYjY2MGJhODFlZGE2NTIud2VicA&s=qR6VRA6JNTgYLe2Op8IHOooih1wnR44a",
+      "tag": "Anime baru"
+    },
+    {
       "id": "29cf242b13",
       "type": "anime",
       "title": "Anime baru: Utawarerumono",
@@ -5082,17 +5092,6 @@
       "ts": 1797788136214,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzQxODRmOTczMzIzYTkxYmU0N2MzN2Iud2VicA&s=eRZk53DMC5PkaubejmIL5hHoN0kpBLoH",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4b66a48a28",
-      "type": "drama",
-      "title": "Drama baru: Sword & Silence Episode 12",
-      "body": "Sword & Silence Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.sword-silence",
-      "ts": 1797787537948,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794674553-9980-ArBy3g_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
