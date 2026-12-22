@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a536d839b5",
+      "type": "anime",
+      "title": "Anime baru: Saki",
+      "body": "Saki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saki-sub-indo",
+      "ts": 1797911138060,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmQ2MTgzNTEzNzJkNDNmNDQxNjU1ZjMud2VicA&s=qr9JT78odywRGPDJAnA6IW5V53mxz3mm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d436536ab0",
       "type": "anime",
       "title": "Anime baru: Ginga Kikoutai Majestic Prince",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/zhu-xian-zuizhong-ji-ona-sub-indo",
       "ts": 1797813279873,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTZhNmY2YzkwNDFjMGVmMTFlMWFlYTYud2VicA&s=YStmolKLBhHcH3UWG_YnynNIZl8XSNpx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "88150f8c23",
-      "type": "anime",
-      "title": "Anime baru: Nichijou no 0-wa",
-      "body": "Nichijou no 0-wa sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nichijou-no-0-wa-ova-sub-indo",
-      "ts": 1797813277818,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTk1YzZlODBlM2Y3MjY0ZjdjMTk4MzYud2VicA&s=6cLB_F6g3Bw7wOOr5SN4URKlFWtkADni",
       "tag": "Anime baru"
     }
   ],
