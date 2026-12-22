@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d4046271f4",
+      "type": "anime",
+      "title": "Anime baru: A Day Before Us",
+      "body": "A Day Before Us sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/a-day-before-us-sub-indo",
+      "ts": 1797960656960,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTk2ODA1N2U2NjYzOTYwM2ViM2U5ZjcucG5n&s=XtaphFi7ffLOic-UErHT5HZ7ph0QGEg2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cae36fe5a5",
       "type": "komik",
       "title": "Komik baru: Isekai no Binbou Nouka ni Tensei Shita Node, Renga wo Tsukutte Shiro wo Tateru Koto ni S",
@@ -5044,16 +5054,6 @@
       "href": "/komik/one-skeleton-per-second-i-unleashed-the-undead-calamity-during-the-college-entrance-exam",
       "ts": 1797868851477,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMC80NzMyODc4MC05ODEwLTQ1MDQtODg4My0yOTRiZTA2ZTVhMTAva29taWstb25lLXNrZWxldG9uLXBlci1zZWNvbmQtaS11bmxlYXNoZWQtdGhlLXVuZGVhZC1jYWxhbWl0eS1kdXJpbmctdGhlLWNvbGxlZ2UtZW50cmFuY2UtZXhhbS0yMTJ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "883a30bb7e",
-      "type": "komik",
-      "title": "Komik baru: Second Life of the Trade King",
-      "body": "Second Life of the Trade King sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/second-life-of-the-trade-king",
-      "ts": 1797868849723,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMxMi83NDgyMTZlNy1jMzA2LTQyNTMtYWNlNi1kZDg4YmVkNmRiYzUva29taWstc2Vjb25kLWxpZmUtb2YtdGhlLXRyYWRlLWtpbmctMjM2eDMwNy5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
