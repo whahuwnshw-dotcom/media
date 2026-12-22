@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "53d910b055",
+      "type": "anime",
+      "title": "Anime baru: Choujun! Choujou-senpai",
+      "body": "Choujun! Choujou-senpai Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2974",
+      "ts": 1797957047581,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305879219-xmp4415p.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "88e1672b6a",
       "type": "anime",
       "title": "Anime baru: Paradise Kiss",
@@ -5060,17 +5071,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 16"
-    },
-    {
-      "id": "c311aa7c0b",
-      "type": "drama",
-      "title": "Drama baru: Love on the Menu Episode 38",
-      "body": "Love on the Menu Episode 38 Episode 38 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.love-on-the-menu",
-      "ts": 1797860744773,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788454682-3907-73AWkL_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 38"
     }
   ],
   "seen": {
