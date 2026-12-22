@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d42cd8225d",
+      "type": "anime",
+      "title": "Anime baru: Ranma1/2 3rd Season",
+      "body": "Ranma1/2 3rd Season Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2956",
+      "ts": 1797954641287,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791114279330-i6iumju1.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "2417c3a76d",
       "type": "anime",
       "title": "Anime baru: Kyoufu Collector",
@@ -5062,16 +5073,6 @@
       "href": "/anime-indo/n/kindaichi-shounen-no-jikenbo-tv-sub-indo",
       "ts": 1797858047630,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDU2YTU3MDY1NWVkYWZmN2ZmNGFmNGQud2VicA&s=CCw6zk0-tZ1G14jzbaBLSeAyNqR9rv0L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "02a1d823d4",
-      "type": "anime",
-      "title": "Anime baru: Konjiki no Gash Bell!!",
-      "body": "Konjiki no Gash Bell!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/konjiki-no-gash-bell-sub-indo",
-      "ts": 1797857737844,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDg1YjdhNDE5NDA0NzlkMTA4NmM1Yzcud2VicA&s=kkESEW1RKznnTkHfUxcrIJvBbf8JABNJ",
       "tag": "Anime baru"
     }
   ],
