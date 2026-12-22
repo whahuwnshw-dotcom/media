@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39868595e9",
+      "type": "anime",
+      "title": "Anime baru: Sewayaki Kitsune no Senko-san",
+      "body": "Sewayaki Kitsune no Senko-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sewayaki-kitsune-no-senko-san-sub-indo-2",
+      "ts": 1797952838557,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDhkZmJlZTMzNjc3NzJhM2JlM2YyYTkucG5n&s=swZEBcDKCpOQwUrAQC_UcSYbjYr7cPEc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "987903cc09",
       "type": "anime",
       "title": "Anime baru: Rozen Maiden",
@@ -5059,16 +5069,6 @@
       "href": "/anime/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-45tppp",
       "ts": 1797856838651,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNzE5MS1WZ2tJemZIOTJXb1ouanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d405b68b51",
-      "type": "anime",
-      "title": "Anime baru: Tenkuu Senki Shurato",
-      "body": "Tenkuu Senki Shurato sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenkuu-senki-shurato-sub-indo",
-      "ts": 1797856535847,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYjU3ZWZjYjdkYWYwYzFiZWIxOTkzYTIuanBn&s=Wz4snSTyAcKvnbsyc4b_kOfidIXTDuDk",
       "tag": "Anime baru"
     }
   ],
