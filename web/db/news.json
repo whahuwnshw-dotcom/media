@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e45adee473",
+      "type": "anime",
+      "title": "Anime baru: Overlord II",
+      "body": "Overlord II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/overlord-ii-sub-indo",
+      "ts": 1797939044852,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYTBjNTMwYWQ0ZjVkZWY4OWM1NzkzY2YuanBn&s=zzDXr7X4If5koJmUxOvqqIyXmREG8lRO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "befab9460d",
       "type": "anime",
       "title": "Anime baru: Love Live! Nijigasaki Gakuen School Idol Doukoukai",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/bernard-jou-iwaku-ofuro-dokusho-special-sub-indo",
       "ts": 1797842437421,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMmY1YjU4ZWViYTU4YTQwNTA3YTc4MDQud2VicA&s=Y2IVHhjPyYEsMOC_kVS17B3FzrFxj9Dt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d46629a76a",
-      "type": "anime",
-      "title": "Anime baru: Binan Koukou Chikyuu Bouei-bu LOVE! LOVE! LOVE!",
-      "body": "Binan Koukou Chikyuu Bouei-bu LOVE! LOVE! LOVE! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/binan-koukou-chikyuu-bouei-bu-love-love-love-ova-sub-indo",
-      "ts": 1797842136531,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNjlmNzgzMDY1ODgxZGI4ZDNkNmY5MzEud2VicA&s=qmM9FO5ybJEP0-S_SKD1tngULe6i8yeL",
       "tag": "Anime baru"
     }
   ],
