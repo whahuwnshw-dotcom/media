@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0f252fbfab",
+      "type": "anime",
+      "title": "Anime baru: Kuzu no Honkai",
+      "body": "Kuzu no Honkai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuzu-no-honkai-sub-indo",
+      "ts": 1797903338049,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzgwYjFiMWJlNWZhZjcyOTJjYjY3MTMuanBn&s=5Vw8cV6zlI1oc_l8N6YiXNKijVQd58nz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f0b211960",
       "type": "anime",
       "title": "Anime baru: Uchuu Senkan Yamato III",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/papa-no-iukoto-wo-kikinasai-ova-sub-indo",
       "ts": 1797790838619,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2VhNzY0Mzk3ZDI3N2I1OGJkOGU0MjAud2VicA&s=f7BJgsoc2jft8SBNcFXCArt4424ZMh91",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "30e09497f9",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1797790540851,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
