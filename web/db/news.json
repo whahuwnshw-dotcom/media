@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f2e0a815d6",
+      "type": "komik",
+      "title": "Komik baru: Trauma Center: Surgeon Baek Kang-Hyeok",
+      "body": "Trauma Center: Surgeon Baek Kang-Hyeok sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/180355-trauma-center-surgeon-baek-kang-hyeok",
+      "ts": 1797960947417,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvS29taWstVHJhdW1hLUNlbnRlci1TdXJnZW9uLUJhZWstS2FuZy1IeWVvay0yMjB4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f0a465d4a2",
       "type": "komik",
       "title": "Komik baru: The Little Sprout Who Bloomed in the Villainous Duke's Family",
@@ -5044,17 +5054,6 @@
       "ts": 1797869141777,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjMwOC82NzFhN2U5ZC01YTYwLTQxODUtYmJiMy1lNzVlOTBjNzFjNDIva29taWstbWVuY2hhbnRhY2hpLXdhLWtvaS1zaGl0ZXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "bd71359cf3",
-      "type": "anime",
-      "title": "Baru tayang: Honoo no Toukyuujo: Dodge Danko",
-      "body": "Honoo no Toukyuujo: Dodge Danko Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2563",
-      "ts": 1797868855850,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1783568685039-ho4c5vfx.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
