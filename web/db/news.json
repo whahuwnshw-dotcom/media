@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "de4b815d2e",
+      "type": "komik",
+      "title": "Komik baru: S-Class Hunter Heals with Monsters",
+      "body": "S-Class Hunter Heals with Monsters sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/784333-s-class-hunter-heals-with-monsters",
+      "ts": 1797963041140,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDcvS29taWstUy1DbGFzcy1IdW50ZXItSGVhbHMtd2l0aC1Nb25zdGVycy0yMjJ4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "4136623d00",
       "type": "komik",
       "title": "Komik baru: Roguish Guard in a Medieval Fantasy",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/sd-gundam-sangokuden-brave-battle-warriors-sub-indo",
       "ts": 1797872448121,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNjE3OWU1OTc3Mzk2M2UwZDU2MjgxYmYud2VicA&s=I3MbVEO1Ors6kAe9va68LvXj7ukA1uwh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ffcbac6850",
-      "type": "anime",
-      "title": "Anime baru: Kaichou wa Maid-sama!",
-      "body": "Kaichou wa Maid-sama! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaichou-wa-maid-sama-sub-indo",
-      "ts": 1797872091350,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTE3YTZjMWZiNjhkNDdlOTgzYzFmY2EucG5n&s=NIAyDRfFFRJUfry5I60IWrXC70pIhyt1",
       "tag": "Anime baru"
     }
   ],
