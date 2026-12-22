@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "03cfb56f25",
+      "type": "anime",
+      "title": "Anime baru: Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu 2nd Season",
+      "body": "Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-season-2-sub-indo",
+      "ts": 1797908742477,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTg0YjBiYzJjNTYwYmQyZTVlYjZjNTYucG5n&s=2w9Vu2hmLJTUIUjlDf6SJK1N_rHBdrkj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4abf68d983",
       "type": "anime",
       "title": "Anime baru: Radiant 2",
@@ -5075,16 +5085,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Invincible-Mumu-212x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 11"
-    },
-    {
-      "id": "83460e7818",
-      "type": "komik",
-      "title": "Komik baru: The Necromancer Family’s Young Heir",
-      "body": "The Necromancer Family’s Young Heir sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/367309-the-necromancer-familys-young-heir",
-      "ts": 1797811572590,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM1MDM0MC83NmNhNmFlZS0zNzhmLTQwYTktYmRlZC04ZTdiMmUwMmQ4MDQva29taWstdGhlLW5lY3JvbWFuY2VyLWZhbWlseXMteW91bmctaGVpci0yMjF4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
