@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1835e9b7f0",
+      "type": "anime",
+      "title": "Anime baru: Little Busters! EX",
+      "body": "Little Busters! EX sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/little-busters-ex-sub-indo",
+      "ts": 1797965438832,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzhlNjFkMjhhYWEzYjMzZGQyOWQwOTEuanBn&s=ps1wt6XVJp-ZkAp0DC20WGzIQWLiOLU9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9fd3699957",
       "type": "anime",
       "title": "Anime baru: Copihan",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/psyren-sub-indo",
       "ts": 1797874244212,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGZkZDgzNTljNThlNTNkYWI0ZDM0ODQuanBn&s=azzoBmTO8X7xqSebO8kyoilJVd76J7dX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2c6ca11b1b",
-      "type": "anime",
-      "title": "Anime baru: Tsubasa Chronicle",
-      "body": "Tsubasa Chronicle sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsubasa-chronicle-sub-indo",
-      "ts": 1797873935979,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZmE4YTQ4NTMzZmFhOGM2YzM5YjhlNTYucG5n&s=hYBNAZ0MFEm2bMGggNenuTF9-0yFGQS7",
       "tag": "Anime baru"
     }
   ],
