@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cde8af8922",
+      "type": "komik",
+      "title": "Komik baru: Reborn as The Heavenly Demon",
+      "body": "Reborn as The Heavenly Demon sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/406525-reborn-as-the-heavenly-demon",
+      "ts": 1797976242193,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODEyMi9lOTdmM2EyZC1hNzJkLTQzZTgtOWJlMi0yMDI1ZmQ1YmE5Yzcva29taWstcmVib3JuLWFzLXRoZS1oZWF2ZW5seS1kZW1vbi0yMjF4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "23523e000a",
       "type": "komik",
       "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
@@ -5046,16 +5056,6 @@
       "ts": 1797875741687,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjFkMTkzOWNhNTNhNGVjMjZiNzRhMDIuanBn&s=hUQ7LeZ1dyjsYMLXXSro1AC40XmLa8Yk",
       "tag": "Anime baru"
-    },
-    {
-      "id": "68bf33aaea",
-      "type": "komik",
-      "title": "Komik baru: DANDADAN",
-      "body": "DANDADAN sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/962548-dandadan",
-      "ts": 1797875739868,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzEwNDg0NS83ZDdlZDViMy1lNDI5LTQ5NjUtYmEyZi1kZWI0YmMzNmYzZDQva29taWstZGFuZGFkYW4tMjAzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
