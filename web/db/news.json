@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "60d1514be6",
+      "type": "komik",
+      "title": "Komik baru: Houkago no Idol ni wa Himitsu ga aru",
+      "body": "Houkago no Idol ni wa Himitsu ga aru sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/houkago-no-idol-ni-wa-himitsu-ga-aru",
+      "ts": 1797960346682,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvS29taWstSG91a2Fnby1uby1JZG9sLW5pLXdhLUhpbWl0c3UtZ2EtYXJ1LTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "86e25af045",
       "type": "komik",
       "title": "Komik baru: Infinite Evolution Starting From Zero",
@@ -5046,17 +5056,6 @@
       "ts": 1797866735928,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzBlMzM4MDdhN2U4YTkxMmVkMDNiYTgud2VicA&s=UTwPdpa6r9_moMSvENnCR7USlQQG6Tcv",
       "tag": "Anime baru"
-    },
-    {
-      "id": "775c8303f0",
-      "type": "drama",
-      "title": "Drama baru: Irreplaceable Episode 20 END",
-      "body": "Irreplaceable Episode 20 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.irreplaceable",
-      "ts": 1797866444681,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1790689914-5864-Ar3VbL_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
