@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b432ffe2e",
+      "type": "anime",
+      "title": "Anime baru: Kami nomi zo Shiru Sekai",
+      "body": "Kami nomi zo Shiru Sekai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-nomi-zo-shiru-sekai-sub-indo",
+      "ts": 1797939643662,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzQzMDY3ZTFlYzY1M2EzMmVkOWVmYzIucG5n&s=OjXKsodvDP6fN5XcCZ6FzZo9y3GuPiH2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b0e749cacb",
       "type": "anime",
       "title": "Anime baru: Nejimaki Seirei Senki: Tenkyou no Alderamin",
@@ -5066,16 +5076,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843524-9879-MV5BZmMxYmMwZjItZWFlMy00YmJhLTlhNWMtMDdjNDJlYzVkZDYwXkEyXkFqcGc@._V1_QL75_UY562_CR180380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "133ad8e06c",
-      "type": "anime",
-      "title": "Anime baru: Bananya: At-Home Party",
-      "body": "Bananya: At-Home Party sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bananya-at-home-party-special-sub-indo",
-      "ts": 1797843646022,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDU3ODJlNDZjMDAyN2Q1Y2QwYTA5OGUud2VicA&s=-e1SXNFKI2V_kiTeqByEXzeFZg326Dzz",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
