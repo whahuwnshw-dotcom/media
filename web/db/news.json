@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ec702b4053",
+      "type": "anime",
+      "title": "Anime baru: Udon no Kuni no Kiniro Kemari",
+      "body": "Udon no Kuni no Kiniro Kemari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/udon-no-kuni-no-kiniro-kemari-sub-indo",
+      "ts": 1797957646177,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjE5ZjVmYWYyZDdiOGU3MjMzZDg5YTYuanBn&s=Uj7aaPh-IZ8Xzn_aTUJe1OiXBIkAlTgs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e400fd4f78",
       "type": "anime",
       "title": "Anime baru: Jibaku Shounen Hanako-kun",
@@ -5056,17 +5066,6 @@
       "href": "/drama/detail/s3.movie-the-christmas-switch-2026-webdl",
       "ts": 1797861337737,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797861148-3803-MV5BYWRiMzViMjgtOWRjMy00NTc1LTgxMjQtYjBiODVjZTQzZjQ3XkEyXkFqcGc@._V1_CR5152449673_QL75_UX280_CR024280280_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "67a58797a8",
-      "type": "drama",
-      "title": "Drama baru: Movie The Silent Service: The Battle of Arctic Ocean (2025) WEBDL",
-      "body": "Movie The Silent Service: The Battle of Arctic Ocean (2025) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-silent-service-the-battle-of-arctic-ocean-2025-webdl",
-      "ts": 1797861335872,
-      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
