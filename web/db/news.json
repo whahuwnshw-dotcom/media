@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d1f23db493",
+      "type": "anime",
+      "title": "Anime baru: WHITE ALBUM 2",
+      "body": "WHITE ALBUM 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/white-album-2-sub-indo",
+      "ts": 1797942339825,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTQ2OWY0MmZhY2NjNjg3ZjA1OTY0OTUuanBn&s=lP_MXBjFSmj2a2UNRb_os-9XP0gkThPN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8be2ff408d",
       "type": "anime",
       "title": "Anime baru: Love Live! School idol project 2nd Season",
@@ -5060,16 +5070,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797570308-9424-MV5BYzYxNzY5ODEtMGRkNy00YTM3LWE3YWYtNjNlMDk4YzQwNGE3XkEyXkFqcGc@._V1_QL75_UY562_CR100380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "50e6c150aa",
-      "type": "anime",
-      "title": "Anime baru: Aoki Honoo",
-      "body": "Aoki Honoo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aoki-honoo-ova-sub-indo",
-      "ts": 1797847841087,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMjkzZjFiMjM0ZTk0NDdkZDNmN2I2YTAud2VicA&s=q970BOY1A8MBzc736DYzoK7TEKS4daSh",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
