@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4566df8a6",
+      "type": "anime",
+      "title": "Anime baru: Prison School",
+      "body": "Prison School sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/prison-school-sub-indo",
+      "ts": 1797958542784,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWE1YjA0ZWU5ZWQzMTE0Zjk3YjFkNDcuanBn&s=X78BFchGrsSLJ7c_5KauBF3la5jiqqQV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8cd1310707",
       "type": "anime",
       "title": "Anime baru: Tsurezure Children",
@@ -5055,17 +5065,6 @@
       "ts": 1797863443239,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMDQwNjAyNWQ2YmU3ODNmMDJiMzNiMjMud2VicA&s=bhaQ4Hb6UdImgicTztSzEjAoi2Xvj6Vx",
       "tag": "Anime baru"
-    },
-    {
-      "id": "351125ac12",
-      "type": "anime",
-      "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2780",
-      "ts": 1797863140620,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
