@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "10dc11a021",
+      "type": "donghua",
+      "title": "Donghua baru: Warriors Brisk in Snow Episode 05 Subtitle Indonesia",
+      "body": "Warriors Brisk in Snow Episode 05 Subtitle Indonesia Episode 05 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/warriors-brisk-in-snow-episode-05-subtitle-indonesia",
+      "ts": 1798025442073,
+      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/Warriors-Brisk-in-Snow-Subtitle-Indonesia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 05"
+    },
+    {
       "id": "979e4373cc",
       "type": "anime",
       "title": "Anime baru: Youma",
@@ -5062,16 +5073,6 @@
       "href": "/anime-indo/n/mahoraba-heartful-days-sub-indo",
       "ts": 1797894335651,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzUyOTc2Yjk4YzRhMTQxOWViNzRjN2Iud2VicA&s=uutqYort-_cV6N-C8AkpH1cIPwOsuHtV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b4d0783977",
-      "type": "anime",
-      "title": "Anime baru: Tongling Fei",
-      "body": "Tongling Fei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tong-ling-fei-sub-indo",
-      "ts": 1797894051196,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTJmNzAzNGVlN2Y2Y2ZiZDlkZGNhOTIuanBn&s=gncb8PpcmoCpQL0AKcwQd3pLIjHwGIqo",
       "tag": "Anime baru"
     }
   ],
