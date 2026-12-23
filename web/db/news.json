@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fbb315b160",
+      "type": "anime",
+      "title": "Anime baru: Saiki Kusuo no Ψ-nan: Kanketsu-hen",
+      "body": "Saiki Kusuo no Ψ-nan: Kanketsu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saiki-kusuo-no-%25CF%2588-nan-kanketsu-hen-sub-indo",
+      "ts": 1798016446378,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNDY4ZjUzN2E3OTU0YTQwOTkxMWJlZGEucG5n&s=Hsk96vP9sosZ83ziY5LvVclRwpQmaQW0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfaca021d6",
       "type": "komik",
       "title": "Komik baru: The Shepherd Wizard",
@@ -5057,16 +5067,6 @@
       "href": "/anime-indo/n/kidou-tenshi-angelic-layer-sub-indo",
       "ts": 1797893138433,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzJlZjFkNDIyNzcyODhmMzQ5YTZjYjkud2VicA&s=gjaSDYrGQ1sLclBvfiMcIKrS_7o9dyR3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "864c6deb0c",
-      "type": "anime",
-      "title": "Anime baru: Summer Pockets",
-      "body": "Summer Pockets sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/summer-pockets-sub-indo",
-      "ts": 1797892541817,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOGU4Y2ViMWRlZmQwN2UwMTViNzgwYjkucG5n&s=mFtxIdx5xLcfOH_fPI2KV55IRxMM_Alo",
       "tag": "Anime baru"
     }
   ],
