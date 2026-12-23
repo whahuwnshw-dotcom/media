@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "571d463e02",
+      "type": "komik",
+      "title": "Komik baru: Ikemen Joshi to Josou Danshi",
+      "body": "Ikemen Joshi to Josou Danshi sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/ikemen-joshi-to-josou-danshi",
+      "ts": 1798012239541,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjY2NS8wNGUzZTMwYy0zZjRkLTQyMjctOTNkNS1lZjYzMWExZmMzOGMva29taWstaWtlbWVuLWpvc2hpLXRvLWpvc291LWRhbnNoaS0yMjR4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "0535a629b1",
       "type": "komik",
       "title": "Komik baru: The Bully In Charge",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/toaru-kagaku-no-railgun-sub-indo",
       "ts": 1797890451721,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGVmMjkyY2NjZDNmMTIwZjI3N2QxM2UuanBn&s=wkk3O1cAaEwSBiW8Sb2dKeZyVWe-5pSk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c49af4450f",
-      "type": "anime",
-      "title": "Anime baru: Touka Gettan",
-      "body": "Touka Gettan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/touka-gettan-sub-indo",
-      "ts": 1797890449898,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGNjM2U2ZDY5YjIxMGFiNWJmYmM2Mjcud2VicA&s=nNOCrarvRFZvETlKoL0e__-lSJbmjYCB",
       "tag": "Anime baru"
     }
   ],
