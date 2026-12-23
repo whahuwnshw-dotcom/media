@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8348d40200",
+      "type": "komik",
+      "title": "Komik baru: I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
+      "body": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/i-love-the-demon-lord-so-much-that-even-my-female-disciples-want-to-kill-me",
+      "ts": 1798007446083,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5MTg0My81Y2IxMzA2Yi0wMzk3LTQ1M2QtYTdkYy04Mjk5YTdlZjI3YWQva29taWstaS1sb3ZlLXRoZS1kZW1vbi1sb3JkLXNvLW11Y2gtdGhhdC1ldmVuLW15LWZlbWFsZS1kaXNjaXBsZXMtd2FudC10by1raWxsLW1lLTIzNngzMTIuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "2188bef6e4",
       "type": "komik",
       "title": "Komik baru: Janome-san wa Hohoemitai!",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/nijiiro-days-sub-indo",
       "ts": 1797885336813,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTE2NzMzYzEwMGIwZTc0ZDQyNzEyZWIuanBn&s=-2lKR40qqLUugzpjTRy5pdSDaUJVeCTs",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5682975cb6",
-      "type": "anime",
-      "title": "Anime baru: Madou King Granzort",
-      "body": "Madou King Granzort sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/madou-king-granzort-sub-indo",
-      "ts": 1797885043467,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTMwZGZlZGMwZjcwOWMxMjA1M2I2ZTIud2VicA&s=OOmW0Zcfse3QzTHKqph71iRgJZSuyIeD",
       "tag": "Anime baru"
     }
   ],
