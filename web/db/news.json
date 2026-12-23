@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "634259e34f",
+      "type": "anime",
+      "title": "Anime baru: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
+      "ts": 1798041335901,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d0c8f997f9",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 12",
@@ -5089,16 +5099,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/05/Unbeknownst-to-Me-I-am-Secretly-Dating-the-Emperor-210x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 53"
-    },
-    {
-      "id": "31b41d19bd",
-      "type": "anime",
-      "title": "Anime baru: Higashi no Eden",
-      "body": "Higashi no Eden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/higashi-no-eden-sub-indo",
-      "ts": 1797899737240,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWFmOWUyNTUwOGUxZTYwZTIyMTZiNzEucG5n&s=_p-e7HoWkEwHFF9husT-up6L4n6k0JKG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
