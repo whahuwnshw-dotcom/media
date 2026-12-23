@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ca01ed3777",
+      "type": "anime",
+      "title": "Anime baru: Genso Suikoden",
+      "body": "Genso Suikoden Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2937",
+      "ts": 1798034454440,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "5ca1054ec4",
       "type": "anime",
       "title": "Anime baru: NOBLESSE: Pamyeol-ui Sijak",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/meitou-isekai-no-yu-kaitakuki-around-40-onsen-mania-no-tensei-saki-wa-nonbiri-onsen-tengoku-deshita-sub-indo",
       "ts": 1797897937267,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzEyYjE1YWI1M2NjMjA4MTU1MDA5NzIuanBn&s=87y07kfhSJp_yYqAul7wtzWMmDRlNogr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6e61b2822b",
-      "type": "anime",
-      "title": "Anime baru: Wolf's Rain",
-      "body": "Wolf's Rain sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wolf-s-rain-sub-indo",
-      "ts": 1797897935302,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGY4YWFlZWYxN2RiOGU4YzNlNTliZGUud2VicA&s=gcDEERAMCtL44kbz6swmc4MJMyalg82P",
       "tag": "Anime baru"
     }
   ],
