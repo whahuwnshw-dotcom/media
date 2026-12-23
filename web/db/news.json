@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dcfc88df20",
+      "type": "anime",
+      "title": "Anime baru: Dandivine",
+      "body": "Dandivine sudah tersedia, tonton sekarang!",
+      "href": "/anime/dandivine-93d9fv",
+      "ts": 1798046438046,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzA2OC1hRlNlZGtZNWJRNG0ucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "03f9a851d9",
       "type": "drama",
       "title": "Drama baru: Beast Games Season 3 Episode 5",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/uragiri-wa-boku-no-namae-wo-shitteiru-sub-indo",
       "ts": 1797902440351,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OGI2YmUwMWUwZjlkNWIzNWE0NDk2NzIucG5n&s=SmZrwRNz_icKJC7_VHfBBdwmRqtWJlw7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c609fab39",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Holmes",
-      "body": "Meitantei Holmes sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meitantei-holmes-sub-indo",
-      "ts": 1797902438521,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMWM0ZTc4ZTYxNTZkNjU5Y2M0Zjk3ZTQud2VicA&s=bClZ5l3dxiOI_0lEEj69wZWBCvpD_UCl",
       "tag": "Anime baru"
     }
   ],
