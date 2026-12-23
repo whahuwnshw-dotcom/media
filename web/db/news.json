@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2ba455f46c",
+      "type": "komik",
+      "title": "Komik baru: The Strongest Player with One Year Left to Live",
+      "body": "The Strongest Player with One Year Left to Live sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-strongest-player-with-one-year-left-to-live",
+      "ts": 1798012535536,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjY2Ny9lNzVlOGYyNC1kN2UzLTQwOTItYTY1MS0yNGM3NWY0ZjMyZGEva29taWstdGhlLXN0cm9uZ2VzdC1wbGF5ZXItd2l0aC1vbmUteWVhci1sZWZ0LXRvLWxpdmUtMjI2eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "a2f0301974",
       "type": "komik",
       "title": "Komik baru: 9th Class Sword Master",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/rockman-exe-beast-sub-indo",
       "ts": 1797891338174,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZmM4Nzg2ZWZkOTE2NjkyOWIzZTU2MDUud2VicA&s=SJ1Buq8TzFZgN-ONtUoQiuePCzk2bjc7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9998b572d8",
-      "type": "anime",
-      "title": "Anime baru: Tenshi ni Narumon!",
-      "body": "Tenshi ni Narumon! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenshi-ni-narumon-sub-indo",
-      "ts": 1797891040030,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTI2NjQ1NjFjMDU3ZDE3MGJkMDNjMmQud2VicA&s=BdybwDNg8QSfsRyw1u36hr1qzCRSKej-",
       "tag": "Anime baru"
     }
   ],
