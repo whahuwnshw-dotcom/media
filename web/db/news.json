@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8be1729c28",
+      "type": "komik",
+      "title": "Komik baru: The Perks of Being a Villainess",
+      "body": "The Perks of Being a Villainess Chapter 115 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-perks-of-being-a-villainess?src=komikstation",
+      "ts": 1798015539493,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/05/The-Perks-of-Being-a-Villainess-210x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 115"
+    },
+    {
       "id": "ea98b6525a",
       "type": "anime",
       "title": "Anime baru: Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -5054,16 +5065,6 @@
       "href": "/anime-indo/n/uchuu-senkan-yamato-2-sub-indo",
       "ts": 1797892536567,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTdjNmE0M2Y3M2Q1ZjgxNGEyYTUwYjAud2VicA&s=ZpPJ2ikfjl_Ac4DdbPgECQ-cmeg3vkku",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a20d369e77",
-      "type": "anime",
-      "title": "Anime baru: Kenran Butou Sai: The Mars Daybreak",
-      "body": "Kenran Butou Sai: The Mars Daybreak sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kenran-butou-sai-the-mars-daybreak-sub-indo",
-      "ts": 1797892244223,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTVmNzA4OTBkYzJjY2Q5ODFiNGJlYzEud2VicA&s=3Gs92SeYuvS1ZTQJk75i90Fapw7R3YPr",
       "tag": "Anime baru"
     }
   ],
