@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6e88bbcc1",
+      "type": "komik",
+      "title": "Komik baru: The Last All-Knowing Man Collected Trillions of Stuff from Day One",
+      "body": "The Last All-Knowing Man Collected Trillions of Stuff from Day One sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-last-all-knowing-man-collected-trillions-of-stuff-from-day-one",
+      "ts": 1798007739089,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5NDI2Mi9mZWQ5Y2E1Zi04Y2FjLTQyZDYtODFiNy05ZDFjYWU1OTE2ZTkva29taWstdGhlLWxhc3QtYWxsLWtub3dpbmctbWFuLWNvbGxlY3RlZC10cmlsbGlvbnMtb2Ytc3R1ZmYtZnJvbS1kYXktb25lLTIzNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "7ca8492551",
       "type": "komik",
       "title": "Komik baru: The Rebel Of The Tyrant Noble Family",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/psychic-force-ova-sub-indo",
       "ts": 1797886537349,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOGVkNzVjZDE2ODc2NzAyMzkzYmNmMzUud2VicA&s=szOxVZ1XQ9M6Z2PqXBhZC0qbDKT18XJh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "93261c8a57",
-      "type": "anime",
-      "title": "Anime baru: Macross Δ",
-      "body": "Macross Δ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/macross-delta-sub-indo",
-      "ts": 1797886238528,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDBjNzk1M2U1MGQ5MmRmMWEzYmVjZjcuanBn&s=LAsH0ZLp-9PW1MM0uOkMgIYET-H7axJB",
       "tag": "Anime baru"
     }
   ],
