@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f7b8f13466",
+      "type": "anime",
+      "title": "Anime baru: Tsubasa: Shunraiki",
+      "body": "Tsubasa: Shunraiki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsubasa-shunraiki-sub-indo",
+      "ts": 1798009245844,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzJmMmQ4MTU5MWFlN2QwNGE0M2NlNTEuanBn&s=z-7XAi1j8nn93cj6362sMF63Y3x7fzxk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed24558505",
       "type": "drama",
       "title": "Drama baru: Stick Season 2 Episode 9",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/nhk-ni-youkoso-sub-indo",
       "ts": 1797888644449,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGU2ZTQ4YmY4ZDJmNGYzMjY3NzI0MjkuanBn&s=EaiV3spWw1O3VmMbFj_xthRVYQlsllCU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6c6ef7a430",
-      "type": "anime",
-      "title": "Anime baru: Mai-HiME Specials",
-      "body": "Mai-HiME Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mai-hime-specials-special-sub-indo",
-      "ts": 1797888642559,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2I0NWJmZmRhMjkzN2EyMTU2ZDZiNjAud2VicA&s=5YkFp6e5PQBzFc95tpoyTuwdZsjXLYsx",
       "tag": "Anime baru"
     }
   ],
