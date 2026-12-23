@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bebf38a546",
+      "type": "anime",
+      "title": "Anime baru: Crusher Joe OVAs",
+      "body": "Crusher Joe OVAs sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/crusher-joe-ova-sub-indo",
+      "ts": 1797999337982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzQ0NGIwODRjODI3ZTlkOGI1YzI4ODkuanBn&s=dl57_KJs5pCfAMbcquOjqiHGlnGlBNF1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0415504754",
       "type": "donghua",
       "title": "Donghua baru: The Guardian of Daxia Episode 27 Subtitle Indonesia",
@@ -5048,17 +5058,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783190278429-k0o90109.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "62251902f5",
-      "type": "drama",
-      "title": "Drama baru: Kebangkitan sisik emas",
-      "body": "Kebangkitan sisik emas Episode 60 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719369660478673921",
-      "ts": 1797882940116,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=19344116&x-expires=1797966000&x-signature=dvo6lgaofLxUYEpxB2NPrwGeG1w%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 60"
     }
   ],
   "seen": {
