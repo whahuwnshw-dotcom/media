@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "be72660a7a",
+      "type": "anime",
+      "title": "Anime baru: NOBLESSE: Pamyeol-ui Sijak",
+      "body": "NOBLESSE: Pamyeol-ui Sijak sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/noblesse-pamyeol-ui-sijak-sub-indo",
+      "ts": 1798036840924,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWI0MmQ0M2Y0NWIxZDI1ZjUyYjc4ZWMuanBn&s=Y9V6gXNQrb4m36T9pSAZ2eYSfh0qQab6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "77d3862fbd",
       "type": "anime",
       "title": "Anime baru: Tensei Kizoku, Kantei Skill de Nariagaru",
@@ -5082,16 +5092,6 @@
       "href": "/anime-indo/n/ruri-no-houseki-sub-indo",
       "ts": 1797898840087,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTAwYTM3YTNjZjFhNWYxNGZjYWMzN2UuanBn&s=LZz5RxlqzIxr_5WBAw-MsdAoMnHXGMO7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d187d61b86",
-      "type": "anime",
-      "title": "Anime baru: Slayers",
-      "body": "Slayers sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/slayers-sub-indo",
-      "ts": 1797898838351,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjI4NGM5OWMxYjY2MGJhODFlZGE2NTIud2VicA&s=qR6VRA6JNTgYLe2Op8IHOooih1wnR44a",
       "tag": "Anime baru"
     }
   ],
