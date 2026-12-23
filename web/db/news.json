@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "dfcece0b61",
+      "type": "drama",
+      "title": "Drama baru: Ditemukan oleh anak raja alfa",
+      "body": "Ditemukan oleh anak raja alfa Episode 59 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719182934989968402",
+      "ts": 1798001738395,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=76df413c&x-expires=1798084800&x-signature=ZFUrPkbVpQElNUCRBC57Wdu4izg%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 59"
+    },
+    {
       "id": "c8487f8f00",
       "type": "drama",
       "title": "Drama baru: Curi pesonaku, berubah jadi monyet",
@@ -5046,16 +5057,6 @@
       "href": "/anime-indo/n/kyoukai-no-rinne-season-3-sub-indo",
       "ts": 1797883537582,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NThmOWU1Yzg1NTJhMjdmY2E0ZjRjY2QuanBn&s=NgfRHQGx1O9IPNHyJLK6ODoNeUxGLi61",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "286c30ea28",
-      "type": "anime",
-      "title": "Anime baru: Rockman.EXE Stream",
-      "body": "Rockman.EXE Stream sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rockman-exe-stream-sub-indo",
-      "ts": 1797883535743,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzdlZmZkZjVkYzJiMDU1Mzc2ZmUwMWEud2VicA&s=IvOuvWv2snmWLdxyeYzq-TjNbcGkH2BK",
       "tag": "Anime baru"
     }
   ],
