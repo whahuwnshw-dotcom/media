@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d89590f71",
+      "type": "anime",
+      "title": "Anime baru: Saiyuuki Interactive OVA",
+      "body": "Saiyuuki Interactive OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensoumaden-saiyuuki-kibou-no-zaika-sub-indo",
+      "ts": 1798036842912,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjdkNGU1NGE4ZDEzZDBiOTAwNTY2MjEuanBn&s=Ucf7Fu9gNXXwAD1U5JgqUMA4EArF531O",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be72660a7a",
       "type": "anime",
       "title": "Anime baru: NOBLESSE: Pamyeol-ui Sijak",
@@ -5082,16 +5092,6 @@
       "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-season-4-sub-indo",
       "ts": 1797898841967,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzIwM2FjNWYyMTExMWNmYTFhMzJkNTIucG5n&s=BQdPSamV89rSl5NvCzm03HwL1vgd4FeE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "abd3539570",
-      "type": "anime",
-      "title": "Anime baru: Ruri no Houseki",
-      "body": "Ruri no Houseki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ruri-no-houseki-sub-indo",
-      "ts": 1797898840087,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTAwYTM3YTNjZjFhNWYxNGZjYWMzN2UuanBn&s=LZz5RxlqzIxr_5WBAw-MsdAoMnHXGMO7",
       "tag": "Anime baru"
     }
   ],
