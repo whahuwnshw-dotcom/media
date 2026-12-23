@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d1e3c806c",
+      "type": "anime",
+      "title": "Baru tayang: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6495",
+      "ts": 1798032643753,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTQ1ZjcwOGI3ODJjZGQzZGI0Y2IyNWM3ZGY5ZTY1YWMuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e118c9c39a",
       "type": "drama",
       "title": "Drama baru: Movie Once Upon a Time in the Middle East (2026) WEBDL",
@@ -5075,16 +5085,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cdf67c31ec214aedae0a0adb0959c931~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=3be75ad5&x-expires=1797980400&x-signature=Du1tq084jBC%2FW25P9e8GM9pkAiY%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "4643772f79",
-      "type": "anime",
-      "title": "Anime baru: K: RETURN OF KINGS",
-      "body": "K: RETURN OF KINGS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/k-project-return-of-kings-sub-indo",
-      "ts": 1797896139380,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YmIxMGIxODM2YjcyODgwZTRhZDhlYjguanBn&s=uc82ARieJSa9E6utfmMwyJ5bcD6GIYG3",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
