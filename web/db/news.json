@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c95d9fdf6",
+      "type": "anime",
+      "title": "Anime baru: Alice in Deadly School",
+      "body": "Alice in Deadly School sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/alice-in-deadly-school-sub-indo",
+      "ts": 1798018543052,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmYxNGJlZGU1MzJjOWM5MDU2MDQxNDIuanBn&s=dCwZ62Bo5mkIsOf5hiB5yMlR8SIkaDlJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "103a0346fd",
       "type": "drama",
       "title": "Drama baru: Ibu tunggal untuk miliarder buta",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/log-horizon-2-sub-indo",
       "ts": 1797893144019,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWU1MjIxMzYzZjZiYjVhMTBjY2ZmYzEuanBn&s=lzA6m0-cS3G4kDcmE-opyWI3Kwld6qdi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dd1fe9dbc8",
-      "type": "anime",
-      "title": "Anime baru: Gundam Build Fighters",
-      "body": "Gundam Build Fighters sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gundam-build-fighters-sub-indo",
-      "ts": 1797893141140,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2NmY2FkMjQ0MzhlMWY2MDJkMzBjMjYuanBn&s=3_SpGWLP76y2cPCSqZgkboKKppVr6e8u",
       "tag": "Anime baru"
     }
   ],
