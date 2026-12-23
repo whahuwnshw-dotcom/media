@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c9586c2e82",
+      "type": "anime",
+      "title": "Anime baru: Kyouran Reijou Nia Liston",
+      "body": "Kyouran Reijou Nia Liston Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/1096",
+      "ts": 1798034136373,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "1ab0a2fffb",
       "type": "anime",
       "title": "Baru tayang: Sekai Saikyou no Majo, Hajimemashita",
@@ -5076,16 +5087,6 @@
       "href": "/anime-indo/n/mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance-sub-indo",
       "ts": 1797897335686,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYWQ1ZmFiMDU2OGJmZmI5NDIyZjc0M2UuanBn&s=2zvXFgWabsydFBTwXL6AfEfzpZm1MfvH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0b51c2735b",
-      "type": "anime",
-      "title": "Anime baru: Jigoku Shoujo: Futakomori",
-      "body": "Jigoku Shoujo: Futakomori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jigoku-shoujo-futakomori-sub-indo",
-      "ts": 1797897038207,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGUwOTI2NWU2NGQ3ZGJjMDJiNjliYTUud2VicA&s=WYq7LQZgLVgVnP-bfh4rcWKXo8TsGo9U",
       "tag": "Anime baru"
     }
   ],
