@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "cb7bb6c3b6",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 21",
+      "body": "Liao Zhai Episode 21 Episode 21 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1798039238312,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 21"
+    },
+    {
       "id": "5d89590f71",
       "type": "anime",
       "title": "Anime baru: Saiyuuki Interactive OVA",
@@ -5082,16 +5093,6 @@
       "href": "/anime-indo/n/idolish7-bd-sub-indo",
       "ts": 1797899135455,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YzNjMjUxYWFlZTZmOGYzOGE0ZmRmODguanBn&s=0GoN5dn63qMI-o6HBFxHxBTRV3O0Z3O-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4f1d8d954b",
-      "type": "anime",
-      "title": "Anime baru: Tate no Yuusha no Nariagari Season 4",
-      "body": "Tate no Yuusha no Nariagari Season 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-season-4-sub-indo",
-      "ts": 1797898841967,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzIwM2FjNWYyMTExMWNmYTFhMzJkNTIucG5n&s=BQdPSamV89rSl5NvCzm03HwL1vgd4FeE",
       "tag": "Anime baru"
     }
   ],
