@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7018a570e5",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 55",
+      "body": "Mission: Mompossible Episode 55 Episode 55 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1798044937884,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 55"
+    },
+    {
       "id": "180030ab34",
       "type": "drama",
       "title": "Drama baru: Scarlet Heart Ullavee Episode 14",
@@ -5088,16 +5099,6 @@
       "href": "/anime-indo/n/jigoku-shoujo-mitsuganae-sub-indo",
       "ts": 1797902138139,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmU3Nzc0YWUxZGQyZjZmMDkxNjAwNDMud2VicA&s=I5whnJaJYPIY3zA07v09B1ryUgsYDflN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "94da72a64b",
-      "type": "anime",
-      "title": "Anime baru: Zegapain",
-      "body": "Zegapain sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zegapain-sub-indo",
-      "ts": 1797901537602,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZTcyYzJjZDg0NTU0OTBjMjA3NmI2NjAud2VicA&s=8hJGi-jOnUao1R2nE2zbvA67XwJrIYkQ",
       "tag": "Anime baru"
     }
   ],
