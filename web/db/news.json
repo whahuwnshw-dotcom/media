@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "847e989d5f",
+      "type": "komik",
+      "title": "Komik baru: Blue Lock",
+      "body": "Blue Lock sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/845612-blue-lock",
+      "ts": 1798010439186,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstQmx1ZS1Mb2NrLTIxM3gzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f7b8f13466",
       "type": "anime",
       "title": "Anime baru: Tsubasa: Shunraiki",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/xuese-cangqiong-ona-sub-indo",
       "ts": 1797889240357,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTQ5ZGRjYzM2ODYwZDVmZTRkZDk4MDMud2VicA&s=KJdiX--Qyf1Mp9cstSwd5JG8NTwuEhDJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b79f5e9fd8",
-      "type": "anime",
-      "title": "Anime baru: NHK ni Youkoso!",
-      "body": "NHK ni Youkoso! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nhk-ni-youkoso-sub-indo",
-      "ts": 1797888644449,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGU2ZTQ4YmY4ZDJmNGYzMjY3NzI0MjkuanBn&s=EaiV3spWw1O3VmMbFj_xthRVYQlsllCU",
       "tag": "Anime baru"
     }
   ],
