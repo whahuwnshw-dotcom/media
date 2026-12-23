@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f2c6aae819",
+      "type": "komik",
+      "title": "Komik baru: Ore no Ichizu wo Jama Suru Aitsu",
+      "body": "Ore no Ichizu wo Jama Suru Aitsu sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/ore-no-ichizu-wo-jama-suru-aitsu",
+      "ts": 1798008040212,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQwNDU2OS81OGIxZjJjYS04MmNhLTQ3MmEtODQ3ZS1jZjQ5MmM1YWQyMDcva29taWstb3JlLW5vLWljaGl6dS13by1qYW1hLXN1cnUtYWl0c3UtMjI0eDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "9a97f87d81",
       "type": "komik",
       "title": "Komik baru: Shiunji-ke no kodomo-tachi",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/sumomomo-momomo-chijou-saikyou-no-yome-sub-indo",
       "ts": 1797886849854,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTBlNmFjZTViNjM1MjMyZGY5YTcyOWEuanBn&s=xm1Cj58NppshBEN8E0TWu6kLPxRoUQKP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d801eb46bd",
-      "type": "anime",
-      "title": "Anime baru: Getter Robo Go",
-      "body": "Getter Robo Go sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/getter-robo-go-sub-indo",
-      "ts": 1797886847964,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83Y2ZiN2NkMGVhZWE3OTc4MTEwMDM4NjIud2VicA&s=m1NIF3XtvwLOx734HSnkK7f3mgicexxS",
       "tag": "Anime baru"
     }
   ],
