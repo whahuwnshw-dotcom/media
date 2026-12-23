@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "42ecbdd9fd",
+      "type": "komik",
+      "title": "Komik baru: The Sword Saint Reincarnated Into A Noble Mage Family",
+      "body": "The Sword Saint Reincarnated Into A Noble Mage Family sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-sword-saint-reincarnated-into-a-noble-mage-family",
+      "ts": 1798010736656,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstTWFob3UtTWVpa2EtbmktVGVuc2VpLVNoaXRhLVNhaWt5b3UtS2Vuc2VpLTIyNngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "be93a73353",
       "type": "komik",
       "title": "Komik baru: Tougen Anki",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/umineko-no-naku-koro-ni-specials-special-sub-indo",
       "ts": 1797890135872,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZGQ4NDEyNTkwNDM3NzNkY2NhYTJhOWYud2VicA&s=nxA-Aez2Aq81SOJKZKKAR0GKCCMM9u_t",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1dec8919bf",
-      "type": "anime",
-      "title": "Anime baru: Mairimashita! Iruma-kun",
-      "body": "Mairimashita! Iruma-kun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mairimashita-iruma-kun-sub-indo",
-      "ts": 1797889540712,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODE3NjliZTM3OWZkMmIxODFiNWJmOTMuanBn&s=UnsSdxHRSy4U5T4Cmc62MEWXzybMPSSj",
       "tag": "Anime baru"
     }
   ],
