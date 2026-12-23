@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4832b67620",
+      "type": "drama",
+      "title": "Drama baru: Family Register Episode 100",
+      "body": "Family Register Episode 100 Episode 100 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.family-register",
+      "ts": 1798039844481,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 100"
+    },
+    {
       "id": "039960beec",
       "type": "anime",
       "title": "Anime baru: Tantei wa Mou, Shindeiru. Season 2",
@@ -5086,16 +5097,6 @@
       "href": "/anime-indo/n/the-big-o-sub-indo",
       "ts": 1797899735430,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGViMjE0YjllNmQxZTVkYzk4ODk0Zjgud2VicA&s=54qvGQseDoQHyrIRHoFoNL_e9FgG9GhA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "78c7210b2c",
-      "type": "anime",
-      "title": "Anime baru: Tenkuu no Escaflowne",
-      "body": "Tenkuu no Escaflowne sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenkuu-no-escaflowne-sub-indo",
-      "ts": 1797899444342,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2U1OWI1MTYwMGIzNTBhZGI4ZjZhYzMud2VicA&s=W37AOjAOFbfsPtAkNGq3K9Dj-zmiz-eI",
       "tag": "Anime baru"
     }
   ],
