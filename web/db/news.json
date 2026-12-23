@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "640819b6d9",
+      "type": "anime",
+      "title": "Anime baru: Kannagi",
+      "body": "Kannagi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kannagi-sub-indo",
+      "ts": 1797984938545,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzUwNGY4MjFlOWExZWJiZGJhZWNhMzEuanBn&s=FpePNYnvyz6Apbifjy2Y-l6r0R-p1DMz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10920304e1",
       "type": "anime",
       "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
@@ -5045,16 +5055,6 @@
       "ts": 1797879939057,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yY2EyZDk1MmY4ZWRiNzQ4ZmRmNzc3Nzgud2VicA&s=eX0LZHqBHsJAEWgWJNkgcIs5_naAkrMp",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3a1071e54e",
-      "type": "anime",
-      "title": "Baru tayang: Mahou Shoujo Ikusei Keikaku: Restart",
-      "body": "Mahou Shoujo Ikusei Keikaku: Restart sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6569",
-      "ts": 1797879937271,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjhjNGY2OTM0ZjU4M2E1YmMzNjI2NzI4OTQ0MGViZmYuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
