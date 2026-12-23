@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3aa75c3a6c",
+      "type": "anime",
+      "title": "Anime baru: Kimi to Hanabi to Yakusoku to",
+      "body": "Kimi to Hanabi to Yakusoku to Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2537",
+      "ts": 1798005647450,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1783285304149-jvbh0wvq.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "bf40a3e0ca",
       "type": "anime",
       "title": "Anime baru: 16bit Sensation: Another Layer",
@@ -5047,16 +5058,6 @@
       "href": "/anime-indo/n/tokimeki-tonight-sub-indo",
       "ts": 1797884439085,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Yjc1M2ZmYmJmMTNiMmRjMmJiZGFjYmMud2VicA&s=4F3dOskvBFf12s1s5U6jL-NoA6JGAuwA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "71bf48f9ed",
-      "type": "anime",
-      "title": "Anime baru: Skip Beat!",
-      "body": "Skip Beat! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/skip-beat-sub-indo",
-      "ts": 1797883842313,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIwZWFlNTMzMmE5OTcxZDJiOTMxOTAucG5n&s=wB5dBfn5EVUG0QQ9sVHeNabNYSIo5I71",
       "tag": "Anime baru"
     }
   ],
