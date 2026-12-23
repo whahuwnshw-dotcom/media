@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "506425415f",
+      "type": "anime",
+      "title": "Anime baru: Tsuyokute New Saga",
+      "body": "Tsuyokute New Saga sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsuyokute-new-saga-sub-indo",
+      "ts": 1798067738949,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDAyYzUzMWVmZGJmNDcwMGUxNTcwMzEuanBn&s=lkkh01tsq3l3k2JuMI9yK1Pgs0PiCJWf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2db0c5f406",
       "type": "anime",
       "title": "Anime baru: Mahou Shoujo Madoka☆Magica",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/hataraku-maou-sama-sub-indo",
       "ts": 1797906936951,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZGZhN2IyZTdhYTg3Mjg1ZDdlOGFhYjYuanBn&s=H9PwqLmidTfB89CsAvof7GUY4IctpjCJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "30619ccfae",
-      "type": "anime",
-      "title": "Anime baru: Seikon no Qwaser",
-      "body": "Seikon no Qwaser sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seikon-no-qwaser-sub-indo",
-      "ts": 1797906935179,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzM5MTY1YjIzYWUwZjVlZDJlMzJjZmMud2VicA&s=BxY5HQPPoNi94fCi219-16V6qKeccvtX",
       "tag": "Anime baru"
     }
   ],
