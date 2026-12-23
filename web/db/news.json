@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c57a3d1169",
+      "type": "komik",
+      "title": "Komik baru: Watashi de Doutei Suteta Kuse ni",
+      "body": "Watashi de Doutei Suteta Kuse ni sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/watashi-de-doutei-suteta-kuse-ni",
+      "ts": 1798008343031,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODc0NS9kNWIzOWE4YS1lY2Y4LTQxMDItYTNjOC04Y2JmZTUxNjY5MzUva29taWstd2F0YXNoaS1kZS1kb3V0ZWktc3V0ZXRhLWt1c2UtbmktMjM2eDE2OC5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "adbf3f85e9",
       "type": "komik",
       "title": "Komik baru: Warrior Grandpa and Supreme Granddaughter",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/wagaya-no-oinari-sama-sub-indo",
       "ts": 1797887740809,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGNmYmU4YzYzOTNlMDIyOTA0YmU4ZDcucG5n&s=GREeVapw_brsJ2b8gXPFDmR8y4GB6AxM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1a0f17a1ea",
-      "type": "anime",
-      "title": "Anime baru: Minami no Niji no Lucy",
-      "body": "Minami no Niji no Lucy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minami-no-niji-no-lucy-sub-indo",
-      "ts": 1797887738730,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTE2YmViMGRlMTJhNTJkZDNjZjY4MGUud2VicA&s=xRNnhojYnZvjVGA3fmddIaKUXGtxXoP1",
       "tag": "Anime baru"
     }
   ],
