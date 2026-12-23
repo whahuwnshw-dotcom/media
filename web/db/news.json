@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9a4680408f",
+      "type": "anime",
+      "title": "Anime baru: Yuru Yuri,",
+      "body": "Yuru Yuri, sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuru-yuri-ten-sub-indo",
+      "ts": 1798055137832,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjE3NDRlNzJlN2E3NTEwOGFjZDZkMjEuanBn&s=NyMioz60bn4QOhIZSakvFruTTlnzeo7C",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1763aa38bb",
       "type": "drama",
       "title": "Drama baru: Nyonya muda Lu, tak menyesal",
@@ -5094,16 +5104,6 @@
       "href": "/anime-indo/n/houkago-teibou-nisshi-sub-indo",
       "ts": 1797905139017,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTFiYzA5NjkyMjI2ZjQ5YWE1ZjZjYzAuanBn&s=Xp1khjLusTBxDZ-10LUMqUOjrgodUdr7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1211775b2a",
-      "type": "anime",
-      "title": "Anime baru: THE IDOLM@STER",
-      "body": "THE IDOLM@STER sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-idolmster-sub-indo",
-      "ts": 1797905137336,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzhmYjQ1NmI3NmYzOWFlNjQyMzJkMGEuanBn&s=WohcB9zlYSan8mXMLFNBgzXAhyQwcZ8n",
       "tag": "Anime baru"
     }
   ],
