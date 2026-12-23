@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4548367e82",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 22",
+      "body": "Liao Zhai Episode 22 Episode 22 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1798039538054,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 22"
+    },
+    {
       "id": "6048966c8e",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 12",
@@ -5084,16 +5095,6 @@
       "href": "/anime/fanren-xiu-xian-zhuan-di-wu-ji-azjdh7",
       "ts": 1797899442321,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjg1MS1pSHdnNEkxTmRmTXguanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9982e1c572",
-      "type": "anime",
-      "title": "Anime baru: Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2nd Season",
-      "body": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/otonari-no-tenshi-sama-ni-itsunomanika-dame-ningen-ni-sareteita-ken-season-2-sub-indo",
-      "ts": 1797899137236,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNGIwMTQ5MzE4YTAzNDMwY2E3Yzc4Y2MuanBn&s=Ny1OjUHCMjm2yIS6yoanlSCoNZQUxklm",
       "tag": "Anime baru"
     }
   ],
