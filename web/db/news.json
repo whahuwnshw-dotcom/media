@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "18ee923789",
+      "type": "anime",
+      "title": "Anime baru: Shingeki no Kyojin OVA",
+      "body": "Shingeki no Kyojin OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shingeki-no-kyojin-ova-sub-indo-1",
+      "ts": 1797993937403,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWMzMzIyOWI5OWViNDM5NzYxMDViNzMuanBn&s=C9yzRuPb4JOHPtZ9iCTBaR8WbawaA0XK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ccb26976e1",
       "type": "anime",
       "title": "Anime baru: Hi Score Girl: EXTRA STAGE",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/youkai-watch-shadow-side-sub-indo",
       "ts": 1797882935921,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2ZlYjQ4MWUzMTU1NThiMDkyNDExMDIud2VicA&s=Hjj-bnl3IKHRVAaHu-jwSCpI5K_UnoED",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7b9e047bb0",
-      "type": "anime",
-      "title": "Anime baru: Mewkledreamy Mix!",
-      "body": "Mewkledreamy Mix! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mewkledreamy-mix-sub-indo",
-      "ts": 1797882639455,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWU2NDIxMjMwZDdhYWEyNTIzY2FiYzIud2VicA&s=WcSp3xrPfX7VgZNiTbhAeyd4asvWnMwJ",
       "tag": "Anime baru"
     }
   ],
