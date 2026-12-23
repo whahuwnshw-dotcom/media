@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b6365d8fd",
+      "type": "komik",
+      "title": "Komik baru: My Death Flags Show No Sign of Ending",
+      "body": "My Death Flags Show No Sign of Ending sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/my-death-flags-show-no-sign-of-ending",
+      "ts": 1798008042020,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzY3OTkxLzUzMmQyMGZlLTc1YzgtNGY2Ni04NTlmLTFlNTUwZDc5NDQ5ZC9rb21pay1teS1kZWF0aC1mbGFncy1zaG93LW5vLXNpZ24tb2YtZW5kaW5nLTIyNHgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "f2c6aae819",
       "type": "komik",
       "title": "Komik baru: Ore no Ichizu wo Jama Suru Aitsu",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/lupin-iii-part-5-sub-indo",
       "ts": 1797887135863,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmYyZjA0MDI3YmI2ZTExMjZjMGQ4NjkuanBn&s=rNatshjKNYUFGI5oh0PLyzGJmtLMysUh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0032198f00",
-      "type": "anime",
-      "title": "Anime baru: Sumomomo Momomo: Chijou Saikyou no Yome",
-      "body": "Sumomomo Momomo: Chijou Saikyou no Yome sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sumomomo-momomo-chijou-saikyou-no-yome-sub-indo",
-      "ts": 1797886849854,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTBlNmFjZTViNjM1MjMyZGY5YTcyOWEuanBn&s=xm1Cj58NppshBEN8E0TWu6kLPxRoUQKP",
       "tag": "Anime baru"
     }
   ],
