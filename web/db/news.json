@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3dfc205719",
+      "type": "komik",
+      "title": "Komik baru: Juumonji-kun Shika Mienai!!",
+      "body": "Juumonji-kun Shika Mienai!! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/894537-juumonji-kun-shika-mienai",
+      "ts": 1798007442489,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstSnV1bW9uamkta3VuLXNoaWthLW1pZW5haS0yMjN4MzE5LmpwZw",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3aa75c3a6c",
       "type": "anime",
       "title": "Anime baru: Kimi to Hanabi to Yakusoku to",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/nihon-animator-mihonichi-ona-sub-indo",
       "ts": 1797884735921,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzk0MTA2MTgzMTQ3NDRjMjZjMTJlZjUud2VicA&s=wWTmDxUqmyAwamEmcRvaR_XS5audTe5S",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e41b4834a9",
-      "type": "anime",
-      "title": "Anime baru: Tokimeki Tonight",
-      "body": "Tokimeki Tonight sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokimeki-tonight-sub-indo",
-      "ts": 1797884439085,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Yjc1M2ZmYmJmMTNiMmRjMmJiZGFjYmMud2VicA&s=4F3dOskvBFf12s1s5U6jL-NoA6JGAuwA",
       "tag": "Anime baru"
     }
   ],
