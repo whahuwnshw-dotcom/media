@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "daa3a041ed",
+      "type": "donghua",
+      "title": "Donghua baru: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
+      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 27 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2393",
+      "ts": 1798010444763,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 27"
+    },
+    {
       "id": "e516e53baa",
       "type": "komik",
       "title": "Komik baru: The Strongest Player with One Year Left to Live",
@@ -5053,16 +5064,6 @@
       "href": "/anime-indo/n/ninja-slayer-from-animation-ona-sub-indo",
       "ts": 1797889538346,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTJiMWU5ZjFhYTVjN2IxMTBhOTU5M2Uud2VicA&s=LkNs1KZk-AbEfludHmkw4HhhVDzsaLP8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ab777c230d",
-      "type": "anime",
-      "title": "Anime baru: Shiki",
-      "body": "Shiki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiki-sub-indo",
-      "ts": 1797889245492,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ODNlMTNmYzIyYTI0YWUyYmQ4NzgyM2IuanBn&s=go2lkN0TohpQIFiyWjLI8QzZbGGtPhAu",
       "tag": "Anime baru"
     }
   ],
