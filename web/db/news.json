@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5123a05449",
+      "type": "anime",
+      "title": "Anime baru: Natsume Yuujinchou Go Tokubetsu-hen",
+      "body": "Natsume Yuujinchou Go Tokubetsu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/natsume-yuujinchou-go-specials-sub-indo",
+      "ts": 1798014337581,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjFiODdmNzk3NjgyNzFmNTZiOWNlYzcucG5n&s=xFmTdH-FPJC78iiBqP1zrbL9VEr_Ae8i",
+      "tag": "Anime baru"
+    },
+    {
       "id": "05aa734afe",
       "type": "anime",
       "title": "Anime baru: Akazukin Chacha",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/speed-grapher-sub-indo",
       "ts": 1797891641918,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGEyYzk5YzE5YzFkNGYyYWRmMzA2ZTgucG5n&s=gfGysCwuX6nG3BhcSkhHh6fBEHynBlN3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c12f8136ba",
-      "type": "anime",
-      "title": "Anime baru: Vampire Miyu (TV)",
-      "body": "Vampire Miyu (TV) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vampire-miyu-tv-sub-indo",
-      "ts": 1797891640205,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDY3NWUyMWMzN2YxOTM3NzY3N2I5NjAud2VicA&s=Fuw-zO08fb4lgE9qgnw_5-gwG-ZAlyrl",
       "tag": "Anime baru"
     }
   ],
