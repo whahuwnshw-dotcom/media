@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ca8492551",
+      "type": "komik",
+      "title": "Komik baru: The Rebel Of The Tyrant Noble Family",
+      "body": "The Rebel Of The Tyrant Noble Family sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/the-rebel-of-the-tyrant-noble-family",
+      "ts": 1798007737194,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstVGhlLVJlYmVsLU9mLVRoZS1UeXJhbnQtTm9ibGUtRmFtaWx5LTIyNngzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "dde4547720",
       "type": "komik",
       "title": "Komik baru: The Story of Becoming a Married Man in Another World",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/macross-delta-sub-indo",
       "ts": 1797886238528,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDBjNzk1M2U1MGQ5MmRmMWEzYmVjZjcuanBn&s=LAsH0ZLp-9PW1MM0uOkMgIYET-H7axJB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5ec7e35adb",
-      "type": "anime",
-      "title": "Anime baru: Isekai Izakaya: Koto Aitheria no Izakaya Nobu.",
-      "body": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-izakaya-koto-aitheria-no-izakaya-nobu-sub-indo",
-      "ts": 1797885941219,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTQ0NGM2MGM2MzM3ZTZiYmY4NTliMWEuanBn&s=JOk3FQ-xR2zErGDsTh2_Z-9ANNsSo-vB",
       "tag": "Anime baru"
     }
   ],
