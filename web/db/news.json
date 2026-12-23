@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e851fb867e",
+      "type": "anime",
+      "title": "Baru tayang: DARK MACHINE THE ANIMATION",
+      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2788",
+      "ts": 1798030850581,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "927a2826f7",
       "type": "anime",
       "title": "Baru tayang: Sasaki to Pii-chan Season 2",
@@ -5068,16 +5079,6 @@
       "href": "/anime-indo/n/princess-tutu-sub-indo",
       "ts": 1797895239891,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTQ3Yzc2MjM4ZGM0ZGZkMTliZmVlYzYud2VicA&s=Df8o9C3gcqBYV4RAy22zLeA6mT7bAbkB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6c21787067",
-      "type": "anime",
-      "title": "Anime baru: Yama no Susume",
-      "body": "Yama no Susume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yama-no-susume-sub-indo",
-      "ts": 1797894940089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTU1MzcxMTQzOThlOWI5YTY1MDcyMjUuanBn&s=6v4e32XZh24deknQKwU-a8HPkJkhqvCC",
       "tag": "Anime baru"
     }
   ],
