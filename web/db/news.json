@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38b5fe6e65",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Magnitude 8.0",
+      "body": "Tokyo Magnitude 8.0 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokyo-magnitude-80-sub-indo",
+      "ts": 1798051840447,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdhNjhlN2IzYjc4M2RjMGZlNmNjZDUucG5n&s=DwCqzY1vkn1az5H6dnc85U2RScwNZiSk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "105ac9d91b",
       "type": "anime",
       "title": "Anime baru: Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/seitokai-yakuindomo-s2-sub-indo",
       "ts": 1797903644291,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmQzNjkwN2U0NTExZmY2NzljNzU1NDkuanBn&s=OiTRR3RyTmh0ZFqwUurtRCa8b3SuHQgm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b04daa942d",
-      "type": "anime",
-      "title": "Anime baru: Watashi ni Tenshi ga Maiorita!",
-      "body": "Watashi ni Tenshi ga Maiorita! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-ni-tenshi-ga-maiorita-sub-indo-1",
-      "ts": 1797903642486,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82M2Y0ZDczZTI1NTdjYmFkMmMxNDg2YTQucG5n&s=d3wnr7g4WBkjbrdRsEdiytVyWmKLeXac",
       "tag": "Anime baru"
     }
   ],
