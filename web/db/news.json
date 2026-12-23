@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2188bef6e4",
+      "type": "komik",
+      "title": "Komik baru: Janome-san wa Hohoemitai!",
+      "body": "Janome-san wa Hohoemitai! sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/janome-san-wa-hohoemitai",
+      "ts": 1798007444307,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM3MzQ5NC84YjQ4YWYwYi0xYjQ4LTQ0MzMtYmFjYS00YmY1YjI4MTA0NDMva29taWstamFub21lLXNhbi13YS1ob2hvZW1pdGFpLTIyNXgzMTkuanBn",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "3dfc205719",
       "type": "komik",
       "title": "Komik baru: Juumonji-kun Shika Mienai!!",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/madou-king-granzort-sub-indo",
       "ts": 1797885043467,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTMwZGZlZGMwZjcwOWMxMjA1M2I2ZTIud2VicA&s=OOmW0Zcfse3QzTHKqph71iRgJZSuyIeD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "482c710ce1",
-      "type": "anime",
-      "title": "Anime baru: Nihon Animator Mihonichi",
-      "body": "Nihon Animator Mihonichi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nihon-animator-mihonichi-ona-sub-indo",
-      "ts": 1797884735921,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzk0MTA2MTgzMTQ3NDRjMjZjMTJlZjUud2VicA&s=wWTmDxUqmyAwamEmcRvaR_XS5audTe5S",
       "tag": "Anime baru"
     }
   ],
