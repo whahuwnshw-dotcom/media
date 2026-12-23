@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d0c8f997f9",
+      "type": "drama",
+      "title": "Drama baru: True Love in Disguise Episode 12",
+      "body": "True Love in Disguise Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.true-love-in-disguise",
+      "ts": 1798040135787,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 12"
+    },
+    {
       "id": "4832b67620",
       "type": "drama",
       "title": "Drama baru: Family Register Episode 100",
@@ -5087,16 +5098,6 @@
       "href": "/anime-indo/n/higashi-no-eden-sub-indo",
       "ts": 1797899737240,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWFmOWUyNTUwOGUxZTYwZTIyMTZiNzEucG5n&s=_p-e7HoWkEwHFF9husT-up6L4n6k0JKG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "33331c6472",
-      "type": "anime",
-      "title": "Anime baru: THE Big O",
-      "body": "THE Big O sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-big-o-sub-indo",
-      "ts": 1797899735430,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGViMjE0YjllNmQxZTVkYzk4ODk0Zjgud2VicA&s=54qvGQseDoQHyrIRHoFoNL_e9FgG9GhA",
       "tag": "Anime baru"
     }
   ],
