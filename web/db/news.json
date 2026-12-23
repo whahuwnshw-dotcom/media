@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8bc2048ff0",
+      "type": "anime",
+      "title": "Baru tayang: Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen",
+      "body": "Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6639",
+      "ts": 1798044639055,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWZkNDE5YTA0MWE3NDY4N2I3ZTZjNTU0Mjc1M2EwZmQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "229fc4233b",
       "type": "drama",
       "title": "Drama baru: Nine to Six Episode 9",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/yu-gi-oh-vrains-sub-indo",
       "ts": 1797901246822,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGIxMmE3MzMyMGIwYTIzZGNmZGRlNWMud2VicA&s=7qni4jTeV8wr2IzlPQf3vT6tGM4Yv4OP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7197882733",
-      "type": "anime",
-      "title": "Anime baru: Yu☆Gi☆Oh! ARC-V",
-      "body": "Yu☆Gi☆Oh! ARC-V sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yu-gi-oh-arc-v-sub-indo",
-      "ts": 1797900638303,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWE5ODc5M2Y2Yzk5ZjA4NzY2NjE0N2Iud2VicA&s=C829vnByPhIsGAr3gZcnVFYa_FT6m7Kw",
       "tag": "Anime baru"
     }
   ],
