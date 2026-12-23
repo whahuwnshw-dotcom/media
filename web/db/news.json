@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "adbf3f85e9",
+      "type": "komik",
+      "title": "Komik baru: Warrior Grandpa and Supreme Granddaughter",
+      "body": "Warrior Grandpa and Supreme Granddaughter sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/komik/warrior-grandpa-and-supreme-granddaughter",
+      "ts": 1798008341143,
+      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3NTI5MS84YTZlZTQ3Zi1iNmY0LTRkMzMtOTZkMi1lZDliNWIzZjlkNzAva29taWstd2Fycmlvci1ncmFuZHBhLWFuZC1zdXByZW1lLWdyYW5kZGF1Z2h0ZXItMjIxeDMxOS5qcGc",
+      "tag": "Komik · Server 1"
+    },
+    {
       "id": "8ad26b4b4b",
       "type": "komik",
       "title": "Komik baru: Shiotaiou no Sato-san ga Ore ni dake Amai",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/minami-no-niji-no-lucy-sub-indo",
       "ts": 1797887738730,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTE2YmViMGRlMTJhNTJkZDNjZjY4MGUud2VicA&s=xRNnhojYnZvjVGA3fmddIaKUXGtxXoP1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "408c13532f",
-      "type": "anime",
-      "title": "Anime baru: Watashi to Watashi: Futari no Lotte",
-      "body": "Watashi to Watashi: Futari no Lotte sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-to-watashi-futari-no-lotte-sub-indo",
-      "ts": 1797887438820,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDQyNzA3ZGEyNDc3NWE5YmQ4OTU1YjAud2VicA&s=Jj2n4m_xPyMaHXYAx1g3ly_h39DpYHAr",
       "tag": "Anime baru"
     }
   ],
