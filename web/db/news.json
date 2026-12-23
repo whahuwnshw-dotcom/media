@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fabb343a10",
+      "type": "drama",
+      "title": "Drama baru: Ditemukan oleh anak raja alfa",
+      "body": "Ditemukan oleh anak raja alfa Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719182934989968402",
+      "ts": 1797989135436,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=eef2ae42&x-expires=1798074000&x-signature=jFhF3f%2FwNGKYt0L1UY2vz3GXoRI%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "e578ff2620",
       "type": "anime",
       "title": "Anime baru: MAGICAL GIRL RAISING PROJECT restart",
@@ -5045,16 +5056,6 @@
       "href": "/anime-indo/n/devil-may-cry-2025-sub-indo",
       "ts": 1797881735824,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjAxM2JmMDRhNTMyZDEyNGQ0NWMzYmUud2VicA&s=3IFcjlBsjLjgmdEzh5cUKMRCab0zhxrF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5d4bf3cc7c",
-      "type": "anime",
-      "title": "Anime baru: Onii-sama e...",
-      "body": "Onii-sama e... sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/onii-sama-e-sub-indo",
-      "ts": 1797881443775,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTlkNmRhNjc3ODRiZDA0OGUwOTZjNmEud2VicA&s=OAKPh2Ju4mgG0Y3cj39QbPcIXaD9JuEQ",
       "tag": "Anime baru"
     }
   ],
