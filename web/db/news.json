@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "927a2826f7",
+      "type": "anime",
+      "title": "Baru tayang: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2781",
+      "ts": 1798030848581,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789611324707-57n65rla.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "070b299c6a",
       "type": "anime",
       "title": "Anime baru: Saiyuuki Interactive OVA",
@@ -5067,16 +5078,6 @@
       "href": "/anime-indo/n/yama-no-susume-sub-indo",
       "ts": 1797894940089,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTU1MzcxMTQzOThlOWI5YTY1MDcyMjUuanBn&s=6v4e32XZh24deknQKwU-a8HPkJkhqvCC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2b1e73468c",
-      "type": "anime",
-      "title": "Anime baru: Tokyo Ghoul",
-      "body": "Tokyo Ghoul sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
-      "ts": 1797894938117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
       "tag": "Anime baru"
     }
   ],
