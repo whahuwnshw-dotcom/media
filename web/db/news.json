@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b95eb02bbc",
+      "type": "anime",
+      "title": "Baru tayang: Juuou Mujin Dandivine",
+      "body": "Juuou Mujin Dandivine sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6642",
+      "ts": 1798047335492,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "271630f9ff",
       "type": "anime",
       "title": "Anime baru: A Returner's Magic Should be Special Season 2",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/ore-wa-seikan-kokka-no-akutoku-ryoushu-sub-indo",
       "ts": 1797902738912,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmQ0MzZhNmRmNTI3NzY4MDQ4NWIzMWEuanBn&s=3qqqjv0BWNe9eJcS-pd9xei2Q4EzN6ex",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "13890c97a3",
-      "type": "anime",
-      "title": "Anime baru: CITY THE ANIMATION",
-      "body": "CITY THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/city-the-animation-sub-indo",
-      "ts": 1797902737103,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmQwOGEyYWIyZjMxZDEyOWVmZjM3OGEuanBn&s=2hItnWoZ00p-Mkuf8lsoONouhrCB2ZNR",
       "tag": "Anime baru"
     }
   ],
