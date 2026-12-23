@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "28b67f091e",
+      "type": "anime",
+      "title": "Anime baru: The Guardian of Daxia",
+      "body": "The Guardian of Daxia sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-guardian-of-daxia-v6vj23",
+      "ts": 1797995440440,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "18ee923789",
       "type": "anime",
       "title": "Anime baru: Shingeki no Kyojin OVA",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/tokimeki-memorial-only-love-sub-indo",
       "ts": 1797882938230,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTdlZjE4M2JlMjIxM2JmY2YzMmZjZjcuanBn&s=9olclMWUf904IpuX-4TQKqBJ33YcSQT4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5b9ef90e30",
-      "type": "anime",
-      "title": "Anime baru: Youkai Watch: Shadow Side",
-      "body": "Youkai Watch: Shadow Side sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youkai-watch-shadow-side-sub-indo",
-      "ts": 1797882935921,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2ZlYjQ4MWUzMTU1NThiMDkyNDExMDIud2VicA&s=Hjj-bnl3IKHRVAaHu-jwSCpI5K_UnoED",
       "tag": "Anime baru"
     }
   ],
