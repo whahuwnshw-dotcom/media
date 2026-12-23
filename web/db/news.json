@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "070b299c6a",
+      "type": "anime",
+      "title": "Anime baru: Saiyuuki Interactive OVA",
+      "body": "Saiyuuki Interactive OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensoumaden-saiyuuki-kibou-no-zaika-sub-indo",
+      "ts": 1798030846461,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjdkNGU1NGE4ZDEzZDBiOTAwNTY2MjEuanBn&s=Ucf7Fu9gNXXwAD1U5JgqUMA4EArF531O",
+      "tag": "Anime baru"
+    },
+    {
       "id": "88ca4b79c5",
       "type": "drama",
       "title": "Drama baru: Movie Son of the Mask (2005) BluRay",
@@ -5067,16 +5077,6 @@
       "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
       "ts": 1797894938117,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18c3974763",
-      "type": "anime",
-      "title": "Anime baru: Kyoukaisenjou no Horizon",
-      "body": "Kyoukaisenjou no Horizon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyoukaisenjou-no-horizon-sub-indo",
-      "ts": 1797894642548,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YThmZDdiNTI5NDYwNzk4ZDQyYTM4MGIuanBn&s=P-hEBcUNDGTuaZ6Epm_poPAxmwlfIqyE",
       "tag": "Anime baru"
     }
   ],
