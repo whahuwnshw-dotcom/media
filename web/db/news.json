@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "392947f81b",
+      "type": "anime",
+      "title": "Anime baru: Mnemosyne: Mnemosyne no Musume-tachi",
+      "body": "Mnemosyne: Mnemosyne no Musume-tachi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mnemosyne-mnemosyne-no-musume-tachi-sub-indo",
+      "ts": 1797999640136,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjA0ZTZhNDBiMjlmMjRkNjM5NzY2NzEuanBn&s=Uew7dn_NyZoTPOm7k3QEPzBwlRDrw99j",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bebf38a546",
       "type": "anime",
       "title": "Anime baru: Crusher Joe OVAs",
@@ -5046,17 +5056,6 @@
       "ts": 1797883250709,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783190278429-k0o90109.jpg",
       "tag": "Baru tayang",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "0caadc8d0b",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Ikusei Keikaku: Restart",
-      "body": "Mahou Shoujo Ikusei Keikaku: Restart Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2523",
-      "ts": 1797883248842,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783190278429-k0o90109.jpg",
-      "tag": "Anime baru",
       "ep": "Episode 12"
     }
   ],
