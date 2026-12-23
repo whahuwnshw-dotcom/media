@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a24ecb00c",
+      "type": "anime",
+      "title": "Anime baru: Lord of Mysteries",
+      "body": "Lord of Mysteries sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lord-of-mysteries-ona-sub-indo",
+      "ts": 1798062341595,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTcwNjcyNzk4YzExMDRmYjBiMmRhZTkud2VicA&s=Ex9njYlwrK1R5USQPh5vxYc6MhkKH_RI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "135ea013df",
       "type": "anime",
       "title": "Anime baru: Lord of Mysteries - Old Neil's Mysticism Class",
@@ -5095,17 +5105,6 @@
       "ts": 1797906040602,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODE0ZDAzNWM5MTcyZjJjNzU3MjQzYjYud2VicA&s=SfAJdF4SEvF6UaYEHsX8b9h3UkrETEjQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "fa58541368",
-      "type": "donghua",
-      "title": "Donghua baru: Surviving The Apocalypse Episode 12 Subtitle Indonesia",
-      "body": "Surviving The Apocalypse Episode 12 Subtitle Indonesia Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/surviving-the-apocalypse-episode-12-subtitle-indonesia",
-      "ts": 1797906038852,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Surviving-The-Apocalypse.webp",
-      "tag": "Donghua",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
