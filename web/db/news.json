@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b3115539ac",
+      "type": "anime",
+      "title": "Anime baru: Tsukimonogatari",
+      "body": "Tsukimonogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsukimonogatari-sub-indo",
+      "ts": 1798048239044,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmY1Y2U3MGMxMDM1ZjBkNzgwMmE0N2QuanBn&s=1n9K7vKdfeezFniaU9veTMYopWdfn2UO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1cc88768a",
       "type": "anime",
       "title": "Baru tayang: Kikansha no Mahou wa Tokubetsu desu 2nd Season",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/kuzu-no-honkai-sub-indo",
       "ts": 1797903338049,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzgwYjFiMWJlNWZhZjcyOTJjYjY3MTMuanBn&s=5Vw8cV6zlI1oc_l8N6YiXNKijVQd58nz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0f0b211960",
-      "type": "anime",
-      "title": "Anime baru: Uchuu Senkan Yamato III",
-      "body": "Uchuu Senkan Yamato III sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uchuu-senkan-yamato-iii-sub-indo",
-      "ts": 1797903334908,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTM2ZTUzOTU0MjVlZDRmMGU1ZmMwNDUud2VicA&s=qAHDhNu0F92DekGHWgME7QNoOq8GXBNq",
       "tag": "Anime baru"
     }
   ],
