@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0832992f5",
+      "type": "anime",
+      "title": "Anime baru: Your Forma",
+      "body": "Your Forma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/your-forma-sub-indo",
+      "ts": 1798065335382,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTkwYjU4N2FjNWVlMzAzYTZiNTYyMTcuanBn&s=Pt1pIAyOgG2tFmPzqWNwe-DAYA4lAhiF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "473cf5104f",
       "type": "anime",
       "title": "Anime baru: Juuou Mujin Dandivine",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/time-bokan-gyakushuu-no-san-akunin-sub-indo",
       "ts": 1797906641812,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTZjZGFlNjlhZjViZDFlOGYxZmZhOWMud2VicA&s=phAFgfZKoMeSLz41tapORYseSNx_7rn1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1e6498a892",
-      "type": "anime",
-      "title": "Anime baru: 16bit Sensation: Another Layer",
-      "body": "16bit Sensation: Another Layer sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/16bit-sensation-another-layer-sub-indo",
-      "ts": 1797906337309,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTk5YjQ5NTJlOWZhZGY3NWYwMjc1NjAuanBn&s=njazt8a1APnS05naiRHzLzkEQAPSghGb",
       "tag": "Anime baru"
     }
   ],
