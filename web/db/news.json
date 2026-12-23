@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "979e4373cc",
+      "type": "anime",
+      "title": "Anime baru: Youma",
+      "body": "Youma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/youma-sub-indo",
+      "ts": 1798023647845,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmE5OGFkN2E3ZTUxZWFkNzk1YjRlOTIuanBn&s=ZGn_OYCiEOTAFX4Bm2FHXiSRLv7Sp5wT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2d84269c51",
       "type": "drama",
       "title": "Drama baru: The Penthouse: War in Life Episode 8",
@@ -5062,16 +5072,6 @@
       "href": "/anime-indo/n/tong-ling-fei-sub-indo",
       "ts": 1797894051196,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTJmNzAzNGVlN2Y2Y2ZiZDlkZGNhOTIuanBn&s=gncb8PpcmoCpQL0AKcwQd3pLIjHwGIqo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c75d6bcc5a",
-      "type": "anime",
-      "title": "Anime baru: Tetsuwan Birdy DECODE",
-      "body": "Tetsuwan Birdy DECODE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tetsuwan-birdy-decode-sub-indo",
-      "ts": 1797894049231,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2ViNDBkYTQxOTg4NzAzNDg3ZTZmNjEucG5n&s=o9yIh6EHKue94rMvtIEztlP6P0N1orEN",
       "tag": "Anime baru"
     }
   ],
