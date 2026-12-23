@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "aefc0bca72",
+      "type": "drama",
+      "title": "Drama baru: Murid pandai besi ternyata perancang terhebat benua",
+      "body": "Murid pandai besi ternyata perancang terhebat benua Episode 47 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719290463206888469",
+      "ts": 1797985535616,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/02f85aac8db94353a73d00838be205b7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=624b74ac&x-expires=1798070400&x-signature=OQZz1EC9PFxEqE5wAXzZTlyHrCk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 47"
+    },
+    {
       "id": "640819b6d9",
       "type": "anime",
       "title": "Anime baru: Kannagi",
@@ -5044,16 +5055,6 @@
       "href": "/anime-indo/n/hanasakeru-seishounen-sub-indo",
       "ts": 1797880539854,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzY5ZmZjNGExNjdjYjcyZTAyNzkyOTYud2VicA&s=J1b4uuDZ6DGK5oNcLQ9KEACg_YdDjkjw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9e395f6b9c",
-      "type": "anime",
-      "title": "Anime baru: Shoujo Kakumei Utena",
-      "body": "Shoujo Kakumei Utena sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shoujo-kakumei-utena-sub-indo",
-      "ts": 1797879939057,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yY2EyZDk1MmY4ZWRiNzQ4ZmRmNzc3Nzgud2VicA&s=eX0LZHqBHsJAEWgWJNkgcIs5_naAkrMp",
       "tag": "Anime baru"
     }
   ],
