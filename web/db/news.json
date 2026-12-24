@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f8edfb160",
+      "type": "anime",
+      "title": "Anime baru: Quan Zhi Ming",
+      "body": "Quan Zhi Ming sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/quan-zhi-ming-ona-sub-indo",
+      "ts": 1798136140085,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMjQ1MTg2MGU0MjliYThkYTlmZjZiMjQud2VicA&s=C86-3hq9mkMyiiZuwT20xVbcw6FRkBSu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf5df84777",
       "type": "anime",
       "title": "Anime baru: The Iceblade Sorcerer Shall Rule the World II",
@@ -5144,16 +5154,6 @@
       "ts": 1797963039137,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNjEzNi9hNjYxMTFjZC1mMzg4LTRlODUtOTJhYi1lZjZiYmE2OWYyZDUva29taWstcm9ndWlzaC1ndWFyZC1pbi1hLW1lZGlldmFsLWZhbnRhc3ktMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a73a1d7b01",
-      "type": "anime",
-      "title": "Anime baru: Net-juu no Susume",
-      "body": "Net-juu no Susume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/net-juu-no-susume-sub-indo",
-      "ts": 1797962743078,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWJkNjkyYTY5ZWRhNjQ2MGNiMzg3NDMuanBn&s=0PeI6FdUzLLHShw_PUrvBdU5J4X6k7tN",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
