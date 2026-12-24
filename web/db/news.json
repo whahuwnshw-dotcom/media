@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b68ca08a6",
+      "type": "anime",
+      "title": "Anime baru: Welsh & Shedar",
+      "body": "Welsh & Shedar sudah tersedia, tonton sekarang!",
+      "href": "/anime/welsh-shedar-yqahut",
+      "ts": 1798155336939,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg5NS1PZng0RlNLRmE0Q1EuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44d604fda0",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5132,17 +5142,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/03/The-Shepherd-Wizard-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 48"
-    },
-    {
-      "id": "822a5117b5",
-      "type": "komik",
-      "title": "Komik baru: The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
-      "body": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius Chapter 68.5 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-terminally-ill-baby-healer-doesnt-hide-her-genius?src=komikstation",
-      "ts": 1798015541703,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/12/The-Terminally-Ill-Baby-Healer-Doesnt-Hide-Her-Genius-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 68.5"
     }
   ],
   "seen": {
