@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e999e57a7",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798142445280,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c325424df8",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5146,16 +5156,6 @@
       "href": "/komik/last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
       "ts": 1797978043410,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzMzOC8zZDA0ZjNkZi1jYTU1LTQ1MjUtOWE3ZS0wOWZjMGI5NTY1ZDUva29taWstbGFzdC1ib3NzLXRvdWJhdHN1Z28tbmktaGFqaW1lcnUtbmlzaHV1bWUtYm91a2Vuc2hhLWxpZmUtaGFqaW1hcmktbm8tbWFjaGktZGUtd2FrZWFyaS1iaXNob3Vqby10YWNoaS1nYS1tZWNoYWt1Y2hhLW5hdHN1aXRlLWtpbWFzdS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "29cfc1f93c",
-      "type": "komik",
-      "title": "Komik baru: Lookism: Big Deal",
-      "body": "Lookism: Big Deal sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/lookism-big-deal",
-      "ts": 1797978041609,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTQ1OS9kYTEzZTQ5Mi04NGVmLTRiNTItYmE1Yy1jNjQ4YThjMjYwMDEva29taWstbG9va2lzbS1iaWctZGVhbC0yMzZ4MzA3LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
