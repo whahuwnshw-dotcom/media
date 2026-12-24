@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47c1e8f130",
+      "type": "anime",
+      "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka",
+      "body": "Chitose-kun wa Ramune Bin no Naka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chitose-kun-wa-ramune-bin-no-naka-sub-indo",
+      "ts": 1798114537665,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDM4YzE2N2VmZWE2ZWY5YjdlOWJlMjQucG5n&s=tbELq9QLpVWjWsVYIxLoCHu5IwfaBoWK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d3409f408",
       "type": "anime",
       "title": "Anime baru: Darwin Jihen",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/inu-x-boku-ss-sub-indo",
       "ts": 1797942335989,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDVmNTliMmE3Zjg2NGEwOTA2OTI2OTIuanBn&s=5-paYVrLnrztxcfRlkKRGSy1n4luO9pt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d7a1e08c2e",
-      "type": "anime",
-      "title": "Anime baru: Senki Zesshou Symphogear XV",
-      "body": "Senki Zesshou Symphogear XV sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senki-zesshou-symphogear-xv-sub-indo",
-      "ts": 1797942044891,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2I0ZDBkZjI5YzQyNDc0MTc3ZTNkODEucG5n&s=RSppogi920xiL8XBR1Lje4xkPN6eHUdv",
       "tag": "Anime baru"
     }
   ],
