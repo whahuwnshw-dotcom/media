@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1798072027480,
+      "ip": "54.183.149.156",
+      "dev": "545d73bf342e77eea5a6d4e1ba4af8cc",
+      "site": "komik2-tvl6krkqb-branpedias-projects-878fde53.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-tvl6krkqb-branpedias-projects-878fde53.vercel.app",
+        "ref": "https://komik2-tvl6krkqb-branpedias-projects-878fde53.vercel.app/",
+        "ver": "2",
+        "dv": "545d73bf…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "54.183.149.156"
+      }
+    },
+    {
       "t": 1798071933898,
       "ip": "3.89.223.61",
       "dev": "",
