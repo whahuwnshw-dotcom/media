@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f03c429f14",
+      "type": "anime",
+      "title": "Anime baru: Wo Zai Tianting Shou Feipin",
+      "body": "Wo Zai Tianting Shou Feipin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wo-zai-tianting-shou-feipin-ona-sub-indo",
+      "ts": 1798152637924,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjcwMmNiNDY1ZDJhZDNjOTNjZTBjMzEud2VicA&s=n8kSLoh6TSjYPO8cx2Cgw7nACy0wre2V",
+      "tag": "Anime baru"
+    },
+    {
       "id": "23298e190d",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5135,16 +5145,6 @@
       "ts": 1798010439186,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjAvMTIvS29taWstQmx1ZS1Mb2NrLTIxM3gzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f7b8f13466",
-      "type": "anime",
-      "title": "Anime baru: Tsubasa: Shunraiki",
-      "body": "Tsubasa: Shunraiki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsubasa-shunraiki-sub-indo",
-      "ts": 1798009245844,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzJmMmQ4MTU5MWFlN2QwNGE0M2NlNTEuanBn&s=z-7XAi1j8nn93cj6362sMF63Y3x7fzxk",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
