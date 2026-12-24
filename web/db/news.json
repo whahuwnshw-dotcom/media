@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "930c89f04a",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798149648207,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d1ffb83e4",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5141,16 +5151,6 @@
       "ts": 1798007448051,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjAwZWNiMTdjZDllYTM5ODY0YjJlZDQucG5n&s=zHj1fAqGoAjDDDQCMR2gwvh7wL-1lctD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8348d40200",
-      "type": "komik",
-      "title": "Komik baru: I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
-      "body": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/i-love-the-demon-lord-so-much-that-even-my-female-disciples-want-to-kill-me",
-      "ts": 1798007446083,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5MTg0My81Y2IxMzA2Yi0wMzk3LTQ1M2QtYTdkYy04Mjk5YTdlZjI3YWQva29taWstaS1sb3ZlLXRoZS1kZW1vbi1sb3JkLXNvLW11Y2gtdGhhdC1ldmVuLW15LWZlbWFsZS1kaXNjaXBsZXMtd2FudC10by1raWxsLW1lLTIzNngzMTIuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
