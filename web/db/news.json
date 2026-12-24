@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2109157618",
+      "type": "anime",
+      "title": "Anime baru: Fight Da!! Pyuta",
+      "body": "Fight Da!! Pyuta sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fight-da-pyuta-sub-indo",
+      "ts": 1798130443786,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDU2M2I2NDFlZmExZjc0MzBhOTA2Zjgud2VicA&s=2YKH_D8P1fmrB9iFBusW-eczzlDW0fzA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca31668f77",
       "type": "anime",
       "title": "Anime baru: Toaru Anbu no Item",
@@ -5129,17 +5139,6 @@
       "href": "/anime-indo/x/2732",
       "ts": 1797958861983,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
-    },
-    {
-      "id": "6fae16dd5e",
-      "type": "anime",
-      "title": "Baru tayang: Tantei wa Mou, Shindeiru. Season 2",
-      "body": "Tantei wa Mou, Shindeiru. Season 2 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2438",
-      "ts": 1797958860156,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
     }
