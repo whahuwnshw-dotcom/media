@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d99f21ed9c",
+      "type": "anime",
+      "title": "Anime baru: Yomi no Tsugai",
+      "body": "Yomi no Tsugai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yomi-no-tsugai-sub-indo",
+      "ts": 1798095037105,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2VmMjYxODlkZTkwNjA4YWIwYTJkMDMuanBn&s=gwGoeLndQgh6T4vmtJN199zFR4hGJxSR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1e2372d040",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty 3rd Season",
@@ -5154,16 +5164,6 @@
       "ts": 1797930340760,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWVkYzViZGQ1YTliYzAzNjY3MWMwNTkud2VicA&s=S11gH6RjEIXgj4YBJCoyZo7_0kZ2cUJ5",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9bd1694531",
-      "type": "anime",
-      "title": "Baru tayang: Wu Shang Shen Di",
-      "body": "Wu Shang Shen Di sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6068",
-      "ts": 1797930338832,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
