@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e150f8a0b6",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 20 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798094136503,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 20"
+    },
+    {
       "id": "b1fed698ec",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty 3rd Season",
@@ -5149,16 +5160,6 @@
       "href": "/anime-indo/n/michiko-to-hatchin-sub-indo",
       "ts": 1797929438380,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWIxYzE3MTAyOGNjODhmMTI3ZTYxYzUud2VicA&s=hTx5JIz2gYdbBOTMeQ7sHMhYuj_Ti9LJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8fdb08531b",
-      "type": "anime",
-      "title": "Anime baru: Fujimoto Tatsuki 17-26",
-      "body": "Fujimoto Tatsuki 17-26 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fujimoto-tatsuki-17-26-ona-sub-indo",
-      "ts": 1797928839889,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDhlM2EwMDMxZWFlNzEyZWRjN2Y5Mjcud2VicA&s=qK-fJMcwGeWS92JWSzQmBPPe3I2mugqW",
       "tag": "Anime baru"
     }
   ],
