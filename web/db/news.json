@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9cff08a679",
+      "type": "anime",
+      "title": "Anime baru: Douse, Koishite Shimaunda. Season 2",
+      "body": "Douse, Koishite Shimaunda. Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/douse-koishite-shimaunda-season-2-sub-indo",
+      "ts": 1798131647990,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDE4NGJjOGJmZmI4MWEyYjllNWRjZDUud2VicA&s=LcNkAoYXnVY6vwzmlN7U-tpvUmakMPgO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c17e72a59",
       "type": "anime",
       "title": "Anime baru: Toaru Anbu no Item",
@@ -5138,16 +5148,6 @@
       "href": "/komik/houkago-no-idol-ni-wa-himitsu-ga-aru",
       "ts": 1797960346682,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvS29taWstSG91a2Fnby1uby1JZG9sLW5pLXdhLUhpbWl0c3UtZ2EtYXJ1LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "86e25af045",
-      "type": "komik",
-      "title": "Komik baru: Infinite Evolution Starting From Zero",
-      "body": "Infinite Evolution Starting From Zero sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/infinite-evolution-starting-from-zero",
-      "ts": 1797960344859,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDY2NC9hMGZlMzZjNC02NTlhLTQzOWItYTA3My1mODgxYjRhMGQ4NTEva29taWstaW5maW5pdGUtZXZvbHV0aW9uLXN0YXJ0aW5nLWZyb20temVyby0yMzZ4MzE2LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
