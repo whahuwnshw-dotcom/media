@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3b75a0fe17",
+      "type": "anime",
+      "title": "Anime baru: Tamako Market",
+      "body": "Tamako Market sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tamako-market-sub-indo",
+      "ts": 1798121739242,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGI3ZGZiNTQ3NjZjNTZlNWRjNjZmNDYud2VicA&s=e3bThg34POT4kPmsTBFx77-wIvQlKscE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c4b84647cf",
       "type": "anime",
       "title": "Anime baru: Snack HAZAMA",
@@ -5141,17 +5151,6 @@
       "ts": 1797948057059,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
       "tag": "Baru tayang",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "7c5585c890",
-      "type": "anime",
-      "title": "Anime baru: Kyouran Reijou Nia Liston",
-      "body": "Kyouran Reijou Nia Liston Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/1096",
-      "ts": 1797948054582,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
-      "tag": "Anime baru",
       "ep": "Episode 12"
     }
   ],
