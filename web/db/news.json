@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2bcb5e1e9",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798156236588,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0b5e55d316",
       "type": "anime",
       "title": "Anime baru: Ayane-chan High Kick!",
@@ -5126,17 +5136,6 @@
       "href": "/drama/detail/s3.movie-prahaar-the-untold-story-of-ujjwal-nikam-2026-webdl",
       "ts": 1798020643089,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796976152-8320-MV5BODc2MTM1YjgtZjIyOC00ZTA2LWJmMTUtOGJiMzQwNGUzMjZkXkEyXkFqcGc@._V1_QL75_UY562_CR360380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "1b138b9133",
-      "type": "drama",
-      "title": "Drama baru: Movie I Play Rocky (2026) WEBDL",
-      "body": "Movie I Play Rocky (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-i-play-rocky-2026-webdl",
-      "ts": 1798020641140,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797340731-5264-MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
