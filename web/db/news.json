@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b2700b721",
+      "type": "anime",
+      "title": "Anime baru: Dogul Wang",
+      "body": "Dogul Wang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dogulwang-sub-indo",
+      "ts": 1798087537355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2U0MjFjYWQyN2M4ZmU1MzYzNTg3YjYucG5n&s=TgbuBo1oW7YJM6HeUtI0jEPLc3e8kU6Q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e73f5b95f8",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5123,16 +5133,6 @@
       "href": "/anime-indo/n/yowamushi-pedal-new-generation-sub-indo",
       "ts": 1797916538100,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzA4YmQ5MWE2N2YwZGU0M2JmYzY2MGYud2VicA&s=z9tN97K6gk6QWQKURRZ_50u41Oz-zigP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a7fb88364",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam Unicorn RE: 0096",
-      "body": "Kidou Senshi Gundam Unicorn RE: 0096 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-unicorn-re-0096-sub-indo",
-      "ts": 1797916238274,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmJhM2E3OTQzM2YwNTM1ZjQwODM1NTQud2VicA&s=A_7Csya_gMrMI1i-vHegW-qiJgobgrCU",
       "tag": "Anime baru"
     }
   ],
