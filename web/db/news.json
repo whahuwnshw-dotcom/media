@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1005172a11",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798086641929,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "4344930ad1",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5119,16 +5130,6 @@
       "href": "/anime-indo/n/nurarihy0n-no-mago-sub-indo",
       "ts": 1797914441727,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDU0NGE0NmFhZmM4YmM2ZjJlMjczNzguanBn&s=wEDIm3nHB1OMAR9pZiVqYTKH6eaO0rh-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8bc90de9c5",
-      "type": "anime",
-      "title": "Anime baru: Toradora!",
-      "body": "Toradora! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toradora-sub-indo",
-      "ts": 1797914439919,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDlmNWVhMzUyYzA5NGU0ODA3YjQ4OWUuanBn&s=pMQEh0DaCITFcm58-2y6-LdeONCcLA7u",
       "tag": "Anime baru"
     }
   ],
