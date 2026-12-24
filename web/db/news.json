@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "36162a31ec",
+      "type": "drama",
+      "title": "Drama baru: Ditemukan oleh anak raja alfa",
+      "body": "Ditemukan oleh anak raja alfa Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719182934989968402",
+      "ts": 1798099535203,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=28c617b6&x-expires=1798185600&x-signature=7I88ydLyeR%2Bnrr1M5P5GuMAdq%2Fk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "91dda1606d",
       "type": "anime",
       "title": "Anime baru: Yowa Yowa Sensei",
@@ -5151,16 +5162,6 @@
       "body": "Wind a Breath of Heart sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/wind-a-breath-of-heart-bd-sub-indo",
       "ts": 1797933042524,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1cdb68ef3f",
-      "type": "anime",
-      "title": "Anime baru: Noragami",
-      "body": "Noragami sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/noragami-sub-indo",
-      "ts": 1797933040618,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODM5NzQyMzkwOTM5MTNmZTc0NGE2ZGYuanBn&s=dK_XuPa5o9gP-hGNk-0D5MsuWvBMR5y5",
       "tag": "Anime baru"
     }
   ],
