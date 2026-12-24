@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "658fb65001",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798086939629,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "6aa0929a66",
       "type": "anime",
       "title": "Anime baru: Zhen Dao Ge 3",
@@ -5121,16 +5132,6 @@
       "href": "/anime-indo/n/tegami-bachi-reverse-sub-indo",
       "ts": 1797915335652,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTE0YzI2N2Q3YmJhZmMyMjNmZWRiYzAud2VicA&s=t9qkdaemgpPQPiuS-rkmgSMg9D4wC8W3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f3c2eb1bf4",
-      "type": "anime",
-      "title": "Anime baru: GIANT KILLING",
-      "body": "GIANT KILLING sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/giant-killing-sub-indo",
-      "ts": 1797915041647,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDk3ZDAzNjJjODE3Yjc0MzZiYzhkMDMuanBn&s=XBMZaf2i0r89ogZB2DIDfO698eX03o-B",
       "tag": "Anime baru"
     }
   ],
