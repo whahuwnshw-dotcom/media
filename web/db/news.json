@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fec93d0058",
+      "type": "anime",
+      "title": "Anime baru: Sora wa Akai Kawa no Hotori",
+      "body": "Sora wa Akai Kawa no Hotori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sora-wa-akai-kawa-no-hotori-sub-indo",
+      "ts": 1798119049341,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTkwMDNiMzVjZjAzYWEyNjQ0Y2I0MjYuanBn&s=Jy3de8yU3HPEalCtNsUuU60aDIbPUgBk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce1b317c7d",
       "type": "anime",
       "title": "Anime baru: Hanazakari no Kimitachi e",
@@ -5149,16 +5159,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797945862-4628-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "76fb80a832",
-      "type": "anime",
-      "title": "Anime baru: Teekyuu 3",
-      "body": "Teekyuu 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/teekyuu-3-sub-indo",
-      "ts": 1797945938199,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWY3MTQyMTA2ZmY3YjBjYjIzYzg4MGMuanBn&s=oacHuud1BYjVCp23Ho1fRX-bP1_H8A5J",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
