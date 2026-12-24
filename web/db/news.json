@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd18ce82c7",
+      "type": "anime",
+      "title": "Anime baru: Zanting! Zhi Xu Chongzu",
+      "body": "Zanting! Zhi Xu Chongzu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zanting-zhi-xu-chongzu-ona-sub-indo",
+      "ts": 1798154438022,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTJkMmU4Mjg3NTQ2ODU0ODc4NmRhNmIud2VicA&s=z1cTf89GdC6nE6bPEK_RBhg2Z7PNH-wE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d2e1ceafa2",
       "type": "anime",
       "title": "Anime baru: Temple Specials",
@@ -5133,16 +5143,6 @@
       "href": "/komik/the-strongest-player-with-one-year-left-to-live",
       "ts": 1798012535536,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjY2Ny9lNzVlOGYyNC1kN2UzLTQwOTItYTY1MS0yNGM3NWY0ZjMyZGEva29taWstdGhlLXN0cm9uZ2VzdC1wbGF5ZXItd2l0aC1vbmUteWVhci1sZWZ0LXRvLWxpdmUtMjI2eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "a2f0301974",
-      "type": "komik",
-      "title": "Komik baru: 9th Class Sword Master",
-      "body": "9th Class Sword Master sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/9th-class-sword-master",
-      "ts": 1798012243137,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDUvS29taWstOXRoLUNsYXNzLVN3b3JkLU1hc3Rlci0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
