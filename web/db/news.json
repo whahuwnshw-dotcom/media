@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "95f9e62e9e",
+      "type": "anime",
+      "title": "Anime baru: Yume Senshi Wingman",
+      "body": "Yume Senshi Wingman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yume-senshi-wingman-sub-indo",
+      "ts": 1798138849183,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjc3YmVjNWJhZjg2MzcxNjFhM2M1NTcud2VicA&s=pgHT5VguLBV1YU3rv7jSjrX9icfUjDI6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ba191073c5",
       "type": "anime",
       "title": "Anime baru: Bad Girl",
@@ -5143,16 +5153,6 @@
       "href": "/anime/little-shark-s-day-out-season-2-dqxhjb",
       "ts": 1797967535649,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDI2OS1mVFI0aXlWalRIaUMucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e2eb9a85df",
-      "type": "anime",
-      "title": "Anime baru: JoJo no Kimyou na Bouken",
-      "body": "JoJo no Kimyou na Bouken sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jojo-no-kimyou-na-bouken-sub-indo",
-      "ts": 1797966938372,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWEzMjc5MDEzNmIyZWU0OTc3NDljMGEuanBn&s=Sac41MNwoc0LXgGAi-2wJ9j0Dhlb0qHS",
       "tag": "Anime baru"
     }
   ],
