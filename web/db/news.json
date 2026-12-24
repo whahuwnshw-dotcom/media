@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd7346ffee",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798141237540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c623eeaa7b",
       "type": "anime",
       "title": "Anime baru: High School! Kimengumi (2026)",
@@ -5146,16 +5156,6 @@
       "href": "/komik/383146-the-shepherd-wizard",
       "ts": 1797976539029,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstVGhlLVNoZXBoZXJkLVdpemFyZC0yMzZ4MzA3LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3ec02c18c7",
-      "type": "komik",
-      "title": "Komik baru: The Terminally Ill Baby Healer Doesn't Hide Her Genius",
-      "body": "The Terminally Ill Baby Healer Doesn't Hide Her Genius sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-terminally-ill-baby-healer-doesnt-hide-her-genius",
-      "ts": 1797976537263,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstVGhlLVRlcm1pbmFsbHktSWxsLUJhYnktRG9lc250LUhpZGUtdGhlLUZhY3QtVGhhdC1TaGVzLWEtR2VuaXVzLTIxNngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
