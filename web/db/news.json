@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1ea851b422",
+      "type": "anime",
+      "title": "Anime baru: SYNDUALITY Noir",
+      "body": "SYNDUALITY Noir sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/synduality-noir-sub-indo",
+      "ts": 1798080636781,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIyMzFmZTc3ZDM1MDJlOTU4ODIyY2UuanBn&s=pJyT_paw3V8nPFM960VnjdDnadA8BDdv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8945a8eed1",
       "type": "anime",
       "title": "Anime baru: Onmyo Kaiten Re:verse",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/toaru-majutsu-no-index-season-2-sub-indo-2",
       "ts": 1797908450441,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTVjM2JhMzE5MDkwZmU5ZmViYzYzNDUuanBn&s=A-ctdPnaD_UpApcrTbxWlDFF0ONkLaq6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d72a573877",
-      "type": "anime",
-      "title": "Anime baru: Shouwa Ahozoushi Akanuke Ichiban!",
-      "body": "Shouwa Ahozoushi Akanuke Ichiban! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shouwa-ahozoushi-akanuke-ichiban-sub-indo",
-      "ts": 1797908448428,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ5ZTMzMzQwMTc2MzYwNDRmZDI4ZTUud2VicA&s=WsQ766HQK8hjt0gc25FVOYfYEx3Hztb8",
       "tag": "Anime baru"
     }
   ],
