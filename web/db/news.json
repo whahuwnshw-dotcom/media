@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f2c1749d0a",
+      "type": "anime",
+      "title": "Anime baru: Yu Ling Shi",
+      "body": "Yu Ling Shi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-ling-shi-ona-sub-indo",
+      "ts": 1798106446607,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjYwZmJlMjA0MDg1ZjQzMDQ3N2RlNWMud2VicA&s=AExRb8pJ-GUELGIpidRx5F9ce8ByD8rM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ebf776ae3",
       "type": "anime",
       "title": "Anime baru: Mata Korosarete Shimatta no desu ne, Tantei-sama",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/mousou-dairinin-sub-indo",
       "ts": 1797940535738,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjNjNGM4NzkzODVlY2EwMDE4NmZkY2MucG5n&s=dYCjECUDQ4SV8N8LOzOmw3PgJjjvoeb6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3b836e40c3",
-      "type": "anime",
-      "title": "Anime baru: Soredemo Sekai wa Utsukushii",
-      "body": "Soredemo Sekai wa Utsukushii sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soredemo-sekai-wa-utsukushii-sub-indo",
-      "ts": 1797939938219,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDA0YmVmZTA3YTc3NGNkMzY4NDEyMDEuanBn&s=xbnHrX8YX7EOoCBICL5ihG3pOzjtv1_7",
       "tag": "Anime baru"
     }
   ],
