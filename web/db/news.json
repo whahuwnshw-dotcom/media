@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d0b0bb36d1",
+      "type": "anime",
+      "title": "Anime baru: Osomatsu-san 4th Season: Sou, Shuu, Hen",
+      "body": "Osomatsu-san 4th Season: Sou, Shuu, Hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/osomatsu-san-season-4-sou-shuu-hen-sub-indo",
+      "ts": 1798149649935,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTYwNDJkMGUxY2RmMzM4ZjJiNmU4NDMud2VicA&s=PQHi4MkZ8vnIqsTtG7rLMrJS-yJLNa7c",
+      "tag": "Anime baru"
+    },
+    {
       "id": "930c89f04a",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5141,16 +5151,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "4db16be287",
-      "type": "anime",
-      "title": "Anime baru: Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?: Onsen Manyuuki",
-      "body": "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?: Onsen Manyuuki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mondaiji-tachi-ga-isekai-kara-kuru-sou-desu-yo-onsen-manyuuki-sub-indo",
-      "ts": 1798007448051,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjAwZWNiMTdjZDllYTM5ODY0YjJlZDQucG5n&s=zHj1fAqGoAjDDDQCMR2gwvh7wL-1lctD",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
