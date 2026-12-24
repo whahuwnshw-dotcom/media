@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2063443a03",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 6 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1798084240682,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 6"
+    },
+    {
       "id": "320516b2eb",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5106,16 +5117,6 @@
       "href": "/anime-indo/n/ginga-kikoutai-majestic-prince-sub-indo",
       "ts": 1797910838371,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzhhNzZlYjNiYzY5OTdjMjFlNDRlOGIud2VicA&s=Sb4VVwq1woDZwxN5l6E8HmWRamEl7Adr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f023fed4e0",
-      "type": "anime",
-      "title": "Anime baru: Kimi ni Todoke",
-      "body": "Kimi ni Todoke sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-ni-todoke-sub-indo",
-      "ts": 1797910535710,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTZjMTlhZDVhY2IxNGE1YzBhMjBiYWIuanBn&s=pLYgVrWrZSJMVk_OaEdfsWiShr21Upu0",
       "tag": "Anime baru"
     }
   ],
