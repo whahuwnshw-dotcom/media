@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2406ed597c",
+      "type": "anime",
+      "title": "Anime baru: Lian Qi Shiwan Nian",
+      "body": "Lian Qi Shiwan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lian-qi-shiwan-nian-ona-sub-indo",
+      "ts": 1798143940148,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmQxMWFmYzQ4NzVmM2MwMGY5NjUyZTcud2VicA&s=NpS00Z_Ha6Al5JgyPQvYFn0a_ZTdL3gj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7091b386b9",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5148,17 +5158,6 @@
       "ts": 1797984047646,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2ZkYjFjNThkNjUwZmY3MTUxZTQ0MzQuanBn&s=5Qe0RC5rSMDN98YTEUhwRgF2hASR-Zyt",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9f0e4fa590",
-      "type": "anime",
-      "title": "Anime baru: DARK MACHINE THE ANIMATION",
-      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2788",
-      "ts": 1797983141796,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
