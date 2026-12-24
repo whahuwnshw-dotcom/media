@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ce12b725e1",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798129249027,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7ad1db359",
       "type": "anime",
       "title": "Anime baru: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
@@ -5132,16 +5142,6 @@
       "href": "/anime-indo/n/sword-art-online-alicization-war-of-underworld-sub-indo",
       "ts": 1797958245363,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzkzZGY4MmE5ZjhlMzI5Njk2MTgyYTMuanBn&s=ZQOj6Xqacpc4JL9rm9uKw1RR1jLz4nuY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "af1b48294b",
-      "type": "anime",
-      "title": "Anime baru: Princess Principal",
-      "body": "Princess Principal sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/principal-princess-sub-indo",
-      "ts": 1797958243299,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTY2Mjg1NzdmOTI2NzJkN2JlZGQ5YTQuanBn&s=eOwfy7qUBbMtDZJdTwOgqHiIp1gUUJTH",
       "tag": "Anime baru"
     }
   ],
