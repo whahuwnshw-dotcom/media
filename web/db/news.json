@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "167c2a2054",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798088445359,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "ebce5f9632",
       "type": "drama",
       "title": "Drama baru: Maxton Hall – The World Between Us Season 3 Episode 6",
@@ -5131,16 +5142,6 @@
       "ts": 1797917442533,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstUmViaXJ0aC1Nb25hcmNoLW9mLXRoZS1EZWFkLTIzNngzMDYuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "14451749a6",
-      "type": "anime",
-      "title": "Anime baru: Majin Tantei Nougami Neuro",
-      "body": "Majin Tantei Nougami Neuro sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/majin-tantei-nougami-neuro-sub-indo",
-      "ts": 1797917140873,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjhhM2QyYzFkZjg1ODJiN2Y1NTgyOTEud2VicA&s=Xn8fiuzvmfQy6OUmktTnDwpvY7SI3M-7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
