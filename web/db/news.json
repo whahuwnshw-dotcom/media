@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a215f27522",
+      "type": "anime",
+      "title": "Anime baru: Ao Ashi Season 2",
+      "body": "Ao Ashi Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
+      "ts": 1798126249844,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjM1Y2Q4OGFlZGJhZDQ2ZTkyMzdhZWIuanBn&s=5VQkSaNQeiCoPNYUZsQ6tIc9rfpfnAcg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a2ed294d33",
       "type": "anime",
       "title": "Anime baru: Ganbare! Nakamura-kun!!",
@@ -5133,17 +5143,6 @@
       "ts": 1797955536008,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDNlOWExMzk5YWYyOTE4MmM0OTA2NGMuanBn&s=qYrdimey9XKxz3laNntJO8_dnMaKctkP",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3ff8658300",
-      "type": "drama",
-      "title": "Drama baru: Crash Season 2 Episode 12 END",
-      "body": "Crash Season 2 Episode 12 END Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.crash-season-2",
-      "ts": 1797955255482,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841932-8858-5Qvk00_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
