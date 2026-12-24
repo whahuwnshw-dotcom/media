@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0746e4c6ba",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 7 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798081537722,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 7"
+    },
+    {
       "id": "2b0e14759f",
       "type": "anime",
       "title": "Anime baru: Mizu Zokusei no Mahou Tsukai",
@@ -5101,17 +5112,6 @@
       "ts": 1797909045533,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OGZlMTBjMmMyODExNDNhYmI2ZTBhNDgud2VicA&s=w2xbWejj8ckNcwMB1ki5i8FuMUT5ge8O",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f12319a8de",
-      "type": "donghua",
-      "title": "Donghua baru: Lord of the Ancient God Grave Episode 511 Subtitle Indonesia",
-      "body": "Lord of the Ancient God Grave Episode 511 Subtitle Indonesia Episode 511 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/lord-of-the-ancient-god-grave-episode-511-subtitle-indonesia",
-      "ts": 1797909043788,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
-      "tag": "Donghua",
-      "ep": "Episode 511"
     }
   ],
   "seen": {
