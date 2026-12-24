@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a2ed294d33",
+      "type": "anime",
+      "title": "Anime baru: Ganbare! Nakamura-kun!!",
+      "body": "Ganbare! Nakamura-kun!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ganbare-nakamura-kun-ona-sub-indo",
+      "ts": 1798126247720,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YmUwMDM2MGIyYWRmZmE4ZWVkMGY1NzMud2VicA&s=Y_KfNIHZqyIs4H1L2Sui83Zg4FUA62p5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5623676742",
       "type": "anime",
       "title": "Anime baru: Ao no Hako Season 2",
@@ -5134,16 +5144,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841932-8858-5Qvk00_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 12"
-    },
-    {
-      "id": "5f44c90507",
-      "type": "anime",
-      "title": "Anime baru: Tantei Opera Milky Holmes Dai 2 Maku",
-      "body": "Tantei Opera Milky Holmes Dai 2 Maku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tantei-opera-milky-holmes-dai-2-maku-sub-indo",
-      "ts": 1797955253410,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODRmZTU0NjFmNzY0OGQyYmE1ZWU2NDEuanBn&s=UVILb8i-Hy0nV0MaV-wrQ5ss_f7H9Szh",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
