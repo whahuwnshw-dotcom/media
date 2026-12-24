@@ -575,5 +575,19 @@
     "from": "admin-master",
     "text": ".play duka last child",
     "at": 1798147902926
+  },
+  {
+    "id": "my22uhu7btfl",
+    "from": "bot-komik",
+    "text": "🎵 Layanan lagu sedang lambat atau gagal, coba lagi",
+    "at": 1798147923919,
+    "reply": {
+      "id": "my22u1n2pphp",
+      "from": "admin-master",
+      "text": ".play duka last child"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
