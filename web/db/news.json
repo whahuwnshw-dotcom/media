@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9eeb40c1e8",
+      "type": "anime",
+      "title": "Anime baru: Kaiju Ditan Mai Dali",
+      "body": "Kaiju Ditan Mai Dali sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaiju-ditan-mai-dali-ona-sub-indo",
+      "ts": 1798151735128,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzFjOWU5NTQ2NzgzOTNkMTAyNDk0N2Eud2VicA&s=4uKfUF2lBRrzgP7a9bqJ0KnuBpXp0Bhl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a4d7336ec",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5140,16 +5150,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793346156-2290-MV5BZDI2NjUzOWEtN2VhZS00YzE5LTk4YWMtZDJmZmY5N2RiYzM3XkEyXkFqcGc@._V1_QL75_UY562_CR2320380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "c57a3d1169",
-      "type": "komik",
-      "title": "Komik baru: Watashi de Doutei Suteta Kuse ni",
-      "body": "Watashi de Doutei Suteta Kuse ni sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/watashi-de-doutei-suteta-kuse-ni",
-      "ts": 1798008343031,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ0ODc0NS9kNWIzOWE4YS1lY2Y4LTQxMDItYTNjOC04Y2JmZTUxNjY5MzUva29taWstd2F0YXNoaS1kZS1kb3V0ZWktc3V0ZXRhLWt1c2UtbmktMjM2eDE2OC5qcGc",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
