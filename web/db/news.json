@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "547ba564b2",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 21 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798094440660,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 21"
+    },
+    {
       "id": "3d659f8739",
       "type": "anime",
       "title": "Anime baru: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3",
@@ -5150,16 +5161,6 @@
       "href": "/anime-indo/n/a-day-before-us-season-2-sub-indo",
       "ts": 1797930046236,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzJmNGNiNDM0ZjljN2M2MGQ4NjQ5ZWMuanBn&s=gQ8EYnxGed3Q17SPr5cvjgLTTAXdyBJP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "848ff65dcd",
-      "type": "anime",
-      "title": "Anime baru: Poputepipikku",
-      "body": "Poputepipikku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/poputepipikku-sub-indo",
-      "ts": 1797929735705,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjFlYjRiYzI1MjQ0Yzk0MmNiZDU3MDgud2VicA&s=GzMjpejzqEG93yDTW8GL1ICDcAGW58fJ",
       "tag": "Anime baru"
     }
   ],
