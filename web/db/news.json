@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "556e317723",
+      "type": "anime",
+      "title": "Anime baru: Koukaku Kidoutai: THE GHOST IN THE SHELL",
+      "body": "Koukaku Kidoutai: THE GHOST IN THE SHELL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koukaku-kidoutai-the-ghost-in-the-shell-sub-indo",
+      "ts": 1798101043936,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjAzYWZhZWM0YjIwNWEzOGY5YTZkOTMud2VicA&s=GqoNwoCY3Gl5LafghB3rqi_OoUpEk5W2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ec4a8e0ded",
       "type": "anime",
       "title": "Anime baru: Sayonara Lara",
@@ -5152,17 +5162,6 @@
       "ts": 1797934840315,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDcxYzI5MmNjYWEzOTE5NDI2ZjY2ZWIucG5n&s=zMuK6xHaS7qRFzWhRkMkh7E-uYgl8vFn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ad2294c220",
-      "type": "drama",
-      "title": "Drama baru: Movie Ramayana: Rise of a Legend (2026) EXTENDED WEBDL",
-      "body": "Movie Ramayana: Rise of a Legend (2026) EXTENDED WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-ramayana-rise-of-a-legend-2026-extended-webdl",
-      "ts": 1797934247858,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797490303-4116-MV5BMzljMTFkYTktMjQ0MC00NjFhLWFmOTEtOTMyZmVhNTBmYTMzXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
