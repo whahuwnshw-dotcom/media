@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0adfe70de4",
+      "type": "anime",
+      "title": "Anime baru: Kami wa Game ni Ueteiru.",
+      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
+      "ts": 1798146938275,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c55c8ed0c5",
       "type": "anime",
       "title": "Anime baru: Evangelion: Housou 30 Shuunen Kinen Tokubetsu Kougyou",
@@ -5143,16 +5153,6 @@
       "href": "/anime-indo/n/shingeki-no-kyojin-ova-sub-indo-1",
       "ts": 1797993937403,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWMzMzIyOWI5OWViNDM5NzYxMDViNzMuanBn&s=C9yzRuPb4JOHPtZ9iCTBaR8WbawaA0XK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ccb26976e1",
-      "type": "anime",
-      "title": "Anime baru: Hi Score Girl: EXTRA STAGE",
-      "body": "Hi Score Girl: EXTRA STAGE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/high-score-girl-extra-stage-sub-indo",
-      "ts": 1797993337517,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjZhYzFmYTMxMjE1MjliMjAyZjAxYWEuanBn&s=UbI-7HTbNyQaK3uSZto72byh73IdwtfP",
       "tag": "Anime baru"
     }
   ],
