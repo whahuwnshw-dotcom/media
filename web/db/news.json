@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c02858e0cb",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798137937890,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb4bfb94ac",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5144,16 +5154,6 @@
       "ts": 1797965735703,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2ZjYmNjOGFjNDcxNGExNzU5ZWRlN2JmNDBmMDUwNzUuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "1835e9b7f0",
-      "type": "anime",
-      "title": "Anime baru: Little Busters! EX",
-      "body": "Little Busters! EX sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/little-busters-ex-sub-indo",
-      "ts": 1797965438832,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzhlNjFkMjhhYWEzYjMzZGQyOWQwOTEuanBn&s=ps1wt6XVJp-ZkAp0DC20WGzIQWLiOLU9",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
