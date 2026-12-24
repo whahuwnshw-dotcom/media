@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cca7a7bdb7",
+      "type": "anime",
+      "title": "Baru tayang: Tetsuryou! Meet with Tetsudou Musume",
+      "body": "Tetsuryou! Meet with Tetsudou Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6629",
+      "ts": 1798131336704,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzE5MTc3MjA0MjVhNmZlMDNkMjExOGYzYmEyMjQ3MDQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "8ae435a6c0",
       "type": "anime",
       "title": "Anime baru: Xian Wang de Richang Shenghuo 5",
@@ -5134,16 +5144,6 @@
       "body": "\"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to Nazeka Taizainin ni Natteita node, Inkyo Suru Koto ni Shimasu. demo, Ketsubutsu-tachi ga Atsumattekuru ndesu kedo",
       "href": "/komik/ato-de-oitsuku-kara-saki-ni-ike-to-itte-dungeon-ni-nokori-gonen-outo-ni-modoru-to-nazeka-taizainin-ni-natteita-node-inkyo-suru-koto-ni-shimasu-demo-ketsubutsu-tachi-ga-atsumattekuru-ndesu-kedo",
       "ts": 1797959750334,
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "42d58577f2",
-      "type": "komik",
-      "title": "Komik baru: ATM Ojisan: Isekai de Mote-ki ga Tomaranai!",
-      "body": "ATM Ojisan: Isekai de Mote-ki ga Tomaranai! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
-      "ts": 1797959748353,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzgzMS9jZWRmY2Y0Zi0wNzQ3LTRlZjgtYmE5OS1mNWNiNTQzMjljY2Uva29taWstYXRtLW9qaXNhbi1pc2VrYWktZGUtbW90ZS1raS1nYS10b21hcmFuYWktMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
