@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc152c57b7",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798155493734,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7e7772bab9",
       "type": "anime",
       "title": "Anime baru: Xian Di Guilai",
@@ -5130,17 +5140,6 @@
       "ts": 1798018543052,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmYxNGJlZGU1MzJjOWM5MDU2MDQxNDIuanBn&s=dCwZ62Bo5mkIsOf5hiB5yMlR8SIkaDlJ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "103a0346fd",
-      "type": "drama",
-      "title": "Drama baru: Ibu tunggal untuk miliarder buta",
-      "body": "Ibu tunggal untuk miliarder buta Episode 62 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7714320293950608402",
-      "ts": 1798016450108,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/50a2b348e6f74223b405db60c0121893~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d28e46ac&x-expires=1798102800&x-signature=ZrGeLdYktDy8lrzxXH12OTkR3Go%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 62"
     }
   ],
   "seen": {
