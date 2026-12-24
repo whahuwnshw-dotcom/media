@@ -606,5 +606,30 @@
     "from": "admin-master",
     "text": ".play lemon three",
     "at": 1798148940618
+  },
+  {
+    "id": "my23gknzbek4",
+    "from": "bot-komik",
+    "text": "🎵 lemon three",
+    "at": 1798148954015,
+    "reply": {
+      "id": "my23gabuvwqb",
+      "from": "admin-master",
+      "text": ".play lemon three"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "a4294c5e3f4a",
+      "q": "lemon three",
+      "title": "Fools Garden - Lemon Tree (Official HD Video)",
+      "artist": "Fools Garden",
+      "duration": "3:12",
+      "views": "98,877,272 views",
+      "published": "9y ago",
+      "cover": "https://i.ytimg.com/vi/wCQfkEkePx8/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuALzGA==&rs=AOn4CLDan8our9_GYbFRpHrEnnb7YkUH8w",
+      "url": "https://www.youtube.com/watch?v=wCQfkEkePx8"
+    }
   }
 ]
