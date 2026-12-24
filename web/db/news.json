@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "48eb194e55",
+      "type": "anime",
+      "title": "Anime baru: Chaofan Jinhua",
+      "body": "Chaofan Jinhua sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chaofan-jinhua-ona-sub-indo",
+      "ts": 1798146940046,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmJlNDI0NjU1NTE2ZDkzNTk1MjQ1MDMud2VicA&s=7TT9-WCJ6YAQtdkJro8tG_y4LjIWpvdA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0adfe70de4",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5143,16 +5153,6 @@
       "href": "/anime/the-guardian-of-daxia-v6vj23",
       "ts": 1797995440440,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18ee923789",
-      "type": "anime",
-      "title": "Anime baru: Shingeki no Kyojin OVA",
-      "body": "Shingeki no Kyojin OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shingeki-no-kyojin-ova-sub-indo-1",
-      "ts": 1797993937403,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWMzMzIyOWI5OWViNDM5NzYxMDViNzMuanBn&s=C9yzRuPb4JOHPtZ9iCTBaR8WbawaA0XK",
       "tag": "Anime baru"
     }
   ],
