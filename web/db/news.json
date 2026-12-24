@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ea23d5e93",
+      "type": "anime",
+      "title": "Anime baru: WanDance",
+      "body": "WanDance sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wandance-sub-indo",
+      "ts": 1798134342284,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDZiMTYxMTkzNjIxZjEzMGRlOTExYWEuanBn&s=Xz8GeD_v6lnKUG_A1CZegvYRRFbyYmcQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a474c2b246",
       "type": "anime",
       "title": "Anime baru: Uchuu Densetsu Ulysses 31",
@@ -5140,16 +5150,6 @@
       "href": "/komik/445588-s-class-hunter-heals-with-monsters",
       "ts": 1797961540253,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDcvS29taWstUy1DbGFzcy1IdW50ZXItSGVhbHMtd2l0aC1Nb25zdGVycy0yMjJ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "1fcf7f09b8",
-      "type": "komik",
-      "title": "Komik baru: Serim's Golden Rule",
-      "body": "Serim's Golden Rule sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/serims-golden-rule",
-      "ts": 1797961538332,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU2VyaW1zLUdvbGRlbi1SdWxlLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
