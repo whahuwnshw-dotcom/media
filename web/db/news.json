@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "046eef965c",
+      "type": "anime",
+      "title": "Anime baru: 0-saiji Start Dash Monogatari",
+      "body": "0-saiji Start Dash Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/0-saiji-start-dash-monogatari-sub-indo",
+      "ts": 1798119338087,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NWQwNTMwYWQwMmVhNWJmYjk4YzNlMjMuanBn&s=b3h7CXR8zjZc-hXeXIyBhwQv4-CBnB0c",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c1f3ac27c8",
       "type": "anime",
       "title": "Anime baru: Sasaki to Pii-chan Season 2",
@@ -5147,17 +5157,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788454682-3907-73AWkL_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 39"
-    },
-    {
-      "id": "c4073d94e1",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 11",
-      "body": "True Love in Disguise Episode 11 Episode 11 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1797945942188,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
