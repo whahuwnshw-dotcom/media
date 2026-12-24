@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8b07e1eb33",
+      "type": "anime",
+      "title": "Anime baru: #Zombie Sagashitemasu",
+      "body": "#Zombie Sagashitemasu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zombie-sagashitemasu-sub-indo",
+      "ts": 1798128046259,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNmYyMTU5YmJlNWM4MTIzOTYyYjgyMzQuanBn&s=P0VRyFrrTtrS2HulCeWV-tJz8SdxJ4ih",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19d771137a",
       "type": "anime",
       "title": "Baru tayang: Koori no Jouheki 2nd Season",
@@ -5133,16 +5143,6 @@
       "href": "/anime-indo/n/paradise-kiss-sub-indo",
       "ts": 1797957045614,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWUzNDQ2MWRjZDNjNTliZDAwOWRjNzMucG5n&s=8GoUZG-hA1K80FF6kA9KmIQMpnfctEXW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8d42d17df7",
-      "type": "anime",
-      "title": "Anime baru: Tasogare Otome x Amnesia",
-      "body": "Tasogare Otome x Amnesia sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tasogare-otome-x-amnesia-sub-indo",
-      "ts": 1797956742016,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2QxMzQ5YjcxNjc3YzEwY2VlYmYzOWIuanBn&s=Sc6Y3zCroX9bGt8qO-wQuBBz22nYmxwT",
       "tag": "Anime baru"
     }
   ],
