@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c5dc442e2c",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798081844989,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "63a13b0b40",
       "type": "anime",
       "title": "Anime baru: Tensei Kizoku, Kantei Skill de Nariagaru Season 2",
@@ -5101,16 +5112,6 @@
       "href": "/anime-indo/n/yowamushi-pedal-grande-road-sub-indo",
       "ts": 1797909938297,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmU0NzA5MzcyMDYxYWRkYmU1ODFlN2Iud2VicA&s=X_cqqxuzG5jvq51EmT9zMEYG9Dd_pS2B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "955a82e8d7",
-      "type": "anime",
-      "title": "Anime baru: Yuru Yuri♪♪",
-      "body": "Yuru Yuri♪♪ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuru-yuri-season-2-sub-indo",
-      "ts": 1797909638315,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTFlM2I1NjgxOTVhOGI2YzFlMTJhNTMuanBn&s=wC5PxT9DVkpj49WOQVQ7IjU8GWZDLAGJ",
       "tag": "Anime baru"
     }
   ],
