@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bf7a3945d4",
+      "type": "anime",
+      "title": "Anime baru: Ichijouma Mankitsu-gurashi!",
+      "body": "Ichijouma Mankitsu-gurashi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ichijouma-mankitsugurashi-sub-indo",
+      "ts": 1798105838261,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZWViMGUyMDAzNzlkYjg3MzIxMjE4YTEuanBn&s=a-YOMxNGQ-XjfEV9BzzpJ8-bz40xyhz0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "26b3140638",
       "type": "anime",
       "title": "Anime baru: Tongari Boushi no Atelier",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/nejimaki-seirei-senki-tenkyou-no-alderamin-sub-indo",
       "ts": 1797939641813,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTExOWVhNDA3YmZmNmUwNmIzMjQ1OWIuanBn&s=WpFtmjYZWP0-NSCJwIPfKenHe3jylXx1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1b1612c336",
-      "type": "anime",
-      "title": "Anime baru: Minami-ke: Tadaima",
-      "body": "Minami-ke: Tadaima sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minami-ke-tadaima-sub-indo",
-      "ts": 1797939640029,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2NjYmY3ZmY5NWM4YTBlNGY2ZDg4ZTQuanBn&s=LaHBlw41C5L94oMus5UXkj4FizzL1d_P",
       "tag": "Anime baru"
     }
   ],
