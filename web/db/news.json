@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1d7998aac0",
+      "type": "anime",
+      "title": "Anime baru: Koala Enikki",
+      "body": "Koala Enikki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koala-enikki-ona-sub-indo",
+      "ts": 1798099247428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOTE1Y2FiOGVhZDE3MzVhNTM2NzkyYjAud2VicA&s=FoSKm9FsXbb8po-NYA-By5r86Y5-P93C",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f845912c9e",
       "type": "anime",
       "title": "Anime baru: BLACK TORCH",
@@ -5152,17 +5162,6 @@
       "ts": 1797932440304,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDlmNDk4NjllNmE1N2M3MTgzNmMxNmIuanBn&s=q6kIHAtDRzTVmqnz7aj42QcZYWC8t1oq",
       "tag": "Anime baru"
-    },
-    {
-      "id": "408878bb44",
-      "type": "drama",
-      "title": "Drama baru: Movie Spider-Man: Brand New Day (2026) EXTENDED WEBDL",
-      "body": "Movie Spider-Man: Brand New Day (2026) EXTENDED WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-spider-man-brand-new-day-2026-extended-webdl",
-      "ts": 1797932137774,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789054457-5606-MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
