@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7883b22ad5",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798133137958,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c97a3790dc",
       "type": "anime",
       "title": "Anime baru: Princess-Session Orchestra",
@@ -5140,16 +5150,6 @@
       "href": "/komik/180355-trauma-center-surgeon-baek-kang-hyeok",
       "ts": 1797960947417,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvS29taWstVHJhdW1hLUNlbnRlci1TdXJnZW9uLUJhZWstS2FuZy1IeWVvay0yMjB4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f0a465d4a2",
-      "type": "komik",
-      "title": "Komik baru: The Little Sprout Who Bloomed in the Villainous Duke's Family",
-      "body": "The Little Sprout Who Bloomed in the Villainous Duke's Family sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-little-sprout-who-bloomed-in-the-villainous-dukes-family",
-      "ts": 1797960945479,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstVGhlLUJhYnktU3Byb3V0LUJsb29taW5nLWluLXRoZS1WaWxsYWlub3VzLUR1a2VzLUZhbWlseS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
