@@ -575,5 +575,30 @@
     "from": "admin-master",
     "text": ".play duka last child",
     "at": 1798147943588
+  },
+  {
+    "id": "my22uxy2by7x",
+    "from": "bot-komik",
+    "text": "🎵 duka last child",
+    "at": 1798147944794,
+    "reply": {
+      "id": "my22ux0kvkvs",
+      "from": "admin-master",
+      "text": ".play duka last child"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "80f846058bdf",
+      "q": "duka last child",
+      "title": "Last Child - Duka (Sorrow) // Last Child Studio Session",
+      "artist": "LAST CHILD",
+      "duration": "5:39",
+      "views": "17,714,178 views",
+      "published": "5y ago",
+      "cover": "https://i.ytimg.com/vi/9Rl_dxbOX6I/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLChVXsYd8SVwdOp-L99XeLg7QJM9g",
+      "url": "https://www.youtube.com/watch?v=9Rl_dxbOX6I"
+    }
   }
 ]
