@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e15e3376c6",
+      "type": "anime",
+      "title": "Anime baru: Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
+      "body": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaguya-sama-wa-kokurasetai-otona-e-no-kaidan-sub-indo",
+      "ts": 1798103738278,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQyYmIwMWY1OGYwZGI0YjVlZTIyOGMuanBn&s=E4RCDFzxt2Fh9_PjtZWyOiOeQiBzTNfn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bff161767f",
       "type": "anime",
       "title": "Anime baru: Yi Zhan Cangqiong",
@@ -5151,16 +5161,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/05/Shrouding-the-Heavens-Subtitle-Indonesia-3.webp",
       "tag": "Donghua",
       "ep": "Episode 195"
-    },
-    {
-      "id": "2a05ca9ea7",
-      "type": "anime",
-      "title": "Anime baru: Minami-ke: Okawari",
-      "body": "Minami-ke: Okawari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minami-ke-okawari-sub-indo",
-      "ts": 1797937846197,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjcwNTljM2Q1YTQ3MzQ2ZmJiMTJkMGMucG5n&s=e3Gsgs1d3FwOH5uUGgJ57WfYAVsjwjVK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
