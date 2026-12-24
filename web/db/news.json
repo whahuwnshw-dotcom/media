@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ef08e08c7",
+      "type": "anime",
+      "title": "Anime baru: Isekai Quartet 3",
+      "body": "Isekai Quartet 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/isekai-quartet-season-3-sub-indo",
+      "ts": 1798136141991,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTI4MmFjZjQ0NDg5OWQ1ZWZiZWI0ODMuanBn&s=dP6g1I5teUsy025C78FwZdcAy7VLQmUd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f8edfb160",
       "type": "anime",
       "title": "Anime baru: Quan Zhi Ming",
@@ -5143,16 +5153,6 @@
       "href": "/komik/784333-s-class-hunter-heals-with-monsters",
       "ts": 1797963041140,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDcvS29taWstUy1DbGFzcy1IdW50ZXItSGVhbHMtd2l0aC1Nb25zdGVycy0yMjJ4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "4136623d00",
-      "type": "komik",
-      "title": "Komik baru: Roguish Guard in a Medieval Fantasy",
-      "body": "Roguish Guard in a Medieval Fantasy sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/119010-roguish-guard-in-a-medieval-fantasy",
-      "ts": 1797963039137,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMyNjEzNi9hNjYxMTFjZC1mMzg4LTRlODUtOTJhYi1lZjZiYmE2OWYyZDUva29taWstcm9ndWlzaC1ndWFyZC1pbi1hLW1lZGlldmFsLWZhbnRhc3ktMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
