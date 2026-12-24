@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e6462a943",
+      "type": "anime",
+      "title": "Anime baru: Saioshi no Gikei wo Mederu Tame, Nagaikishimasu!",
+      "body": "Saioshi no Gikei wo Mederu Tame, Nagaikishimasu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saioshi-no-gikei-wo-mederu-tame-nagaikishimasu-sub-indo",
+      "ts": 1798131936585,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmM2MDkyYWJkNzc5OTQ4OWJkZWFiMjEud2VicA&s=ngx52gAPoljx424JmDpg_U_er5emRaqL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a666ef6ec",
       "type": "anime",
       "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
@@ -5139,16 +5149,6 @@
       "href": "/anime-indo/n/inuyashiki-sub-indo",
       "ts": 1797960350563,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2ZkZGQ3OGUxYzMwY2Q2ZjY0OWI2NTAuanBn&s=ZB8U_K9-8Si2o7d_cpKIq_iklXyOEXQl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed53afd71d",
-      "type": "anime",
-      "title": "Anime baru: Hourou Musuko",
-      "body": "Hourou Musuko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hourou-musuko-sub-indo",
-      "ts": 1797960348682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMWIxMGYxZDFhM2RlZTY1MDk5NjlkMTQucG5n&s=dquANTwTeR-yxyWvgqxZUA1_XOsCc8zj",
       "tag": "Anime baru"
     }
   ],
