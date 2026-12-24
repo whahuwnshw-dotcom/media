@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b92de8f34f",
+      "type": "anime",
+      "title": "Anime baru: Chii Fuyo",
+      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chii-fuyo-sub-indo",
+      "ts": 1798121135568,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b0309487f",
       "type": "anime",
       "title": "Baru tayang: FX Senshi Kurumi-chan",
@@ -5142,16 +5152,6 @@
       "href": "/anime-indo/n/tokyo-esp-sub-indo",
       "ts": 1797948050512,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjE4ZDhmMGE4ZGU0YzMxZjczN2I2OGYuanBn&s=PL7JJMJAzQ0_H5RXBuYNYmwFdXTVfb_W",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8f40341616",
-      "type": "anime",
-      "title": "Anime baru: Maoyuu Maou Yuusha",
-      "body": "Maoyuu Maou Yuusha sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/maoyuu-maou-yuusha-sub-indo",
-      "ts": 1797947735845,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDUyYTMxOTJlZmRkZDI5NmViNzUyOTEucG5n&s=ebx6Qy3In0ndIPovd_UBDk88UgvVF61E",
       "tag": "Anime baru"
     }
   ],
