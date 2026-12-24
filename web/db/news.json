@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "73d23fb94e",
+      "type": "anime",
+      "title": "Anime baru: Xian Wang de Richang Shenghuo 5",
+      "body": "Xian Wang de Richang Shenghuo 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-5-ona-sub-indo",
+      "ts": 1798132538432,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTcxMmM2YTA2YzNjZmFhN2M0YWZlYTAud2VicA&s=-a9AxMWI7QVvvBqXC-Qs4DJ1pBGMtDWb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f46e76d7e",
       "type": "anime",
       "title": "Anime baru: Fushigi Dagashiya: Zenitendou",
@@ -5140,16 +5150,6 @@
       "href": "/komik/isekai-no-binbou-nouka-ni-tensei-shita-node-renga-wo-tsukutte-shiro-wo-tateru-koto-ni-shimashita",
       "ts": 1797960654915,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzMwOTk0Mi8xOTYyNzZkMi02NDVkLTQ2OGUtYTBiNy00ZmYwNDMxZGZhODQva29taWstaXNla2FpLW5vLWJpbmJvdS1ub3VrYS1uaS10ZW5zZWktc2hpdGEtbm9kZS1yZW5nYS13by10c3VrdXR0ZS1zaGlyby13by10YXRlcnUta290by1uaS1zaGltYXNoaXRhLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "0ffe857fb3",
-      "type": "komik",
-      "title": "Komik baru: I’m Really Not The Demon God’s Lackey",
-      "body": "I’m Really Not The Demon God’s Lackey sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/im-really-not-the-demon-gods-lackey",
-      "ts": 1797960653133,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExMzc1Ni9kZTAyN2Y0Yi02MDI5LTQyZDktOWVhNS04ZWFmMTFlZDI1ZmYva29taWstaW0tcmVhbGx5LW5vdC10aGUtZGVtb24tZ29kcy1sYWNrZXktMjI3eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
