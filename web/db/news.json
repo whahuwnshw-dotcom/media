@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd35a339b1",
+      "type": "anime",
+      "title": "Anime baru: Nano List",
+      "body": "Nano List sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nano-list-ona-sub-indo",
+      "ts": 1798123539571,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZTUyMmFjMDRlMDQ4YjAxYTIzZTgxNmEud2VicA&s=pNShqaYkIiBjv6XzyfLTATul489pvORr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ea5af63d8",
       "type": "anime",
       "title": "Anime baru: Odekake Kozame Season 2",
@@ -5139,16 +5149,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305879219-xmp4415p.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "86704323f3",
-      "type": "anime",
-      "title": "Anime baru: Tenki no Ko",
-      "body": "Tenki no Ko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenki-no-ko-sub-indo",
-      "ts": 1797951648977,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjQ3NmQ1OWVlNTBiNTk1MzkyOTE3YjYucG5n&s=l9Umx_lwoBqa9VOhl_dXMCYveem1FQ1J",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
