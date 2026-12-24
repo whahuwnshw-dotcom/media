@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c1d3c2241a",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798081248304,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "6873d91ea8",
       "type": "anime",
       "title": "Anime baru: Mikadono Sanshimai wa Angai, Choroi.",
@@ -5102,17 +5113,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
       "tag": "Donghua",
       "ep": "Episode 720"
-    },
-    {
-      "id": "4d86fe0eba",
-      "type": "donghua",
-      "title": "Donghua baru: 100.000 Years of Refining Qi Episode 405 Subtitle Indonesia",
-      "body": "100.000 Years of Refining Qi Episode 405 Subtitle Indonesia Episode 405 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/100-000-years-of-refining-qi-episode-405-subtitle-indonesia",
-      "ts": 1797909040309,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/02/100.000-Years-of-Refining-Qi-1.jpg",
-      "tag": "Donghua",
-      "ep": "Episode 405"
     }
   ],
   "seen": {
