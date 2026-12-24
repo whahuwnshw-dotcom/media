@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "90f0634723",
+      "type": "komik",
+      "title": "Komik baru: The Assassin Hero’s Astra Path",
+      "body": "The Assassin Hero’s Astra Path Chapter 16 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-assassin-heros-astra-path?src=komikstation",
+      "ts": 1798127139883,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Assassin-Heros-Astra-Path-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 16"
+    },
+    {
       "id": "06c80ac7e7",
       "type": "komik",
       "title": "Komik baru: Tales of Demons and Gods",
@@ -5131,16 +5142,6 @@
       "href": "/anime-indo/n/kanata-no-astra-sub-indo",
       "ts": 1797955847742,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWIyOTc3NmZlMmFhZjIyYjY4N2ExNjUuanBn&s=1NnW-DVojUvzQuFe4JO-VlocrXcUFHei",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3f6c9134d0",
-      "type": "anime",
-      "title": "Anime baru: Kimi ni Todoke 2ND SEASON",
-      "body": "Kimi ni Todoke 2ND SEASON sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-ni-todoke-season-2-sub-indo",
-      "ts": 1797955845694,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YmVkYjNjMGEwY2E5MzAyNWRlY2FkZmYuanBn&s=ta_FBMgcm2GCmgTQS8a088CAJO9d7hZf",
       "tag": "Anime baru"
     }
   ],
