@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ae652ee1c",
+      "type": "anime",
+      "title": "Anime baru: Sabagebu! OVA SPECIAL MISSION",
+      "body": "Sabagebu! OVA SPECIAL MISSION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sabage-bu-specials-sub-indo",
+      "ts": 1798131338413,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGVjZTFlMGFmYmI0MzhiMDEwNzI0Y2EuanBn&s=Hr-BE9Fms3MLUeHCD_BDkJmfIhLOUa35",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cca7a7bdb7",
       "type": "anime",
       "title": "Baru tayang: Tetsuryou! Meet with Tetsudou Musume",
@@ -5135,15 +5145,6 @@
       "href": "/komik/i-created-an-urban-legend",
       "ts": 1797960045511,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI2MTE3OS8yMWM1ZDI1MC04MjJmLTQzMGEtYTU2MC1kMTBmOWY2ZjBhYWQva29taWstaS1jcmVhdGVkLWFuLXVyYmFuLWxlZ2VuZC0yMzZ4MzEyLmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "ca54b0fce7",
-      "type": "komik",
-      "title": "Komik baru: \"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to N",
-      "body": "\"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to Nazeka Taizainin ni Natteita node, Inkyo Suru Koto ni Shimasu. demo, Ketsubutsu-tachi ga Atsumattekuru ndesu kedo",
-      "href": "/komik/ato-de-oitsuku-kara-saki-ni-ike-to-itte-dungeon-ni-nokori-gonen-outo-ni-modoru-to-nazeka-taizainin-ni-natteita-node-inkyo-suru-koto-ni-shimasu-demo-ketsubutsu-tachi-ga-atsumattekuru-ndesu-kedo",
-      "ts": 1797959750334,
       "tag": "Komik · Server 1"
     }
   ],
