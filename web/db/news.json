@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "421a7e53c0",
+      "type": "drama",
+      "title": "Drama baru: Purple Dahlia",
+      "body": "Purple Dahlia Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.purple-dahlia",
+      "ts": 1798095339594,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "99a2ce7b71",
       "type": "anime",
       "title": "Anime baru: Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
@@ -5155,16 +5166,6 @@
       "ts": 1797930647656,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTA2NjdiMGRmM2UxNTE4ZjQyZGRiYzAud2VicA&s=9PD-6Ycc3NJYNCxuqOpkQ2hCpKo8hHTX",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1facd8e7ed",
-      "type": "anime",
-      "title": "Baru tayang: Lian Qi Shi Wan Nian",
-      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6128",
-      "ts": 1797930643761,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
