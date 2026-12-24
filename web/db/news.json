@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ce76b462c4",
+      "type": "donghua",
+      "title": "Donghua baru: Against the Gods Episode 69 Subtitle Indonesia",
+      "body": "Against the Gods Episode 69 Subtitle Indonesia Episode 69 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/against-the-gods-episode-69-subtitle-indonesia",
+      "ts": 1798077038356,
+      "thumb": "https://anichin.moe/wp-content/uploads/2026/04/Against-the-Gods-Nian-Fan-Subtitle-Indonesia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 69"
+    },
+    {
       "id": "24e62882cb",
       "type": "anime",
       "title": "Anime baru: Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
@@ -5099,16 +5110,6 @@
       "href": "/anime-indo/n/hyouka-sub-indo",
       "ts": 1797907841587,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNWU5ZTJjODJhM2RhYmEzMDA0OGNiNDguanBn&s=5BTuuc3nuGfQDDDq-zEeqid4Gz0CoqxC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f3516b5872",
-      "type": "anime",
-      "title": "Anime baru: Mushrambo",
-      "body": "Mushrambo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mushrambo-sub-indo",
-      "ts": 1797907839852,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YzAzMmExZmFhNjc2ZDE2YzE0ZWNmMmYud2VicA&s=SScddKesT0HtKZ4c5zXH8I2iECVcaos0",
       "tag": "Anime baru"
     }
   ],
