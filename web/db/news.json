@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c8280ca5ff",
+      "type": "drama",
+      "title": "Drama baru: Tristes Tropiques (2026)",
+      "body": "Tristes Tropiques (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.tristes-tropiques-2026",
+      "ts": 1798088138934,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798088052-2312-MV5BNjM2NzBkMjMtOWFiNC00OWExLTkwNDctZjMxYWQ1NmUxYTEwXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "601170d48f",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5127,16 +5138,6 @@
       "href": "/komik/deretai-kanojo-no-uraomote",
       "ts": 1797917137365,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM2NzkwMS9mNWNkYjQxMS1mNDljLTRhNjctOGQ4Mi04OGJkNTlmZjQwYTUva29taWstZGVyZXRhaS1rYW5vam8tbm8tdXJhb21vdGUtMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "8877d3b784",
-      "type": "komik",
-      "title": "Komik baru: Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Lif",
-      "body": "Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life",
-      "ts": 1797917135508,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIwNDI2OS8zODI0YTkzNC02YzYzLTQ3NDgtYTQ2Yi1iZjk5NTk5Y2M2YzIva29taWstZG9rdXNoaW4ta2l6b2t1LXdhLWlzZWthaS13by1vdWthLXN1cnUta2Vra29uLXNoaW5haS1vdG9rby1uby15dXVnYS1uYS1vaGl0b3JpLXNhbWEtbGlmZS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
