@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6828d968b7",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 17 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798089337849,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 17"
+    },
+    {
       "id": "373abe43fd",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5134,16 +5145,6 @@
       "href": "/anime-indo/n/puso-ni-comi-ona-sub-indo",
       "ts": 1797918638279,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTdjZjExMzU5MzExMDhiOWZhZDdiNGQud2VicA&s=mwcCUJNhBVBOqYg9EEdcGjZyxuoACYm5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7f0263ed9c",
-      "type": "anime",
-      "title": "Anime baru: Nazo no Kanojo X",
-      "body": "Nazo no Kanojo X sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nazo-no-kanojo-x-sub-indo",
-      "ts": 1797918038277,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDc0MGE4NTI5ZWVkMzVjZTZlN2ZjYzUud2VicA&s=VxTiNBKauqzIdK1AnIIxcg2kFYizMa8D",
       "tag": "Anime baru"
     }
   ],
