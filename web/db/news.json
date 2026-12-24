@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "97d830d7ca",
+      "type": "anime",
+      "title": "Anime baru: Sword Art Online II",
+      "body": "Sword Art Online II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sword-art-online-ii-sub-indo",
+      "ts": 1798104039891,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjNkNjM0MTYwYmMwZTVhYjVlZGFiYjMuanBn&s=LaWZzImA61BADnitLlHz4u3mb3sCa9wd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9baf788cf5",
       "type": "anime",
       "title": "Anime baru: Undead Unluck: Winter-hen",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/relife-sub-indo",
       "ts": 1797938735729,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGMzM2U4NzNiMmFiZGU2MDg0MDE0OGMucG5n&s=U4Dpc-2dXZY2dqmeLbTM8ltYYJK6WDU1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "87d4fffcc7",
-      "type": "anime",
-      "title": "Anime baru: Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Season 2",
-      "body": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen-season-2-sub-indo",
-      "ts": 1797938444496,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjZjMDBmMTM1YmE0YjIwNDJkNWMxOGQuanBn&s=ZLjEVDoOa55TZay1nyB4lBfigs8mcxcD",
       "tag": "Anime baru"
     }
   ],
