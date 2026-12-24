@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7d3e773541",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798086039224,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 24"
+    },
+    {
       "id": "6e239776e3",
       "type": "anime",
       "title": "Anime baru: Wu Liuqi: Jiyi Suipian",
@@ -5116,16 +5127,6 @@
       "href": "/anime-indo/n/toaru-kagaku-no-railgun-s-sub-indo",
       "ts": 1797913844470,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzRjNDMyMmJjMjI0YmFjMWY1YTM2NjIuanBn&s=F8vLrQ5-Sc3j-dToODcsik29BpQ7UadH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "806e8c9edd",
-      "type": "anime",
-      "title": "Anime baru: Tensei Shitara Slime Datta Ken",
-      "body": "Tensei Shitara Slime Datta Ken sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-shitara-slime-datta-ken-sub-indo",
-      "ts": 1797913842546,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGFjY2M4NGU4ZmNmMmE3NjExODkwNjEuanBn&s=tYaw6bMo1BdxtePRgIPpZmeqB3nvDgzv",
       "tag": "Anime baru"
     }
   ],
