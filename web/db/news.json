@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c80f649d13",
+      "type": "anime",
+      "title": "Anime baru: Wan Jie Du Zun 3",
+      "body": "Wan Jie Du Zun 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wan-jie-du-zun-3-ona-sub-indo",
+      "ts": 1798144241642,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjhhOWVmMDYzZTY0MDlkYWFlZGRmMTgud2VicA&s=rqLnQG_b-CgTafO7lcV3Ipc58bmWgB-H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2406ed597c",
       "type": "anime",
       "title": "Anime baru: Lian Qi Shiwan Nian",
@@ -5148,16 +5158,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "963cfac872",
-      "type": "anime",
-      "title": "Anime baru: Strike Witches Operation Victory Arrow",
-      "body": "Strike Witches Operation Victory Arrow sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/strike-witches-operation-victory-arrow-sub-indo",
-      "ts": 1797984047646,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2ZkYjFjNThkNjUwZmY3MTUxZTQ0MzQuanBn&s=5Qe0RC5rSMDN98YTEUhwRgF2hASR-Zyt",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
