@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47bc67ef8c",
+      "type": "anime",
+      "title": "Anime baru: Tales of Zestiria the Cross",
+      "body": "Tales of Zestiria the Cross sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tales-of-zestiria-the-cross-sub-indo",
+      "ts": 1798124141754,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTMyMDRkMTJhZThmMTQ1OWEwMDVlNzAud2VicA&s=IkSckN3iOz4he7ruOJi-1sTp2BK3c3-5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c2726b17a",
       "type": "anime",
       "title": "Anime baru: Saikyosoubi",
@@ -5137,16 +5147,6 @@
       "href": "/anime-indo/n/sewayaki-kitsune-no-senko-san-sub-indo-2",
       "ts": 1797952838557,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDhkZmJlZTMzNjc3NzJhM2JlM2YyYTkucG5n&s=swZEBcDKCpOQwUrAQC_UcSYbjYr7cPEc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "987903cc09",
-      "type": "anime",
-      "title": "Anime baru: Rozen Maiden",
-      "body": "Rozen Maiden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rozen-maiden-sub-indo",
-      "ts": 1797952543316,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDcyNjBiZTAxNjAxZjk4ZGE5M2E2YTIucG5n&s=V6h3wfPDrpZfBbnDgByj0VeeT_a7QHFP",
       "tag": "Anime baru"
     }
   ],
