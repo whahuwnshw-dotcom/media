@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7fb0957b4a",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798153537407,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6d37309041",
       "type": "anime",
       "title": "Anime baru: Shin Shounan Bakusouzoku Arakure KNIGHT",
@@ -5133,16 +5143,6 @@
       "href": "/komik/892979-the-bully-in-charge",
       "ts": 1798010738488,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjIvMDcvS29taWstVGhlLUJ1bGx5LUluLUNoYXJnZS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "42ecbdd9fd",
-      "type": "komik",
-      "title": "Komik baru: The Sword Saint Reincarnated Into A Noble Mage Family",
-      "body": "The Sword Saint Reincarnated Into A Noble Mage Family sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-sword-saint-reincarnated-into-a-noble-mage-family",
-      "ts": 1798010736656,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstTWFob3UtTWVpa2EtbmktVGVuc2VpLVNoaXRhLVNhaWt5b3UtS2Vuc2VpLTIyNngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
