@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c176dd2843",
+      "type": "anime",
+      "title": "Anime baru: Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+      "body": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamiina-botan-yoeru-sugata-wa-yuri-no-hana-sub-indo",
+      "ts": 1798101339877,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGQ2Y2YxY2MwMzM5MDQ2OTdiZmJhODkuanBn&s=N-mKBqmpLdWEhlVtC1oroqyCe5mLLGLw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5aa2b6c6ff",
       "type": "anime",
       "title": "Anime baru: Oni no Hanayome",
@@ -5151,17 +5161,6 @@
       "ts": 1797936038297,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTNjOTcxNWIxMTU2ZDJmMGFlOThiMWQuanBn&s=jL73ngrCJy3cnnW1Rnxtu-se4yd5V4QD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1a4c8771db",
-      "type": "drama",
-      "title": "Drama baru: Only Murders in the Building Season 6 Episode 5",
-      "body": "Only Murders in the Building Season 6 Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.only-murders-in-the-building-season-6",
-      "ts": 1797935139093,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796815026-9075-MV5BMDFjZDg5MzItYmQxYS00ZmJkLWIwZGEtMjc0Y2QwYzRlNzg5XkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
