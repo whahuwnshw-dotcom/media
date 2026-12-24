@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b1fed698ec",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 19 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798093843684,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 19"
+    },
+    {
       "id": "261004d154",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty 3rd Season",
@@ -5148,16 +5159,6 @@
       "href": "/anime-indo/n/fujimoto-tatsuki-17-26-ona-sub-indo",
       "ts": 1797928839889,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDhlM2EwMDMxZWFlNzEyZWRjN2Y5Mjcud2VicA&s=qK-fJMcwGeWS92JWSzQmBPPe3I2mugqW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4e6f88c8f3",
-      "type": "anime",
-      "title": "Anime baru: Mebius Dust",
-      "body": "Mebius Dust sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mebius-dust-sub-indo",
-      "ts": 1797928535838,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGFmNWJiMDNiYzRmMjI4YzY1MDZjOTUud2VicA&s=38DR2DIXieGeIIv8VNsuS8xnhpZFBiDc",
       "tag": "Anime baru"
     }
   ],
