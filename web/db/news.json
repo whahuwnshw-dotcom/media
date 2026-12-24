@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a425a9d1f1",
+      "type": "anime",
+      "title": "Anime baru: Sansha Sanyou",
+      "body": "Sansha Sanyou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sansha-sanyou-sub-indo",
+      "ts": 1798103740471,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTU0YThjZGJiOTU0MzU4OTQ2Y2I3ODAuanBn&s=Iqb-T1A7Pnfn4ir-t1R3ssnvqO0ZHJcb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e15e3376c6",
       "type": "anime",
       "title": "Anime baru: Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
@@ -5150,17 +5160,6 @@
       "ts": 1797938442557,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmU5ODI2NjQ2ZDM4NmRiNTJhZGM3ZDQuanBn&s=msSo7xFhgz-cP1UEG-kdg08BTeOwLzWF",
       "tag": "Anime baru"
-    },
-    {
-      "id": "583434a63a",
-      "type": "donghua",
-      "title": "Donghua baru: Shrouding the Heavens Episode 195 Subtitle Indonesia",
-      "body": "Shrouding the Heavens Episode 195 Subtitle Indonesia Episode 195 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/shrouding-the-heavens-episode-195-subtitle-indonesia",
-      "ts": 1797938438916,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/05/Shrouding-the-Heavens-Subtitle-Indonesia-3.webp",
-      "tag": "Donghua",
-      "ep": "Episode 195"
     }
   ],
   "seen": {
