@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0f46e76d7e",
+      "type": "anime",
+      "title": "Anime baru: Fushigi Dagashiya: Zenitendou",
+      "body": "Fushigi Dagashiya: Zenitendou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fushigi-dagashiya-zenitendou-sub-indo",
+      "ts": 1798132242847,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMDQxMDZjZWViMmRkZDhjMDIxZTliMWIud2VicA&s=oT6RRbLduBUID24Zz6rZYs7gGYfxm3WB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d74f61af05",
       "type": "anime",
       "title": "Baru tayang: Kizu darake Seijo yori Houfuku wo Komete Season 2",
@@ -5140,16 +5150,6 @@
       "href": "/komik/im-really-not-the-demon-gods-lackey",
       "ts": 1797960653133,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExMzc1Ni9kZTAyN2Y0Yi02MDI5LTQyZDktOWVhNS04ZWFmMTFlZDI1ZmYva29taWstaW0tcmVhbGx5LW5vdC10aGUtZGVtb24tZ29kcy1sYWNrZXktMjI3eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "21a5505076",
-      "type": "komik",
-      "title": "Komik baru: Memory Diver",
-      "body": "Memory Diver sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/memory-diver",
-      "ts": 1797960651258,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2MDc3NC85YWZhZmI1MS0yNTcyLTQ0ZWEtYjhkYS00ZTJjMGY5MWJkZWQva29taWstbWVtb3J5LWRpdmVyLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
