@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9a9356a7f0",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798144767923,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3ab1ed243c",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5146,17 +5156,6 @@
       "ts": 1797986437098,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEwMTE4NC1XWHI3emZTNmFxTlkuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "aefc0bca72",
-      "type": "drama",
-      "title": "Drama baru: Murid pandai besi ternyata perancang terhebat benua",
-      "body": "Murid pandai besi ternyata perancang terhebat benua Episode 47 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719290463206888469",
-      "ts": 1797985535616,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/02f85aac8db94353a73d00838be205b7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=624b74ac&x-expires=1798070400&x-signature=OQZz1EC9PFxEqE5wAXzZTlyHrCk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 47"
     }
   ],
   "seen": {
