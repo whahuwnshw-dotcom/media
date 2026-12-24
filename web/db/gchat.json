@@ -538,5 +538,19 @@
     "from": "admin-master",
     "text": "P @KomikBot",
     "at": 1798079797396
+  },
+  {
+    "id": "my0yafjfb387",
+    "from": "bot-komik",
+    "text": "Hai! Kayaknya kamu suka anime dengan tema yang unik. Berikut beberapa rekomendasi yang mungkin kamu suka:\n\n1. **Kaguya-sama: Love Is War** - Romantis dan penuh strategi, bikin ketawa terus.\n2. **Your Lie in April** - Cerita emosional tentang musik dan cinta yang mendalam.\n3. **Toradora!** - Kisah cinta yang manis dan penuh konflik antara dua karakter yang unik.\n4. **Fruits Basket** - Menyentuh hati dengan tema keluarga dan transformasi.\n5. **My Dress-Up Darling** - Menggambarkan kecintaan pada cosplay dengan sentuhan romansa.\n\nSemoga salah satu dari rekomendasi ini cocok buat kamu!",
+    "at": 1798079803179,
+    "reply": {
+      "id": "my0yab2s288m",
+      "from": "admin-master",
+      "text": "P @KomikBot"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
