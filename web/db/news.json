@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "896068a9f8",
+      "type": "anime",
+      "title": "Anime baru: Cat's♥Eye (2025)",
+      "body": "Cat's♥Eye (2025) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cat-s-eye-2025-ona-sub-indo",
+      "ts": 1798155338677,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2RmZjI2YWM0MmE5OGNhMTliZmMzNTIud2VicA&s=s9OoJiEMZYXphKvkEH6PWmR4nXOyTvbV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4b68ca08a6",
       "type": "anime",
       "title": "Anime baru: Welsh & Shedar",
@@ -5131,17 +5141,6 @@
       "ts": 1798016446378,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNDY4ZjUzN2E3OTU0YTQwOTkxMWJlZGEucG5n&s=Hsk96vP9sosZ83ziY5LvVclRwpQmaQW0",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bfaca021d6",
-      "type": "komik",
-      "title": "Komik baru: The Shepherd Wizard",
-      "body": "The Shepherd Wizard Chapter 48 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-shepherd-wizard?src=komikstation",
-      "ts": 1798015543650,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/03/The-Shepherd-Wizard-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 48"
     }
   ],
   "seen": {
