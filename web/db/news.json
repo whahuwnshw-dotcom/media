@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "23dc22216a",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 21 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798085438457,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 21"
+    },
+    {
       "id": "0d49446914",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5114,16 +5125,6 @@
       "href": "/anime-indo/n/initial-d-fourth-stage-sub-indo",
       "ts": 1797913536235,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTU3MDhkZTczZTZiNjA0YWUyMTc0YjAud2VicA&s=TBl47eAONoajJdqrSTYkx7CDx1F8DHPL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1d8057f32f",
-      "type": "anime",
-      "title": "Anime baru: One Outs",
-      "body": "One Outs sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/one-outs-sub-indo",
-      "ts": 1797912942075,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODlmM2YwODZhOWRlMWYyNTMyMDNjZGUucG5n&s=TYQ6UjegvJW_D7E9ocIH7dIDuQ1N4-_T",
       "tag": "Anime baru"
     }
   ],
