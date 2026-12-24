@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1798156253576,
+      "ip": "149.50.211.137",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "video",
+        "ref": "https://komik2-ten.vercel.app/anime-indo/x/1273/15908",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
+        "cty": "SG",
+        "city": "Singapore",
+        "xff": "149.50.211.137"
+      }
+    },
+    {
       "t": 1798155936161,
       "ip": "3.239.71.66",
       "dev": "",
