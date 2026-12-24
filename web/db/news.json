@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8bbd00daf8",
+      "type": "drama",
+      "title": "Drama baru: Idol’s Table Episode 12",
+      "body": "Idol’s Table Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.idols-table",
+      "ts": 1798087841630,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792661906-9333-lBvJrL_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 12"
+    },
+    {
       "id": "367d41a6bf",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5125,16 +5136,6 @@
       "href": "/komik/logging-out-is-too-hard",
       "ts": 1797916840411,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NjM2Mi8yMjY1NWQ3YS0xMjYyLTQ4M2EtODE3Ni0yNTU4YmY5ZTA2OTAva29taWstbG9nZ2luZy1vdXQtaXMtdG9vLWhhcmQtMjIzeDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "b32d799d1e",
-      "type": "komik",
-      "title": "Komik baru: Reincarnated as the Archduke’s Son",
-      "body": "Reincarnated as the Archduke’s Son sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/reincarnated-as-the-archdukes-son",
-      "ts": 1797916838577,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5Mzk4NS81NDdmMjNiMC0yMDRlLTQyMzItOWEzZC02ZDRkOWQ2NTc1ZWUva29taWstcmVpbmNhcm5hdGVkLWFzLXRoZS1hcmNoZHVrZXMtc29uLTIyMXgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
