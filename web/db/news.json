@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ac1615d21",
+      "type": "anime",
+      "title": "Anime baru: Soushen Ji",
+      "body": "Soushen Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soushen-ji-ona-sub-indo",
+      "ts": 1798128640250,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2NhZmQ5MjhlYjBiYjJkMDBjNGUxODYud2VicA&s=OSJ0jfLwTC1wIH47WGjy0IQG-udUGC2H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58b636398f",
       "type": "anime",
       "title": "Anime baru: Black Clover Season 2",
@@ -5132,16 +5142,6 @@
       "href": "/anime-indo/n/koyomimonogatari-sub-indo",
       "ts": 1797957938410,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTVkOWZkOTA3MDI5NTk3YzY2MWNjOGQucG5n&s=D00E-fv3g-7nXxP3Ihn-VpD9E8aK7rXt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ec702b4053",
-      "type": "anime",
-      "title": "Anime baru: Udon no Kuni no Kiniro Kemari",
-      "body": "Udon no Kuni no Kiniro Kemari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/udon-no-kuni-no-kiniro-kemari-sub-indo",
-      "ts": 1797957646177,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjE5ZjVmYWYyZDdiOGU3MjMzZDg5YTYuanBn&s=Uj7aaPh-IZ8Xzn_aTUJe1OiXBIkAlTgs",
       "tag": "Anime baru"
     }
   ],
