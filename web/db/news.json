@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "89af7caeb2",
+      "type": "anime",
+      "title": "Anime baru: Kami wa Game ni Ueteiru.",
+      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
+      "ts": 1798149937062,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5253b695f3",
       "type": "anime",
       "title": "Anime baru: San Xian Lun Hui",
@@ -5139,16 +5149,6 @@
       "href": "/komik/the-rebel-of-the-tyrant-noble-family",
       "ts": 1798007737194,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstVGhlLVJlYmVsLU9mLVRoZS1UeXJhbnQtTm9ibGUtRmFtaWx5LTIyNngzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "dde4547720",
-      "type": "komik",
-      "title": "Komik baru: The Story of Becoming a Married Man in Another World",
-      "body": "The Story of Becoming a Married Man in Another World sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-story-of-becoming-a-married-man-in-another-world",
-      "ts": 1798007735403,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstSXNlZ3llLXNlby1ZdWJ1bmFtLURvZW4tU3Nlb2wtMjIweDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
