@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "040bf5a89e",
+      "type": "anime",
+      "title": "Anime baru: Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou ",
+      "body": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou wo Mezasu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mikata-ga-yowasugite-hojo-mahou-ni-tesshiteita-kyuutei-mahoushi-tsuihou-sarete-saikyou-wo-mezashimasu-sub-indo",
+      "ts": 1798136444355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzE3NTAzMDg2M2FiZjVkOTE3YWU2NzMuanBn&s=jCJhuQJ3JCo2-EhxGaKpOABrkea_xQKX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e7033303e7",
       "type": "anime",
       "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -5144,16 +5154,6 @@
       "ts": 1797963044993,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "87e7b51a9b",
-      "type": "komik",
-      "title": "Komik baru: The Regressed Son of a Duke is an Assassin",
-      "body": "The Regressed Son of a Duke is an Assassin sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/798826-the-regressed-son-of-a-duke-is-an-assassin",
-      "ts": 1797963042973,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5NTAzOS83NTRkNmViNi1jNWQzLTQ2MTktOTEyZS02MDYyMWFkYjNhNjQva29taWstdGhlLXJlZ3Jlc3NlZC1zb24tb2YtYS1kdWtlLWlzLWFuLWFzc2Fzc2luLTIzNngzMTIuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
