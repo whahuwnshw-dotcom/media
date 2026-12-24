@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54c8cfdf9c",
+      "type": "anime",
+      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru",
+      "body": "Tensei Goblin dakedo Shitsumon Aru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
+      "ts": 1798122936140,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eb6f969441",
       "type": "anime",
       "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
@@ -5138,16 +5148,6 @@
       "href": "/anime/suikoden-rwsdd3",
       "ts": 1797951335840,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NzMxNi1qdWNZQ29qVlRqU1kuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4b54943dad",
-      "type": "anime",
-      "title": "Anime baru: Sekirei",
-      "body": "Sekirei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sekirei-sub-indo",
-      "ts": 1797951040670,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWI1N2NjMGE1NDcxZDk1MjBhNjc1NzkucG5n&s=gw0wBuQlUVsIC1Zfal6PumjrQTN9MmgZ",
       "tag": "Anime baru"
     }
   ],
