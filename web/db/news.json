@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7ae12097e8",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798087539855,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "4b2700b721",
       "type": "anime",
       "title": "Anime baru: Dogul Wang",
@@ -5123,16 +5134,6 @@
       "href": "/anime-indo/n/diamond-no-ace-season-2-ova-sub-indo-episode-1-2-end",
       "ts": 1797916539892,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjQ2NGUxMWMxMWNmY2VhNWFmM2Y4NTcuanBn&s=6DuO4C8t1mbgZjX32yz8f42jx0l-go--",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ffe21d8a26",
-      "type": "anime",
-      "title": "Anime baru: Yowamushi Pedal: NEW GENERATION",
-      "body": "Yowamushi Pedal: NEW GENERATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yowamushi-pedal-new-generation-sub-indo",
-      "ts": 1797916538100,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzA4YmQ5MWE2N2YwZGU0M2JmYzY2MGYud2VicA&s=z9tN97K6gk6QWQKURRZ_50u41Oz-zigP",
       "tag": "Anime baru"
     }
   ],
