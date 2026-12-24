@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "12917435a0",
+      "type": "anime",
+      "title": "Anime baru: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tank-chair-sub-indo",
+      "ts": 1798124963412,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19fe47ffa7",
       "type": "anime",
       "title": "Anime baru: Yowaki Max",
@@ -5137,17 +5147,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305653846-q8bsi03e.png",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "0e5ad618b9",
-      "type": "anime",
-      "title": "Baru tayang: Battle Spirits [Re] ZEKKAI NO KU",
-      "body": "Battle Spirits [Re] ZEKKAI NO KU Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2975",
-      "ts": 1797953446716,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791306085442-bqhbj0ci.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
