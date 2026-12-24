@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f9dc150dca",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 14 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798088736595,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 14"
+    },
+    {
       "id": "2b8c014fa4",
       "type": "drama",
       "title": "Drama baru: Movie Tristes Tropiques (2026) WEBDL",
@@ -5133,16 +5144,6 @@
       "ts": 1797917735768,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2U2YzE2MzU1N2Y1MTEyZTJlZTRkOGYud2VicA&s=O0FJH3fIM7iGwv5mNKsC1ce-g8tfSSxg",
       "tag": "Anime baru"
-    },
-    {
-      "id": "85e057ec45",
-      "type": "komik",
-      "title": "Komik baru: Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
-      "body": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
-      "ts": 1797917445646,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI3Nzk5NS9kYjU4NTg5MC04NWUxLTRhYzgtODliNi02OGIyOTE3ZDlmYzQva29taWstaXNla2FpLW5pLWtpdGEtbWl0YWktZGFrZWRvLWlrYW4tc3VyZWJhLXlvaS1uby1kYXJvdS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
