@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "938401f7f4",
+      "type": "anime",
+      "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
+      "body": "Sekai Saikyou no Majo, Hajimemashita sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sekai-saikyou-no-majo-hajimemashita-sub-indo",
+      "ts": 1798119639609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "046eef965c",
       "type": "anime",
       "title": "Anime baru: 0-saiji Start Dash Monogatari",
@@ -5146,17 +5156,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797945862-4628-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 1"
-    },
-    {
-      "id": "e4065703c3",
-      "type": "drama",
-      "title": "Drama baru: Love on the Menu Episode 39",
-      "body": "Love on the Menu Episode 39 Episode 39 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.love-on-the-menu",
-      "ts": 1797945943997,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788454682-3907-73AWkL_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 39"
     }
   ],
   "seen": {
