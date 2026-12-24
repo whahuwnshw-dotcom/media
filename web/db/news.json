@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6132b842bb",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798149040843,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36dbb18feb",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5140,16 +5150,6 @@
       "href": "/komik/janome-san-wa-hohoemitai",
       "ts": 1798007444307,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM3MzQ5NC84YjQ4YWYwYi0xYjQ4LTQ0MzMtYmFjYS00YmY1YjI4MTA0NDMva29taWstamFub21lLXNhbi13YS1ob2hvZW1pdGFpLTIyNXgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3dfc205719",
-      "type": "komik",
-      "title": "Komik baru: Juumonji-kun Shika Mienai!!",
-      "body": "Juumonji-kun Shika Mienai!! sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/894537-juumonji-kun-shika-mienai",
-      "ts": 1798007442489,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvS29taWstSnV1bW9uamkta3VuLXNoaWthLW1pZW5haS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
