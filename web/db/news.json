@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d2f8e04ecd",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798092641574,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "c741c2aac7",
       "type": "anime",
       "title": "Anime baru: Liar Game",
@@ -5145,16 +5156,6 @@
       "href": "/anime-indo/n/busou-shinki-sub-indo",
       "ts": 1797926446090,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmE3OGRjOWFiODUzYjJmMjc2ODhhMTMud2VicA&s=H2yQYq-8uO_spD5agoKB2wdiWq0VWOvc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f7a99a3f02",
-      "type": "anime",
-      "title": "Anime baru: Hotel Inhumans",
-      "body": "Hotel Inhumans sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hotel-inhumans-sub-indo",
-      "ts": 1797925838109,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNiMjRhNTY3YmE0ZWQ0ODFkMzk5Y2Yud2VicA&s=jqJJsbpm1BBYnA6VIoTfK1vPwjswCbpr",
       "tag": "Anime baru"
     }
   ],
