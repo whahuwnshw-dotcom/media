@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "323b181360",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 19 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798089641843,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 19"
+    },
+    {
       "id": "c1670a2a1b",
       "type": "anime",
       "title": "Anime baru: World Destruction: Sekai Bokumetsu no Rokunin",
@@ -5135,17 +5146,6 @@
       "ts": 1797919535973,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGI0NGQ2MzhlY2NlMDllNTZkOTFlYmQud2VicA&s=z5XqyySeVTDCcYf9d7rdZwRXijITKavi",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1c507e7154",
-      "type": "drama",
-      "title": "Drama baru: Di malam pengkhianatan, aku nikahi ayah tunanganku",
-      "body": "Di malam pengkhianatan, aku nikahi ayah tunanganku Episode 180 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719658104983999508",
-      "ts": 1797919245976,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/0f13ae99413a4da9a8a73d9c2ebc096d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1aa40791&x-expires=1798005600&x-signature=vbHed0cWVtfQyxRKlZD53wg8FKU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 180"
     }
   ],
   "seen": {
