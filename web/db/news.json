@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c46de46a4b",
+      "type": "anime",
+      "title": "Anime baru: Dragon Quest: Dai no Daibouken (2020)",
+      "body": "Dragon Quest: Dai no Daibouken (2020) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-quest-dai-no-daibouken-2020-sub-indo",
+      "ts": 1798101938042,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWVkY2QyY2Q2MzJiMWI4NzhkYzY1ZWEucG5n&s=NPsW0nsaBbpYeVOrmiEdDLH1T7UEgCXF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e3aecd5929",
       "type": "anime",
       "title": "Anime baru: Heavy Object",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/otome-wa-boku-ni-koishiteru-sub-indo",
       "ts": 1797937245720,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjI1ZWIzYzk5NDE5MjBhOTBiN2RmM2QuanBn&s=fPWUgz5r8thpPsCqG1RRVJM5N4lr-3S-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "15d57426ea",
-      "type": "anime",
-      "title": "Anime baru: To Heart",
-      "body": "To Heart sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/to-heart-sub-indo",
-      "ts": 1797936935714,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTNmNTkyNDBlNGI5ZGUxOGU4YmRiYjAucG5n&s=inscYffdeNjG55faMYqrF04aDwb07uiL",
       "tag": "Anime baru"
     }
   ],
