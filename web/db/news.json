@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0b5e55d316",
+      "type": "anime",
+      "title": "Anime baru: Ayane-chan High Kick!",
+      "body": "Ayane-chan High Kick! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ayane-chan-high-kick-sub-indo",
+      "ts": 1798155940609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTYwYjJmODgwNmM5MGNjN2ZlMzAyZTIuanBn&s=OOOvz9bllA0fPfqtbXiO24HUNjPJZyrJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c9d2484546",
       "type": "anime",
       "title": "Anime baru: Duel Masters",
@@ -5129,17 +5139,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797340731-5264-MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "47c68ec12e",
-      "type": "drama",
-      "title": "Drama baru: The Penthouse: War in Life Episode 5",
-      "body": "The Penthouse: War in Life Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-penthouse-war-in-life",
-      "ts": 1798020638380,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797661423-6645-QyBA2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
