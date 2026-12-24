@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c9d2484546",
+      "type": "anime",
+      "title": "Anime baru: Duel Masters",
+      "body": "Duel Masters sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/duel-masters-sub-indo",
+      "ts": 1798155938838,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGFjODA1MDgzOTRmNDg5NzkwZThiNDMud2VicA&s=_LFINEI1FnDRABnSvs_t3C0TPCPv9E1m",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9eeb93b82f",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5130,16 +5140,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797661423-6645-QyBA2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 5"
-    },
-    {
-      "id": "2b348ec3b8",
-      "type": "anime",
-      "title": "Anime baru: Tensai Ouji no Akaji Kokka Saisei Jutsu",
-      "body": "Tensai Ouji no Akaji Kokka Saisei Jutsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensai-ouji-no-akaji-kokka-saisei-jutsu-sub-indo",
-      "ts": 1798020335631,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjNjZmY2Y2EzMWJmNmI5OTM1ZmViMDQuanBn&s=BrnvTNpFYZItx8i2TzHVqxtIKFlNQtyy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
