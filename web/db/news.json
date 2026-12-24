@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ae435a6c0",
+      "type": "anime",
+      "title": "Anime baru: Xian Wang de Richang Shenghuo 5",
+      "body": "Xian Wang de Richang Shenghuo 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-5-ona-sub-indo",
+      "ts": 1798131038474,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTcxMmM2YTA2YzNjZmFhN2M0YWZlYTAud2VicA&s=-a9AxMWI7QVvvBqXC-Qs4DJ1pBGMtDWb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed94f1f57f",
       "type": "drama",
       "title": "Drama baru: Loveless Heroine Episode 8",
@@ -5134,16 +5144,6 @@
       "href": "/komik/atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
       "ts": 1797959748353,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzgzMS9jZWRmY2Y0Zi0wNzQ3LTRlZjgtYmE5OS1mNWNiNTQzMjljY2Uva29taWstYXRtLW9qaXNhbi1pc2VrYWktZGUtbW90ZS1raS1nYS10b21hcmFuYWktMjI0eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "067add25c8",
-      "type": "komik",
-      "title": "Komik baru: 10,000-Fold Amplification: All My Skills Are Forbidden Spells",
-      "body": "10,000-Fold Amplification: All My Skills Are Forbidden Spells sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/10000-fold-amplification-all-my-skills-are-forbidden-spells",
-      "ts": 1797959746270,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NTgwNy8xZTJmZDgwZS1kNDViLTRlODMtYjNhNS1lMTJhMzJhOTQ0OTAva29taWstMTAwMDAtZm9sZC1hbXBsaWZpY2F0aW9uLWFsbC1teS1za2lsbHMtYXJlLWZvcmJpZGRlbi1zcGVsbHMtMjM2eDMxNS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
