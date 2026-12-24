@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4344930ad1",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 25 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798086339918,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 25"
+    },
+    {
       "id": "a270021454",
       "type": "anime",
       "title": "Anime baru: Shin Samurai-den YAIBA",
@@ -5118,16 +5129,6 @@
       "href": "/anime-indo/n/toradora-sub-indo",
       "ts": 1797914439919,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDlmNWVhMzUyYzA5NGU0ODA3YjQ4OWUuanBn&s=pMQEh0DaCITFcm58-2y6-LdeONCcLA7u",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1cd6030f9b",
-      "type": "anime",
-      "title": "Anime baru: Igano Kabamaru",
-      "body": "Igano Kabamaru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/igano-kabamaru-sub-indo",
-      "ts": 1797914438026,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmMwNzc1ODc5N2MxNDc5ZGE3ZDMyMjcud2VicA&s=EPUdXGKLC-WyMamZAwz4h7OJPBxQcT0F",
       "tag": "Anime baru"
     }
   ],
