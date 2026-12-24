@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e71b036f2",
+      "type": "anime",
+      "title": "Anime baru: OVA Azur Lane: Queen's Orders",
+      "body": "OVA Azur Lane: Queen's Orders sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/azur-lane-queens-orders-sub-indo",
+      "ts": 1798141541060,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzVmNjBmMTVjYThmYmExMzNkMTFjYTAucG5n&s=WJf75Ht12Z8w4rtB2BEhQvQZrawitL_y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d504f24401",
       "type": "anime",
       "title": "Anime baru: Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
@@ -5147,16 +5157,6 @@
       "ts": 1797976851482,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDcvS29taWstQWNhZGVteXMtR2VuaXVzLVN3b3JkbWFzdGVyLTIzNngzMDYuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "0624fc7b57",
-      "type": "anime",
-      "title": "Anime baru: Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou",
-      "body": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuuki-yuuna-wa-yuusha-de-aru-washio-sumi-no-shou-sub-indo",
-      "ts": 1797976541004,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZWQyYmU2NWI3MjgxNDM3ZTRhZjYxMWIucG5n&s=LFB0nPahRmtHpQKhu3cqOfUXSTq5pt6G",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
