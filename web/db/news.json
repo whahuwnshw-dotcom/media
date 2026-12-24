@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1e2372d040",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798094741800,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 24"
+    },
+    {
       "id": "5c868fc926",
       "type": "anime",
       "title": "Anime baru: Kimi to Hanabi to Yakusoku to",
@@ -5152,16 +5163,6 @@
       "href": "/anime-indo/detail/6068",
       "ts": 1797930338832,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMzM2Q4MzhjNTdiN2MxNWE1ODliZGE1OGE1MWRhMGQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "4aece9a494",
-      "type": "anime",
-      "title": "Baru tayang: Ni Tian Zhizun",
-      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6584",
-      "ts": 1797930336851,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
       "tag": "Baru tayang"
     }
   ],
