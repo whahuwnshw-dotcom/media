@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9af997dccd",
+      "type": "anime",
+      "title": "Anime baru: Kekkon Yubiwa Monogatari II",
+      "body": "Kekkon Yubiwa Monogatari II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kekkon-yubiwa-monogatari-season-2-sub-indo",
+      "ts": 1798134643525,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTgxMGE2NzEzMGE4ZGUzMGRlZDc1YTEucG5n&s=jPPJJXhqfk2JpeVY1b_Fjk1cKOxaoDhX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f7001705c1",
       "type": "anime",
       "title": "Anime baru: Tsue to Tsurugi no Wistoria Recap",
@@ -5141,16 +5151,6 @@
       "href": "/anime-indo/n/shin-tennis-no-ouji-sama-vs-genius-10-sub-indo",
       "ts": 1797961545829,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzJjN2ExZTQzMzgxMjBiOGM3NmUyNTEucG5n&s=qN_f856AcwHgIsLeiLqtgeIJ-VcolNyh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "398bca2dd1",
-      "type": "anime",
-      "title": "Anime baru: Wu Liuqi: Zui Qiang Faxingshi",
-      "body": "Wu Liuqi: Zui Qiang Faxingshi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cike-wu-liuqi-season-2-sub-indo",
-      "ts": 1797961543930,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDUyMjJkNDAxMTU0NmFmMjQyNzNhODAuanBn&s=vN0tg5CY_FJ3dl-tKA0e7F1AH9-NmfrV",
       "tag": "Anime baru"
     }
   ],
