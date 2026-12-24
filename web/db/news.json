@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1ee1a3fe0b",
+      "type": "komik",
+      "title": "Komik baru: Zombie Apocalypse 82-08",
+      "body": "Zombie Apocalypse 82-08 Chapter 138 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-apocalypse-82-08?src=komikstation",
+      "ts": 1798084242479,
+      "thumb": "https://komikstation.org/wp-content/uploads/2023/09/Zombie-Apocalypse-82-08-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 138"
+    },
+    {
       "id": "2063443a03",
       "type": "komik",
       "title": "Komik baru: Zombie Prison",
@@ -5107,16 +5118,6 @@
       "href": "/anime-indo/n/saki-sub-indo",
       "ts": 1797911138060,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmQ2MTgzNTEzNzJkNDNmNDQxNjU1ZjMud2VicA&s=qr9JT78odywRGPDJAnA6IW5V53mxz3mm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d436536ab0",
-      "type": "anime",
-      "title": "Anime baru: Ginga Kikoutai Majestic Prince",
-      "body": "Ginga Kikoutai Majestic Prince sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ginga-kikoutai-majestic-prince-sub-indo",
-      "ts": 1797910838371,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzhhNzZlYjNiYzY5OTdjMjFlNDRlOGIud2VicA&s=Sb4VVwq1woDZwxN5l6E8HmWRamEl7Adr",
       "tag": "Anime baru"
     }
   ],
