@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f3f0d932fc",
+      "type": "anime",
+      "title": "Anime baru: Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "body": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sekai-saikyou-no-kouei-meikyuukoku-no-shinjin-tansakusha-sub-indo",
+      "ts": 1798100735761,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjQ2NmQwNzA5MjJmZmI4ZWNhZjBhZjcucG5n&s=z1YHxkLg8E7LkTtVBPnPHwqcRjZs39Of",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6869fabf69",
       "type": "anime",
       "title": "Anime baru: Kuroneko to Majo no Kyoushitsu",
@@ -5152,17 +5162,6 @@
       "href": "/drama/detail/s3.family-matters-season-2",
       "ts": 1797934245268,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797604296-2649-PenWk0_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "d1c650312c",
-      "type": "drama",
-      "title": "Drama baru: Movie Tough as Iron (2013) NF WEBDL",
-      "body": "Movie Tough as Iron (2013) NF WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-tough-as-iron-2013-nf-webdl",
-      "ts": 1797934243045,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843785-4210-MV5BMTk4MjUzODQ0Ml5BMl5BanBnXkFtZTgwNTM5MjEyMjE@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
