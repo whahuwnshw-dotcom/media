@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2e9b09867c",
+      "type": "anime",
+      "title": "Anime baru: Koori no jouheki season 2",
+      "body": "Koori no jouheki season 2 Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2522",
+      "ts": 1798142448598,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 13"
+    },
+    {
       "id": "7e999e57a7",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5146,16 +5157,6 @@
       "href": "/komik/kamen-rider-w-fuuto-tantei",
       "ts": 1797978045417,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzgxNzk2L2JhYjQwZjBlLTljYTctNDQzZC1iNWQ3LTYyNzU1OWE5ZmYyNy9rb21pay1rYW1lbi1yaWRlci13LWZ1dXRvLXRhbnRlaS0yMjV4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "28d9a9bd30",
-      "type": "komik",
-      "title": "Komik baru: Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life - Hajimari no Machi de Wakeari ",
-      "body": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life - Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
-      "ts": 1797978043410,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ2NzMzOC8zZDA0ZjNkZi1jYTU1LTQ1MjUtOWE3ZS0wOWZjMGI5NTY1ZDUva29taWstbGFzdC1ib3NzLXRvdWJhdHN1Z28tbmktaGFqaW1lcnUtbmlzaHV1bWUtYm91a2Vuc2hhLWxpZmUtaGFqaW1hcmktbm8tbWFjaGktZGUtd2FrZWFyaS1iaXNob3Vqby10YWNoaS1nYS1tZWNoYWt1Y2hhLW5hdHN1aXRlLWtpbWFzdS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
