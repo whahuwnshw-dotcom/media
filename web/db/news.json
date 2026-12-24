@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e515e3984c",
+      "type": "anime",
+      "title": "Anime baru: Genso Suikoden",
+      "body": "Genso Suikoden Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2937",
+      "ts": 1798104937824,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "54db5bceca",
       "type": "anime",
       "title": "Anime baru: Tadaima, Ojamasaremasu!",
@@ -5149,16 +5160,6 @@
       "href": "/anime-indo/n/overlord-ii-sub-indo",
       "ts": 1797939044852,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYTBjNTMwYWQ0ZjVkZWY4OWM1NzkzY2YuanBn&s=zzDXr7X4If5koJmUxOvqqIyXmREG8lRO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "befab9460d",
-      "type": "anime",
-      "title": "Anime baru: Love Live! Nijigasaki Gakuen School Idol Doukoukai",
-      "body": "Love Live! Nijigasaki Gakuen School Idol Doukoukai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/love-live-nijigasaki-gakuen-school-idol-doukoukai-sub-indo",
-      "ts": 1797939043004,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzU2YjI1NzRmZGYwYzJhMDY5MWNhMjQuanBn&s=OZNcpnHHyPtvufGxbzSjVXhaB-SDQdOD",
       "tag": "Anime baru"
     }
   ],
