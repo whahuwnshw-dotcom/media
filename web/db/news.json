@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54db5bceca",
+      "type": "anime",
+      "title": "Anime baru: Tadaima, Ojamasaremasu!",
+      "body": "Tadaima, Ojamasaremasu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tadaima-ojamasaremasu-sub-indo",
+      "ts": 1798104935923,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzE2MWI3YTZlMTI2ZWY4ODVhYTIyMWMuanBn&s=IYhU8RPgVrTkjFq3KxPPk4Z22b315Q81",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bd94f30343",
       "type": "anime",
       "title": "Anime baru: Snowball Earth",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/love-live-nijigasaki-gakuen-school-idol-doukoukai-sub-indo",
       "ts": 1797939043004,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzU2YjI1NzRmZGYwYzJhMDY5MWNhMjQuanBn&s=OZNcpnHHyPtvufGxbzSjVXhaB-SDQdOD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "97b0296c2a",
-      "type": "anime",
-      "title": "Anime baru: Non Non Biyori: Repeat",
-      "body": "Non Non Biyori: Repeat sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/non-non-biyori-repeat-sub-indo",
-      "ts": 1797938737782,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYWQxMDc3MDZiZDQ0ZjhhMzAyM2RlYmUucG5n&s=vmXZF5Z62_LLltM5EcuQHItTHmLMdARd",
       "tag": "Anime baru"
     }
   ],
