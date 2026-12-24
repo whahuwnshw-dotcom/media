@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91dda1606d",
+      "type": "anime",
+      "title": "Anime baru: Yowa Yowa Sensei",
+      "body": "Yowa Yowa Sensei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yowayowa-sensei-sub-indo",
+      "ts": 1798099250726,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wM2YyM2E5YmU5OGQ2NWU1MjY4Mjg0ZjcuanBn&s=cpVM4FONXW2xwOhuoaDdSLIAhQwCHFdD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1d7998aac0",
       "type": "anime",
       "title": "Anime baru: Koala Enikki",
@@ -5151,16 +5161,6 @@
       "href": "/anime-indo/n/noragami-sub-indo",
       "ts": 1797933040618,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODM5NzQyMzkwOTM5MTNmZTc0NGE2ZGYuanBn&s=dK_XuPa5o9gP-hGNk-0D5MsuWvBMR5y5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ddd0219026",
-      "type": "anime",
-      "title": "Anime baru: WHITE ALBUM",
-      "body": "WHITE ALBUM sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/white-album-sub-indo",
-      "ts": 1797932440304,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDlmNDk4NjllNmE1N2M3MTgzNmMxNmIuanBn&s=q6kIHAtDRzTVmqnz7aj42QcZYWC8t1oq",
       "tag": "Anime baru"
     }
   ],
