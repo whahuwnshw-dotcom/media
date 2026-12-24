@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6c16d3f6d3",
+      "type": "anime",
+      "title": "Anime baru: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tank-chair-sub-indo",
+      "ts": 1798125040936,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "12917435a0",
       "type": "anime",
       "title": "Anime baru: Tank Chair",
@@ -5136,17 +5146,6 @@
       "ts": 1797954338897,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwNzMyOS02VlBlWklEZkY0U3IucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "cd697ccfad",
-      "type": "anime",
-      "title": "Anime baru: Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki ",
-      "body": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru k",
-      "href": "/anime-indo/x/2973",
-      "ts": 1797953736011,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791305653846-q8bsi03e.png",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
