@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b0e14759f",
+      "type": "anime",
+      "title": "Anime baru: Mizu Zokusei no Mahou Tsukai",
+      "body": "Mizu Zokusei no Mahou Tsukai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mizu-zokusei-no-mahoutsukai-sub-indo",
+      "ts": 1798081535300,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDdmMDZiYWYwN2MxYzUxMzYyYzU2NmIuanBn&s=4XI6EXYddcE6oDb5npIa8PYLW28IxiZH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c1d3c2241a",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5102,17 +5112,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
       "tag": "Donghua",
       "ep": "Episode 511"
-    },
-    {
-      "id": "513040dd8d",
-      "type": "donghua",
-      "title": "Donghua baru: Martial Master Episode 720 Subtitle Indonesia",
-      "body": "Martial Master Episode 720 Subtitle Indonesia Episode 720 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/martial-master-episode-720-subtitle-indonesia",
-      "ts": 1797909042035,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
-      "tag": "Donghua",
-      "ep": "Episode 720"
     }
   ],
   "seen": {
