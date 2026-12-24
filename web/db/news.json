@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "78f0cf3301",
+      "type": "anime",
+      "title": "Anime baru: Ghost Concert: missing Songs",
+      "body": "Ghost Concert: missing Songs sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ghost-concert-missing-songs-sub-indo",
+      "ts": 1798105840225,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTRlYzRiMzA4ZDU5NDQxZGEyZGFmNjQuanBn&s=Cidr78glE9xuhJCD33ottKeWtyXY02No",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bf7a3945d4",
       "type": "anime",
       "title": "Anime baru: Ichijouma Mankitsu-gurashi!",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/kami-nomi-zo-shiru-sekai-sub-indo",
       "ts": 1797939643662,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzQzMDY3ZTFlYzY1M2EzMmVkOWVmYzIucG5n&s=OjXKsodvDP6fN5XcCZ6FzZo9y3GuPiH2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b0e749cacb",
-      "type": "anime",
-      "title": "Anime baru: Nejimaki Seirei Senki: Tenkyou no Alderamin",
-      "body": "Nejimaki Seirei Senki: Tenkyou no Alderamin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nejimaki-seirei-senki-tenkyou-no-alderamin-sub-indo",
-      "ts": 1797939641813,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTExOWVhNDA3YmZmNmUwNmIzMjQ1OWIuanBn&s=WpFtmjYZWP0-NSCJwIPfKenHe3jylXx1",
       "tag": "Anime baru"
     }
   ],
