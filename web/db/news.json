@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "367d41a6bf",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798087839925,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "8624c0496a",
       "type": "anime",
       "title": "Anime baru: Nige Jouzu no Wakagimi Season 2",
@@ -5125,16 +5136,6 @@
       "ts": 1797916838577,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM5Mzk4NS81NDdmMjNiMC0yMDRlLTQyMzItOWEzZC02ZDRkOWQ2NTc1ZWUva29taWstcmVpbmNhcm5hdGVkLWFzLXRoZS1hcmNoZHVrZXMtc29uLTIyMXgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "59ec5d1598",
-      "type": "anime",
-      "title": "Anime baru: Diamond no Ace Second Season OVA",
-      "body": "Diamond no Ace Second Season OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/diamond-no-ace-season-2-ova-sub-indo",
-      "ts": 1797916541923,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjQ2NGUxMWMxMWNmY2VhNWFmM2Y4NTcuanBn&s=6DuO4C8t1mbgZjX32yz8f42jx0l-go--",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
