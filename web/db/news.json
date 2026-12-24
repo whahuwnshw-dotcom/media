@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "23298e190d",
+      "type": "anime",
+      "title": "Anime baru: Kami wa Game ni Ueteiru.",
+      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
+      "ts": 1798152339394,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "20127b0d72",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5135,17 +5145,6 @@
       "ts": 1798009245844,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YzJmMmQ4MTU5MWFlN2QwNGE0M2NlNTEuanBn&s=z-7XAi1j8nn93cj6362sMF63Y3x7fzxk",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ed24558505",
-      "type": "drama",
-      "title": "Drama baru: Stick Season 2 Episode 9",
-      "body": "Stick Season 2 Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.stick-season-2",
-      "ts": 1798008639329,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793777561-9967-MV5BOTQyYjE2NjgtMTA1OC00YWQwLWE0NDUtMDg2MGFiNGQ0ZDJkXkEyXkFqcGc@._V1_QL75_UX380_CR057380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
