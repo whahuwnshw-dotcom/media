@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5253b695f3",
+      "type": "anime",
+      "title": "Anime baru: San Xian Lun Hui",
+      "body": "San Xian Lun Hui sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/san-xian-lun-hui-ona-sub-indo",
+      "ts": 1798149935386,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzU2Y2Y3YjJhNTU1NWUyOTE1M2VhYTEud2VicA&s=mKfWPAh9GYW1WIi-WO8fTB8BnIAYZNhd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d0b0bb36d1",
       "type": "anime",
       "title": "Anime baru: Osomatsu-san 4th Season: Sou, Shuu, Hen",
@@ -5140,17 +5150,6 @@
       "ts": 1798007735403,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstSXNlZ3llLXNlby1ZdWJ1bmFtLURvZW4tU3Nlb2wtMjIweDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "3462745363",
-      "type": "anime",
-      "title": "Anime baru: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore w",
-      "body": "Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.~ Episode 12 sudah ters",
-      "href": "/anime-indo/x/2950",
-      "ts": 1798007449828,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
