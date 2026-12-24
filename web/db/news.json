@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ab448f0c09",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 26 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798086644928,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 26"
+    },
+    {
       "id": "1005172a11",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5120,16 +5131,6 @@
       "href": "/anime-indo/n/nijuu-mensou-no-musume-sub-indo",
       "ts": 1797915038035,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDAzMzg5NDVhODY2YjExNmMzNmE0Y2Uud2VicA&s=yMX12effXrjP6IpeUyDCb11FGLvxQ3Y2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f1d535fc2b",
-      "type": "anime",
-      "title": "Anime baru: Nurarihyon no Mago",
-      "body": "Nurarihyon no Mago sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nurarihy0n-no-mago-sub-indo",
-      "ts": 1797914441727,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDU0NGE0NmFhZmM4YmM2ZjJlMjczNzguanBn&s=wEDIm3nHB1OMAR9pZiVqYTKH6eaO0rh-",
       "tag": "Anime baru"
     }
   ],
