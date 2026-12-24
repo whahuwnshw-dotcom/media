@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3efa54ac55",
+      "type": "anime",
+      "title": "Anime baru: Yami Shibai 16",
+      "body": "Yami Shibai 16 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-shibai-16-sub-indo",
+      "ts": 1798135535488,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYTc4OWQ3ZTY2OTVkNDk5ZjE4YzBlMTkud2VicA&s=m0hXIpuXdM4XvYPNGangGxcTKgk6BVz9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0e91ffaea5",
       "type": "anime",
       "title": "Anime baru: Watari-kun no ×× ga Houkai Sunzen",
@@ -5141,16 +5151,6 @@
       "href": "/komik/netoge-no-yome-ga-ninki-idol-datta",
       "ts": 1797962141524,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMTA5MS8wOWZlZTZlMC01YjNjLTQ1ZjMtYTFmMy1kZGQwYjE0YzM1NmMva29taWstbmV0b2dlLW5vLXlvbWUtZ2Etbmlua2ktaWRvbC1kYXR0YS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "9336d7119c",
-      "type": "komik",
-      "title": "Komik baru: Number One Star Instructor Master Baek",
-      "body": "Number One Star Instructor Master Baek sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/853527-number-one-star-instructor-master-baek",
-      "ts": 1797962139677,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzE0NTIxNS83YzRhMWUwMy0zZmI4LTRiMDAtYjFjNC04ZTg3M2Q0NTg5NjIva29taWstbnVtYmVyLW9uZS1zdGFyLWluc3RydWN0b3ItbWFzdGVyLWJhZWstMjIxeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
