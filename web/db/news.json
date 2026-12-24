@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3264534c39",
+      "type": "anime",
+      "title": "Anime baru: Kanata kara",
+      "body": "Kanata kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanata-kara-sub-indo",
+      "ts": 1798123838682,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "09e1afbc3b",
       "type": "anime",
       "title": "Anime baru: Saikyosoubi",
@@ -5138,16 +5148,6 @@
       "ts": 1797952538892,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGZlZDc5MWQ2ZGFjZTEwMTZhODgzN2UxN2Y1NjkxNjQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "043dc17782",
-      "type": "anime",
-      "title": "Anime baru: Kuroshitsuji II",
-      "body": "Kuroshitsuji II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroshitsuji-ii-sub-indo",
-      "ts": 1797952238452,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDIyNDE0NjQxMTgwYjFjNGI4NDM1YWEucG5n&s=v8-wgFWPw06LvfV9i3v8TU8aQ9_JfNpt",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
