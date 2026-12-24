@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "953a073c53",
+      "type": "anime",
+      "title": "Anime baru: Uruwashi no Yoi no Tsuki",
+      "body": "Uruwashi no Yoi no Tsuki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uruwashi-no-yoi-no-tsuki-sub-indo",
+      "ts": 1798103444835,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjRmZGU1ZmJlZGJkYmZlZDY0MDlmMzAuanBn&s=VH98K2tj7LC6QzDmxF69STrkqsah2w-I",
+      "tag": "Anime baru"
+    },
+    {
       "id": "746a655f0c",
       "type": "anime",
       "title": "Anime baru: Yuusha Party ni Kawaii Ko ga Ita no de, Kokuhaku Shitemita.",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/quanzhi-gaoshou-season-2-sub-indo",
       "ts": 1797937844387,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTIxMWY1MGIyZmRlZThlZDEzOTNjYjMucG5n&s=H9_eKa6PGOZ5Id86eyrcuutSosN4OBxx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a317d15c04",
-      "type": "anime",
-      "title": "Anime baru: Mayo Chiki!",
-      "body": "Mayo Chiki! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mayo-chiki-sub-indo",
-      "ts": 1797937538039,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOWJjMTI2MWY3YzQyMThmNzQxYWI2MGMucG5n&s=xSZ-Wx25nH1-vEshx6CJw6lazntJjSUU",
       "tag": "Anime baru"
     }
   ],
