@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa81e89389",
+      "type": "anime",
+      "title": "Anime baru: Yoroi Shinden Samurai Troopers",
+      "body": "Yoroi Shinden Samurai Troopers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yoroi-shinden-samurai-troopers-sub-indo",
+      "ts": 1798141837575,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjA3OTk1OWVjZDA3NWRhMDQyMGMzMTEud2VicA&s=xwYKBGdNQcPLDF4Q9aU3QE1CphEiMmIh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7e71b036f2",
       "type": "anime",
       "title": "Anime baru: OVA Azur Lane: Queen's Orders",
@@ -5146,16 +5156,6 @@
       "href": "/komik/30-years-have-passed-since-the-prologue",
       "ts": 1797976853553,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMzA5MC9kNmRjMGVmMi1lZjM4LTRjNjgtYjI4Yi0wOTQ0OGQ4ZjRiY2Iva29taWstMzAteWVhcnMtaGF2ZS1wYXNzZWQtc2luY2UtdGhlLXByb2xvZ3VlLTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "43c23667e5",
-      "type": "komik",
-      "title": "Komik baru: Academy’s Genius Swordmaster",
-      "body": "Academy’s Genius Swordmaster sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/643859-academys-genius-swordmaster",
-      "ts": 1797976851482,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDcvS29taWstQWNhZGVteXMtR2VuaXVzLVN3b3JkbWFzdGVyLTIzNngzMDYuanBn",
       "tag": "Komik · Server 1"
     }
   ],
