@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c40a763d66",
+      "type": "anime",
+      "title": "Anime baru: Wu Sui Xinghe",
+      "body": "Wu Sui Xinghe sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-sui-xinghe-ona-sub-indo",
+      "ts": 1798147536540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MWNlZGRkM2FhNmM4YzMyYzU2YmM1MGYud2VicA&s=Abf0ECYiR6abd2qFIE8dzIZHgZQaAkSt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "48eb194e55",
       "type": "anime",
       "title": "Anime baru: Chaofan Jinhua",
@@ -5144,16 +5154,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
       "tag": "Donghua",
       "ep": "Episode 27"
-    },
-    {
-      "id": "28b67f091e",
-      "type": "anime",
-      "title": "Anime baru: The Guardian of Daxia",
-      "body": "The Guardian of Daxia sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-guardian-of-daxia-v6vj23",
-      "ts": 1797995440440,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
