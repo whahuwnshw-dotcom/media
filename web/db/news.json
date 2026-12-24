@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8945a8eed1",
+      "type": "anime",
+      "title": "Anime baru: Onmyo Kaiten Re:verse",
+      "body": "Onmyo Kaiten Re:verse sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onmyou-kaiten-rebirth-sub-indo",
+      "ts": 1798077935487,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2Y0MjIzZmI4OTMwZTgwNjE4YzRlNGIuanBn&s=vN3XVJXGaeSlLC-T-fM8QaQweiRDt9up",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce76b462c4",
       "type": "donghua",
       "title": "Donghua baru: Against the Gods Episode 69 Subtitle Indonesia",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/shouwa-ahozoushi-akanuke-ichiban-sub-indo",
       "ts": 1797908448428,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ5ZTMzMzQwMTc2MzYwNDRmZDI4ZTUud2VicA&s=WsQ766HQK8hjt0gc25FVOYfYEx3Hztb8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "507d277d30",
-      "type": "anime",
-      "title": "Anime baru: Hyouka",
-      "body": "Hyouka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hyouka-sub-indo",
-      "ts": 1797907841587,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNWU5ZTJjODJhM2RhYmEzMDA0OGNiNDguanBn&s=5BTuuc3nuGfQDDDq-zEeqid4Gz0CoqxC",
       "tag": "Anime baru"
     }
   ],
