@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c960e86612",
+      "type": "anime",
+      "title": "Anime baru: Goumon Baito-kun no Nichijou",
+      "body": "Goumon Baito-kun no Nichijou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/goumon-baito-kun-no-nichijou-sub-indo",
+      "ts": 1798118138304,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ODkxYjg5ZDBjZjE0ZTY2NDllMDM2ZTYuanBn&s=8PoY7RUeo4xXfq3sGsoc5JaxuNefVGB7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a2a58cdbae",
       "type": "anime",
       "title": "Anime baru: Kikansha no Mahou wa Tokubetsu desu Season 2",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/shin-chuuka-ichiban-bd-sub-indo",
       "ts": 1797944446729,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjQxNGFiZmNjMDkxMzY0NDk3MzQxOTUuanBn&s=L_JuFgjeTTBJA7M45Gh1UPay-8_JjfJ6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "317e9f2826",
-      "type": "anime",
-      "title": "Anime baru: Koujo Denka no Kateikyoushi",
-      "body": "Koujo Denka no Kateikyoushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koujo-denka-no-kateikyoushi-sub-indo",
-      "ts": 1797944136589,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjIzYWM0ZGE0NzUxYzFiZDY3ODM1MjQuanBn&s=ojR5FYLlAxgW-IUs-axeCM07ZpquilmR",
       "tag": "Anime baru"
     }
   ],
