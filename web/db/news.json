@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d504f24401",
+      "type": "anime",
+      "title": "Anime baru: Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
+      "body": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toumei-otoko-to-ningen-onna-sonouchi-fuufu-ni-naru-futari-sub-indo",
+      "ts": 1798141240336,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDY0OWZkZjBiZjRjYzk0N2I4MDE5MGUud2VicA&s=Wv0b5YwFq9NwImW9i68HIQNhmVEDoEss",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cd7346ffee",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5147,16 +5157,6 @@
       "ts": 1797976541004,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZWQyYmU2NWI3MjgxNDM3ZTRhZjYxMWIucG5n&s=LFB0nPahRmtHpQKhu3cqOfUXSTq5pt6G",
       "tag": "Anime baru"
-    },
-    {
-      "id": "32e5e129b3",
-      "type": "komik",
-      "title": "Komik baru: The Shepherd Wizard",
-      "body": "The Shepherd Wizard sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/383146-the-shepherd-wizard",
-      "ts": 1797976539029,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvS29taWstVGhlLVNoZXBoZXJkLVdpemFyZC0yMzZ4MzA3LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
