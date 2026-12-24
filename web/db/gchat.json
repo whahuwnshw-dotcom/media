@@ -606,5 +606,23 @@
     "from": "admin-master",
     "text": ".play lemon three",
     "at": 1798140572035
+  },
+  {
+    "id": "my1ygxwrbk3x",
+    "from": "bot-komik",
+    "text": "🎵 lemon three",
+    "at": 1798140573099,
+    "reply": {
+      "id": "my1ygx37pk9q",
+      "from": "admin-master",
+      "text": ".play lemon three"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "a4294c5e3f4a",
+      "q": "lemon three"
+    }
   }
 ]
