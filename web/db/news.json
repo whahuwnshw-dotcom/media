@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6cfe64abfd",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798080936654,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "2ead27e9f1",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5101,16 +5112,6 @@
       "href": "/anime-indo/n/tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-season-2-sub-indo",
       "ts": 1797908742477,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTg0YjBiYzJjNTYwYmQyZTVlYjZjNTYucG5n&s=2w9Vu2hmLJTUIUjlDf6SJK1N_rHBdrkj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4abf68d983",
-      "type": "anime",
-      "title": "Anime baru: Radiant 2",
-      "body": "Radiant 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/radiant-2-sub-indo",
-      "ts": 1797908452267,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDBhODJkMWM5ZTBkMDJiZGZiOWY2MTAuanBn&s=FSbg6VpQlw9MUWmwK-jHzOjb_h0Hy0ZJ",
       "tag": "Anime baru"
     }
   ],
