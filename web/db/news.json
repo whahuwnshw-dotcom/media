@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4d3409f408",
+      "type": "anime",
+      "title": "Anime baru: Darwin Jihen",
+      "body": "Darwin Jihen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/darwin-jihen-sub-indo",
+      "ts": 1798114240587,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjI2YmFlY2ZhODdlNWFhMGMyZjZlNmMuanBn&s=d1mn3TQ81smWeUCME6EyGsUq1-JUWNn0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0cb2b134ff",
       "type": "anime",
       "title": "Anime baru: Toujima Tanzaburou wa Kamen Rider ni Naritai",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/senki-zesshou-symphogear-xv-sub-indo",
       "ts": 1797942044891,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2I0ZDBkZjI5YzQyNDc0MTc3ZTNkODEucG5n&s=RSppogi920xiL8XBR1Lje4xkPN6eHUdv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c1d348aa5b",
-      "type": "anime",
-      "title": "Anime baru: xxxHOLiC◆Kei",
-      "body": "xxxHOLiC◆Kei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xxxholic-kei-sub-indo",
-      "ts": 1797942042939,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTI5Y2Q1YWU1OTE3MjgwYjk1MjdlOTguanBn&s=27lAucWwWmn8YzVEtwZBhS2i1oVC9Dj6",
       "tag": "Anime baru"
     }
   ],
