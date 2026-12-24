@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "00d46cba49",
+      "type": "anime",
+      "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
+      "ts": 1798122939468,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjIxNDlhMGZjYjNkYjQ1NTU2N2EwYzAuanBn&s=boYsvq9JCLc7Z8Y-grKabMi2YS6hBA5p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54c8cfdf9c",
       "type": "anime",
       "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru",
@@ -5138,16 +5148,6 @@
       "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
       "ts": 1797951338886,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4c46a7eaa6",
-      "type": "anime",
-      "title": "Anime baru: Suikoden",
-      "body": "Suikoden sudah tersedia, tonton sekarang!",
-      "href": "/anime/suikoden-rwsdd3",
-      "ts": 1797951335840,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NzMxNi1qdWNZQ29qVlRqU1kuanBn",
       "tag": "Anime baru"
     }
   ],
