@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7091b386b9",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798143638719,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "219189081f",
       "type": "anime",
       "title": "Anime baru: Himitsu no Akko-chan",
@@ -5149,16 +5159,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "0b5cd73ab0",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam Thunderbolt 2",
-      "body": "Kidou Senshi Gundam Thunderbolt 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mobile-suit-gundam-thunderbolt-season-2-sub-indo",
-      "ts": 1797983138242,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzM1YzQyMjdmNDI4MDgyMTdiNjY5NGYuanBn&s=lhpj7ZYc81vt1ZRQYal0OQXHQ_SEI7Kn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
