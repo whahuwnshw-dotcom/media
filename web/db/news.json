@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a474c2b246",
+      "type": "anime",
+      "title": "Anime baru: Uchuu Densetsu Ulysses 31",
+      "body": "Uchuu Densetsu Ulysses 31 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uchuu-densetsu-ulysses-31-sub-indo",
+      "ts": 1798134340462,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjgzMTJmM2YxNDUxODM4OGM5OTFmYzYud2VicA&s=hf-A5V29ufr_vXX6lf5oAGjnvwilsnhH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ff905a26a",
       "type": "anime",
       "title": "Anime baru: Yong Sheng 5",
@@ -5141,16 +5151,6 @@
       "ts": 1797961538332,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU2VyaW1zLUdvbGRlbi1SdWxlLTIyMHgzMTkuanBn",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "fb6164219d",
-      "type": "anime",
-      "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo!",
-      "body": "Kono Subarashii Sekai ni Shukufuku wo! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-sub-indo",
-      "ts": 1797961246821,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWRiNGE3M2VmMDc3YTQ2NDJmN2I3OGUucG5n&s=Cz6WmYSd36AgNaZcIPUnxXUryoNDMdcs",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
