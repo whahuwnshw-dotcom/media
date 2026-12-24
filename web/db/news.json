@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0c189d7b1",
+      "type": "anime",
+      "title": "Anime baru: Vertex Force",
+      "body": "Vertex Force sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vertex-force-sub-indo",
+      "ts": 1798126838635,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjNiZWU4MWM5MjMwMDAzYWFlY2JmZDEuanBn&s=SaIQAD4maKT4CV9Z91YNugYorWty0UB7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "230aa35ad7",
       "type": "anime",
       "title": "Anime baru: Nageki no Bourei wa Intai Shitai 2",
@@ -5132,17 +5142,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2025/01/God-of-War-Alliance-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 25"
-    },
-    {
-      "id": "1701598a1c",
-      "type": "drama",
-      "title": "Drama baru: Iroha’s Love Runs Across Eras Episode 10 END",
-      "body": "Iroha’s Love Runs Across Eras Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.irohas-love-runs-across-eras",
-      "ts": 1797955542406,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792517795-8063-DydKEo_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
