@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ff905a26a",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798134338355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9d0fa2658e",
       "type": "anime",
       "title": "Anime baru: STAR DRIVER: Kagayaki no Takuto",
@@ -5141,16 +5151,6 @@
       "ts": 1797961246821,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWRiNGE3M2VmMDc3YTQ2NDJmN2I3OGUucG5n&s=Cz6WmYSd36AgNaZcIPUnxXUryoNDMdcs",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3f9d451600",
-      "type": "komik",
-      "title": "Komik baru: King Account At The Start",
-      "body": "King Account At The Start sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/king-account-at-the-start",
-      "ts": 1797961244883,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvS29taWstSXQtU3RhcnRzLVdpdGgtYS1LaW5ncGluLUFjY291bnQtMS0xOTd4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
