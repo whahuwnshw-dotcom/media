@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9778fdb5aa",
+      "type": "anime",
+      "title": "Anime baru: TETSURYO! Meet With Tetsudou Musume",
+      "body": "TETSURYO! Meet With Tetsudou Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime/tetsuryo-meet-with-tetsudou-musume-gg7ywm",
+      "ts": 1798129243133,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTU5NC1tb1lLemxmSUgwM1UuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df12e90189",
       "type": "anime",
       "title": "Anime baru: The Exiled Heavy Knight Knows How to Game the System",
@@ -5133,16 +5143,6 @@
       "ts": 1797958239172,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDA5ZmRkMThjYmM3ZTE2N2Q2N2ZhN2E4Y2FkZmMxMjAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "83b7bd94c7",
-      "type": "anime",
-      "title": "Anime baru: Jinrui wa Suitai Shimashita",
-      "body": "Jinrui wa Suitai Shimashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jinrui-wa-suitai-shimashita-sub-indo",
-      "ts": 1797957942277,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWE1MjY3ZDc3NDYyNTc3MGY5MzQ0MzIucG5n&s=plekErVDz0RLof7kY5NV7q-EogBNwhJv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
