@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "95d901fe22",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798154738405,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "760d80894c",
       "type": "anime",
       "title": "Anime baru: Kono Subarashii Sekai ni Bakuen wo!",
@@ -5133,16 +5143,6 @@
       "href": "/anime/disney-twisted-wonderland-the-animation-season-2-episode-of-savanaclaw-gs7ywb",
       "ts": 1798014935486,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjI4Mi1XT1h4REE5V3dleTUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5123a05449",
-      "type": "anime",
-      "title": "Anime baru: Natsume Yuujinchou Go Tokubetsu-hen",
-      "body": "Natsume Yuujinchou Go Tokubetsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/natsume-yuujinchou-go-specials-sub-indo",
-      "ts": 1798014337581,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjFiODdmNzk3NjgyNzFmNTZiOWNlYzcucG5n&s=xFmTdH-FPJC78iiBqP1zrbL9VEr_Ae8i",
       "tag": "Anime baru"
     }
   ],
