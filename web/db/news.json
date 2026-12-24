@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9aa783cd87",
+      "type": "anime",
+      "title": "Anime baru: Fate/strange Fake",
+      "body": "Fate/strange Fake sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fate-strange-fake-sub-indo",
+      "ts": 1798116642365,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTU0MjE3MTg3Zjk4YTk2YWNkZWZlNGMucG5n&s=2ue9XssmgTlscHczYionRgN5YeqGq6cE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c484585d9",
       "type": "anime",
       "title": "Anime baru: Fumetsu no Anata e Season 3",
@@ -5149,16 +5159,6 @@
       "href": "/anime-indo/n/isekai-no-seikishi-monogatari-sub-indo",
       "ts": 1797942941766,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MGQyMWI3ZjJlOTU4MmRkMzcwOGY4ZTUuanBn&s=X2f4pjdG7Hj3C3jwVK8ZJgP5srWfPhqk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b48937aec6",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Lyrical Nanoha A's",
-      "body": "Mahou Shoujo Lyrical Nanoha A's sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-shoujo-lyrical-nanoha-as-sub-indo",
-      "ts": 1797942939956,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODU0NjhiNmU0YTFhNDIwNTZjODgwYzEucG5n&s=vOY7MgLMd5CRozlPA-cUgWl9P1oxPE4K",
       "tag": "Anime baru"
     }
   ],
