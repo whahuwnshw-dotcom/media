@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f6fbe2ab8a",
+      "type": "anime",
+      "title": "Anime baru: Ao no Hako Season 2",
+      "body": "Ao no Hako Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-hako-season-2-sub-indo",
+      "ts": 1798126842005,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDE0ZWNjOWIyODg2MTllMDNiZGRhM2IuanBn&s=nZ-BkAHmqPIDRUXOHpw3YpHn3VWUyAjg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0c189d7b1",
       "type": "anime",
       "title": "Anime baru: Vertex Force",
@@ -5131,17 +5141,6 @@
       "ts": 1797955843569,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTJhNGFlMjMwMzk5YzkyNTA4NzAxYzUuanBn&s=fh451BTLyP6PojeXL_9lEk-Ktd-8qPjc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "24b337fca7",
-      "type": "donghua",
-      "title": "Donghua baru: God of War Alliance Episode 25 Subtitle Indonesia",
-      "body": "God of War Alliance Episode 25 Subtitle Indonesia Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/god-of-war-alliance-episode-25-subtitle-indonesia",
-      "ts": 1797955839422,
-      "thumb": "https://anichin.moe/wp-content/uploads/2025/01/God-of-War-Alliance-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
