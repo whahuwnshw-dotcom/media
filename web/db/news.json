@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e7772bab9",
+      "type": "anime",
+      "title": "Anime baru: Xian Di Guilai",
+      "body": "Xian Di Guilai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-di-guilai-ona-sub-indo",
+      "ts": 1798155492033,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWEyNTYxNzE3ZWEyM2ViMmJmMWY2YjIud2VicA&s=EU54ak9qrUpi_gBdelQtjeY68Id-YTms",
+      "tag": "Anime baru"
+    },
+    {
       "id": "896068a9f8",
       "type": "anime",
       "title": "Anime baru: Cat's♥Eye (2025)",
@@ -5131,16 +5141,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/50a2b348e6f74223b405db60c0121893~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d28e46ac&x-expires=1798102800&x-signature=ZrGeLdYktDy8lrzxXH12OTkR3Go%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 62"
-    },
-    {
-      "id": "fbb315b160",
-      "type": "anime",
-      "title": "Anime baru: Saiki Kusuo no Ψ-nan: Kanketsu-hen",
-      "body": "Saiki Kusuo no Ψ-nan: Kanketsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saiki-kusuo-no-%25CF%2588-nan-kanketsu-hen-sub-indo",
-      "ts": 1798016446378,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNDY4ZjUzN2E3OTU0YTQwOTkxMWJlZGEucG5n&s=Hsk96vP9sosZ83ziY5LvVclRwpQmaQW0",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
