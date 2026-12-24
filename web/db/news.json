@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d97d6a94c4",
+      "type": "komik",
+      "title": "Komik baru: Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuite Kitan da g",
+      "body": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuite Kitan da ga Chapter 12.3 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuite-kitan-da-ga?src=komikstation",
+      "ts": 1798084244391,
+      "thumb": "https://komikstation.org/wp-content/uploads/2025/05/Yuusha-Party-wo-Kubi-ni-Natta-node-Kokyou-ni-Kaettara-Member-Zenin-ga-Tsuite-Kitan-da-ga-212x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 12.3"
+    },
+    {
       "id": "1ee1a3fe0b",
       "type": "komik",
       "title": "Komik baru: Zombie Apocalypse 82-08",
@@ -5108,16 +5119,6 @@
       "href": "/anime-indo/n/witchblade-sub-indo",
       "ts": 1797911139977,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTM2MDIxNzQ3OGMzZTVlZDNmOWZlMTUucG5n&s=b4FkUNvUaLl4fnVNOPb7KbgClkWPCcG1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a536d839b5",
-      "type": "anime",
-      "title": "Anime baru: Saki",
-      "body": "Saki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saki-sub-indo",
-      "ts": 1797911138060,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmQ2MTgzNTEzNzJkNDNmNDQxNjU1ZjMud2VicA&s=qr9JT78odywRGPDJAnA6IW5V53mxz3mm",
       "tag": "Anime baru"
     }
   ],
