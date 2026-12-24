@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "90647d1870",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798152935621,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "501bff991a",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5134,16 +5144,6 @@
       "href": "/komik/the-strongest-player-with-one-year-left-to-live",
       "ts": 1798010442763,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjY2Ny9lNzVlOGYyNC1kN2UzLTQwOTItYTY1MS0yNGM3NWY0ZjMyZGEva29taWstdGhlLXN0cm9uZ2VzdC1wbGF5ZXItd2l0aC1vbmUteWVhci1sZWZ0LXRvLWxpdmUtMjI2eDMxOS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "e91882c6bd",
-      "type": "komik",
-      "title": "Komik baru: Wind Breaker (NII Satoru)",
-      "body": "Wind Breaker (NII Satoru) sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/685840-wind-breaker-nii-satoru",
-      "ts": 1798010440990,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzExNDE1MC84ZDIxMWVkZS1lZWFlLTQ1YjctOWQxYi0yOWI3YWExNDMxNmIva29taWstd2luZC1icmVha2VyLW5paS1zYXRvcnUtMjEzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
