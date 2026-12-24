@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0a666ef6ec",
+      "type": "anime",
+      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
+      "body": "Tokyo Revengers: Santen Sensou-hen Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2779",
+      "ts": 1798131649968,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610520993-k7m4ebbr.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "9cff08a679",
       "type": "anime",
       "title": "Anime baru: Douse, Koishite Shimaunda. Season 2",
@@ -5139,16 +5150,6 @@
       "ts": 1797960348682,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMWIxMGYxZDFhM2RlZTY1MDk5NjlkMTQucG5n&s=dquANTwTeR-yxyWvgqxZUA1_XOsCc8zj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "60d1514be6",
-      "type": "komik",
-      "title": "Komik baru: Houkago no Idol ni wa Himitsu ga aru",
-      "body": "Houkago no Idol ni wa Himitsu ga aru sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/houkago-no-idol-ni-wa-himitsu-ga-aru",
-      "ts": 1797960346682,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvS29taWstSG91a2Fnby1uby1JZG9sLW5pLXdhLUhpbWl0c3UtZ2EtYXJ1LTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
