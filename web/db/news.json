@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd4eaaff39",
+      "type": "anime",
+      "title": "Anime baru: Kimi to Koete Koi ni Naru",
+      "body": "Kimi to Koete Koi ni Naru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-to-koete-koi-ni-naru-sub-indo",
+      "ts": 1798132840892,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTE1ZmQ3ZjZiZjUzNmFmODk1MTg3YjUuanBn&s=B57dAOtJ0fZz5vdJRvkRwA1tNuLq212v",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a6806dd741",
       "type": "anime",
       "title": "Anime baru: Nanatsu no Umi no Tico",
@@ -5141,16 +5151,6 @@
       "ts": 1797960943436,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTMyMy9lZjY1MGNmZS1mMDcwLTRmNjMtOTYyOC02MDY1ZWFmNGI4OTEva29taWstdGhlLXZpbGxhaW5zLWhvdXNlaG9sZC1pcy1hLWRyZWFtLXdvcmtwbGFjZS0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "d4046271f4",
-      "type": "anime",
-      "title": "Anime baru: A Day Before Us",
-      "body": "A Day Before Us sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/a-day-before-us-sub-indo",
-      "ts": 1797960656960,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTk2ODA1N2U2NjYzOTYwM2ViM2U5ZjcucG5n&s=XtaphFi7ffLOic-UErHT5HZ7ph0QGEg2",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
