@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ebffac4e7",
+      "type": "anime",
+      "title": "Anime baru: Fangkai Nage Nüwu",
+      "body": "Fangkai Nage Nüwu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fangkai-nage-nuwu-ona-sub-indo",
+      "ts": 1798127145285,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNmEzMDJkNjJiMTQ5N2I0OGU3NzdlOWMud2VicA&s=hGly4yq9wJF6Tsor9O8Nxwdj3JfVonMk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1515f61882",
       "type": "anime",
       "title": "Anime baru: The Ramparts of Ice Season 2",
@@ -5133,16 +5143,6 @@
       "href": "/anime-indo/n/hinamatsuri-sub-indo",
       "ts": 1797956143703,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDVkMGQ4MjYxZGFlOTBhMDhhZjc2ZDEuanBn&s=oZqfvHTLENqgo9NsFk9IWDgwUyaptkCE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a90926e526",
-      "type": "anime",
-      "title": "Anime baru: Kakushigoto",
-      "body": "Kakushigoto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakushigoto-sub-indo",
-      "ts": 1797956141523,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTEwZTNlMjVkM2RhNzVlODY1OTdmOTQuanBn&s=92CYhnKPjYMHdovnAxrqnTgs6jUcbBwu",
       "tag": "Anime baru"
     }
   ],
