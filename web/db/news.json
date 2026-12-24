@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "98963c5b46",
+      "type": "anime",
+      "title": "Anime baru: BLUE EYE SAMURAI",
+      "body": "BLUE EYE SAMURAI sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/blue-eye-samurai-sub-indo",
+      "ts": 1798120846133,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDkzNGY4MzBkM2M0ZTViOTM4YmNhZmEud2VicA&s=eh_VfyZzxXfGfeKWEBCPsR-o5ePvEGbY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cb783ddbbe",
       "type": "anime",
       "title": "Anime baru: Yi Nian Yongheng 4",
@@ -5143,17 +5153,6 @@
       "ts": 1797947139453,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWZkZmRlZjAxMzRiNWRmYTQ2NTI2YmQuanBn&s=gd9tlxgee7zzW_zj-JygdVavBmQdm0Sr",
       "tag": "Anime baru"
-    },
-    {
-      "id": "95ef40f385",
-      "type": "drama",
-      "title": "Drama baru: The Guangzhou Age Episode 8",
-      "body": "The Guangzhou Age Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-guangzhou-age",
-      "ts": 1797946843686,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
