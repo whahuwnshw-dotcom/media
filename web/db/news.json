@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fc8c13e527",
+      "type": "anime",
+      "title": "Anime baru: LV999 no Murabito",
+      "body": "LV999 no Murabito sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lv999-no-murabito-sub-indo",
+      "ts": 1798101045683,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDhmNGI2NmZlZGQ3ZWJhYTFlNDE1NzgucG5n&s=fbhCZZNBPAgsJXyZU2GnpTQAmUGi5J-F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "556e317723",
       "type": "anime",
       "title": "Anime baru: Koukaku Kidoutai: THE GHOST IN THE SHELL",
@@ -5151,16 +5161,6 @@
       "href": "/anime-indo/n/zero-no-tsukaima-sub-indo",
       "ts": 1797935135647,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjE0YTk5ODViZDI5N2M1MGE4MzQ3ZDEucG5n&s=xWZMyhNAa4CvvUCHqtgxFwHvi31p43vr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd65d5eae5",
-      "type": "anime",
-      "title": "Anime baru: Kobayashi-san Chi no Maidragon",
-      "body": "Kobayashi-san Chi no Maidragon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kobayashi-san-chi-no-maidragon-sub-indo",
-      "ts": 1797934840315,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDcxYzI5MmNjYWEzOTE5NDI2ZjY2ZWIucG5n&s=zMuK6xHaS7qRFzWhRkMkh7E-uYgl8vFn",
       "tag": "Anime baru"
     }
   ],
