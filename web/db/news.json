@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ce1b317c7d",
+      "type": "anime",
+      "title": "Anime baru: Hanazakari no Kimitachi e",
+      "body": "Hanazakari no Kimitachi e sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanazakari-no-kimitachi-e-sub-indo",
+      "ts": 1798119045884,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjFlY2Y3NzA0ZWRhZmI5ODJkODc1NGQuanBn&s=S17zPH4TI5rT5_e1BMaNXkglpk-UFFws",
+      "tag": "Anime baru"
+    },
+    {
       "id": "70c8849371",
       "type": "anime",
       "title": "Anime baru: Tantei wa Mou, Shindeiru. Season 2",
@@ -5149,16 +5159,6 @@
       "ts": 1797945938199,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWY3MTQyMTA2ZmY3YjBjYjIzYzg4MGMuanBn&s=oacHuud1BYjVCp23Ho1fRX-bP1_H8A5J",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5995fac290",
-      "type": "anime",
-      "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
-      "body": "Yi Nian Yong Heng: Wanjie Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6532",
-      "ts": 1797945936396,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMyMjNmNWFiOTM1MzZkYmU0NTM0ZjU4NzZiOGQ3NDguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
