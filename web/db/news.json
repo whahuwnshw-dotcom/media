@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b098e1e61d",
+      "type": "anime",
+      "title": "Anime baru: Kami wa Game ni Ueteiru.",
+      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
+      "ts": 1798153245760,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e29b049fb7",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5134,17 +5144,6 @@
       "ts": 1798010734869,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4NTQ0L2VlNDYzODljLTM5YzYtNDBkMi05MDEzLWEzNDUwMTBlMWQwZi9rb21pay10b3VnZW4tYW5raS0yMDZ4MzE5LmpwZw",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "daa3a041ed",
-      "type": "donghua",
-      "title": "Donghua baru: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
-      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 27 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2393",
-      "ts": 1798010444763,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 27"
     }
   ],
   "seen": {
