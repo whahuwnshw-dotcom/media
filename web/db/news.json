@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "93f1924460",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 24",
+      "body": "Liao Zhai Episode 24 Episode 24 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1798130447347,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 24"
+    },
+    {
       "id": "a46ff933a1",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 13",
@@ -5130,16 +5141,6 @@
       "href": "/anime-indo/n/kishuku-gakkou-no-juliet-sub-indo",
       "ts": 1797959138603,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTA4NWE4MzMxZjRiMTlkZDY3NmE3N2EuanBn&s=xO3xDAq2I9K7moETKCY54cMK568ATefw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "063083dfd3",
-      "type": "anime",
-      "title": "Anime baru: Recorder to Randoseru Mi★",
-      "body": "Recorder to Randoseru Mi★ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/recorder-to-randoseru-mi-sub-indo",
-      "ts": 1797959136471,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTFmNzkzY2ZiMTY5OWE1ZGU2MzVjZjUucG5n&s=QogMnLc38C9ZMQkfuS4gny5WsOTGvliR",
       "tag": "Anime baru"
     }
   ],
