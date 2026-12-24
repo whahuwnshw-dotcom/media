@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76f1f94cc5",
+      "type": "anime",
+      "title": "Anime baru: GuAn",
+      "body": "GuAn sudah tersedia, tonton sekarang!",
+      "href": "/anime/guan-k6kpbb",
+      "ts": 1798122039359,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI3My1wcVExdERrRElMSmkuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "caa36b89cb",
       "type": "anime",
       "title": "Anime baru: Kyouran Reijou Nia Liston",
@@ -5140,16 +5150,6 @@
       "href": "/anime-indo/n/panyo-panyo-di-gi-charat-sub-indo",
       "ts": 1797948642567,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDRjMDQxNGM5NTE0MjVjOGMyYzM3ZDguanBn&s=YFcPIL4mKJk1_RN_-Zb1k0kRMm2zghZP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "558f07bb7a",
-      "type": "anime",
-      "title": "Anime baru: Teekyuu",
-      "body": "Teekyuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/teekyuu-sub-indo",
-      "ts": 1797948337125,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2I0M2IxZDhjMDFlMWE0YzA0ZjBkOWYucG5n&s=9aD5Ku2AKcMNSKsBJQPAloYepAzCkRdU",
       "tag": "Anime baru"
     }
   ],
