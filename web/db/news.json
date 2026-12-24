@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ae7291a175",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798133735898,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ae88198e8b",
       "type": "anime",
       "title": "Anime baru: Hontoni Atta Gakkou Kaidan",
@@ -5140,16 +5150,6 @@
       "href": "/komik/top-tier-providence-secretly-cultivate-for-a-thousand-years",
       "ts": 1797961242770,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjIvMDYvS29taWstVG9wLVRpZXItUHJvdmlkZW5jZS1TZWNyZXRseS1DdWx0aXZhdGUtZm9yLWEtVGhvdXNhbmQtWWVhcnMtMjM2eDMxNS5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "c24c87f4c1",
-      "type": "komik",
-      "title": "Komik baru: There Is No Sejong in My Joseon",
-      "body": "There Is No Sejong in My Joseon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/there-is-no-sejong-in-my-joseon",
-      "ts": 1797961240661,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ1MjgzMS9lODUwNTgwYy00Zjg5LTQ1YTItYmJhYi1hYTk2N2M3ZTRkNWQva29taWstdGhlcmUtaXMtbm8tc2Vqb25nLWluLW15LWpvc2Vvbi0yMjB4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
