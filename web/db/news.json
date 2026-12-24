@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6d261e3f55",
+      "type": "drama",
+      "title": "Drama baru: Purple Dahlia Episode 3",
+      "body": "Purple Dahlia Episode 3 Episode 3 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.purple-dahlia",
+      "ts": 1798095647962,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 3"
+    },
+    {
       "id": "672ef9135b",
       "type": "anime",
       "title": "Anime baru: Katainaka no Ossan, Kensei ni Naru Season 2",
@@ -5155,16 +5166,6 @@
       "href": "/anime-indo/n/yurumates-3d-sub-indo",
       "ts": 1797930940350,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmIzZWU1NzIwZWRkMTk2MWIzNDkxZWIuanBn&s=-KPspi7T34Rbg38GFIJVxrM73KF2vHXu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "be74a94adc",
-      "type": "anime",
-      "title": "Anime baru: Okusama wa Joshikousei",
-      "body": "Okusama wa Joshikousei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/okusama-wa-joshikousei-tv-sub-indo",
-      "ts": 1797930649679,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDJmZDk0OTQzOTY2NzNjMDJlNGQzMWEuanBn&s=TRsdvStzxfQk-qL3LEOm1WbgWqVaNzB4",
       "tag": "Anime baru"
     }
   ],
