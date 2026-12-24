@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2344612098",
+      "type": "anime",
+      "title": "Anime baru: MF Ghost 3rd Season",
+      "body": "MF Ghost 3rd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mf-ghost-season-3-sub-indo",
+      "ts": 1798107638121,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMGRmZTJhM2Q1NDliYjgxNGI2MDc1YTUucG5n&s=NWxVzxoOsBYSGWWb87UC03R6I3lNEiAO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fa13652d0e",
       "type": "anime",
       "title": "Anime baru: Medalist 2nd Season",
@@ -5151,16 +5161,6 @@
       "ts": 1797940850826,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzU5ODQzZDUzODM2Njc5NWNkMDAwZDQucG5n&s=NgEFqT01q0X01pQIrF8eXiIqRa6-7VGp",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d1a45c6f82",
-      "type": "anime",
-      "title": "Baru tayang: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6295",
-      "ts": 1797940848927,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjRmZDc5ZTExZTMwNWYxNzcwOTg1OGE1MjcyNTMwODQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
