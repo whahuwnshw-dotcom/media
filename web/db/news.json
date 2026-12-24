@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e73f5b95f8",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798087242153,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "7e57e64da5",
       "type": "anime",
       "title": "Anime baru: GaCen Shoujo to Ibunka Kouryuu",
@@ -5122,16 +5133,6 @@
       "href": "/anime-indo/n/kidou-senshi-gundam-unicorn-re-0096-sub-indo",
       "ts": 1797916238274,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmJhM2E3OTQzM2YwNTM1ZjQwODM1NTQud2VicA&s=A_7Csya_gMrMI1i-vHegW-qiJgobgrCU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "58ce3617ad",
-      "type": "anime",
-      "title": "Anime baru: Robotics;Notes",
-      "body": "Robotics;Notes sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/roboticsnotes-sub-indo",
-      "ts": 1797915339329,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDM2MWVjMGRhYTIzNDc2ZmY3Mjc0YzQuanBn&s=FYHIJqcwKJppTh7xoZQ4NVzFfV4VmKI3",
       "tag": "Anime baru"
     }
   ],
