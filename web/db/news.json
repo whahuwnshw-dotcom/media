@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b30421700",
+      "type": "anime",
+      "title": "Anime baru: Zi Jin: Yu Miao Fang",
+      "body": "Zi Jin: Yu Miao Fang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zi-jin-yu-miao-fang-ona-sub-indo",
+      "ts": 1798148739305,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTFkNzM5YTRmNjNjM2IyN2U0ZjhmYTQud2VicA&s=MzzX2i637eKL1Mlgb2hOhgaFW2_Vy6XR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cc64ba61ef",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5142,17 +5152,6 @@
       "ts": 1798002047288,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OTMxYjVhZjM3MzNjOGY4Yzg5ZWRhNzAuanBn&s=CNUKgKx3I-Kj9VWJvZ6VpZI3hg7gptEq",
       "tag": "Anime baru"
-    },
-    {
-      "id": "dfcece0b61",
-      "type": "drama",
-      "title": "Drama baru: Ditemukan oleh anak raja alfa",
-      "body": "Ditemukan oleh anak raja alfa Episode 59 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719182934989968402",
-      "ts": 1798001738395,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=76df413c&x-expires=1798084800&x-signature=ZFUrPkbVpQElNUCRBC57Wdu4izg%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 59"
     }
   ],
   "seen": {
