@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a974ec58a9",
+      "type": "anime",
+      "title": "Anime baru: Dan Dao Zhizun",
+      "body": "Dan Dao Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dan-dao-zhizun-ona-sub-indo",
+      "ts": 1798129537896,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzY1Y2E2ZmIxNGU2M2M3YTQ4OGNlNTIud2VicA&s=PLlR2HxfQwmWDGJE1hEMsOuCQukg9c4i",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b5d145aae7",
       "type": "anime",
       "title": "Anime baru: Romelia Senki",
@@ -5132,17 +5142,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Signal-Season-2-2026.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 7"
-    },
-    {
-      "id": "6cf1123061",
-      "type": "anime",
-      "title": "Anime baru: Battle Spirits [Re] ZEKKAI NO KU",
-      "body": "Battle Spirits [Re] ZEKKAI NO KU Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2975",
-      "ts": 1797958247267,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791306085442-bqhbj0ci.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
