@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "833c042f62",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798129843021,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a974ec58a9",
       "type": "anime",
       "title": "Anime baru: Dan Dao Zhizun",
@@ -5131,17 +5141,6 @@
       "ts": 1797958537740,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMTEwYzliNDA5YTEyYjU1MzM2NzZlNzcuanBn&s=cXFNiiBzZ9-UxCIM8Fn5dEkaVJbfjNvh",
       "tag": "Anime baru"
-    },
-    {
-      "id": "21e8d4a28a",
-      "type": "drama",
-      "title": "Drama baru: Signal Season 2 Episode 7",
-      "body": "Signal Season 2 Episode 7 Episode 7 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.signal-season-2",
-      "ts": 1797958249186,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Signal-Season-2-2026.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
