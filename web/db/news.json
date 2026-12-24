@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c17e72a59",
+      "type": "anime",
+      "title": "Anime baru: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
+      "ts": 1798131646238,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "07324e10a5",
       "type": "drama",
       "title": "Drama baru: The Penthouse: War in Life Episode 8",
@@ -5138,16 +5148,6 @@
       "href": "/komik/infinite-evolution-starting-from-zero",
       "ts": 1797960344859,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzM4MDY2NC9hMGZlMzZjNC02NTlhLTQzOWItYTA3My1mODgxYjRhMGQ4NTEva29taWstaW5maW5pdGUtZXZvbHV0aW9uLXN0YXJ0aW5nLWZyb20temVyby0yMzZ4MzE2LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "91230b9e1a",
-      "type": "komik",
-      "title": "Komik baru: Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kish",
-      "body": "Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kishidan o Tsukuri Musou Suru sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/koujo-tensei-densetsu-no-dai-madoushi-%25e2%2599%2582-hime-kishi-to-narite-densetsu-no-reijou-kishidan-o-tsukuri-musou-suru",
-      "ts": 1797960343017,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQwNzA4MC8yMGZiZjRhNy1hY2ViLTQwNzAtODVhMC1lNWYyMDFjNWIyNTEva29taWsta291am8tdGVuc2VpLWRlbnNldHN1LW5vLWRhaS1tYWRvdXNoaS1lMjk5ODItaGltZS1raXNoaS10by1uYXJpdGUtZGVuc2V0c3Utbm8tcmVpam91LWtpc2hpZGFuLW8tdHN1a3VyaS1tdXNvdS1zdXJ1LTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
