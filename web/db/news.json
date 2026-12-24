@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a270021454",
+      "type": "anime",
+      "title": "Anime baru: Shin Samurai-den YAIBA",
+      "body": "Shin Samurai-den YAIBA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shin-samurai-den-yaiba-sub-indo",
+      "ts": 1798086338126,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2ZmZDQ2MTk5NWExNmY2MWZiMmUwZWMuanBn&s=MleT_NaC6jwklEHOTDYKeQZm0tgyaZGV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "16cacf7052",
       "type": "donghua",
       "title": "Donghua baru: The Guardian of Daxia Episode 28 Subtitle Indonesia",
@@ -5118,16 +5128,6 @@
       "href": "/anime-indo/n/igano-kabamaru-sub-indo",
       "ts": 1797914438026,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmMwNzc1ODc5N2MxNDc5ZGE3ZDMyMjcud2VicA&s=EPUdXGKLC-WyMamZAwz4h7OJPBxQcT0F",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e4b0715b81",
-      "type": "anime",
-      "title": "Anime baru: Kidou Senshi Gundam 00",
-      "body": "Kidou Senshi Gundam 00 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kidou-senshi-gundam-00-sub-indo",
-      "ts": 1797914135878,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjhmODBmMzRiZTlmY2U1NzEyMGY4OWIud2VicA&s=w4XqFAmgRBXnAz44tsoNtViRXTMntiYM",
       "tag": "Anime baru"
     }
   ],
