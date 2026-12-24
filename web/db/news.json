@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75ff3d6d50",
+      "type": "anime",
+      "title": "Anime baru: SPY×FAMILY Season 3",
+      "body": "SPY×FAMILY Season 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/spy-x-family-season-3-sub-indo",
+      "ts": 1798134645217,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTI2ZDE3ODZjNTM1OTNmMGM1MzEwOGQuanBn&s=M6d16YvUqCnmTZBPryTbXhufTJNl619B",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9af997dccd",
       "type": "anime",
       "title": "Anime baru: Kekkon Yubiwa Monogatari II",
@@ -5142,16 +5152,6 @@
       "ts": 1797961841197,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvS29taWstMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
-    },
-    {
-      "id": "23437d7ab7",
-      "type": "anime",
-      "title": "Anime baru: Shin Tennis no Ouji-sama OVA vs. Genius 10",
-      "body": "Shin Tennis no Ouji-sama OVA vs. Genius 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shin-tennis-no-ouji-sama-vs-genius-10-sub-indo",
-      "ts": 1797961545829,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzJjN2ExZTQzMzgxMjBiOGM3NmUyNTEucG5n&s=qN_f856AcwHgIsLeiLqtgeIJ-VcolNyh",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
