@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "09a2d6e6b9",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798092049021,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "f4fb2e7a5e",
       "type": "anime",
       "title": "Anime baru: Koupen-chan",
@@ -5143,16 +5154,6 @@
       "href": "/anime-indo/n/hakkenden-touhou-hakken-ibun-2-sub-indo",
       "ts": 1797924935687,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmUwZmUzY2M2NjQ1MzUzZTk1YzQ3Njcud2VicA&s=kOYV2YuT5udOo2Qmw46xVR8miiLHmwSm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "229e29d729",
-      "type": "anime",
-      "title": "Anime baru: Yami Shibai",
-      "body": "Yami Shibai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yami-shibai-sub-indo",
-      "ts": 1797924337036,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYzNmZlNGZiZGE4MDNmYzNiZGM5YjYud2VicA&s=Y5dDG68_Y-qVfdItbBaias_inuVBM56u",
       "tag": "Anime baru"
     }
   ],
