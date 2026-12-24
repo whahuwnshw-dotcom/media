@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9f037a8898",
+      "type": "drama",
+      "title": "Drama baru: Movie Asoka (2001) BluRay",
+      "body": "Movie Asoka (2001) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-asoka-2001-bluray",
+      "ts": 1798138854711,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796568492-9499-MV5BY2Y1ZTc1NjAtNDkyYy00ODQ0LThkZTUtZTc4Nzc2ZjBlZDA1XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "fd5f810629",
       "type": "drama",
       "title": "Drama baru: Movie Prahaar: The Untold Story of Ujjwal Nikam (2026) WEBDL",
@@ -5145,16 +5156,6 @@
       "href": "/anime-indo/n/to-heart-omake-sub-indo",
       "ts": 1797973839071,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS80ZDk5Mjg0MS1iZTViLTEyMDUtMGFiMS05ZjUyOTAxMzg1ZjYud2VicA&s=DrjmbVATZsbLLw4iAEZrWuASHEGhCOUo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7d319fb3f1",
-      "type": "anime",
-      "title": "Anime baru: No Guns Life",
-      "body": "No Guns Life sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/no-guns-life-sub-indo",
-      "ts": 1797973246999,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjgzZDYxOWI1ZDNlNjdlNTRkM2FlODAuanBn&s=d5i7fCanRYJu4ocPvDb8uCKe_q9Qh-Uy",
       "tag": "Anime baru"
     }
   ],
