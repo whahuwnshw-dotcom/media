@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9e62a62e29",
+      "type": "anime",
+      "title": "Anime baru: Kanata kara",
+      "body": "Kanata kara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanata-kara-sub-indo",
+      "ts": 1798124449826,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "339b91b15d",
       "type": "anime",
       "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5138,16 +5148,6 @@
       "ts": 1797953444728,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDU0MGQwYTQzOGRjMzdjNTliZTBhNjhiNjhhZjk0ZjcuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "2278bc7eec",
-      "type": "anime",
-      "title": "Anime baru: Sewayaki Kitsune no Senko-san",
-      "body": "Sewayaki Kitsune no Senko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sewayaki-kitsune-no-senko-san-sub-indo",
-      "ts": 1797952840707,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDhkZmJlZTMzNjc3NzJhM2JlM2YyYTkucG5n&s=swZEBcDKCpOQwUrAQC_UcSYbjYr7cPEc",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
