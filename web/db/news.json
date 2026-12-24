@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1f3ac27c8",
+      "type": "anime",
+      "title": "Anime baru: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
+      "ts": 1798119336043,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fec93d0058",
       "type": "anime",
       "title": "Anime baru: Sora wa Akai Kawa no Hotori",
@@ -5148,17 +5158,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 11"
-    },
-    {
-      "id": "debd4afa2f",
-      "type": "drama",
-      "title": "Drama baru: Mayfair Witches Season 3",
-      "body": "Mayfair Witches Season 3 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mayfair-witches-season-3",
-      "ts": 1797945940124,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797945862-4628-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
