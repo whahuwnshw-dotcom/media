@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f9d440f3a",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wushen 2",
+      "body": "Xiuluo Wushen 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wushen-2-ona-sub-indo",
+      "ts": 1798150540070,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTIzNGEyOWIzZWY3OWU3ZDA1OTk0MDQud2VicA&s=JC_6l52AjGDLig1aUuTRZi8bFrwf0j5b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eaa3b599e5",
       "type": "anime",
       "title": "Anime baru: Kami wa Game ni Ueteiru.",
@@ -5139,16 +5149,6 @@
       "href": "/komik/my-death-flags-show-no-sign-of-ending",
       "ts": 1798008042020,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzY3OTkxLzUzMmQyMGZlLTc1YzgtNGY2Ni04NTlmLTFlNTUwZDc5NDQ5ZC9rb21pay1teS1kZWF0aC1mbGFncy1zaG93LW5vLXNpZ24tb2YtZW5kaW5nLTIyNHgzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "f2c6aae819",
-      "type": "komik",
-      "title": "Komik baru: Ore no Ichizu wo Jama Suru Aitsu",
-      "body": "Ore no Ichizu wo Jama Suru Aitsu sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/ore-no-ichizu-wo-jama-suru-aitsu",
-      "ts": 1798008040212,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQwNDU2OS81OGIxZjJjYS04MmNhLTQ3MmEtODQ3ZS1jZjQ5MmM1YWQyMDcva29taWstb3JlLW5vLWljaGl6dS13by1qYW1hLXN1cnUtYWl0c3UtMjI0eDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
