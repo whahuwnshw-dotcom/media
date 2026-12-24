@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "26b3140638",
+      "type": "anime",
+      "title": "Anime baru: Tongari Boushi no Atelier",
+      "body": "Tongari Boushi no Atelier sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tongari-boushi-no-atelier-sub-indo",
+      "ts": 1798105403493,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wN2E3NTk2ZmU3NGMyNDJhMzUwOTczMzYuanBn&s=xmt80ctwVGNADHdyCEuS8mbtzeDR2G0s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a40ef3e732",
       "type": "anime",
       "title": "Anime baru: Kami no Niwatsuki Kusunoki-tei",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/minami-ke-tadaima-sub-indo",
       "ts": 1797939640029,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2NjYmY3ZmY5NWM4YTBlNGY2ZDg4ZTQuanBn&s=LaHBlw41C5L94oMus5UXkj4FizzL1d_P",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "194020ee50",
-      "type": "anime",
-      "title": "Anime baru: Kokoro Connect",
-      "body": "Kokoro Connect sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kokoro-connect-sub-indo",
-      "ts": 1797939338117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWVkNDk4N2FiYmZiNGJkZGE3ODNlODcuanBn&s=6KVOXmECyqi21F0auNJatdWGaXoFSJC7",
       "tag": "Anime baru"
     }
   ],
