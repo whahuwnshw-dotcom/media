@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8427eb9928",
+      "type": "anime",
+      "title": "Anime baru: Tsuki ga Kirei",
+      "body": "Tsuki ga Kirei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/as-the-moon-sub-indo",
+      "ts": 1798098038635,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWVkZDc5YTliMjk3ZTZhNjM0MGE3MmEucG5n&s=sw331P7490aW9i-tCdi7vjJ-knBjoTVc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b30ff33efe",
       "type": "anime",
       "title": "Anime baru: Grand Blue Season 3",
@@ -5156,16 +5166,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797931034-5076-MV5BNWQ2ZjliYmMtZTMyOS00Mzk5LTk0ZjItYTZmYzVhMzc5MzZjXkEyXkFqcGc@._V1_QL75_UY562_CR70380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "fe985ecf06",
-      "type": "anime",
-      "title": "Anime baru: Yurumates 3D PLUS",
-      "body": "Yurumates 3D PLUS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yurumates-3d-plus-sub-indo",
-      "ts": 1797931536703,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODBjMTZmYjY3M2IyMzk4NTBkNDY1YTEuanBn&s=nGD9I0rGThgHCQycjNITZLGYbwb9zv4l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
