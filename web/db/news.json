@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f4fb2e7a5e",
+      "type": "anime",
+      "title": "Anime baru: Koupen-chan",
+      "body": "Koupen-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime/koupen-chan-73q72k",
+      "ts": 1798092045585,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9937bb25b",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty 3rd Season",
@@ -5143,16 +5153,6 @@
       "href": "/anime-indo/n/yami-shibai-sub-indo",
       "ts": 1797924337036,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MWYzNmZlNGZiZGE4MDNmYzNiZGM5YjYud2VicA&s=Y5dDG68_Y-qVfdItbBaias_inuVBM56u",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "df803cad9e",
-      "type": "anime",
-      "title": "Anime baru: THE GOD OF HIGH SCHOOL",
-      "body": "THE GOD OF HIGH SCHOOL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/the-god-of-high-school-sub-indo",
-      "ts": 1797924038193,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWRhMDFjZWE0MTFmNTNkYjZjNjMyNjAud2VicA&s=k-Oa7Sk00HaQwuZt_Mx-SbcH5lz4bukj",
       "tag": "Anime baru"
     }
   ],
