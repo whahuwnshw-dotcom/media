@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2c23aee53d",
+      "type": "anime",
+      "title": "Anime baru: Shibou Yuugi de Meshi wo Kuu.",
+      "body": "Shibou Yuugi de Meshi wo Kuu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shibou-yuugi-de-meshi-wo-kuu-sub-indo",
+      "ts": 1798118735276,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmZkNTg1MmYyNzE2M2ZmNjg0YzMzMTEuanBn&s=gBJteKyMqKoTwlZ2QAa-jUAy2zjfWed2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "02287c6b74",
       "type": "anime",
       "title": "Anime baru: Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
@@ -5150,16 +5160,6 @@
       "ts": 1797945637994,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTBlMDE0NmVlZmUyNGZkZDE1MzIxMzI3NGFlZDdjOGIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "4354cc9c38",
-      "type": "anime",
-      "title": "Anime baru: Uta no☆Prince-sama♪ Maji LOVE Legend Star",
-      "body": "Uta no☆Prince-sama♪ Maji LOVE Legend Star sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uta-no%25E2%2598%2586prince-sama%25E2%2599%25AA-maji-love-legend-star-sub-indo",
-      "ts": 1797945342982,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YzU1MzdkZmUzNDA3YjNlZTRhMDE5MzQucG5n&s=1JnVJF-OkKH7RZ7sr28UnvNeRjsKrLhM",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
