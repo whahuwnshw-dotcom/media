@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b30ff33efe",
+      "type": "anime",
+      "title": "Anime baru: Grand Blue Season 3",
+      "body": "Grand Blue Season 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grand-blue-season-3-sub-indo",
+      "ts": 1798097735184,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDc0OWE3NGIzNjQ0ZDI2MDVjNDc3MTkuanBn&s=uvG-YN0GVGK8qZV91hvIfye0z3FbK7ox",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15f6c6aecb",
       "type": "anime",
       "title": "Anime baru: Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
@@ -5156,17 +5166,6 @@
       "ts": 1797931536703,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODBjMTZmYjY3M2IyMzk4NTBkNDY1YTEuanBn&s=nGD9I0rGThgHCQycjNITZLGYbwb9zv4l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d95fa5ac44",
-      "type": "drama",
-      "title": "Drama baru: Movie Avengers: Doomsday (2026) CAMRip",
-      "body": "Movie Avengers: Doomsday (2026) CAMRip Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-avengers-doomsday-2026-camrip",
-      "ts": 1797931240262,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797930884-3059-MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
