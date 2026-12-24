@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f03b7f3a8f",
+      "type": "drama",
+      "title": "Drama baru: Nyonya muda Lu, tak menyesal",
+      "body": "Nyonya muda Lu, tak menyesal Episode 163 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714344469402915860",
+      "ts": 1798147538318,
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/143f49a610ec4850a42b537dbd46100e~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=9fa34d6e&x-expires=1798232400&x-signature=wTfkQtugNdeWLbGU1W49KSJGq4I%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 163"
+    },
+    {
       "id": "c40a763d66",
       "type": "anime",
       "title": "Anime baru: Wu Sui Xinghe",
@@ -5143,17 +5154,6 @@
       "ts": 1797999337982,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzQ0NGIwODRjODI3ZTlkOGI1YzI4ODkuanBn&s=dl57_KJs5pCfAMbcquOjqiHGlnGlBNF1",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0415504754",
-      "type": "donghua",
-      "title": "Donghua baru: The Guardian of Daxia Episode 27 Subtitle Indonesia",
-      "body": "The Guardian of Daxia Episode 27 Subtitle Indonesia Episode 27 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-guardian-of-daxia-episode-27-subtitle-indonesia",
-      "ts": 1797996644041,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 27"
     }
   ],
   "seen": {
