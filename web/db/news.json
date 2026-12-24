@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e9c13b4544",
+      "type": "anime",
+      "title": "Anime baru: Chii Fuyo",
+      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chii-fuyo-sub-indo",
+      "ts": 1798120847898,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "98963c5b46",
       "type": "anime",
       "title": "Anime baru: BLUE EYE SAMURAI",
@@ -5143,16 +5153,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946859-7717-MV5BYWUxYjgzMjgtMzgzMC00ZTdlLWJkMjktYmY4YWFiNDg1MWJmXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "c8862096a8",
-      "type": "anime",
-      "title": "Anime baru: Val x Love",
-      "body": "Val x Love sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/val-x-love-sub-indo",
-      "ts": 1797947139453,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWZkZmRlZjAxMzRiNWRmYTQ2NTI2YmQuanBn&s=gd9tlxgee7zzW_zj-JygdVavBmQdm0Sr",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
