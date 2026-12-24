@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "05e5a6ee41",
+      "type": "drama",
+      "title": "Drama baru: Nine to Six Episode 10",
+      "body": "Nine to Six Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.nine-to-six",
+      "ts": 1798130449112,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795621385-6077-VBXpEO_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "93f1924460",
       "type": "drama",
       "title": "Drama baru: Liao Zhai Episode 24",
@@ -5131,16 +5142,6 @@
       "href": "/anime-indo/n/kanojo-okarishimasu-sub-indo",
       "ts": 1797959140644,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWU5MTcxZjQyYWUyYzhkZGYzNWMzOGQuanBn&s=IzGMwxq37h0O0GysmiioSfmSIwGZlNzx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "374c76fd52",
-      "type": "anime",
-      "title": "Anime baru: Kishuku Gakkou no Juliet",
-      "body": "Kishuku Gakkou no Juliet sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kishuku-gakkou-no-juliet-sub-indo",
-      "ts": 1797959138603,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTA4NWE4MzMxZjRiMTlkZDY3NmE3N2EuanBn&s=xO3xDAq2I9K7moETKCY54cMK568ATefw",
       "tag": "Anime baru"
     }
   ],
