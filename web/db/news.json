@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f845912c9e",
+      "type": "anime",
+      "title": "Anime baru: BLACK TORCH",
+      "body": "BLACK TORCH sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-torch-sub-indo",
+      "ts": 1798098935758,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NGRiMTZhNzM5NWQ4NDk3YjJhNWE5YzYuanBn&s=GVE2vLmPDjZg65by0UBDJxfryPtVe2fa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57ff614959",
       "type": "anime",
       "title": "Anime baru: Iwamoto-senpai no Suisen",
@@ -5153,16 +5163,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789054457-5606-MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "9d322951d6",
-      "type": "anime",
-      "title": "Anime baru: Yakushiji Ryouko no Kaiki Jikenbo",
-      "body": "Yakushiji Ryouko no Kaiki Jikenbo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yakushiji-ryouko-no-kaiki-jikenbo-sub-indo",
-      "ts": 1797932135901,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMjkyYjJhNmM0NGZlOGU3Nzk1MTM1YjIuanBn&s=3YYshzFAwvIY2vVIHLwSn7RhLCnsDHRA",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
