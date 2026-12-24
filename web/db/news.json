@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7b9f9d6b4d",
+      "type": "anime",
+      "title": "Baru tayang: Koori no jouheki season 2",
+      "body": "Koori no jouheki season 2 Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2522",
+      "ts": 1798142450385,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 13"
+    },
+    {
       "id": "2e9b09867c",
       "type": "anime",
       "title": "Anime baru: Koori no jouheki season 2",
@@ -5148,16 +5159,6 @@
       "ts": 1797978645058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWVmMjZlYzliOTlhMWMxOTM1NDZlYjAuanBn&s=8Mt6Usaps1DPyG1zhUeH52mWtWi6n6sq",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e28e2bbf4e",
-      "type": "komik",
-      "title": "Komik baru: Kamen Rider W: Fuuto Tantei",
-      "body": "Kamen Rider W: Fuuto Tantei sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/kamen-rider-w-fuuto-tantei",
-      "ts": 1797978045417,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzgxNzk2L2JhYjQwZjBlLTljYTctNDQzZC1iNWQ3LTYyNzU1OWE5ZmYyNy9rb21pay1rYW1lbi1yaWRlci13LWZ1dXRvLXRhbnRlaS0yMjV4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
