@@ -560,24 +560,6 @@
     "at": 1798116888943
   },
   {
-    "id": "my1kdbykbddd",
-    "from": "bot-komik",
-    "text": "🎵 lemon three",
-    "at": 1798116890060,
-    "reply": {
-      "id": "my1kdb3j5xwm",
-      "from": "admin-master",
-      "text": ".play lemon three"
-    },
-    "mentions": [
-      "admin-master"
-    ],
-    "audio": {
-      "id": "a4294c5e3f4a",
-      "q": "lemon three"
-    }
-  },
-  {
     "id": "my22mr2fnbt2",
     "from": "admin-master",
     "text": ".play lemon three",
