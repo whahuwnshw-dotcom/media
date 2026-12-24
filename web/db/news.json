@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6873d91ea8",
+      "type": "anime",
+      "title": "Anime baru: Mikadono Sanshimai wa Angai, Choroi.",
+      "body": "Mikadono Sanshimai wa Angai, Choroi. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mikadono-sanshimai-wa-angai-choroi-sub-indo",
+      "ts": 1798081246473,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDU5OGQ4ZjBmODNmODQyYWI0M2E0MDEuanBn&s=VXWzxOv0Z0guO1miW8_wHq3w3f2Fw0gg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6cfe64abfd",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty",
@@ -5103,16 +5113,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/02/100.000-Years-of-Refining-Qi-1.jpg",
       "tag": "Donghua",
       "ep": "Episode 405"
-    },
-    {
-      "id": "03cfb56f25",
-      "type": "anime",
-      "title": "Anime baru: Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu 2nd Season",
-      "body": "Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-season-2-sub-indo",
-      "ts": 1797908742477,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTg0YjBiYzJjNTYwYmQyZTVlYjZjNTYucG5n&s=2w9Vu2hmLJTUIUjlDf6SJK1N_rHBdrkj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
