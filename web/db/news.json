@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c4b84647cf",
+      "type": "anime",
+      "title": "Anime baru: Snack HAZAMA",
+      "body": "Snack HAZAMA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/snack-hazama-sub-indo",
+      "ts": 1798121440258,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmI2OWUyMTBiMDI2ZjA1MDUxYzU3ZTIud2VicA&s=1PHy2BWwQlQ5VAJ-OiLjt23cOCjA7mzm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2d4962834a",
       "type": "anime",
       "title": "Anime baru: Kyouran Reijou Nia Liston",
@@ -5143,16 +5153,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "335de184b5",
-      "type": "anime",
-      "title": "Anime baru: Yoru no Yatterman",
-      "body": "Yoru no Yatterman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yoru-no-yatterman-sub-indo",
-      "ts": 1797948052624,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2UzNzBjZjY5ZWM5ZjkwMGY3Njc2MGUuanBn&s=WM-FScpFbB7h1RjEdPiepjqWIHamt4IU",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
