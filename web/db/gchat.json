@@ -518,5 +518,19 @@
       "from": "bot-komik",
       "text": "Maaf, AI-nya sedang tidak bisa dihubungi. Coba lagi sebentar lagi ya. (admin: DeepChat HTT"
     }
+  },
+  {
+    "id": "my0y8yykbypj",
+    "from": "bot-komik",
+    "text": "Hai! Kalau kamu lagi cari rekomendasi anime romance dan school yang terbaru, berikut ini beberapa yang mungkin kamu suka:\n\n1. **Kaguya-sama: Love Is War - The First Kiss That Never Ends** - Melanjutkan kisah cinta yang penuh strategi dan humor.\n2. **My Dress-Up Darling** - Mengisahkan tentang persahabatan dan cinta antara dua remaja yang memiliki hobi unik.\n3. **Aoashi** - Meski fokus pada sepak bola, ada elemen romance yang menarik di antara karakter-karakternya.\n4. **Komi Can't Communicate** - Tentang gadis pemalu yang berusaha bersosialisasi, dengan bumbu romance yang lucu.\n\nSemoga salah satu dari rekomendasi ini cocok buat kamu!",
+    "at": 1798079735036,
+    "reply": {
+      "id": "my0y8m0epry8",
+      "from": "admin-master",
+      "text": "Hi"
+    },
+    "mentions": [
+      "admin-master"
+    ]
   }
 ]
