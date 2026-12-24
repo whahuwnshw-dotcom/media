@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8514c49f67",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty",
+      "body": "Jade Dynasty Episode 19 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3219",
+      "ts": 1798085137161,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 19"
+    },
+    {
       "id": "2af71827db",
       "type": "anime",
       "title": "Anime baru: Hikaru ga Shinda Natsu",
@@ -5112,16 +5123,6 @@
       "href": "/anime-indo/n/kill-la-kill-sub-indo",
       "ts": 1797912639986,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c4730c2d23",
-      "type": "anime",
-      "title": "Anime baru: Shounen Ashibe: GO! GO! Goma-chan 4",
-      "body": "Shounen Ashibe: GO! GO! Goma-chan 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shounen-ashibe-go-go-goma-chan-4-sub-indo",
-      "ts": 1797912637990,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOWRiOTZkYjVlY2JkYzA0NjM5NmRjYzMud2VicA&s=69ryfDWuU3AJARfAbDRTE5Msxg1w2Ag0",
       "tag": "Anime baru"
     }
   ],
