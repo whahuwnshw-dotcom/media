@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9eeb93b82f",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798155637361,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cc152c57b7",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5129,16 +5139,6 @@
       "href": "/anime-indo/n/tensai-ouji-no-akaji-kokka-saisei-jutsu-sub-indo",
       "ts": 1798020335631,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjNjZmY2Y2EzMWJmNmI5OTM1ZmViMDQuanBn&s=BrnvTNpFYZItx8i2TzHVqxtIKFlNQtyy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4c95d9fdf6",
-      "type": "anime",
-      "title": "Anime baru: Alice in Deadly School",
-      "body": "Alice in Deadly School sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/alice-in-deadly-school-sub-indo",
-      "ts": 1798018543052,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmYxNGJlZGU1MzJjOWM5MDU2MDQxNDIuanBn&s=dCwZ62Bo5mkIsOf5hiB5yMlR8SIkaDlJ",
       "tag": "Anime baru"
     }
   ],
