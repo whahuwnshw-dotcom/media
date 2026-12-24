@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3dbc90dc47",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798139738424,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "55a8c20795",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5146,16 +5156,6 @@
       "href": "/komik/406525-reborn-as-the-heavenly-demon",
       "ts": 1797976242193,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODEyMi9lOTdmM2EyZC1hNzJkLTQzZTgtOWJlMi0yMDI1ZmQ1YmE5Yzcva29taWstcmVib3JuLWFzLXRoZS1oZWF2ZW5seS1kZW1vbi0yMjF4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "23523e000a",
-      "type": "komik",
-      "title": "Komik baru: Tatsumigahara-san no Ai Kara wa Nigerarenai",
-      "body": "Tatsumigahara-san no Ai Kara wa Nigerarenai sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/tatsumigahara-san-no-ai-kara-wa-nigerarenai",
-      "ts": 1797976240275,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MTU3Ny84ZGU1N2Q3OS1hYmJhLTRiYTYtOTE2ZS1lMzllNWIwYzdmYzMva29taWstdGF0c3VtaWdhaGFyYS1zYW4tbm8tYWkta2FyYS13YS1uaWdlcmFyZW5haS0yMjR4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
