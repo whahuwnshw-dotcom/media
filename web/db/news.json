@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a012cf236f",
+      "type": "drama",
+      "title": "Drama baru: Penjaga ditempa di pegunungan",
+      "body": "Penjaga ditempa di pegunungan Episode 71 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714316581995992072",
+      "ts": 1798090838224,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/1f65090184f54ee18f192b49588a8d7d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=bba34292&x-expires=1798174800&x-signature=%2BjZmr7KLDQ7oXn2cCyTLhe%2FeJ7k%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 71"
+    },
+    {
       "id": "369079b824",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5138,16 +5149,6 @@
       "href": "/anime-indo/n/tales-of-zestiria-the-cross-2-sub-indo",
       "ts": 1797921638498,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hM2I0NmZmNDY2ZGMwN2U5YzUzODkyY2Uud2VicA&s=XeFqfB5Aiq2I2F0KcMsp0pUnUYpZfVUA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8bd747f18e",
-      "type": "anime",
-      "title": "Anime baru: Youjo Shenki",
-      "body": "Youjo Shenki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youjo-shenki-ona-sub-indo",
-      "ts": 1797921043381,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjlkMTc4MTkwMTdmMGM0OGE4ZGEyZTAud2VicA&s=xy0OFccUYItwMQKO4E8PSqaNA8-CtyB-",
       "tag": "Anime baru"
     }
   ],
