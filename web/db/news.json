@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bff8f18bbd",
+      "type": "anime",
+      "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu Season 2",
+      "body": "Hyouken no Majutsushi ga Sekai wo Suberu Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hyouken-no-majutsushi-ga-sekai-wo-suberu-season-2-sub-indo",
+      "ts": 1798141839259,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIyMWU4YzViNWZlMGM2OWUxZjQ0ODAud2VicA&s=U5Rq7-SBtAn8TI-ZLBKuiLQAwxa_tG7a",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fa81e89389",
       "type": "anime",
       "title": "Anime baru: Yoroi Shinden Samurai Troopers",
@@ -5147,16 +5157,6 @@
       "ts": 1797976855445,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2Q1ZDJlYmQwN2MxYTNiYmFmNzFmNDkucG5n&s=4WRAeZ1RDuKhabKFj2YJzG5eVekSzIvA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d507ce9fab",
-      "type": "komik",
-      "title": "Komik baru: 30 Years Have Passed Since The Prologue",
-      "body": "30 Years Have Passed Since The Prologue sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/30-years-have-passed-since-the-prologue",
-      "ts": 1797976853553,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMzA5MC9kNmRjMGVmMi1lZjM4LTRjNjgtYjI4Yi0wOTQ0OGQ4ZjRiY2Iva29taWstMzAteWVhcnMtaGF2ZS1wYXNzZWQtc2luY2UtdGhlLXByb2xvZ3VlLTIzNngzMDYuanBn",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
