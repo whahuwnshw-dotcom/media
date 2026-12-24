@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb4bfb94ac",
+      "type": "anime",
+      "title": "Anime baru: Watashi no Shiawase na Kekkon",
+      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
+      "ts": 1798137644874,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75d7f33995",
       "type": "anime",
       "title": "Anime baru: Let’s Play: Quest Darake no My Life",
@@ -5143,16 +5153,6 @@
       "href": "/anime-indo/n/little-busters-ex-sub-indo",
       "ts": 1797965438832,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzhlNjFkMjhhYWEzYjMzZGQyOWQwOTEuanBn&s=ps1wt6XVJp-ZkAp0DC20WGzIQWLiOLU9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9fd3699957",
-      "type": "anime",
-      "title": "Anime baru: Copihan",
-      "body": "Copihan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/copihan-sub-indo",
-      "ts": 1797965138223,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTRiOTgxMGI2Y2IyMDQ5YTQ4ZTNmMjcucG5n&s=CiHlHC-UiVnb-6k81GpoY3qjHi31uqwz",
       "tag": "Anime baru"
     }
   ],
