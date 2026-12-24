@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d479d3483",
+      "type": "anime",
+      "title": "Anime baru: Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "body": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru-sub-indo",
+      "ts": 1798135248860,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjIxNmY1NTI2YzZiZjZiYTY1NDNjZjcuanBn&s=hvdH2bUOu96qNmmzBsItQfMB9WYlSUSb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "906974b27a",
       "type": "anime",
       "title": "Anime baru: Yong Sheng 5",
@@ -5141,16 +5151,6 @@
       "href": "/komik/the-assassin-heros-astra-path",
       "ts": 1797961845407,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbWFzdGVyaW1hZ2Utc2VyaWVzLzQ3MjIzOS9kNTlhZTJhNC02YzdkLTQzODUtODJjNC1iYWZjMWYzNjZhYjQva29taWstdGhlLWFzc2Fzc2luLWhlcm9zLWFzdHJhLXBhdGgtMjM2eDMwNy5qcGc",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "02deb0c5c9",
-      "type": "komik",
-      "title": "Komik baru: The Baby Raises a Villain",
-      "body": "The Baby Raises a Villain sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-baby-raises-a-villain",
-      "ts": 1797961843245,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstVGhlLUJhYnktUmFpc2VzLWEtVmlsbGFpbi0yMjN4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
