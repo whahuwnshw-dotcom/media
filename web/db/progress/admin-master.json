@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-wushen-zhuzai-ona-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-wushen-zhuzai-ona-sub-indo",
+    "ep": "380",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 380",
+    "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo/380",
+    "updatedAt": 1798147746852
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2522|35967",
     "scope": "video",
     "key": "n3-2522",
