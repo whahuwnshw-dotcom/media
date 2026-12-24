@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "190b03a613",
+      "type": "anime",
+      "title": "Anime baru: Tensui no Sakuna-hime: Kokorowa Inasaku Nisshi",
+      "body": "Tensui no Sakuna-hime: Kokorowa Inasaku Nisshi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensui-no-sakuna-hime-kokorowa-inasaku-nisshi-special-sub-indo",
+      "ts": 1798150838040,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTIyNzQ2MjEzZWZkM2YxZjhhZjUyYWQud2VicA&s=_LDHr6u9CEiQ984dC-pmkyk6EmL-I8db",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4f9d440f3a",
       "type": "anime",
       "title": "Anime baru: Xiuluo Wushen 2",
@@ -5139,16 +5149,6 @@
       "href": "/komik/845246-shiotaiou-no-sato-san-ga-ore-ni-dake-amai",
       "ts": 1798008339379,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDMvS29taWstU2hpb3RhaW91LW5vLVNhdG8tc2FuLWdhLU9yZS1uaS1kYWtlLUFtYWktMjI1eDMxOS5qcGVn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "7b6365d8fd",
-      "type": "komik",
-      "title": "Komik baru: My Death Flags Show No Sign of Ending",
-      "body": "My Death Flags Show No Sign of Ending sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/my-death-flags-show-no-sign-of-ending",
-      "ts": 1798008042020,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzY3OTkxLzUzMmQyMGZlLTc1YzgtNGY2Ni04NTlmLTFlNTUwZDc5NDQ5ZC9rb21pay1teS1kZWF0aC1mbGFncy1zaG93LW5vLXNpZ24tb2YtZW5kaW5nLTIyNHgzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
