@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e9937bb25b",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798091735215,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "1e67b75cf2",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasty 3rd Season",
@@ -5142,16 +5153,6 @@
       "href": "/anime-indo/n/the-god-of-high-school-sub-indo",
       "ts": 1797924038193,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWRhMDFjZWE0MTFmNTNkYjZjNjMyNjAud2VicA&s=k-Oa7Sk00HaQwuZt_Mx-SbcH5lz4bukj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f6ae21fa61",
-      "type": "anime",
-      "title": "Anime baru: Soukou Kihei Votoms: Pailsen Files",
-      "body": "Soukou Kihei Votoms: Pailsen Files sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soukou-kihei-votoms-pailsen-files-ova-sub-indo",
-      "ts": 1797923438545,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZjQ2ZmY2NWMwYjYzOTEyMjM5YTNhMGYud2VicA&s=zDZ3CRjN6wcWU1us78PGuy21ZYnaOr-X",
       "tag": "Anime baru"
     }
   ],
