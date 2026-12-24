@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57b9253062",
+      "type": "anime",
+      "title": "Anime baru: Shen Yin Wangzuo 2",
+      "body": "Shen Yin Wangzuo 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shen-yin-wangzuo-2-ona-sub-indo",
+      "ts": 1798146047767,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNzViYmNhMTRmMThmM2Y1MWE5ZDljMWQud2VicA&s=kb8wqoYhmMP8zcn2pQ_H7R1G7oxldsrj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8e26f52295",
       "type": "anime",
       "title": "Anime baru: Xian Jian Qi Xia Zhuan 3",
@@ -5144,17 +5154,6 @@
       "ts": 1797992438554,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNWRhYTg4NTE4MDM2MWZkMGQyMDI5NDYuanBn&s=RK-KFV6Uzn0DeGRs1vSG2QTWU-j1HQGN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "558c84f3c5",
-      "type": "anime",
-      "title": "Anime baru: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore w",
-      "body": "Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.~ Episode 12 sudah ters",
-      "href": "/anime-indo/x/2950",
-      "ts": 1797989442565,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
