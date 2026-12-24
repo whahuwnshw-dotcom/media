@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f7001705c1",
+      "type": "anime",
+      "title": "Anime baru: Tsue to Tsurugi no Wistoria Recap",
+      "body": "Tsue to Tsurugi no Wistoria Recap sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsue-to-tsurugi-no-wistoria-recap-sub-indo",
+      "ts": 1798134641784,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjkwNTQzZjcyMDUzMTZiMzFhZTM5MDYud2VicA&s=ToVNwBKcyQtVpEUkDNhmjJtL5U7eR_yZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "143c20ca6a",
       "type": "donghua",
       "title": "Donghua baru: The First Order Season 2 Episode 03 Subtitle Indonesia",
@@ -5142,16 +5152,6 @@
       "ts": 1797961543930,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDUyMjJkNDAxMTU0NmFmMjQyNzNhODAuanBn&s=vN0tg5CY_FJ3dl-tKA0e7F1AH9-NmfrV",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8f4a4842e0",
-      "type": "komik",
-      "title": "Komik baru: Return of the Top Player",
-      "body": "Return of the Top Player sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/return-of-the-top-player",
-      "ts": 1797961542110,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvS29taWstUmV0dXJuLW9mLXRoZS1BcGV4LVBsYXllci0yMzZ4MzE1LnBuZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
