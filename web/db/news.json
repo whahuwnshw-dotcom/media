@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "05b2102d5a",
+      "type": "anime",
+      "title": "Anime baru: Fanren Xiu Xian Zhuan: Xinghai Feichi",
+      "body": "Fanren Xiu Xian Zhuan: Xinghai Feichi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fanren-xiu-xian-zhuan-xinghai-feichi-ona-sub-indo",
+      "ts": 1798140335646,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDRlNmZkZTU4MDAzYTE3Mjg4YWZkM2Uud2VicA&s=v7XLv3YdUu-yYbeLAHUeaqRBSy-IvLry",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f300dd875",
       "type": "anime",
       "title": "Anime baru: GANGLION",
@@ -5146,16 +5156,6 @@
       "href": "/komik/whats-wrong-with-being-the-villainess",
       "ts": 1797976535383,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstVGhlLVBlcmtzLW9mLUJlaW5nLWEtVmlsbGFpbmVzcy0yMzZ4MzE1LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "33ffa8ddab",
-      "type": "komik",
-      "title": "Komik baru: Ranker’s Return (Remake)",
-      "body": "Ranker’s Return (Remake) sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/299482-rankers-return-remake",
-      "ts": 1797976244078,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDcvS29taWstUmFua2Vycy1SZXR1cm4tUmVtYWtlLTIzNngzMTkuanBn",
       "tag": "Komik · Server 1"
     }
   ],
