@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9310c8ad02",
+      "type": "anime",
+      "title": "Anime baru: Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga",
+      "body": "Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mushoku-no-eiyuu-betsu-ni-skill-nanka-iranakatta-n-da-ga-sub-indo",
+      "ts": 1798135537317,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTA2N2U4NzA4MzViYTkxZWM1NjJjOTIuanBn&s=TsfF5uW32Wa9ErUn-9RFuSxr0J6fhzQ4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3efa54ac55",
       "type": "anime",
       "title": "Anime baru: Yami Shibai 16",
@@ -5142,16 +5152,6 @@
       "ts": 1797962143548,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjZhNTg0OTcxMzQ5ZWYxNjIwNzJhMGYucG5n&s=Yod-cIUzDlgjuQza-s7iSrSNi_3VrH29",
       "tag": "Anime baru"
-    },
-    {
-      "id": "efcbe92b66",
-      "type": "komik",
-      "title": "Komik baru: Netoge no Yome ga Ninki Idol datta",
-      "body": "Netoge no Yome ga Ninki Idol datta sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/netoge-no-yome-ga-ninki-idol-datta",
-      "ts": 1797962141524,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzIyMTA5MS8wOWZlZTZlMC01YjNjLTQ1ZjMtYTFmMy1kZGQwYjE0YzM1NmMva29taWstbmV0b2dlLW5vLXlvbWUtZ2Etbmlua2ktaWRvbC1kYXR0YS0yMjR4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
     }
   ],
   "seen": {
