@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "261004d154",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasty 3rd Season",
+      "body": "Jade Dynasty 3rd Season Episode 16 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3221",
+      "ts": 1798093535118,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 16"
+    },
+    {
       "id": "e0df58f12b",
       "type": "anime",
       "title": "Anime baru: Tensei Shitara Slime Datta Ken Season 4",
@@ -5147,16 +5158,6 @@
       "href": "/anime-indo/n/mebius-dust-sub-indo",
       "ts": 1797928535838,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGFmNWJiMDNiYzRmMjI4YzY1MDZjOTUud2VicA&s=38DR2DIXieGeIIv8VNsuS8xnhpZFBiDc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e6ad7102ca",
-      "type": "anime",
-      "title": "Anime baru: Maarui Kanojo to Zannen na Kareshi 2nd Season",
-      "body": "Maarui Kanojo to Zannen na Kareshi 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/maarui-kanojo-to-zannen-na-kareshi-season-2-sub-indo",
-      "ts": 1797927847297,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZGVmMWEzMGUyYzE1OTNiMGNjZTBjMmUud2VicA&s=V15br9lYc-SOJv4qPnI94nnlCqVGHFG6",
       "tag": "Anime baru"
     }
   ],
