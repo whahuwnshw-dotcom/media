@@ -507,5 +507,16 @@
     "mentions": [
       "admin-master"
     ]
+  },
+  {
+    "id": "my0y8m0epry8",
+    "from": "admin-master",
+    "text": "Hi",
+    "at": 1798079718254,
+    "reply": {
+      "id": "mxz55d33bf25",
+      "from": "bot-komik",
+      "text": "Maaf, AI-nya sedang tidak bisa dihubungi. Coba lagi sebentar lagi ya. (admin: DeepChat HTT"
+    }
   }
 ]
