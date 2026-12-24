@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f300dd875",
+      "type": "anime",
+      "title": "Anime baru: GANGLION",
+      "body": "GANGLION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ganglion-sub-indo",
+      "ts": 1798140040621,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZGJjYzJkYzA0M2RmYzFkYjI3MTNjOTIud2VicA&s=l6PzKfItIctH4hbyj9kMIN7BQ2eej9TX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3dbc90dc47",
       "type": "anime",
       "title": "Anime baru: Watashi no Shiawase na Kekkon",
@@ -5146,16 +5156,6 @@
       "href": "/komik/299482-rankers-return-remake",
       "ts": 1797976244078,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDcvS29taWstUmFua2Vycy1SZXR1cm4tUmVtYWtlLTIzNngzMTkuanBn",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "cde8af8922",
-      "type": "komik",
-      "title": "Komik baru: Reborn as The Heavenly Demon",
-      "body": "Reborn as The Heavenly Demon sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/406525-reborn-as-the-heavenly-demon",
-      "ts": 1797976242193,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzI5ODEyMi9lOTdmM2EyZC1hNzJkLTQzZTgtOWJlMi0yMDI1ZmQ1YmE5Yzcva29taWstcmVib3JuLWFzLXRoZS1oZWF2ZW5seS1kZW1vbi0yMjF4MzE5LmpwZw",
       "tag": "Komik · Server 1"
     }
   ],
