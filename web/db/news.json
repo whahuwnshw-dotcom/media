@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a40ef3e732",
+      "type": "anime",
+      "title": "Anime baru: Kami no Niwatsuki Kusunoki-tei",
+      "body": "Kami no Niwatsuki Kusunoki-tei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-no-niwatsuki-kusunoki-tei-sub-indo",
+      "ts": 1798105401726,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZWI0NjA5OWQwYTI0MmNhZDA3NmVhNTkuanBn&s=rF1DQzJT5-fhshWpyJzH3f20y-RDCjxv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6e50dbbcaa",
       "type": "anime",
       "title": "Anime baru: Megami \"Isekai Tensei Nani ni Naritai Desu ka\" Ore \"Yuusha no Rokkotsu de\"",
@@ -5150,16 +5160,6 @@
       "href": "/anime-indo/n/kokoro-connect-sub-indo",
       "ts": 1797939338117,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWVkNDk4N2FiYmZiNGJkZGE3ODNlODcuanBn&s=6KVOXmECyqi21F0auNJatdWGaXoFSJC7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "910d5611ea",
-      "type": "anime",
-      "title": "Anime baru: Kono Oto Tomare!",
-      "body": "Kono Oto Tomare! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-oto-tomare-sub-indo",
-      "ts": 1797939336183,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGMzMmM0Zjk4ZDgzMjc3NWU3OTJkNTAuanBn&s=eyIN7S1tN7udceP1CuprQrVGofI6jv1q",
       "tag": "Anime baru"
     }
   ],
