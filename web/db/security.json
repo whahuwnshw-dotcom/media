@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1798150406589,
+      "ip": "173.252.95.4",
+      "dev": "fd0552543691b60467ee01993317de55",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "2",
+        "dv": "fd055254…(32)",
+        "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+        "cty": "US",
+        "city": "Altoona",
+        "xff": "173.252.95.4"
+      }
+    },
+    {
       "t": 1798150235558,
       "ip": "100.53.8.121",
       "dev": "",
