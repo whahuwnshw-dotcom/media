@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6aa0929a66",
+      "type": "anime",
+      "title": "Anime baru: Zhen Dao Ge 3",
+      "body": "Zhen Dao Ge 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhen-dao-ge-3-ona-sub-indo",
+      "ts": 1798086937473,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTFkYmFiYjJlZjk1ZTlhM2M3N2Q2NGMud2VicA&s=HShZdfXeYj2BN_19RK2YIpEWhvLsiffn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4899056748",
       "type": "anime",
       "title": "Anime baru: Cardfight!! Vanguard: Divinez - Deluxe Kesshou-hen",
@@ -5121,16 +5131,6 @@
       "href": "/anime-indo/n/giant-killing-sub-indo",
       "ts": 1797915041647,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDk3ZDAzNjJjODE3Yjc0MzZiYzhkMDMuanBn&s=XBMZaf2i0r89ogZB2DIDfO698eX03o-B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "340b6cc654",
-      "type": "anime",
-      "title": "Anime baru: Zetsuen no Tempest",
-      "body": "Zetsuen no Tempest sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zetsuen-no-tempest-sub-indo",
-      "ts": 1797915039787,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTIyYWFjOThhMDc3ZjJlMzc2NmYwZDUuanBn&s=8UfWhK0cQeC9M66pMax8odj7qKwwiaWo",
       "tag": "Anime baru"
     }
   ],
