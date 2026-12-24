@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "906974b27a",
+      "type": "anime",
+      "title": "Anime baru: Yong Sheng 5",
+      "body": "Yong Sheng 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
+      "ts": 1798134935659,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75ff3d6d50",
       "type": "anime",
       "title": "Anime baru: SPY×FAMILY Season 3",
@@ -5141,16 +5151,6 @@
       "href": "/komik/the-baby-raises-a-villain",
       "ts": 1797961843245,
       "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvS29taWstVGhlLUJhYnktUmFpc2VzLWEtVmlsbGFpbi0yMjN4MzE5LmpwZw",
-      "tag": "Komik · Server 1"
-    },
-    {
-      "id": "eede888b61",
-      "type": "komik",
-      "title": "Komik baru: The Crazy Villain Comes to His Sanity",
-      "body": "The Crazy Villain Comes to His Sanity sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/komik/the-crazy-villain-comes-to-his-sanity",
-      "ts": 1797961841197,
-      "thumb": "/api/img/aHR0cHM6Ly9rb21pa2luZG8uc2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvS29taWstMjIzeDMxOS5qcGc",
       "tag": "Komik · Server 1"
     }
   ],
