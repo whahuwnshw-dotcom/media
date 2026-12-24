@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b1eab4e6ec",
+      "type": "anime",
+      "title": "Anime baru: Hoshi no Kodomo to Hajimari no Ki",
+      "body": "Hoshi no Kodomo to Hajimari no Ki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hoshi-no-kodomo-to-hajimari-no-ki-ona-sub-indo",
+      "ts": 1798147842399,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTU2ZDBjZTU0NjZmNzI5NTBmZTlhMDUud2VicA&s=F_lSuoT5DoHcQ5zhwJZY_eOUyAML3ni0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f03b7f3a8f",
       "type": "drama",
       "title": "Drama baru: Nyonya muda Lu, tak menyesal",
@@ -5143,16 +5153,6 @@
       "href": "/anime-indo/n/mnemosyne-mnemosyne-no-musume-tachi-sub-indo",
       "ts": 1797999640136,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjA0ZTZhNDBiMjlmMjRkNjM5NzY2NzEuanBn&s=Uew7dn_NyZoTPOm7k3QEPzBwlRDrw99j",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bebf38a546",
-      "type": "anime",
-      "title": "Anime baru: Crusher Joe OVAs",
-      "body": "Crusher Joe OVAs sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/crusher-joe-ova-sub-indo",
-      "ts": 1797999337982,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzQ0NGIwODRjODI3ZTlkOGI1YzI4ODkuanBn&s=dl57_KJs5pCfAMbcquOjqiHGlnGlBNF1",
       "tag": "Anime baru"
     }
   ],
