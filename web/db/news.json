@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f4400d3274",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798185938840,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a935a9520",
       "type": "anime",
       "title": "Anime baru: Urban Square: Kohaku no Tsuigeki",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/undead-unluck-winter-hen-sub-indo",
       "ts": 1798104038178,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Njk4OGZhYjU4YmU0NDQ3MmVmMzU4ZjkuanBn&s=682gMJalTODqCyMWfgeQSZPDC7lbcrp5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a425a9d1f1",
-      "type": "anime",
-      "title": "Anime baru: Sansha Sanyou",
-      "body": "Sansha Sanyou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sansha-sanyou-sub-indo",
-      "ts": 1798103740471,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTU0YThjZGJiOTU0MzU4OTQ2Y2I3ODAuanBn&s=Iqb-T1A7Pnfn4ir-t1R3ssnvqO0ZHJcb",
       "tag": "Anime baru"
     }
   ],
