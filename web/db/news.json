@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "83215bb72c",
+      "type": "donghua",
+      "title": "Donghua baru: Azure Legacy Episode 109 Subtitle Indonesia",
+      "body": "Azure Legacy Episode 109 Subtitle Indonesia Episode 109 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/azure-legacy-episode-109-subtitle-indonesia",
+      "ts": 1798168238534,
+      "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Azure-Legacy-Season-3-Subtitle-Indonesia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 109"
+    },
+    {
       "id": "d0be20a79b",
       "type": "anime",
       "title": "Anime baru: SHAMAN KING: FLOWERS",
@@ -5103,17 +5114,6 @@
       "ts": 1798076739455,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmI0YWNmOTRlYjMxZTZlMDJmMTRmMGEucG5n&s=ohqCqJ7TMbw7d3qbdOOsmqr6sTS5O1GN",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ca31d86c9b",
-      "type": "drama",
-      "title": "Drama baru: Curi pesonaku, berubah jadi monyet",
-      "body": "Curi pesonaku, berubah jadi monyet Episode 57 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7720244104609616917",
-      "ts": 1798074045703,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/75e9532797cc40a88d3b3b28a17c9c73~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=e8fb9483&x-expires=1798160400&x-signature=BQI5iIQ%2FHmoghsaRxzsiB72QS70%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 57"
     }
   ],
   "seen": {
