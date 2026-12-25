@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "28ecac649a",
+      "type": "anime",
+      "title": "Anime baru: Yousei Hime Ren",
+      "body": "Yousei Hime Ren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yousei-hime-ren-ova-sub-indo",
+      "ts": 1798187736502,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDFhNjAyZTRlZTEyYzQ5NTMyY2M4MTYud2VicA&s=YTCV0aWrhnbefqCo7rBxp4rAf5MvXlvx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c6462aea8b",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/ichijouma-mankitsugurashi-sub-indo",
       "ts": 1798105838261,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZWViMGUyMDAzNzlkYjg3MzIxMjE4YTEuanBn&s=a-YOMxNGQ-XjfEV9BzzpJ8-bz40xyhz0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "26b3140638",
-      "type": "anime",
-      "title": "Anime baru: Tongari Boushi no Atelier",
-      "body": "Tongari Boushi no Atelier sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tongari-boushi-no-atelier-sub-indo",
-      "ts": 1798105403493,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wN2E3NTk2ZmU3NGMyNDJhMzUwOTczMzYuanBn&s=xmt80ctwVGNADHdyCEuS8mbtzeDR2G0s",
       "tag": "Anime baru"
     }
   ],
