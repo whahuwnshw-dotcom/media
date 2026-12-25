@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "469f15a70f",
+      "type": "anime",
+      "title": "Anime baru: Wangu Shenhua",
+      "body": "Wangu Shenhua sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wangu-shenhua-ona-sub-indo",
+      "ts": 1798165240438,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGM2MjY3ODJkMjZlNTQzMDg1NjdkNjgud2VicA&s=p0lMbAP9pht5aKKJ7SV70CMWH1hTTmcK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "552848f5db",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5104,16 +5114,6 @@
       "href": "/anime/a-returner-s-magic-should-be-special-season-2-xn7vux",
       "ts": 1798047045378,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3MjE5Mi1XN1A1eEVVYXhGM3kuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c93971bbee",
-      "type": "anime",
-      "title": "Anime baru: Koupen-chan",
-      "body": "Koupen-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime/koupen-chan-73q72k",
-      "ts": 1798047043468,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
       "tag": "Anime baru"
     }
   ],
