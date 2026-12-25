@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38e6d8d040",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798164048134,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b26cb6a2e1",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5103,16 +5113,6 @@
       "href": "/anime-indo/n/sekai-saikyou-no-majo-hajimemashita-sub-indo",
       "ts": 1798041340230,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "465fc96afe",
-      "type": "anime",
-      "title": "Anime baru: Tantei wa Mou, Shindeiru. Season 2",
-      "body": "Tantei wa Mou, Shindeiru. Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tantei-wa-mou-shindeiru-season-2-sub-indo",
-      "ts": 1798041338387,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGM1NzA4ODBmYTJhY2FhMTdmYzk2Y2UuanBn&s=o0hfLZ7GbWhqabcnARAdUryeKpaTTEBo",
       "tag": "Anime baru"
     }
   ],
