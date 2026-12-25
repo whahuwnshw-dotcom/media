@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "556f6aff13",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 17 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798166440927,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 17"
+    },
+    {
       "id": "79bb77025e",
       "type": "anime",
       "title": "Anime baru: Xian Jian Qi Xia Zhuan 3",
@@ -5105,16 +5116,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789911973535-zn42qtz3.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "bb02b0af4d",
-      "type": "anime",
-      "title": "Anime baru: Kikansha no Mahou wa Tokubetsu desu Season 2",
-      "body": "Kikansha no Mahou wa Tokubetsu desu Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kikansha-no-mahou-wa-tokubetsu-desu-season-2-2026-sub-indo",
-      "ts": 1798055139684,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDE0NDdhOTA0NmJkMDE0YzdmM2Q2ODIud2VicA&s=9CVBit-fI9Juk3lktJs8WQ7bnys1zM8n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
