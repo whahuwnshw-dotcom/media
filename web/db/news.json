@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "03d8785585",
+      "type": "komik",
+      "title": "Komik baru: Devouring the Nine Heavens",
+      "body": "Devouring the Nine Heavens Chapter 1 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/devouring-the-nine-heavens?src=komikstation",
+      "ts": 1798224338538,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Devouring-the-Nine-Heavens-220x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 1"
+    },
+    {
       "id": "7d7e264501",
       "type": "anime",
       "title": "Anime baru: Akiba's Trip: The Animation",
@@ -5104,16 +5115,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-5-ona-sub-indo",
       "ts": 1798131938427,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTcxMmM2YTA2YzNjZmFhN2M0YWZlYTAud2VicA&s=-a9AxMWI7QVvvBqXC-Qs4DJ1pBGMtDWb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7e6462a943",
-      "type": "anime",
-      "title": "Anime baru: Saioshi no Gikei wo Mederu Tame, Nagaikishimasu!",
-      "body": "Saioshi no Gikei wo Mederu Tame, Nagaikishimasu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saioshi-no-gikei-wo-mederu-tame-nagaikishimasu-sub-indo",
-      "ts": 1798131936585,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmM2MDkyYWJkNzc5OTQ4OWJkZWFiMjEud2VicA&s=ngx52gAPoljx424JmDpg_U_er5emRaqL",
       "tag": "Anime baru"
     }
   ],
