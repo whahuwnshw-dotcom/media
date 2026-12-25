@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f390556c19",
+      "type": "komik",
+      "title": "Komik baru: Tonari no Heya no Dwarf-san",
+      "body": "Tonari no Heya no Dwarf-san Chapter 1 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/tonari-no-heya-no-dwarf-san?src=komikstation",
+      "ts": 1798224342358,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Tonari-no-Heya-no-Dwarf-san-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 1"
+    },
+    {
       "id": "d55b503ad5",
       "type": "komik",
       "title": "Komik baru: Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukand",
@@ -5106,17 +5117,6 @@
       "ts": 1798132242847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMDQxMDZjZWViMmRkZDhjMDIxZTliMWIud2VicA&s=oT6RRbLduBUID24Zz6rZYs7gGYfxm3WB",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d74f61af05",
-      "type": "anime",
-      "title": "Baru tayang: Kizu darake Seijo yori Houfuku wo Komete Season 2",
-      "body": "Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2911",
-      "ts": 1798131940258,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1790898519935-qot7ryl6.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
