@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bcf86d0ae6",
+      "type": "anime",
+      "title": "Anime baru: Devils' Crest",
+      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime/devils-crest-nycpn4",
+      "ts": 1798200638772,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c52b84e19",
       "type": "anime",
       "title": "Anime baru: 18if",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/psyren-sub-indo",
       "ts": 1798122651114,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGZkZDgzNTljNThlNTNkYWI0ZDM0ODQuanBn&s=azzoBmTO8X7xqSebO8kyoilJVd76J7dX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62509834e9",
-      "type": "anime",
-      "title": "Anime baru: Umayuru",
-      "body": "Umayuru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/umayuru-ona-sub-indo",
-      "ts": 1798122649233,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYTJmNjk0MTc4MGNkOWUzMDVmNWVlNWIud2VicA&s=UFC2AU_OxwKUaTHHGPPclZ7ZQu9DmrLe",
       "tag": "Anime baru"
     }
   ],
