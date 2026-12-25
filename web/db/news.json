@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a18ba7fa9e",
+      "type": "anime",
+      "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
+      "body": "Zongmen Li Chule Wo Dou Shi Wodi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
+      "ts": 1798212038316,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6740960c1b",
       "type": "drama",
       "title": "Drama baru: Emily in Paris Season 6 Episode 5",
@@ -5103,16 +5113,6 @@
       "ts": 1798127742959,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjVhZDQxZWZlYTFlZGUwMTY4NGY4MjhkZDI4NTAzM2UuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "da0ede3bdd",
-      "type": "anime",
-      "title": "Anime baru: Dou Po Cangqiong: Nian Fan",
-      "body": "Dou Po Cangqiong: Nian Fan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dou-po-cangqiong-nian-fan-ona-sub-indo",
-      "ts": 1798127443258,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjllMWMyYjUxMmFkZDA3Mzg1Y2VjNTMud2VicA&s=GPb74-5fQv7gwn-Qebgw4nGZ7wl08ATz",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
