@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "552848f5db",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 9 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798164939738,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 9"
+    },
+    {
       "id": "7fc5bae4bd",
       "type": "anime",
       "title": "Anime baru: Tokyo Daigaku Monogatari",
@@ -5103,16 +5114,6 @@
       "href": "/anime/koupen-chan-73q72k",
       "ts": 1798047043468,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "16935ee115",
-      "type": "anime",
-      "title": "Anime baru: Warriors Brisk in Snow",
-      "body": "Warriors Brisk in Snow sudah tersedia, tonton sekarang!",
-      "href": "/anime/warriors-brisk-in-snow-zgdmxx",
-      "ts": 1798046736542,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
       "tag": "Anime baru"
     }
   ],
