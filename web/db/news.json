@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2c52b84e19",
+      "type": "anime",
+      "title": "Anime baru: 18if",
+      "body": "18if sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/18if-sub-indo",
+      "ts": 1798199137197,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1480834eb1",
       "type": "anime",
       "title": "Anime baru: Chichi wa Eiyuu, Haha wa Seirei, Musume no Watashi wa Tenseisha.",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/umayuru-ona-sub-indo",
       "ts": 1798122649233,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYTJmNjk0MTc4MGNkOWUzMDVmNWVlNWIud2VicA&s=UFC2AU_OxwKUaTHHGPPclZ7ZQu9DmrLe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b2e0879c3e",
-      "type": "anime",
-      "title": "Anime baru: Asobi Asobase",
-      "body": "Asobi Asobase sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/asobi-asobase-sub-indo",
-      "ts": 1798122337647,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjg2M2Y1NTk0M2YwMDY3YzkzOGVkNDQuanBn&s=eMP90CyCIOtIb4nbKRyUsE_Mm4rH0L-6",
       "tag": "Anime baru"
     }
   ],
