@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c2c59b67f8",
+      "type": "drama",
+      "title": "Drama baru: Baru bebas penjara, harta milyaran",
+      "body": "Baru bebas penjara, harta milyaran Episode 54 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714786241425970184",
+      "ts": 1798164336822,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/61c8050927db402389d58153a0092441~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a43c101e&x-expires=1798250400&x-signature=LF5Olefkh7%2BodoprNcDWWqAOMos%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 54"
+    },
+    {
       "id": "be8bc99407",
       "type": "anime",
       "title": "Anime baru: Gu Wei Nan Ting",
@@ -5104,17 +5115,6 @@
       "ts": 1798044639055,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWZkNDE5YTA0MWE3NDY4N2I3ZTZjNTU0Mjc1M2EwZmQuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "229fc4233b",
-      "type": "drama",
-      "title": "Drama baru: Nine to Six Episode 9",
-      "body": "Nine to Six Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.nine-to-six",
-      "ts": 1798044338861,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795621385-6077-VBXpEO_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
