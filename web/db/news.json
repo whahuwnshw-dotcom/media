@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a5741f793b",
+      "type": "anime",
+      "title": "Baru tayang: STEEL BALL RUN: Jojo no Kimyou na Bouken",
+      "body": "STEEL BALL RUN: Jojo no Kimyou na Bouken Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/1644",
+      "ts": 1798203646464,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/static/uploads/anime/STEEL_BALL_RUN_Jojo_no_Kimyou_na_Bouken_1773961770296.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "9a06b6953f",
       "type": "drama",
       "title": "Drama baru: Movie Mission: Cross 2 (2026) WEBDL",
@@ -5099,16 +5110,6 @@
       "href": "/anime-indo/n/kanata-kara-sub-indo",
       "ts": 1798124449826,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "339b91b15d",
-      "type": "anime",
-      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
-      "ts": 1798124448003,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
       "tag": "Anime baru"
     }
   ],
