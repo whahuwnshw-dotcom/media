@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd39e64521",
+      "type": "anime",
+      "title": "Anime baru: Märchen Mädchen Specials",
+      "body": "Märchen Mädchen Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marchen-madchen-specials-special-sub-indo",
+      "ts": 1798181439983,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTM4ZmM2NWExMjNkODk2M2ZhMDY0ZDEud2VicA&s=1sXajrPYe-CKCKEPbKg0ttQE8I2F3Yak",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ea6c43a7b",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5078,17 +5088,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798096002-2006-MV5BY2M1NDRiMTUtNTc2My00NWM3LWE0ZDktMTJjMGM4NzczMWMzXkEyXkFqcGc@._V1_QL75_UY562_CR90380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "a1f040ed79",
-      "type": "drama",
-      "title": "Drama baru: Mayfair Witches Season 2 Episode 7",
-      "body": "Mayfair Witches Season 2 Episode 7 Episode 7 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mayfair-witches-season-2",
-      "ts": 1798095935500,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095665-3544-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
