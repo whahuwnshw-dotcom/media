@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "94d3b1c362",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 20 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798167651833,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 20"
+    },
+    {
       "id": "fdd97529f5",
       "type": "anime",
       "title": "Anime baru: 0-saiji Start Dash Monogatari Season 2",
@@ -5102,16 +5113,6 @@
       "href": "/anime-indo/n/isekai-mokushiroku-mynoghra-hametsu-no-bunmei-de-hajimeru-sekai-seifuku-sub-indo",
       "ts": 1798068642248,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NzIwMmI0NjRmYTAxMzFlZGE4YjZjOWEuanBn&s=a4nvWOGCd-iT8F2j85bVYtlvBW81gfTq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "506425415f",
-      "type": "anime",
-      "title": "Anime baru: Tsuyokute New Saga",
-      "body": "Tsuyokute New Saga sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsuyokute-new-saga-sub-indo",
-      "ts": 1798067738949,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDAyYzUzMWVmZGJmNDcwMGUxNTcwMzEuanBn&s=lkkh01tsq3l3k2JuMI9yK1Pgs0PiCJWf",
       "tag": "Anime baru"
     }
   ],
