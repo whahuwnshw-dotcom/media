@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "afb10d461c",
+      "type": "anime",
+      "title": "Anime baru: Ginyuu Mokushiroku Meine Liebe",
+      "body": "Ginyuu Mokushiroku Meine Liebe sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ginyuu-mokushiroku-meine-liebe-sub-indo",
+      "ts": 1798192534927,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjQ2MGE5NTQ2M2UzMTZhYTQ1NmI2MDcud2VicA&s=lHuCL-DMEpu8cKZXoW_iu0NJNRiDtDpi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0c315469f2",
       "type": "anime",
       "title": "Anime baru: True Tears Specials",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/jigoku-sensei-nube-2025-part-2-sub-indo",
       "ts": 1798117535315,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTE4NDI2NDEzNTQ5MDgzNDE5MjQyMDAuanBn&s=u-3AFCVwXq3P57x6yIXH3Ukj0PKzfYFi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bf8659ffdb",
-      "type": "anime",
-      "title": "Anime baru: Eris no Seihai",
-      "body": "Eris no Seihai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/eris-no-seihai-sub-indo",
-      "ts": 1798117244862,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWExZWM1MzdlMmNiZWFkZWYzYWE3NTkuanBn&s=32dw1199BQcmP6WClg1uTa1QezfFcjSx",
       "tag": "Anime baru"
     }
   ],
