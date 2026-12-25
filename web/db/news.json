@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0cb0cd435b",
+      "type": "drama",
+      "title": "Drama baru: Emily in Paris Season 6 Episode 10 END",
+      "body": "Emily in Paris Season 6 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.emily-in-paris-season-6",
+      "ts": 1798214737266,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798210014-8374-MV5BMWNiNmUyNDgtY2E2MC00ZDc2LTlkZWMtNWI0MjQxMjUxY2QwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "c630cc1651",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5104,16 +5115,6 @@
       "href": "/anime-indo/n/dan-dao-zhizun-ona-sub-indo",
       "ts": 1798129537896,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzY1Y2E2ZmIxNGU2M2M3YTQ4OGNlNTIud2VicA&s=PLlR2HxfQwmWDGJE1hEMsOuCQukg9c4i",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b5d145aae7",
-      "type": "anime",
-      "title": "Anime baru: Romelia Senki",
-      "body": "Romelia Senki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/romelia-senki-sub-indo",
-      "ts": 1798129535904,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmFmMWI0YThkNTcxMzI1ODBmNjY3NDEuanBn&s=tV-kxsQz4gSsnOt0cukcmJhbn_8bwcjS",
       "tag": "Anime baru"
     }
   ],
