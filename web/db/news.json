@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "81febf91d6",
+      "type": "anime",
+      "title": "Anime baru: Delpower X Bakuhatsu Miracle Genki!",
+      "body": "Delpower X Bakuhatsu Miracle Genki! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/delpower-x-bakuhatsu-miracle-genki-ova-sub-indo",
+      "ts": 1798177537611,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGNiNmE1MTFlMTRjYzQyNWIwMGExNGYud2VicA&s=CNCuCxw-oZmFWh7UYtI8VRecw7rlb9-H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9e4908319d",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5083,16 +5093,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 8"
-    },
-    {
-      "id": "f4fb2e7a5e",
-      "type": "anime",
-      "title": "Anime baru: Koupen-chan",
-      "body": "Koupen-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime/koupen-chan-73q72k",
-      "ts": 1798092045585,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
