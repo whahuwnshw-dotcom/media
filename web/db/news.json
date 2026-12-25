@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9637c45f3c",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 31 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798179938364,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 31"
+    },
+    {
       "id": "b6a7c51a89",
       "type": "anime",
       "title": "Anime baru: Ryuu Seiki",
@@ -5079,17 +5090,6 @@
       "ts": 1798094438981,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzYxM2RjZjMzMTFjYzA0Y2FlNWFiZmYuanBn&s=A5TxuxowVPTzzMTTnpFSELRZuxW2YnSn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e150f8a0b6",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 20 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798094136503,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
