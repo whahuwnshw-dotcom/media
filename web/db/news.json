@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ed9fac548",
+      "type": "anime",
+      "title": "Anime baru: Baise Shandian",
+      "body": "Baise Shandian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baise-shandian-ona-sub-indo",
+      "ts": 1798167036751,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNmNlODVjYzE0MGM0Nzk4M2JlOGExNWUud2VicA&s=wy3PKjxiGgSnBWbdxK6VsPFfKt7vUQzn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59bfc1c325",
       "type": "anime",
       "title": "Anime baru: San Xiu Zhi Wang",
@@ -5104,16 +5114,6 @@
       "href": "/anime-indo/n/lord-of-mysteries-ona-sub-indo",
       "ts": 1798062341595,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MTcwNjcyNzk4YzExMDRmYjBiMmRhZTkud2VicA&s=Ex9njYlwrK1R5USQPh5vxYc6MhkKH_RI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "135ea013df",
-      "type": "anime",
-      "title": "Anime baru: Lord of Mysteries - Old Neil's Mysticism Class",
-      "body": "Lord of Mysteries - Old Neil's Mysticism Class sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lord-of-mysteries-old-neil-s-mysticism-class-ona-sub-indo",
-      "ts": 1798062338238,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODgxZTUwZDk0ZTQxNmRmODUwZTA1NDIud2VicA&s=6200lGoteVGujhNuFM49eQ1vknVyC45Y",
       "tag": "Anime baru"
     }
   ],
