@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "530c45fec1",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798165242242,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "469f15a70f",
       "type": "anime",
       "title": "Anime baru: Wangu Shenhua",
@@ -5105,16 +5116,6 @@
       "ts": 1798047335492,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "271630f9ff",
-      "type": "anime",
-      "title": "Anime baru: A Returner's Magic Should be Special Season 2",
-      "body": "A Returner's Magic Should be Special Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/a-returner-s-magic-should-be-special-season-2-xn7vux",
-      "ts": 1798047045378,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3MjE5Mi1XN1A1eEVVYXhGM3kuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
