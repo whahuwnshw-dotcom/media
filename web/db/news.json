@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "01c3d4ad2c",
+      "type": "anime",
+      "title": "Anime baru: Manabu no Natsuyasumi",
+      "body": "Manabu no Natsuyasumi sudah tersedia, tonton sekarang!",
+      "href": "/anime/manabu-no-natsuyasumi-68qy63",
+      "ts": 1798161338104,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vMTAxODgyLWJsemR4VHlYSmMxWi5qcGc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b822a9a0d5",
       "type": "anime",
       "title": "Anime baru: Ling Tian Du Zun",
@@ -5114,17 +5124,6 @@
       "ts": 1798032643753,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTQ1ZjcwOGI3ODJjZGQzZGI0Y2IyNWM3ZGY5ZTY1YWMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "e118c9c39a",
-      "type": "drama",
-      "title": "Drama baru: Movie Once Upon a Time in the Middle East (2026) WEBDL",
-      "body": "Movie Once Upon a Time in the Middle East (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-once-upon-a-time-in-the-middle-east-2026-webdl",
-      "ts": 1798032336135,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797352467-2843-MV5BMDllNjIxZTYtYjIxZi00ZGNmLTliYTAtOTM0NTQ0OThkN2E4XkEyXkFqcGc@._V1_QL75_UY562_CR70380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
