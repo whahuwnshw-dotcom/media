@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f6cf819ed9",
+      "type": "anime",
+      "title": "Anime baru: Hifuu Club Activity Record: The Sealed Esoteric History",
+      "body": "Hifuu Club Activity Record: The Sealed Esoteric History sudah tersedia, tonton sekarang!",
+      "href": "/anime/hifuu-club-activity-record-the-sealed-esoteric-history-26rmma",
+      "ts": 1798165535636,
+      "thumb": "/api/img/aHR0cHM6Ly9teWFuaW1lbGlzdC5uZXQvaW1hZ2VzL2FuaW1lLzkvODg2NzZsLmpwZw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "530c45fec1",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5105,16 +5115,6 @@
       "href": "/anime-indo/detail/6491",
       "ts": 1798047938377,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjY5ZDY0NDJkMDg5YzQxOWZhMDQ4MGQ5MDk2MjRjMDUuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b95eb02bbc",
-      "type": "anime",
-      "title": "Baru tayang: Juuou Mujin Dandivine",
-      "body": "Juuou Mujin Dandivine sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6642",
-      "ts": 1798047335492,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZWM5NWEwOGI1MDk3OTg3OTg1ZDRhNTk2ZDZkNWQ0YjAuanBn",
       "tag": "Baru tayang"
     }
   ],
