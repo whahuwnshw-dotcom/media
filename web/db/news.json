@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "19ee97b9a5",
+      "type": "anime",
+      "title": "Anime baru: Tetsuryou! Meet with Tetsudou Musume",
+      "body": "Tetsuryou! Meet with Tetsudou Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tetsuryou-meet-with-tetsudou-musume-sub-indo",
+      "ts": 1798162837031,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTlhNWIyYjk2NmQ2NzkzMDYzOThlYzgud2VicA&s=PJpUS7QyN_vbEMw6cQwAN3SUz_Aafi82",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c95689f58",
       "type": "anime",
       "title": "Anime baru: Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
@@ -5110,16 +5120,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "5ca1054ec4",
-      "type": "anime",
-      "title": "Anime baru: NOBLESSE: Pamyeol-ui Sijak",
-      "body": "NOBLESSE: Pamyeol-ui Sijak sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/noblesse-pamyeol-ui-sijak-sub-indo",
-      "ts": 1798034452239,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWI0MmQ0M2Y0NWIxZDI1ZjUyYjc4ZWMuanBn&s=Y9V6gXNQrb4m36T9pSAZ2eYSfh0qQab6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
