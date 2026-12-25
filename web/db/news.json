@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9e72dfb4c2",
+      "type": "anime",
+      "title": "Anime baru: Game Center Arashi",
+      "body": "Game Center Arashi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/game-center-arashi-sub-indo",
+      "ts": 1798169735834,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTNhMmQ4ZjFmMTJmOTI5Mjc2NDQzM2Mud2VicA&s=rf871h2HpxT_E2hw6RqSIjCEhuAHwsP7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44cb427c5b",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5101,17 +5111,6 @@
       "ts": 1798081837873,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDk3NC1mTTlxMGtpN2ZDVmwuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0746e4c6ba",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798081537722,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
