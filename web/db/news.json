@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0e3a73dc0",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798158047923,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "657d620392",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5121,16 +5131,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789611324707-57n65rla.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "070b299c6a",
-      "type": "anime",
-      "title": "Anime baru: Saiyuuki Interactive OVA",
-      "body": "Saiyuuki Interactive OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensoumaden-saiyuuki-kibou-no-zaika-sub-indo",
-      "ts": 1798030846461,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjdkNGU1NGE4ZDEzZDBiOTAwNTY2MjEuanBn&s=Ucf7Fu9gNXXwAD1U5JgqUMA4EArF531O",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
