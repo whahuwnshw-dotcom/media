@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2525b5daec",
+      "type": "anime",
+      "title": "Anime baru: What's Michael? 2",
+      "body": "What's Michael? 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/what-s-michael-2-ova-sub-indo",
+      "ts": 1798158040803,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTA0NDc5OWE2ODdlOTgzZTg2Y2M4MDkud2VicA&s=sQ-stGwATopWYmaR50FNPYq-QxC9c06k",
+      "tag": "Anime baru"
+    },
+    {
       "id": "49d9f73fd2",
       "type": "anime",
       "title": "Anime baru: Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi",
@@ -5120,17 +5130,6 @@
       "href": "/drama/detail/s3.movie-son-of-the-mask-2005-bluray",
       "ts": 1798029942219,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797777533-2385-MV5BMTIxNzA5NzIzOV5BMl5BanBnXkFtZTcwOTc5NzcyMQ@@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "67cfe28fbe",
-      "type": "drama",
-      "title": "Drama baru: Movie The Cat in the Hat (2026) WEBDL",
-      "body": "Movie The Cat in the Hat (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-cat-in-the-hat-2026-webdl",
-      "ts": 1798029940325,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843910-6035-MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
