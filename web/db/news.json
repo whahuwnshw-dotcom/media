@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe55eec272",
+      "type": "anime",
+      "title": "Anime baru: true tears",
+      "body": "true tears sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/true-tears-sub-indo",
+      "ts": 1798178445612,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDMzNGJiMTA0NmU4YTc5OGZlMWNlMmUucG5n&s=2hagPeg8xzq2lq74o1yrVVWDwm7iLZWG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a9f3cb2ad6",
       "type": "anime",
       "title": "Anime baru: Ocha-ken: Hotto Monogatari",
@@ -5082,16 +5092,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "c741c2aac7",
-      "type": "anime",
-      "title": "Anime baru: Liar Game",
-      "body": "Liar Game sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/liar-game-sub-indo",
-      "ts": 1798092638220,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NGE1NGJiNzQzYmFmMDQwZTY2ZmNhZmYucG5n&s=pjPBOYiE2bnJQlVINa41vwzQp_oAB7PW",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
