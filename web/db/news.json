@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "25345f25ff",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798163144295,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 3"
+    },
+    {
       "id": "449c70ad89",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5105,16 +5116,6 @@
       "href": "/anime-indo/n/gensoumaden-saiyuuki-kibou-no-zaika-sub-indo",
       "ts": 1798036842912,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjdkNGU1NGE4ZDEzZDBiOTAwNTY2MjEuanBn&s=Ucf7Fu9gNXXwAD1U5JgqUMA4EArF531O",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "be72660a7a",
-      "type": "anime",
-      "title": "Anime baru: NOBLESSE: Pamyeol-ui Sijak",
-      "body": "NOBLESSE: Pamyeol-ui Sijak sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/noblesse-pamyeol-ui-sijak-sub-indo",
-      "ts": 1798036840924,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWI0MmQ0M2Y0NWIxZDI1ZjUyYjc4ZWMuanBn&s=Y9V6gXNQrb4m36T9pSAZ2eYSfh0qQab6",
       "tag": "Anime baru"
     }
   ],
