@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "27c2b5b9e2",
+      "type": "anime",
+      "title": "Baru tayang: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6571",
+      "ts": 1798214448023,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "45ee6c2a6c",
       "type": "anime",
       "title": "Anime baru: Akagami no Shirayuki-hime",
@@ -5103,16 +5113,6 @@
       "ts": 1798129245007,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTU3MzFmMTBkNTM2Njg1MTFkZjBiNjg4MjIwOTM1MmMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "9778fdb5aa",
-      "type": "anime",
-      "title": "Anime baru: TETSURYO! Meet With Tetsudou Musume",
-      "body": "TETSURYO! Meet With Tetsudou Musume sudah tersedia, tonton sekarang!",
-      "href": "/anime/tetsuryo-meet-with-tetsudou-musume-gg7ywm",
-      "ts": 1798129243133,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTU5NC1tb1lLemxmSUgwM1UuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
