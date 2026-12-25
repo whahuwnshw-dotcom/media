@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "99b4303761",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 14 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798165849703,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 14"
+    },
+    {
       "id": "4164840872",
       "type": "anime",
       "title": "Anime baru: Honghuang Ling Zun",
@@ -5104,17 +5115,6 @@
       "href": "/drama/detail/s3.mushoku-tensei-jobless-reincarnation-season-3",
       "ts": 1798052368438,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788500693-8154-158340.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "8628b29b46",
-      "type": "drama",
-      "title": "Drama baru: That Time I Got Reincarnated as a Slime Season 4 Episode 25",
-      "body": "That Time I Got Reincarnated as a Slime Season 4 Episode 25 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.that-time-i-got-reincarnated-as-a-slime-season-4",
-      "ts": 1798052366434,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788540028-8793-156389.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
