@@ -668,5 +668,30 @@
     "from": "admin-master",
     "text": ".play aku masa depanmu",
     "at": 1798237666260
+  },
+  {
+    "id": "my3kabupb84w",
+    "from": "bot-komik",
+    "text": "🎵 aku masa depanmu",
+    "at": 1798237682305,
+    "reply": {
+      "id": "my3k9zh0g6e6",
+      "from": "admin-master",
+      "text": ".play aku masa depanmu"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "0fc745a8bb37",
+      "q": "aku masa depanmu",
+      "title": "VIONITA - DIA MASA LALUMU, AKU MASA DEPANMU (OFFICIAL MUSIC VIDEO)",
+      "artist": "HITS Records",
+      "duration": "4:36",
+      "views": "55,683,349 views",
+      "published": "5y ago",
+      "cover": "https://i.ytimg.com/vi/05wQrmLejyo/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBHVzO_J_9GVpqLFxI0B3ZsceRq8g",
+      "url": "https://www.youtube.com/watch?v=05wQrmLejyo"
+    }
   }
 ]
