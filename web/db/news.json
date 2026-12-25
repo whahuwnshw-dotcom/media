@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "552ec57b0f",
+      "type": "anime",
+      "title": "Anime baru: Papa to♥KISS IN THE DARK",
+      "body": "Papa to♥KISS IN THE DARK sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/papa-to-kiss-in-the-dark-ova-sub-indo",
+      "ts": 1798169138718,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjAwYjJlNzcwODExZjNkYjY4ZGNiYWQud2VicA&s=I5X7DdouYR6vmZ-AT42a1UEwUUWlcK0B",
+      "tag": "Anime baru"
+    },
+    {
       "id": "339031401a",
       "type": "anime",
       "title": "Anime baru: Xiao Bing Chuanqi",
@@ -5101,17 +5111,6 @@
       "ts": 1798081535300,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDdmMDZiYWYwN2MxYzUxMzYyYzU2NmIuanBn&s=4XI6EXYddcE6oDb5npIa8PYLW28IxiZH",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c1d3c2241a",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798081248304,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
