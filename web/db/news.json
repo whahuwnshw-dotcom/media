@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "639fc93f63",
+      "type": "anime",
+      "title": "Anime baru: W'z OVA",
+      "body": "W'z OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/w-z-ova-sub-indo",
+      "ts": 1798182642230,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDUwZjQxNWViYzE5ZTkzOWZmYjg5YmQud2VicA&s=uB9uAjtXPG4NhVcxmXkrykZO2znA6yOp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "78a5a5b21d",
       "type": "anime",
       "title": "Anime baru: Last Orders",
@@ -5081,17 +5091,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/50a2b348e6f74223b405db60c0121893~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=256c25ed&x-expires=1798185600&x-signature=9b80awPEZ3OF%2FyQid0Kxzd56zqM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 62"
-    },
-    {
-      "id": "36162a31ec",
-      "type": "drama",
-      "title": "Drama baru: Ditemukan oleh anak raja alfa",
-      "body": "Ditemukan oleh anak raja alfa Episode 60 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719182934989968402",
-      "ts": 1798099535203,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=28c617b6&x-expires=1798185600&x-signature=7I88ydLyeR%2Bnrr1M5P5GuMAdq%2Fk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 60"
     }
   ],
   "seen": {
