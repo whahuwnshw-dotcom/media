@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "45ee6c2a6c",
+      "type": "anime",
+      "title": "Anime baru: Akagami no Shirayuki-hime",
+      "body": "Akagami no Shirayuki-hime sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/akagami-no-shirayuki-hime-sub-indo",
+      "ts": 1798213702927,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWFhNDkyYmZjNTc5ZGExZTQ0YjVlMjUuanBn&s=AloucPHIBo4CVSFkLwOBP1JD9vtt1IDG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f6421ecc0f",
       "type": "anime",
       "title": "Anime baru: Akagami no Shirayuki-hime",
@@ -5102,16 +5112,6 @@
       "href": "/anime/tetsuryo-meet-with-tetsudou-musume-gg7ywm",
       "ts": 1798129243133,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTU5NC1tb1lLemxmSUgwM1UuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "df12e90189",
-      "type": "anime",
-      "title": "Anime baru: The Exiled Heavy Knight Knows How to Game the System",
-      "body": "The Exiled Heavy Knight Knows How to Game the System sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4",
-      "ts": 1798129241362,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4MDEzNi1ndE1UQ1JsT0Q0T0UuanBn",
       "tag": "Anime baru"
     }
   ],
