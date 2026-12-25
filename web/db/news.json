@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5bb9fda0ea",
+      "type": "anime",
+      "title": "Anime baru: ClassicaLoid 2",
+      "body": "ClassicaLoid 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/classicaloid-2-sub-indo",
+      "ts": 1798191940291,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjAzNzI5NGQ0NTgyYTk2YmRjYjc5YzIud2VicA&s=2VQtgH2Jznh2LmZgDFCCFuEPxaoEKLyM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a3a6783d7",
       "type": "anime",
       "title": "Anime baru: 18if",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/si-vis-the-sound-of-heroes-sub-indo",
       "ts": 1798116887355,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWI5NjhkZDU5ODVjNDBmZTdiOWViNDEuanBn&s=iLCJJ7bqGkZb3bhLc_Fhj0XBmLbA-JtO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9aa783cd87",
-      "type": "anime",
-      "title": "Anime baru: Fate/strange Fake",
-      "body": "Fate/strange Fake sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fate-strange-fake-sub-indo",
-      "ts": 1798116642365,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTU0MjE3MTg3Zjk4YTk2YWNkZWZlNGMucG5n&s=2ue9XssmgTlscHczYionRgN5YeqGq6cE",
       "tag": "Anime baru"
     }
   ],
