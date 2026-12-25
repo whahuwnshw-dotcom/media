@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bfb6d7706f",
+      "type": "drama",
+      "title": "Drama baru: Mission: Cross 2 (2026)",
+      "body": "Mission: Cross 2 (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-cross-2-2026",
+      "ts": 1798203335481,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798203293-9660-MV5BZTlkYTI0YmUtMDI3OS00NWY0LTkxMDQtMWMzY2Q3NDRhZTE2XkEyXkFqcGc@._V1_QL75_UX280_CR025280280_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "2e86a9f1ed",
       "type": "drama",
       "title": "Drama baru: Harry Potter Season 1 Episode 2",
@@ -5095,16 +5106,6 @@
       "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
       "ts": 1798124137054,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3264534c39",
-      "type": "anime",
-      "title": "Anime baru: Kanata kara",
-      "body": "Kanata kara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kanata-kara-sub-indo",
-      "ts": 1798123838682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
       "tag": "Anime baru"
     }
   ],
