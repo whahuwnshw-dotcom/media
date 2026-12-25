@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8260262ba7",
+      "type": "anime",
+      "title": "Anime baru: Zanting! Zhi Xu Chongzu",
+      "body": "Zanting! Zhi Xu Chongzu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zanting-zhi-xu-chongzu-ona-sub-indo",
+      "ts": 1798175438162,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTJkMmU4Mjg3NTQ2ODU0ODc4NmRhNmIud2VicA&s=z1cTf89GdC6nE6bPEK_RBhg2Z7PNH-wE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ffed522ae5",
       "type": "anime",
       "title": "Anime baru: Zanting! Zhi Xu Chongzu",
@@ -5089,17 +5099,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 15"
-    },
-    {
-      "id": "f9dc150dca",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasy 2nd Season",
-      "body": "Jade Dynasy 2nd Season Episode 14 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3220",
-      "ts": 1798088736595,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 14"
     }
   ],
   "seen": {
