@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "967342840f",
+      "type": "komik",
+      "title": "Komik baru: Yane no Shita no Artemis",
+      "body": "Yane no Shita no Artemis Chapter 11 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/yane-no-shita-no-artemis?src=komikstation",
+      "ts": 1798176941587,
+      "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 11"
+    },
+    {
       "id": "03b5a229a1",
       "type": "komik",
       "title": "Komik baru: Zombie Prison",
@@ -5084,16 +5095,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "37377b3321",
-      "type": "anime",
-      "title": "Anime baru: Shingeki no Bahamut: GENESIS",
-      "body": "Shingeki no Bahamut: GENESIS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shingeki-no-bahamut-genesis-sub-indo-2",
-      "ts": 1798091137023,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWUxNzJhYTM0NGI0MGFlZmY2ZjgzNmQuanBn&s=ENH80pzBmK8GRn-e76Y40k-h3drkVXlp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
