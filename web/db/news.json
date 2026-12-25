@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b26cb6a2e1",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798163743778,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "2a729e9069",
       "type": "anime",
       "title": "Anime baru: TRICKSTER: Edogawa Ranpo \"Shounen Tanteidan\" yori OVA",
@@ -5102,16 +5113,6 @@
       "href": "/anime-indo/n/tantei-wa-mou-shindeiru-season-2-sub-indo",
       "ts": 1798041338387,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGM1NzA4ODBmYTJhY2FhMTdmYzk2Y2UuanBn&s=o0hfLZ7GbWhqabcnARAdUryeKpaTTEBo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "634259e34f",
-      "type": "anime",
-      "title": "Anime baru: Sasaki to Pii-chan Season 2",
-      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
-      "ts": 1798041335901,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
       "tag": "Anime baru"
     }
   ],
