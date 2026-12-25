@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a64e1055c",
+      "type": "anime",
+      "title": "Anime baru: Emblem TAKE 2",
+      "body": "Emblem TAKE 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/emblem-take-2-ova-sub-indo",
+      "ts": 1798189843716,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNWRhZmMzMGJiOWRjYTY3N2QyYTc1OWEud2VicA&s=qb0j40OafCVDoreBK-IL1qoFYvwRY1qR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e16d9f0d40",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/osananajimi-to-wa-love-comedy-ni-naranai-sub-indo",
       "ts": 1798112136478,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wY2I5NmJkOWQwNjAzMzdlNjVhNjIyOTYuanBn&s=BXzSjnq-BZQMQBLqRa0L-G_XW69DHZ-g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d3e6c759b8",
-      "type": "anime",
-      "title": "Anime baru: Mayonaka Heart Tune",
-      "body": "Mayonaka Heart Tune sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mayonaka-heart-tune-sub-indo",
-      "ts": 1798110938058,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzhiYzdmMjE0MDJjODRkNzE0OTcwYjYuanBn&s=QDQ76Goe9ivpea6EUcMrUHaid5OBMAex",
       "tag": "Anime baru"
     }
   ],
