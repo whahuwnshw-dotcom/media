@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "62c0ebb510",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798163440850,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c81c010751",
       "type": "anime",
       "title": "Anime baru: SHAMAN KING: FLOWERS",
@@ -5105,17 +5115,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 22"
-    },
-    {
-      "id": "6048966c8e",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 12",
-      "body": "True Love in Disguise Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1798039536052,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
