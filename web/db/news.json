@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "dc95530686",
+      "type": "anime",
+      "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "body": "Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2773",
+      "ts": 1798201845798,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "51764a2efd",
       "type": "anime",
       "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -5092,16 +5103,6 @@
       "href": "/anime-indo/n/nano-list-ona-sub-indo",
       "ts": 1798123539571,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZTUyMmFjMDRlMDQ4YjAxYTIzZTgxNmEud2VicA&s=pNShqaYkIiBjv6XzyfLTATul489pvORr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ea5af63d8",
-      "type": "anime",
-      "title": "Anime baru: Odekake Kozame Season 2",
-      "body": "Odekake Kozame Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/odekake-kozame-season-2-sub-indo",
-      "ts": 1798123238256,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzhjOGFmZmNlZjc5ZjcwMGViOGMyZjcud2VicA&s=j2nZPhsVj3UmND3dH8Ob2ucO2LQa4U9T",
       "tag": "Anime baru"
     }
   ],
