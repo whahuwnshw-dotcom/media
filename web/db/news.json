@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d46f2d62d7",
+      "type": "anime",
+      "title": "Anime baru: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3012",
+      "ts": 1798215640583,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1791605795168-9a3a0xon.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "55646cdd29",
       "type": "anime",
       "title": "Baru tayang: Toaru Anbu no Item",
@@ -5107,16 +5118,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/1f65090184f54ee18f192b49588a8d7d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=abc8a85d&x-expires=1798214400&x-signature=OPLKk%2FTDiMWjEm4m5n4hMttgZg4%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 71"
-    },
-    {
-      "id": "3821e276a7",
-      "type": "anime",
-      "title": "Anime baru: Romelia Senki",
-      "body": "Romelia Senki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/romelia-senki-sub-indo",
-      "ts": 1798130137565,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmFmMWI0YThkNTcxMzI1ODBmNjY3NDEuanBn&s=tV-kxsQz4gSsnOt0cukcmJhbn_8bwcjS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
