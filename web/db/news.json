@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5835f38c53",
+      "type": "drama",
+      "title": "Drama baru: Ojisan and the Flower Boy Episode 2",
+      "body": "Ojisan and the Flower Boy Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.ojisan-and-the-flower-boy",
+      "ts": 1798181742839,
+      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 2"
+    },
+    {
       "id": "10eae19d54",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tatakitsubushimasu-sub-indo",
       "ts": 1798098338066,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83Y2VhMTFmOTEyNTgyYjk0NTZhM2NhYjEucG5n&s=Tp1Z6ycynDfwGP0wc3cXmRUUtv8u9va3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "291419a4bb",
-      "type": "anime",
-      "title": "Anime baru: Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osana",
-      "body": "Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken-sub-indo",
-      "ts": 1798098040591,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzFlMzhkYzFiYTIwZGYxYjFmMzRiNGEuanBn&s=WauEcFDoZidH74Je0J6RRyxI5Ox-L2O1",
       "tag": "Anime baru"
     }
   ],
