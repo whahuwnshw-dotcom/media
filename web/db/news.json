@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b163d9c2a5",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798189493771,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bd83dd4e62",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku-sub-indo",
       "ts": 1798110048006,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2M4MDZmZjQ3NmIxNGI5OWI5M2RkNDQuanBn&s=nqruUKjTS7I103I6RZuCFeYjl4k1lpIX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd7f5a9c90",
-      "type": "anime",
-      "title": "Anime baru: Dead Account",
-      "body": "Dead Account sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dead-account-sub-indo",
-      "ts": 1798110046265,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTBiNzQ3MDM2YWI5NjgyMmY1NjE5ZTguanBn&s=4A-YDGIWN8JDplK5KBK5P1RNz7QxMT3s",
       "tag": "Anime baru"
     }
   ],
