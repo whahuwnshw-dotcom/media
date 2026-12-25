@@ -23,7 +23,11 @@
   "SKIN": "halloween",
   "SEC_SEEN": "1798210819317",
   "TASTE": {
-    "Slice Of Life": 3,
-    "Adult Cast": 3
+    "Slice Of Life": 4,
+    "Adult Cast": 3,
+    "Comedy": 1,
+    "Iyashikei": 1,
+    "School": 1,
+    "Shounen": 1
   }
 }
