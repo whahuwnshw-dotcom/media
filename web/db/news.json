@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "568670c040",
+      "type": "anime",
+      "title": "Anime baru: Arknights: Enshin Shomei",
+      "body": "Arknights: Enshin Shomei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arknights-rise-from-ember-sub-indo",
+      "ts": 1798242337196,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lY2MyYjY2N2UxNmU5NGQ5NzE3OTIxM2IuanBn&s=_XEMDCwLLKuMbManTHxKXKd6OeBMCAFu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "921f1d57d9",
       "type": "anime",
       "title": "Anime baru: Amanchu!",
@@ -5109,16 +5119,6 @@
       "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
       "ts": 1798133735898,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ae88198e8b",
-      "type": "anime",
-      "title": "Anime baru: Hontoni Atta Gakkou Kaidan",
-      "body": "Hontoni Atta Gakkou Kaidan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hontoni-atta-gakkou-kaidan-ova-sub-indo",
-      "ts": 1798133445539,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmM0MmMzZTg3NjYzNjcyNDgzYjE3YTUud2VicA&s=ee_spjv-gi5INWfNB45nILxUZU8mZKJ0",
       "tag": "Anime baru"
     }
   ],
