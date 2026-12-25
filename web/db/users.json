@@ -38,5 +38,14 @@
     "role": "user",
     "avatar": "",
     "createdAt": "2026-12-19T12:26:32.871Z"
+  },
+  {
+    "id": "1798210845648",
+    "username": "bran",
+    "email": "branpediaid@gmail.com",
+    "password": "5511f0defa7ec648ae1fad5f34b88bd6078a269f2c0ff569d2ea34ba0819d199",
+    "role": "user",
+    "avatar": "",
+    "createdAt": "2026-12-25T15:00:45.648Z"
   }
 ]
