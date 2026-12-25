@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "483a165707",
+      "type": "anime",
+      "title": "Anime baru: Kyochuu Rettou",
+      "body": "Kyochuu Rettou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyochuu-rettou-ova-sub-indo",
+      "ts": 1798174239038,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDEzMTM2ZDJlNGQxODc3YzI3ZjM1NzUud2VicA&s=mIOUUF5B_h5VP4vFibcaksh2vLr9KR58",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f1403bde31",
       "type": "drama",
       "title": "Drama baru: Us in Wonderland Episode 1",
@@ -5094,17 +5104,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792661906-9333-lBvJrL_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 12"
-    },
-    {
-      "id": "367d41a6bf",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasy 2nd Season",
-      "body": "Jade Dynasy 2nd Season Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3220",
-      "ts": 1798087839925,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
