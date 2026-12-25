@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c24a92393d",
+      "type": "anime",
+      "title": "Anime baru: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
+      "ts": 1798158645423,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c8d0d08205",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5119,17 +5129,6 @@
       "ts": 1798031738584,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMTc3OC0wTVhLNUhxVkZCWUguanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e851fb867e",
-      "type": "anime",
-      "title": "Baru tayang: DARK MACHINE THE ANIMATION",
-      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2788",
-      "ts": 1798030850581,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
