@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2e86a9f1ed",
+      "type": "drama",
+      "title": "Drama baru: Harry Potter Season 1 Episode 2",
+      "body": "Harry Potter Season 1 Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.harry-potter-season-1",
+      "ts": 1798203040363,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798202879-2468-MV5BMjAxY2M0NzAtZDZmZS00OTMxLWExODEtZTBlYmZkZjNiNzQzXkEyXkFqcGc@._V1_QL75_UY562_CR910380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 2"
+    },
+    {
       "id": "e88a0294eb",
       "type": "drama",
       "title": "Drama baru: Just Makeup Season 2 Episode 10 END",
@@ -5094,16 +5105,6 @@
       "href": "/anime-indo/n/kanata-kara-sub-indo",
       "ts": 1798123838682,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "09e1afbc3b",
-      "type": "anime",
-      "title": "Anime baru: Saikyosoubi",
-      "body": "Saikyosoubi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saikyosoubi-sub-indo",
-      "ts": 1798123541282,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNDQxY2IwNzhiZDFlNDM0ZjMzZDc5YzkuanBn&s=snToRxuTleJJvZB1FX-IEQNFv9_XnkYM",
       "tag": "Anime baru"
     }
   ],
