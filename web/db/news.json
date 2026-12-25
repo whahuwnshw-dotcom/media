@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a5d2cd5ca",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798180536548,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3ff11b709d",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5080,17 +5090,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 24"
-    },
-    {
-      "id": "5c868fc926",
-      "type": "anime",
-      "title": "Anime baru: Kimi to Hanabi to Yakusoku to",
-      "body": "Kimi to Hanabi to Yakusoku to Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2537",
-      "ts": 1798094740024,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1783285304149-jvbh0wvq.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
