@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1d9986665",
+      "type": "anime",
+      "title": "Anime baru: 91Days",
+      "body": "91Days sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/91-days-sub-indo",
+      "ts": 1798201541543,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d2a9058b46",
       "type": "donghua",
       "title": "Donghua baru: Dao of the Bizarre Immortal Episode 06 Subtitle Indonesia",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
       "ts": 1798122936140,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "eb6f969441",
-      "type": "anime",
-      "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
-      "ts": 1798122652995,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjIxNDlhMGZjYjNkYjQ1NTU2N2EwYzAuanBn&s=boYsvq9JCLc7Z8Y-grKabMi2YS6hBA5p",
       "tag": "Anime baru"
     }
   ],
