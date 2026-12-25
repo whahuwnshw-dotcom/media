@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a0edf16ce",
+      "type": "anime",
+      "title": "Anime baru: 18if",
+      "body": "18if sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/18if-sub-indo",
+      "ts": 1798197938222,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1099cdcab0",
       "type": "anime",
       "title": "Anime baru: Watashi wo Tabetai, Hitodenashi",
@@ -5090,16 +5100,6 @@
       "href": "/anime/guan-k6kpbb",
       "ts": 1798122039359,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI3My1wcVExdERrRElMSmkuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "caa36b89cb",
-      "type": "anime",
-      "title": "Anime baru: Kyouran Reijou Nia Liston",
-      "body": "Kyouran Reijou Nia Liston sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
-      "ts": 1798121742400,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
       "tag": "Anime baru"
     }
   ],
