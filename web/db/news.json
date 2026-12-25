@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6462aea8b",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798187136397,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "95a828d094",
       "type": "anime",
       "title": "Anime baru: Hoshi ni Negai wo: Fantastic Cat",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/tongari-boushi-no-atelier-sub-indo",
       "ts": 1798105403493,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wN2E3NTk2ZmU3NGMyNDJhMzUwOTczMzYuanBn&s=xmt80ctwVGNADHdyCEuS8mbtzeDR2G0s",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a40ef3e732",
-      "type": "anime",
-      "title": "Anime baru: Kami no Niwatsuki Kusunoki-tei",
-      "body": "Kami no Niwatsuki Kusunoki-tei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kami-no-niwatsuki-kusunoki-tei-sub-indo",
-      "ts": 1798105401726,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZWI0NjA5OWQwYTI0MmNhZDA3NmVhNTkuanBn&s=rF1DQzJT5-fhshWpyJzH3f20y-RDCjxv",
       "tag": "Anime baru"
     }
   ],
