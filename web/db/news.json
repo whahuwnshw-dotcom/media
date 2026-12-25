@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7a88c02cb8",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798170340424,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "f1187433e6",
       "type": "anime",
       "title": "Anime baru: Guan Hai Ce 2nd Season",
@@ -5099,17 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 15"
-    },
-    {
-      "id": "9b62a951ec",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798082735876,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
