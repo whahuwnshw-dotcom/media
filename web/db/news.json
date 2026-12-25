@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "16cacdbf41",
+      "type": "anime",
+      "title": "Anime baru: ClassicaLoid",
+      "body": "ClassicaLoid sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/classicaloid-sub-indo",
+      "ts": 1798195541213,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTZkZmU5NGJjODk5ODhlOTQ1ZDU4YTIud2VicA&s=_MRvZ5DcfYMXsbs7ZxybEHfEM0NkM746",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6fc1e69c44",
       "type": "drama",
       "title": "Drama baru: Tantara Episode 20",
@@ -5089,16 +5099,6 @@
       "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
       "ts": 1798119336043,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fec93d0058",
-      "type": "anime",
-      "title": "Anime baru: Sora wa Akai Kawa no Hotori",
-      "body": "Sora wa Akai Kawa no Hotori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sora-wa-akai-kawa-no-hotori-sub-indo",
-      "ts": 1798119049341,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTkwMDNiMzVjZjAzYWEyNjQ0Y2I0MjYuanBn&s=Jy3de8yU3HPEalCtNsUuU60aDIbPUgBk",
       "tag": "Anime baru"
     }
   ],
