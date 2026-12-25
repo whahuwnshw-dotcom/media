@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "66e7db66db",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 14 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798172739120,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 14"
+    },
+    {
       "id": "0ae41f0dd4",
       "type": "anime",
       "title": "Anime baru: Shiawase no Katachi",
@@ -5091,16 +5102,6 @@
       "href": "/anime-indo/n/zhen-dao-ge-3-ona-sub-indo",
       "ts": 1798086937473,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTFkYmFiYjJlZjk1ZTlhM2M3N2Q2NGMud2VicA&s=HShZdfXeYj2BN_19RK2YIpEWhvLsiffn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4899056748",
-      "type": "anime",
-      "title": "Anime baru: Cardfight!! Vanguard: Divinez - Deluxe Kesshou-hen",
-      "body": "Cardfight!! Vanguard: Divinez - Deluxe Kesshou-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardfight-vanguard-divinez-deluxe-kesshou-hen-sub-indo",
-      "ts": 1798086935080,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzQ0MzcxNjAwMmFhMTU2YTVhYzc3Nzkud2VicA&s=Dh0uT_dQ-3Wgs5mos_LzY_w253h2BaH9",
       "tag": "Anime baru"
     }
   ],
