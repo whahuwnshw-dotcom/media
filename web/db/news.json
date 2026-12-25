@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b6a7c51a89",
+      "type": "anime",
+      "title": "Anime baru: Ryuu Seiki",
+      "body": "Ryuu Seiki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ryuu-seiki-ova-sub-indo",
+      "ts": 1798179936611,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjQ1ZjNmMDkyM2UwYmJkNjVlNDllNGQud2VicA&s=jGlWNIPiAECNV6Tx9F986H9IDee_sncK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d97d0e2c67",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5080,17 +5090,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 20"
-    },
-    {
-      "id": "b1fed698ec",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 19 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798093843684,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 19"
     }
   ],
   "seen": {
