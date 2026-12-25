@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a9f3cb2ad6",
+      "type": "anime",
+      "title": "Anime baru: Ocha-ken: Hotto Monogatari",
+      "body": "Ocha-ken: Hotto Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ocha-ken-hotto-monogatari-sub-indo",
+      "ts": 1798178135078,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTIwY2E4ZDZiZDQ5YTJiODY4OTQ3Zjcud2VicA&s=LLdHI1zMEZPuBysPmZx5iJDY22kGR_eu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3443d5d06c",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5082,17 +5092,6 @@
       "ts": 1798092638220,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NGE1NGJiNzQzYmFmMDQwZTY2ZmNhZmYucG5n&s=pjPBOYiE2bnJQlVINa41vwzQp_oAB7PW",
       "tag": "Anime baru"
-    },
-    {
-      "id": "21125952a7",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798092337147,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
