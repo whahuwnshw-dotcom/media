@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "49d9f73fd2",
+      "type": "anime",
+      "title": "Anime baru: Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi",
+      "body": "Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinshaku-sengoku-eiyuu-densetsu-sanada-juu-yuushi-special-sub-indo",
+      "ts": 1798157738220,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTM5YmE0ZDg0YjViYTkwYzAzOWU3NDgud2VicA&s=e86BS3MSvXSHM3W7Dv1oODsPiL-9_-78",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dccd616424",
       "type": "anime",
       "title": "Anime baru: Wushen Zhuzai",
@@ -5121,17 +5131,6 @@
       "href": "/drama/detail/s3.movie-the-cat-in-the-hat-2026-webdl",
       "ts": 1798029940325,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797843910-6035-MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "e3a92ea952",
-      "type": "drama",
-      "title": "Drama baru: Movie The Christmas Switch (2026) WEBDL",
-      "body": "Movie The Christmas Switch (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-christmas-switch-2026-webdl",
-      "ts": 1798029938565,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797861148-3803-MV5BYWRiMzViMjgtOWRjMy00NTc1LTgxMjQtYjBiODVjZTQzZjQ3XkEyXkFqcGc@._V1_CR5152449673_QL75_UX280_CR024280280_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
