@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7fc5bae4bd",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Daigaku Monogatari",
+      "body": "Tokyo Daigaku Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokyo-daigaku-monogatari-ova-sub-indo",
+      "ts": 1798164937901,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTJhZTM0ZmM1ZTNkYTUwYWFmYjc0OWIud2VicA&s=eJfMrSbARI8vGaQtQ2a0QdHtHOK2FgNa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9b795657cd",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5103,16 +5113,6 @@
       "href": "/anime/warriors-brisk-in-snow-zgdmxx",
       "ts": 1798046736542,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dcfc88df20",
-      "type": "anime",
-      "title": "Anime baru: Dandivine",
-      "body": "Dandivine sudah tersedia, tonton sekarang!",
-      "href": "/anime/dandivine-93d9fv",
-      "ts": 1798046438046,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzA2OC1hRlNlZGtZNWJRNG0ucG5n",
       "tag": "Anime baru"
     }
   ],
