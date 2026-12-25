@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "59c5192499",
+      "type": "anime",
+      "title": "Anime baru: Yume kara, Samenai",
+      "body": "Yume kara, Samenai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yume-kara-samenai-ova-sub-indo",
+      "ts": 1798173642392,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDdlODhmYmY0ZDgyOWY0MDU1MzI5ZWMud2VicA&s=UCtLpvS5m28Qh3QM51TzPgzOOHx96eCy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3242e9aa7f",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5094,16 +5104,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 4"
-    },
-    {
-      "id": "7e57e64da5",
-      "type": "anime",
-      "title": "Anime baru: GaCen Shoujo to Ibunka Kouryuu",
-      "body": "GaCen Shoujo to Ibunka Kouryuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/game-center-shoujo-to-ibunka-kouryuu-sub-indo",
-      "ts": 1798087240076,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGQxOWY4NDVjMDhiNDZjMzNjYTNhZWQucG5n&s=vWASnU7JEMmHFfG2JKPhJwsS0fcNZ0Yb",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
