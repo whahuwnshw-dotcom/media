@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "adbb0c7a1f",
+      "type": "anime",
+      "title": "Anime baru: Long Hun",
+      "body": "Long Hun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/long-hun-ona-sub-indo",
+      "ts": 1798163140836,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWQ0NjA2NjZhNWEyYTM1MTAxNTM1NTkud2VicA&s=_TOsjrpeGrk9Y7JtxRb2Nb_dl90aFEll",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cce76aa52a",
       "type": "anime",
       "title": "Anime baru: Xian Di Guilai",
@@ -5106,17 +5116,6 @@
       "ts": 1798036838684,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTY5MWRhNWFkOGZlNWRkZWYyY2U3ZTAuanBn&s=wIrqUtURoR2Ryv-SMiaDYSwHiCv-loaA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "698f9bdd2a",
-      "type": "donghua",
-      "title": "Donghua baru: The Supreme Dantian Episode 43 Subtitle Indonesia",
-      "body": "The Supreme Dantian Episode 43 Subtitle Indonesia Episode 43 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-supreme-dantian-episode-43-subtitle-indonesia",
-      "ts": 1798035038868,
-      "thumb": "https://anichin.moe/wp-content/uploads/2025/10/The-Supreme-Dantian.webp",
-      "tag": "Donghua",
-      "ep": "Episode 43"
     }
   ],
   "seen": {
