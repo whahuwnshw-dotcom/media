@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0c315469f2",
+      "type": "anime",
+      "title": "Anime baru: True Tears Specials",
+      "body": "True Tears Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/true-tears-specials-special-sub-indo",
+      "ts": 1798192239789,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDMyMjMwNGM0YmQ1NTUyMDY1MTMwNmYud2VicA&s=g5DS-_FEMUKS5goU7MskvGCrtf9xguY3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5bb9fda0ea",
       "type": "anime",
       "title": "Anime baru: ClassicaLoid 2",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/eris-no-seihai-sub-indo",
       "ts": 1798117244862,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWExZWM1MzdlMmNiZWFkZWYzYWE3NTkuanBn&s=32dw1199BQcmP6WClg1uTa1QezfFcjSx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e47547e0f",
-      "type": "anime",
-      "title": "Anime baru: SI-VIS: The Sound of Heroes",
-      "body": "SI-VIS: The Sound of Heroes sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/si-vis-the-sound-of-heroes-sub-indo",
-      "ts": 1798116887355,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNWI5NjhkZDU5ODVjNDBmZTdiOWViNDEuanBn&s=iLCJJ7bqGkZb3bhLc_Fhj0XBmLbA-JtO",
       "tag": "Anime baru"
     }
   ],
