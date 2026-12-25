@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2ea6c43a7b",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 36 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798181140145,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 36"
+    },
+    {
       "id": "3bdf874d39",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5078,17 +5089,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095665-3544-MV5BODdkNmZlMjQtZjVmZC00Yzk1LWFkNzMtZjVkNDkyZDJkZDY2XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 7"
-    },
-    {
-      "id": "6d261e3f55",
-      "type": "drama",
-      "title": "Drama baru: Purple Dahlia Episode 3",
-      "body": "Purple Dahlia Episode 3 Episode 3 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.purple-dahlia",
-      "ts": 1798095647962,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
