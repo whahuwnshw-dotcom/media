@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a666e6b501",
+      "type": "anime",
+      "title": "Anime baru: Hotaru no Yomeiri",
+      "body": "Hotaru no Yomeiri Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2791",
+      "ts": 1798216246355,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "fb7344a8be",
       "type": "anime",
       "title": "Anime baru: Huo Wang",
@@ -5107,16 +5118,6 @@
       "href": "/anime-indo/n/fight-da-pyuta-sub-indo",
       "ts": 1798130443786,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDU2M2I2NDFlZmExZjc0MzBhOTA2Zjgud2VicA&s=2YKH_D8P1fmrB9iFBusW-eczzlDW0fzA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca31668f77",
-      "type": "anime",
-      "title": "Anime baru: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
-      "ts": 1798130441993,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
       "tag": "Anime baru"
     }
   ],
