@@ -693,5 +693,30 @@
     "from": "admin-master",
     "text": ".play TOP HITS SPOTIFY 2026 🔥 LAGU INDONESIA TERPOPULER SAAT INI | FULL ALBUM TERBAIK 2026",
     "at": 1798237980327
+  },
+  {
+    "id": "my3kgz6qbrld",
+    "from": "bot-komik",
+    "text": "🎵 TOP HITS SPOTIFY 2026 🔥 LAGU INDONESIA TERPOPULER SAAT INI | FULL ALBUM TERBAIK 2026",
+    "at": 1798237992482,
+    "reply": {
+      "id": "my3kgpt3lfe2",
+      "from": "admin-master",
+      "text": ".play TOP HITS SPOTIFY 2026 🔥 LAGU INDONESIA TERPOPULER SAAT INI | FULL ALBUM TERBAIK 202"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "ef39dc9e7fff",
+      "q": "TOP HITS SPOTIFY 2026 🔥 LAGU INDONESIA TERPOPULER SAAT INI | FULL ALBUM TERBAIK 2026",
+      "title": "TOP HITS SPOTIFY 2026 🎧 Lagu Pop Indonesia Terbaik 2026 | Lagu Viral Terbaru & Terpopuler.",
+      "artist": "Alpukat Manis",
+      "duration": "40:22",
+      "views": "No views",
+      "published": "12h ago",
+      "cover": "https://i.ytimg.com/vi/j8yGKI5pQGo/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBn8JQJCuu0kxcFFbRb4Radb1n_7g",
+      "url": "https://www.youtube.com/watch?v=j8yGKI5pQGo"
+    }
   }
 ]
