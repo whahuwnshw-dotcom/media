@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "92426dd366",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798165539031,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "bc2b0d3f40",
       "type": "anime",
       "title": "Anime baru: Yuri Seijin Naoko-san (2012)",
@@ -5105,16 +5116,6 @@
       "href": "/anime-indo/n/koukaku-kidoutai-stand-alone-complex-solid-state-society-sub-indo",
       "ts": 1798048847756,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmU2OGFkZGVmN2M2ZWY4NjU2MmQ2MmIuanBn&s=hUJeTPTUUlCEfFFw5eyZ7h94gHZuB4ji",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b3115539ac",
-      "type": "anime",
-      "title": "Anime baru: Tsukimonogatari",
-      "body": "Tsukimonogatari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsukimonogatari-sub-indo",
-      "ts": 1798048239044,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmY1Y2U3MGMxMDM1ZjBkNzgwMmE0N2QuanBn&s=1n9K7vKdfeezFniaU9veTMYopWdfn2UO",
       "tag": "Anime baru"
     }
   ],
