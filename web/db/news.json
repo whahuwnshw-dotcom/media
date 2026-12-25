@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "03b5a229a1",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 7 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1798176939640,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 7"
+    },
+    {
       "id": "2f9668b950",
       "type": "komik",
       "title": "Komik baru: Worst Gaiden Mr. Zetton",
@@ -5083,17 +5094,6 @@
       "ts": 1798091137023,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWUxNzJhYTM0NGI0MGFlZmY2ZjgzNmQuanBn&s=ENH80pzBmK8GRn-e76Y40k-h3drkVXlp",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a012cf236f",
-      "type": "drama",
-      "title": "Drama baru: Penjaga ditempa di pegunungan",
-      "body": "Penjaga ditempa di pegunungan Episode 71 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7714316581995992072",
-      "ts": 1798090838224,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/1f65090184f54ee18f192b49588a8d7d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=bba34292&x-expires=1798174800&x-signature=%2BjZmr7KLDQ7oXn2cCyTLhe%2FeJ7k%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 71"
     }
   ],
   "seen": {
