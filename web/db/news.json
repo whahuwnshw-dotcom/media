@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51cac0898e",
+      "type": "anime",
+      "title": "Anime baru: What's Michael? (TV)",
+      "body": "What's Michael? (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/what-s-michael-tv-sub-indo",
+      "ts": 1798158937317,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWYxMzg2Y2NlZTgxZDAzM2ZiZjQyZDcud2VicA&s=USSxTSe-0EfIabBAlg1GxgMyatvbJde4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ea2b2b7f8b",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5118,17 +5128,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794560972-9692-MV5BYTVlNjU3NTYtNjVmNi00OTA3LTk3NGQtNGI3ZGI2OTdlNzEwXkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "9a3e8f7daf",
-      "type": "drama",
-      "title": "Drama baru: The Further Mis-Adventures of Cliff Booth (2026)",
-      "body": "The Further Mis-Adventures of Cliff Booth (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-further-mis-adventures-of-cliff-booth-2026",
-      "ts": 1798031742429,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798031724-3689-MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
