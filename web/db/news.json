@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f7baf4f4f",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798165844348,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "92426dd366",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5106,16 +5116,6 @@
       "href": "/anime-indo/n/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen-sub-indo",
       "ts": 1798049738386,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2RlNDljZTVlNzEzYTk3YjFhY2I0NmQuanBn&s=aiaPV-0RXqzl3cA6oOz0Rzbg7HzToIJg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "df1ce38696",
-      "type": "anime",
-      "title": "Anime baru: Koukaku Kidoutai: STAND ALONE COMPLEX - Solid State Society",
-      "body": "Koukaku Kidoutai: STAND ALONE COMPLEX - Solid State Society sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koukaku-kidoutai-stand-alone-complex-solid-state-society-sub-indo",
-      "ts": 1798048847756,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmU2OGFkZGVmN2M2ZWY4NjU2MmQ2MmIuanBn&s=hUJeTPTUUlCEfFFw5eyZ7h94gHZuB4ji",
       "tag": "Anime baru"
     }
   ],
