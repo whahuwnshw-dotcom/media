@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8487b2855",
+      "type": "anime",
+      "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
+      "body": "Zongmen Li Chule Wo Dou Shi Wodi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
+      "ts": 1798208141024,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b59a53741b",
       "type": "anime",
       "title": "Anime baru: 91Days",
@@ -5103,16 +5113,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1780914208004-jv3dy60x.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 25"
-    },
-    {
-      "id": "a215f27522",
-      "type": "anime",
-      "title": "Anime baru: Ao Ashi Season 2",
-      "body": "Ao Ashi Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-ashi-season-2-sub-indo",
-      "ts": 1798126249844,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjM1Y2Q4OGFlZGJhZDQ2ZTkyMzdhZWIuanBn&s=5VQkSaNQeiCoPNYUZsQ6tIc9rfpfnAcg",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
