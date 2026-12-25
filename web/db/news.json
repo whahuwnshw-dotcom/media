@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f37abee68f",
+      "type": "anime",
+      "title": "Anime baru: 18if",
+      "body": "18if sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/18if-sub-indo",
+      "ts": 1798190440383,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a64e1055c",
       "type": "anime",
       "title": "Anime baru: Emblem TAKE 2",
@@ -5085,16 +5095,6 @@
       "href": "/anime-indo/n/gnosia-sub-indo",
       "ts": 1798113340077,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjVmNTQ4OTUwMzBlMDJkOTIwZGQ3OGMuanBn&s=IUs40DRoJW3asL67NtbSKu6zwUMjwJN5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3f16e25aa1",
-      "type": "anime",
-      "title": "Anime baru: Osananajimi to wa Love Kome ni Naranai",
-      "body": "Osananajimi to wa Love Kome ni Naranai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/osananajimi-to-wa-love-comedy-ni-naranai-sub-indo",
-      "ts": 1798112136478,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wY2I5NmJkOWQwNjAzMzdlNjVhNjIyOTYuanBn&s=BXzSjnq-BZQMQBLqRa0L-G_XW69DHZ-g",
       "tag": "Anime baru"
     }
   ],
