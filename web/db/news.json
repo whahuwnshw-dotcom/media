@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "90ab3d24d9",
+      "type": "anime",
+      "title": "Anime baru: 91Days",
+      "body": "91Days sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/91-days-sub-indo",
+      "ts": 1798207246748,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "547336c88d",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5100,16 +5110,6 @@
       "href": "/anime-indo/n/daikenja-riddle-no-jikan-gyakko-sub-indo",
       "ts": 1798125938793,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jM2ZlNTliOGMyOTI5OWQ4ZmRiMzI5YWIud2VicA&s=YV6GAAX583bzrAFUQudKWU-MCGwZR-qw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f5dcade34a",
-      "type": "anime",
-      "title": "Anime baru: Yozakura-san Chi no Daisakusen Season 2 Part 2",
-      "body": "Yozakura-san Chi no Daisakusen Season 2 Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-part-2-sub-indo",
-      "ts": 1798125936916,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjljNDVhY2U4OGQzZDY3NTJhYzBkNTgud2VicA&s=aJxkkCkbJ664nyDmmHC6nu2PcPm7qnUj",
       "tag": "Anime baru"
     }
   ],
