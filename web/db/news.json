@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "daf853dcfb",
+      "type": "anime",
+      "title": "Anime baru: Seikon no Qwaser Picture Drama",
+      "body": "Seikon no Qwaser Picture Drama sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikon-no-qwaser-picture-drama-special-sub-indo",
+      "ts": 1798183536554,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDI4NWQ1OGMyZTIwMzBhZjQ3N2M1YmQud2VicA&s=AEFNvBxlvZB5pD2y7Tmgqhr3kSp7HW6r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd99efea49",
       "type": "drama",
       "title": "Drama baru: Purple Dahlia Episode 4",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/lv999-no-murabito-sub-indo",
       "ts": 1798101045683,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDhmNGI2NmZlZGQ3ZWJhYTFlNDE1NzgucG5n&s=fbhCZZNBPAgsJXyZU2GnpTQAmUGi5J-F",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "556e317723",
-      "type": "anime",
-      "title": "Anime baru: Koukaku Kidoutai: THE GHOST IN THE SHELL",
-      "body": "Koukaku Kidoutai: THE GHOST IN THE SHELL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koukaku-kidoutai-the-ghost-in-the-shell-sub-indo",
-      "ts": 1798101043936,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjAzYWZhZWM0YjIwNWEzOGY5YTZkOTMud2VicA&s=GqoNwoCY3Gl5LafghB3rqi_OoUpEk5W2",
       "tag": "Anime baru"
     }
   ],
