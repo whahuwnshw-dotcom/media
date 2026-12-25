@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70fe4bad5f",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798174240686,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "483a165707",
       "type": "anime",
       "title": "Anime baru: Kyochuu Rettou",
@@ -5093,17 +5103,6 @@
       "ts": 1798088135382,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjgxNmFlMWJmNjk4ZGU2OWRiNjc3YzMucG5n&s=_DcYW_NlZaN_vUAZeisv1IDMrIwRVa03",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8bbd00daf8",
-      "type": "drama",
-      "title": "Drama baru: Idol’s Table Episode 12",
-      "body": "Idol’s Table Episode 12 Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.idols-table",
-      "ts": 1798087841630,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792661906-9333-lBvJrL_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
