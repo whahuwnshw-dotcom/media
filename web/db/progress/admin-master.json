@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-amanchu-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-amanchu-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/amanchu-sub-indo/1",
+    "updatedAt": 1798237787522
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-2819|35966",
     "scope": "video",
     "key": "n3-2819",
