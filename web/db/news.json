@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e48b48f07",
+      "type": "anime",
+      "title": "Anime baru: Three-Body Animated Anthology: Parallel Realms",
+      "body": "Three-Body Animated Anthology: Parallel Realms sudah tersedia, tonton sekarang!",
+      "href": "/anime/three-body-animated-anthology-parallel-realms-us869p",
+      "ts": 1798168844434,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDIxMS1MTUJ5cW4xU1B5Z2IucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "656b0469fa",
       "type": "anime",
       "title": "Anime baru: Genki Bakuhatsu Ganbaruger: Hyakka",
@@ -5103,16 +5113,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "1ea851b422",
-      "type": "anime",
-      "title": "Anime baru: SYNDUALITY Noir",
-      "body": "SYNDUALITY Noir sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/synduality-noir-sub-indo",
-      "ts": 1798080636781,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIyMzFmZTc3ZDM1MDJlOTU4ODIyY2UuanBn&s=pJyT_paw3V8nPFM960VnjdDnadA8BDdv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
