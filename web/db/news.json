@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b27de3ee72",
+      "type": "anime",
+      "title": "Anime baru: Vampire Dormitory",
+      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
+      "ts": 1798181739466,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5abd7884c1",
       "type": "anime",
       "title": "Anime baru: Cyborg 009: The Reopening",
@@ -5076,16 +5086,6 @@
       "href": "/anime-indo/n/as-the-moon-sub-indo",
       "ts": 1798098038635,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWVkZDc5YTliMjk3ZTZhNjM0MGE3MmEucG5n&s=sw331P7490aW9i-tCdi7vjJ-knBjoTVc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b30ff33efe",
-      "type": "anime",
-      "title": "Anime baru: Grand Blue Season 3",
-      "body": "Grand Blue Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/grand-blue-season-3-sub-indo",
-      "ts": 1798097735184,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDc0OWE3NGIzNjQ0ZDI2MDVjNDc3MTkuanBn&s=uvG-YN0GVGK8qZV91hvIfye0z3FbK7ox",
       "tag": "Anime baru"
     }
   ],
