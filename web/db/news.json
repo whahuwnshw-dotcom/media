@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "161b2454ed",
+      "type": "anime",
+      "title": "Anime baru: 18if",
+      "body": "18if sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/18if-sub-indo",
+      "ts": 1798193739721,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99245132a2",
       "type": "anime",
       "title": "Anime baru: Three-Body Animated Anthology: Parallel Realms",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/majutsushi-kunon-wa-mieteiru-sub-indo",
       "ts": 1798118440500,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OTEzMGE0YjUwODc0NWYwYzAyNjMyYTgucG5n&s=IkZ-US8eO0iDEgaVfIlmW9aJbN0IKNfE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6c140379b0",
-      "type": "anime",
-      "title": "Anime baru: Champignon no Majo",
-      "body": "Champignon no Majo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/champignon-no-majo-sub-indo",
-      "ts": 1798118438643,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGUwMDYyNWU3ZDU3MTJhMTg4ZjcxYTQuanBn&s=PqEE9feeSPkHZUg97ofrqvQ0qWrYcuj3",
       "tag": "Anime baru"
     }
   ],
