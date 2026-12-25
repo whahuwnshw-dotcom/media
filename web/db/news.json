@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8139b3f958",
+      "type": "anime",
+      "title": "Anime baru: Gundam Build Fighters: Battlogue",
+      "body": "Gundam Build Fighters: Battlogue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-build-fighters-battlogue-sub-indo",
+      "ts": 1798171253404,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjAxNDU3NjFmMDEyZDM4MWYxMzY3MWQuanBn&s=eky19iZdHHpzyWfBw1cY7HrNUbiEQ5Y0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb121ee0f0",
       "type": "anime",
       "title": "Anime baru: Super Zugan",
@@ -5096,17 +5106,6 @@
       "ts": 1798085135222,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjU0ZGI2ZmQ5MWUyZjZhZDM3NWQyZDIuanBn&s=9hdpJgXqihEl4QgUe5a9YCeLTVQKwYqi",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bd72ef6880",
-      "type": "donghua",
-      "title": "Donghua baru: Oriental Martial Academy Episode 24 Subtitle Indonesia",
-      "body": "Oriental Martial Academy Episode 24 Subtitle Indonesia Episode 24 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/oriental-martial-academy-episode-24-subtitle-indonesia",
-      "ts": 1798084844918,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Oriental-Master-Academy.webp",
-      "tag": "Donghua",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
