@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "14a785dbb5",
+      "type": "anime",
+      "title": "Anime baru: Ganbare, Douki-chan Special",
+      "body": "Ganbare, Douki-chan Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ganbare-douki-chan-special-sub-indo",
+      "ts": 1798161640237,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTQyZjU2OGNkNWNlNTdiMzUxYzVjNDQud2VicA&s=w5m2bI75O4iuvbLrYO9XKo-jw7DUltlr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5c0cd528d6",
       "type": "anime",
       "title": "Anime baru: Warriors Brisk in Snow",
@@ -5114,16 +5124,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570002434-b29us8fk.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "923604546b",
-      "type": "anime",
-      "title": "Anime baru: The Detective Is Already Dead Season 2",
-      "body": "The Detective Is Already Dead Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-detective-is-already-dead-season-2-ukavt9",
-      "ts": 1798033237289,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE1MjY3Ny1ndEpiZ2pFOTRsQ04ucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
