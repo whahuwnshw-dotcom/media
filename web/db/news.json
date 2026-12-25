@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fd6ba92fa5",
+      "type": "anime",
+      "title": "Anime baru: Zi Jin: Yu Miao Fang",
+      "body": "Zi Jin: Yu Miao Fang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zi-jin-yu-miao-fang-ona-sub-indo",
+      "ts": 1798208142762,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTFkNzM5YTRmNjNjM2IyN2U0ZjhmYTQud2VicA&s=MzzX2i637eKL1Mlgb2hOhgaFW2_Vy6XR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c8487b2855",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5102,17 +5112,6 @@
       "ts": 1798126536222,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjBkMjliZWZmOTdkMDQxODc0M2QxODMud2VicA&s=EPmxA0JZkx6gVINvFOfhCeGx3_qQnjrj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "862d17464b",
-      "type": "anime",
-      "title": "Baru tayang: Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru (The Exiled Heavy Knight ",
-      "body": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru (The Exiled Heavy Knight Knows How to Game the System) Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2335",
-      "ts": 1798126251848,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1780914208004-jv3dy60x.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
