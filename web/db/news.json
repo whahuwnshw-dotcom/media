@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57559d55fd",
+      "type": "anime",
+      "title": "Anime baru: Fate/Grand Order CMs",
+      "body": "Fate/Grand Order CMs sudah tersedia, tonton sekarang!",
+      "href": "/anime/fate-grand-order-cms-jh4zxf",
+      "ts": 1798163437284,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEwMTE4NC1XWHI3emZTNmFxTlkuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "25345f25ff",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5107,16 +5117,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 21"
-    },
-    {
-      "id": "5d89590f71",
-      "type": "anime",
-      "title": "Anime baru: Saiyuuki Interactive OVA",
-      "body": "Saiyuuki Interactive OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensoumaden-saiyuuki-kibou-no-zaika-sub-indo",
-      "ts": 1798036842912,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjdkNGU1NGE4ZDEzZDBiOTAwNTY2MjEuanBn&s=Ucf7Fu9gNXXwAD1U5JgqUMA4EArF531O",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
