@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "77a290a11d",
+      "type": "anime",
+      "title": "Anime baru: Ochamegami Monogatari: Korokoro Poron",
+      "body": "Ochamegami Monogatari: Korokoro Poron sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ochamegami-monogatari-korokoro-poron-sub-indo",
+      "ts": 1798159837546,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTc4MjhmZTc4ZGYzMTU3Mjg3MmJmZTIud2VicA&s=Q_EKG1-Qgqq4A0uKI2VreMteObL1R3m0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7d6d6003ae",
       "type": "anime",
       "title": "Anime baru: Kimi to Idol Precure♪",
@@ -5117,16 +5127,6 @@
       "ts": 1798032040892,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTY5MWRhNWFkOGZlNWRkZWYyY2U3ZTAuanBn&s=wIrqUtURoR2Ryv-SMiaDYSwHiCv-loaA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "44861895b9",
-      "type": "anime",
-      "title": "Baru tayang: Sekai Saikyou no Majo, Hajimemashita",
-      "body": "Sekai Saikyou no Majo, Hajimemashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6612",
-      "ts": 1798032038934,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjE0NzVmNGQwOGM0NTVlMGMyODJhOGQ2OWU1OWI4ZjguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
