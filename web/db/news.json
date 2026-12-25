@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ae41f0dd4",
+      "type": "anime",
+      "title": "Anime baru: Shiawase no Katachi",
+      "body": "Shiawase no Katachi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shiawase-no-katachi-ova-sub-indo",
+      "ts": 1798172737010,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMDIxYmNhYzQ2MGUzZjE2YjhlNmRhYjkud2VicA&s=qryn-FqEfU2VAyjoh-dTuM2jHldiho8Y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ee32f6e255",
       "type": "anime",
       "title": "Anime baru: Xiuluo Wushen 2",
@@ -5092,17 +5102,6 @@
       "ts": 1798086935080,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzQ0MzcxNjAwMmFhMTU2YTVhYzc3Nzkud2VicA&s=Dh0uT_dQ-3Wgs5mos_LzY_w253h2BaH9",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ab448f0c09",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798086644928,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
