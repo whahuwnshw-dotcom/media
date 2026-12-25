@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6691b28816",
+      "type": "anime",
+      "title": "Anime baru: Fukuyama Gekijou: Natsu no Himitsu",
+      "body": "Fukuyama Gekijou: Natsu no Himitsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fukuyama-gekijou-natsu-no-himitsu-ova-sub-indo",
+      "ts": 1798185646011,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjIzZDk2YzQ2YzdkNWIwMmM0MDgwMjYud2VicA&s=xI4CfUVlOpi1VivzafPIDJUiMwMOwJg4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "98a6a501ba",
       "type": "drama",
       "title": "Drama baru: Teman, paman miliardermu memulainya!",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/kaguya-sama-wa-kokurasetai-otona-e-no-kaidan-sub-indo",
       "ts": 1798103738278,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGQyYmIwMWY1OGYwZGI0YjVlZTIyOGMuanBn&s=E4RCDFzxt2Fh9_PjtZWyOiOeQiBzTNfn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bff161767f",
-      "type": "anime",
-      "title": "Anime baru: Yi Zhan Cangqiong",
-      "body": "Yi Zhan Cangqiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-zhan-cangqiong-sub-indo",
-      "ts": 1798103446753,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTg3YTBjM2ZhNzViMjBjNTY2YThhNzIud2VicA&s=CLMU6SmASkHFofWGuqb8q7lcESBiGmP4",
       "tag": "Anime baru"
     }
   ],
