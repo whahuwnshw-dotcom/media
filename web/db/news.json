@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd3549bbf3",
+      "type": "anime",
+      "title": "Anime baru: Masou Gakuen HxH Specials",
+      "body": "Masou Gakuen HxH Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/masou-gakuen-hxh-specials-special-sub-indo",
+      "ts": 1798191340726,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTcwZDQzMWJhZGQ0OTg4ZDBiYjdiOTkud2VicA&s=nkoa8jZxcJ3IKZyXG0DDY9Ew0CrQykHk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ecb99afc4e",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/fumetsu-no-anata-e-season-3-sub-indo",
       "ts": 1798116640311,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDJkMjNjMGQ1ODM4NTY3ZTA0M2IyN2IuanBn&s=2wRmiUJp31LztbqAUr5epf4Y-ebZF48z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e4c8558f22",
-      "type": "anime",
-      "title": "Anime baru: Monster",
-      "body": "Monster sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/monster-sub-indo",
-      "ts": 1798116638413,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNjlmYmJlNDAwOWY5Y2RhYTc4ZDg2ZGIud2VicA&s=fGTYvjfPciG7mJwy_Y4U3QFxYgCZdiLm",
       "tag": "Anime baru"
     }
   ],
