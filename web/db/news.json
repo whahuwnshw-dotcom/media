@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7a1c1e7a6",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798162839117,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19ee97b9a5",
       "type": "anime",
       "title": "Anime baru: Tetsuryou! Meet with Tetsudou Musume",
@@ -5107,17 +5117,6 @@
       "href": "/anime-indo/x/2777",
       "ts": 1798034456547,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789609537906-wa756uuc.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "ca01ed3777",
-      "type": "anime",
-      "title": "Anime baru: Genso Suikoden",
-      "body": "Genso Suikoden Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2937",
-      "ts": 1798034454440,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
     }
