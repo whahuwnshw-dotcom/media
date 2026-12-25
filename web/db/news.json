@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2c519c4d86",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 4 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798170638940,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 4"
+    },
+    {
       "id": "9ffd240c3d",
       "type": "anime",
       "title": "Anime baru: SHAMAN KING: FLOWERS",
@@ -5098,17 +5109,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2023/09/Zombie-Apocalypse-82-08-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 138"
-    },
-    {
-      "id": "2063443a03",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 6 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798084240682,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 6"
     }
   ],
   "seen": {
