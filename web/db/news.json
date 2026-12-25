@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "de4fbd66ba",
+      "type": "anime",
+      "title": "Anime baru: Sentou Yousei Yukikaze",
+      "body": "Sentou Yousei Yukikaze sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sentou-yousei-yukikaze-ova-sub-indo",
+      "ts": 1798160741411,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmNjMmExMTU5OGY5ZGU0ZWY0YWE2Yzcud2VicA&s=cziWnjyZjKm9QsirfMJYJ8uikY2mcPz9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f39b19f0e9",
       "type": "anime",
       "title": "Anime baru: Dubu Xiaoyao",
@@ -5114,17 +5124,6 @@
       "href": "/drama/detail/s3.movie-the-further-mis-adventures-of-cliff-booth-2026-webdl",
       "ts": 1798032045036,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798031724-3689-MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "91dc882c97",
-      "type": "drama",
-      "title": "Drama baru: Movie The Invisible Half (2026) WEBDL",
-      "body": "Movie The Invisible Half (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-invisible-half-2026-webdl",
-      "ts": 1798032043086,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798031814-7196-MV5BZWE4ZDJjMzctZjJmOC00YzQxLWFlYTgtODQ2YmViZTM1ZTBhXkEyXkFqcGc@._V1_QL75_UY562_CR90380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
