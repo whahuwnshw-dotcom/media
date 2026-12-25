@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9e4908319d",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 24 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798177243409,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 24"
+    },
+    {
       "id": "e29f3f642a",
       "type": "anime",
       "title": "Anime baru: Circuit Angel: Ketsui no Starting Grid",
@@ -5082,17 +5093,6 @@
       "ts": 1798092045585,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTY0Ni0yZUdtc25hU0hpTEMuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e9937bb25b",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798091735215,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
