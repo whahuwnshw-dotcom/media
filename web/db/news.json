@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "88182f5f0d",
+      "type": "drama",
+      "title": "Drama baru: Running Man Episode 832",
+      "body": "Running Man Episode 832 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.running-man",
+      "ts": 1798225249015,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796654911-2037-MV5BN2VlOTY1NzYtM2NlZi00OWZiLWE4ZGItNTViZTVmZmRlOTI3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "2c38fae447",
       "type": "drama",
       "title": "Drama baru: Beast Games Season 3 Episode 5",
@@ -5107,16 +5118,6 @@
       "href": "/anime-indo/n/nanatsu-no-umi-no-tico-sub-indo",
       "ts": 1798132838586,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZGZiODM3MmYzMmJmNmFhMzQxODViOTIud2VicA&s=c8Xz5vAsebiTGDKyPrOZxUcDWa1PBWpP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "73d23fb94e",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang de Richang Shenghuo 5",
-      "body": "Xian Wang de Richang Shenghuo 5 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-5-ona-sub-indo",
-      "ts": 1798132538432,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTcxMmM2YTA2YzNjZmFhN2M0YWZlYTAud2VicA&s=-a9AxMWI7QVvvBqXC-Qs4DJ1pBGMtDWb",
       "tag": "Anime baru"
     }
   ],
