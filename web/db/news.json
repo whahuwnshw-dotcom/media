@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "038b693034",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wushen 2",
+      "body": "Xiuluo Wushen 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wushen-2-ona-sub-indo",
+      "ts": 1798172140347,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTIzNGEyOWIzZWY3OWU3ZDA1OTk0MDQud2VicA&s=JC_6l52AjGDLig1aUuTRZi8bFrwf0j5b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "757dc5c1c7",
       "type": "anime",
       "title": "Anime baru: Yakeato no, Okashi no Ki",
@@ -5095,17 +5105,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
       "tag": "Donghua",
       "ep": "Episode 28"
-    },
-    {
-      "id": "7d3e773541",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 24 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798086039224,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
