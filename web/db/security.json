@@ -3,6 +3,41 @@
   "devices": [],
   "log": [
     {
+      "t": 1798201538938,
+      "ip": "160.22.187.102",
+      "dev": "0f1f794230475f121d6d06fa8c4577e8",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "valid",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/utama/donghua?tab=latest&page=3",
+        "ver": "3",
+        "ses": "my2zu7he.f08…(58)",
+        "sesExp": 1798203337826,
+        "dv": "0f1f7942…(32)",
+        "model": "CPH2083 · Android 9",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
+        "lang": "id",
+        "cty": "ID",
+        "city": "Cikarang",
+        "xff": "160.22.187.102"
+      }
+    },
+    {
       "t": 1798201670921,
       "ip": "160.22.187.102",
       "dev": "0f1f794230475f121d6d06fa8c4577e8",
@@ -9982,36 +10017,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "54.160.229.181"
-      }
-    },
-    {
-      "t": 1798157761172,
-      "ip": "149.50.211.137",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo2",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (rute)",
-        "sfs": "same-origin",
-        "sfm": "no-cors",
-        "sfd": "video",
-        "ref": "https://komik2-ten.vercel.app/anime-indo/x/115/1032",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
-        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
-        "cty": "SG",
-        "city": "Singapore",
-        "xff": "149.50.211.137"
       }
     }
   ],
