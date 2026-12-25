@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4164840872",
+      "type": "anime",
+      "title": "Anime baru: Honghuang Ling Zun",
+      "body": "Honghuang Ling Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/honghuang-ling-zun-ona-sub-indo",
+      "ts": 1798165847899,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWY2Yjk2NDMzZmEzMjBlNWZmNThhZTUud2VicA&s=ZmbkXhTB2UN1ChjF4GkEDAUHaNp7My9B",
+      "tag": "Anime baru"
+    },
+    {
       "id": "efdc67ed8b",
       "type": "anime",
       "title": "Anime baru: Xian Jian Qi Xia Zhuan 3",
@@ -5107,16 +5117,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788540028-8793-156389.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "38b5fe6e65",
-      "type": "anime",
-      "title": "Anime baru: Tokyo Magnitude 8.0",
-      "body": "Tokyo Magnitude 8.0 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokyo-magnitude-80-sub-indo",
-      "ts": 1798051840447,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdhNjhlN2IzYjc4M2RjMGZlNmNjZDUucG5n&s=DwCqzY1vkn1az5H6dnc85U2RScwNZiSk",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
