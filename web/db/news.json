@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "217b7f40b8",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wushen 2",
+      "body": "Xiuluo Wushen 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wushen-2-ona-sub-indo",
+      "ts": 1798174242503,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTIzNGEyOWIzZWY3OWU3ZDA1OTk0MDQud2VicA&s=JC_6l52AjGDLig1aUuTRZi8bFrwf0j5b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "70fe4bad5f",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5093,16 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "c54160f0a3",
-      "type": "anime",
-      "title": "Anime baru: Sengoku BASARA",
-      "body": "Sengoku BASARA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-basara-sub-indo",
-      "ts": 1798088135382,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjgxNmFlMWJmNjk4ZGU2OWRiNjc3YzMucG5n&s=_DcYW_NlZaN_vUAZeisv1IDMrIwRVa03",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
