@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "643e79d057",
+      "type": "drama",
+      "title": "Drama baru: Si bisu: satu kata bencana",
+      "body": "Si bisu: satu kata bencana Episode 50 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7714349604191917063",
+      "ts": 1798185343024,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/ed75afa8b75a44608dcabf5e1d4280ff~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=7d4ada7e&x-expires=1798268400&x-signature=K9rqo1LkTRwZqjODd0%2BtQljPavk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 50"
+    },
+    {
       "id": "e4671eec23",
       "type": "anime",
       "title": "Anime baru: Goulart Knights: Evoked the Beginning Black",
@@ -5084,16 +5095,6 @@
       "href": "/anime-indo/n/uruwashi-no-yoi-no-tsuki-sub-indo",
       "ts": 1798103444835,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjRmZGU1ZmJlZGJkYmZlZDY0MDlmMzAuanBn&s=VH98K2tj7LC6QzDmxF69STrkqsah2w-I",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "746a655f0c",
-      "type": "anime",
-      "title": "Anime baru: Yuusha Party ni Kawaii Ko ga Ita no de, Kokuhaku Shitemita.",
-      "body": "Yuusha Party ni Kawaii Ko ga Ita no de, Kokuhaku Shitemita. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita-sub-indo",
-      "ts": 1798103135407,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjk1M2NkYTJiMGYwY2I0NzAyNDQ1NWIuanBn&s=0fMa9HzdqRmqqk-MHPmTRJRneRf9gGiP",
       "tag": "Anime baru"
     }
   ],
