@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "49bfba1842",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798163442873,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "62c0ebb510",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5104,17 +5115,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "4548367e82",
-      "type": "drama",
-      "title": "Drama baru: Liao Zhai Episode 22",
-      "body": "Liao Zhai Episode 22 Episode 22 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.liao-zhai",
-      "ts": 1798039538054,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 22"
     }
   ],
   "seen": {
