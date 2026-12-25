@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5c0cd528d6",
+      "type": "anime",
+      "title": "Anime baru: Warriors Brisk in Snow",
+      "body": "Warriors Brisk in Snow sudah tersedia, tonton sekarang!",
+      "href": "/anime/warriors-brisk-in-snow-zgdmxx",
+      "ts": 1798161638576,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "01c3d4ad2c",
       "type": "anime",
       "title": "Anime baru: Manabu no Natsuyasumi",
@@ -5114,16 +5124,6 @@
       "ts": 1798033237289,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE1MjY3Ny1ndEpiZ2pFOTRsQ04ucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0d1e3c806c",
-      "type": "anime",
-      "title": "Baru tayang: Sasaki to Pii-chan Season 2",
-      "body": "Sasaki to Pii-chan Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6495",
-      "ts": 1798032643753,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZTQ1ZjcwOGI3ODJjZGQzZGI0Y2IyNWM3ZGY5ZTY1YWMuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
