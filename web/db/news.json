@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "40730fe55e",
+      "type": "anime",
+      "title": "Baru tayang: Demons' Crest",
+      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6654",
+      "ts": 1798201842425,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWFiYTEyNTUwNjg4MjU5ZjgzNGMxMjY5MGViMmEwNzkuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "c1d9986665",
       "type": "anime",
       "title": "Anime baru: 91Days",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
       "ts": 1798122939468,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjIxNDlhMGZjYjNkYjQ1NTU2N2EwYzAuanBn&s=boYsvq9JCLc7Z8Y-grKabMi2YS6hBA5p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "54c8cfdf9c",
-      "type": "anime",
-      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru",
-      "body": "Tensei Goblin dakedo Shitsumon Aru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
-      "ts": 1798122936140,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
       "tag": "Anime baru"
     }
   ],
