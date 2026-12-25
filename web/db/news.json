@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ce6191ea59",
+      "type": "donghua",
+      "title": "Baru tayang: Perfect World",
+      "body": "Perfect World Episode 288 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/329",
+      "ts": 1798164051775,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
+      "tag": "Baru tayang",
+      "ep": "Episode 288"
+    },
+    {
       "id": "76149e5cde",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5104,17 +5115,6 @@
       "ts": 1798042538654,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTA2OC0yYWZOYXl0bDUwS28ucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a587dd206e",
-      "type": "anime",
-      "title": "Baru tayang: Genso Suikoden",
-      "body": "Genso Suikoden Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2937",
-      "ts": 1798041647936,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791046617188-9u6tq1jc.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
