@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0c6c1aa287",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798167336458,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e76b2a47e8",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5104,17 +5114,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "490a2a5884",
-      "type": "anime",
-      "title": "Baru tayang: Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "body": "Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2994",
-      "ts": 1798063251202,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791425403781-zihb3g31.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
