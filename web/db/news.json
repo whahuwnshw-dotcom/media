@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc2b0d3f40",
+      "type": "anime",
+      "title": "Anime baru: Yuri Seijin Naoko-san (2012)",
+      "body": "Yuri Seijin Naoko-san (2012) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuri-seijin-naoko-san-2012-sub-indo",
+      "ts": 1798165537335,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzg5YWQzOTQ5OWI4NTE2Yzk3Mjk0YzUucG5n&s=L1gnMEjygU1Pc8MCagdeDf306pSAj-Zw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f6cf819ed9",
       "type": "anime",
       "title": "Anime baru: Hifuu Club Activity Record: The Sealed Esoteric History",
@@ -5106,16 +5116,6 @@
       "ts": 1798048239044,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmY1Y2U3MGMxMDM1ZjBkNzgwMmE0N2QuanBn&s=1n9K7vKdfeezFniaU9veTMYopWdfn2UO",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d1cc88768a",
-      "type": "anime",
-      "title": "Baru tayang: Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "body": "Kikansha no Mahou wa Tokubetsu desu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6491",
-      "ts": 1798047938377,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMjY5ZDY0NDJkMDg5YzQxOWZhMDQ4MGQ5MDk2MjRjMDUuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
