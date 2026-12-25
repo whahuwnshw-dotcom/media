@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "88f04ed4f6",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798172438229,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9388c60720",
       "type": "anime",
       "title": "Anime baru: Egao no Taenai Shokuba desu.",
@@ -5094,16 +5104,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 25"
-    },
-    {
-      "id": "a270021454",
-      "type": "anime",
-      "title": "Anime baru: Shin Samurai-den YAIBA",
-      "body": "Shin Samurai-den YAIBA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shin-samurai-den-yaiba-sub-indo",
-      "ts": 1798086338126,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84M2ZmZDQ2MTk5NWExNmY2MWZiMmUwZWMuanBn&s=MleT_NaC6jwklEHOTDYKeQZm0tgyaZGV",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
