@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d737b6ce15",
+      "type": "anime",
+      "title": "Anime baru: Sanzoku Diary",
+      "body": "Sanzoku Diary sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sanzoku-diary-ova-sub-indo",
+      "ts": 1798175738300,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTA0NDYxZjVmYWVjYWE1ODhlYzlmMTUud2VicA&s=l81dB_eXuhdVCQIaRXn4WI4Ltsnbqn-_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b739df46c6",
       "type": "anime",
       "title": "Anime baru: Zonmi-chan: Meat Pie of the Dead",
@@ -5087,17 +5097,6 @@
       "ts": 1798089638033,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmZmYWQwODVlNDNiZDM1YTNmZTAzNzguanBn&s=tFuxzDxNs5u0SuGmRPFiEqvDkLdwChtk",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6828d968b7",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasy 2nd Season",
-      "body": "Jade Dynasy 2nd Season Episode 17 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3220",
-      "ts": 1798089337849,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 17"
     }
   ],
   "seen": {
