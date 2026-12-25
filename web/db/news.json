@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1ab69dd5d5",
+      "type": "anime",
+      "title": "Anime baru: Soul Eater Late Show",
+      "body": "Soul Eater Late Show sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soul-eater-late-show-special-sub-indo",
+      "ts": 1798198242828,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTc4M2E3MDc0MmVjNTNmNDFiNDZhMmUud2VicA&s=Q16p99iKthhmLkdUZBgp5qlYHOTh0ehH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9d694e5c89",
       "type": "anime",
       "title": "Anime baru: Ranma 1/2 (2024) 2nd Season",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/kirio-fanclub-sub-indo",
       "ts": 1798122335812,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzc1Mzc4NjJhMTQ0N2U0ZTAyN2MwNzUud2VicA&s=S0A4Xwp4hQzPrcWij9AJVZ9ERgaizTC4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8bf42531b3",
-      "type": "anime",
-      "title": "Anime baru: Kyouran Reijou Nia Liston",
-      "body": "Kyouran Reijou Nia Liston sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
-      "ts": 1798122043089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
       "tag": "Anime baru"
     }
   ],
