@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b0548e7cc0",
+      "type": "anime",
+      "title": "Anime baru: Zi Jin: Yu Miao Fang",
+      "body": "Zi Jin: Yu Miao Fang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zi-jin-yu-miao-fang-ona-sub-indo",
+      "ts": 1798186540905,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTFkNzM5YTRmNjNjM2IyN2U0ZjhmYTQud2VicA&s=MzzX2i637eKL1Mlgb2hOhgaFW2_Vy6XR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "974b011d59",
       "type": "anime",
       "title": "Anime baru: Fantasista Stella",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/snowball-earth-sub-indo",
       "ts": 1798104335811,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTRmNThhMmRkNjEzZjE0OGZjYmQ1OTEuanBn&s=G1aNeblZQwDQBsRxRZ-PC_nT4wl0Q1X_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "97d830d7ca",
-      "type": "anime",
-      "title": "Anime baru: Sword Art Online II",
-      "body": "Sword Art Online II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sword-art-online-ii-sub-indo",
-      "ts": 1798104039891,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjNkNjM0MTYwYmMwZTVhYjVlZGFiYjMuanBn&s=LaWZzImA61BADnitLlHz4u3mb3sCa9wd",
       "tag": "Anime baru"
     }
   ],
