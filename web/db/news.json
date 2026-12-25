@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe52f02663",
+      "type": "anime",
+      "title": "Anime baru: Jun You Yun 2nd Season",
+      "body": "Jun You Yun 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jun-you-yun-season-2-ona-sub-indo",
+      "ts": 1798162840764,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTA3NDNiNTIwOGEzMmRjOTY2YjAwYTEud2VicA&s=TwEzBD4y_LfCzilX08RGXtzX1nxEG_QM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7a1c1e7a6",
       "type": "anime",
       "title": "Anime baru: Sengoku Youko",
@@ -5108,17 +5118,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610180287-5q00q1c1.jpg",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "861a294d5b",
-      "type": "anime",
-      "title": "Anime baru: Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite ",
-      "body": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2777",
-      "ts": 1798034456547,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789609537906-wa756uuc.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
