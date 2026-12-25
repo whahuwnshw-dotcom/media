@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6fc1e69c44",
+      "type": "drama",
+      "title": "Drama baru: Tantara Episode 20",
+      "body": "Tantara Episode 20 Episode 20 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.tantara",
+      "ts": 1798195244686,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 20"
+    },
+    {
       "id": "9cc16acf7e",
       "type": "anime",
       "title": "Anime baru: Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?): Next Shine!",
@@ -5088,16 +5099,6 @@
       "href": "/anime-indo/n/sora-wa-akai-kawa-no-hotori-sub-indo",
       "ts": 1798119049341,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTkwMDNiMzVjZjAzYWEyNjQ0Y2I0MjYuanBn&s=Jy3de8yU3HPEalCtNsUuU60aDIbPUgBk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ce1b317c7d",
-      "type": "anime",
-      "title": "Anime baru: Hanazakari no Kimitachi e",
-      "body": "Hanazakari no Kimitachi e sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hanazakari-no-kimitachi-e-sub-indo",
-      "ts": 1798119045884,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjFlY2Y3NzA0ZWRhZmI5ODJkODc1NGQuanBn&s=S17zPH4TI5rT5_e1BMaNXkglpk-UFFws",
       "tag": "Anime baru"
     }
   ],
