@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a73d9902a2",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 23 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798174244247,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 23"
+    },
+    {
       "id": "217b7f40b8",
       "type": "anime",
       "title": "Anime baru: Xiuluo Wushen 2",
@@ -5092,17 +5103,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798088052-2312-MV5BNjM2NzBkMjMtOWFiNC00OWExLTkwNDctZjMxYWQ1NmUxYTEwXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "601170d48f",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasy 2nd Season",
-      "body": "Jade Dynasy 2nd Season Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3220",
-      "ts": 1798088137143,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
