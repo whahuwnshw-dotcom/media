@@ -3,6 +3,58 @@
   "devices": [],
   "log": [
     {
+      "t": 1798239047958,
+      "ip": "114.79.3.219",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "WhatsApp/2.23.20.0",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "ua": "WhatsApp/2.23.20.0",
+        "lang": "in",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.3.219"
+      }
+    },
+    {
+      "t": 1798239179012,
+      "ip": "114.79.3.219",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/animeindo3",
+      "ua": "WhatsApp/2.23.20.0",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "ua": "WhatsApp/2.23.20.0",
+        "lang": "in",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.3.219"
+      }
+    },
+    {
       "t": 1798238793655,
       "ip": "98.82.127.191",
       "dev": "",
