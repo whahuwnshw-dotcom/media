@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "614ddc20df",
+      "type": "drama",
+      "title": "Drama baru: Emily in Paris Season 6 Episode 4",
+      "body": "Emily in Paris Season 6 Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.emily-in-paris-season-6",
+      "ts": 1798210559953,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798210014-8374-MV5BMWNiNmUyNDgtY2E2MC00ZDc2LTlkZWMtNWI0MjQxMjUxY2QwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 4"
+    },
+    {
       "id": "e00716d9fc",
       "type": "drama",
       "title": "Drama baru: Emily in Paris Season 6 Episode 3",
@@ -5100,16 +5111,6 @@
       "href": "/anime-indo/n/magicalexplorer-sub-indo",
       "ts": 1798127441362,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDFhMjNhYzI2NGMwMzFlZTNiZWI1MjUuanBn&s=aH1PLVeuuWJJjCn38ME1vF-ovHASAIcI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ebffac4e7",
-      "type": "anime",
-      "title": "Anime baru: Fangkai Nage Nüwu",
-      "body": "Fangkai Nage Nüwu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fangkai-nage-nuwu-ona-sub-indo",
-      "ts": 1798127145285,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNmEzMDJkNjJiMTQ5N2I0OGU3NzdlOWMud2VicA&s=hGly4yq9wJF6Tsor9O8Nxwdj3JfVonMk",
       "tag": "Anime baru"
     }
   ],
