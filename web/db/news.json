@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "be8bc99407",
+      "type": "anime",
+      "title": "Anime baru: Gu Wei Nan Ting",
+      "body": "Gu Wei Nan Ting sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gu-wei-nan-ting-ona-sub-indo",
+      "ts": 1798164335109,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOWMxYjM2NjM3ZmZiNThkOTA5NTBiZWIud2VicA&s=zVVOhTcSPgEtH9lQ-WDAUupngabWU___",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce6191ea59",
       "type": "donghua",
       "title": "Baru tayang: Perfect World",
@@ -5105,16 +5115,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795621385-6077-VBXpEO_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 9"
-    },
-    {
-      "id": "d966720114",
-      "type": "anime",
-      "title": "Anime baru: The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-      "body": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match-fsjd9m",
-      "ts": 1798042538654,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTA2OC0yYWZOYXl0bDUwS28ucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
