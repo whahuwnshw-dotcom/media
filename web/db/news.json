@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "40c19d0416",
+      "type": "drama",
+      "title": "Drama baru: Emily in Paris Season 6",
+      "body": "Emily in Paris Season 6 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.emily-in-paris-season-6",
+      "ts": 1798210244839,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798210014-8374-MV5BMWNiNmUyNDgtY2E2MC00ZDc2LTlkZWMtNWI0MjQxMjUxY2QwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "159528df33",
       "type": "anime",
       "title": "Anime baru: Sora wa Akai Kawa no Hotori",
@@ -5100,17 +5111,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Shibou-Route-Kakutei-no-Akuyaku-Kizoku-Doryoku-Shinai-Chou-Tensai-Majutsushi-ni-Tensei-Shita-Ore-225x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 1"
-    },
-    {
-      "id": "90f0634723",
-      "type": "komik",
-      "title": "Komik baru: The Assassin Hero’s Astra Path",
-      "body": "The Assassin Hero’s Astra Path Chapter 16 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-assassin-heros-astra-path?src=komikstation",
-      "ts": 1798127139883,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Assassin-Heros-Astra-Path-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 16"
     }
   ],
   "seen": {
