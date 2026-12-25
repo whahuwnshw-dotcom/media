@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d672667fdd",
+      "type": "anime",
+      "title": "Anime baru: Shimanchu MiRiKa",
+      "body": "Shimanchu MiRiKa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shimanchu-mirika-special-sub-indo",
+      "ts": 1798180538219,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzcxMjBiMDQ5ZjRjMjBhYWY2ZWZjNTMud2VicA&s=9ojNwQCxBzn2-kmEnyQnpBG36gTpgXzp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a5d2cd5ca",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5079,17 +5089,6 @@
       "ts": 1798095037105,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2VmMjYxODlkZTkwNjA4YWIwYTJkMDMuanBn&s=gwGoeLndQgh6T4vmtJN199zFR4hGJxSR",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1e2372d040",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 24 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798094741800,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
