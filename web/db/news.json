@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f1187433e6",
+      "type": "anime",
+      "title": "Anime baru: Guan Hai Ce 2nd Season",
+      "body": "Guan Hai Ce 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guan-hai-ce-season-2-ona-sub-indo",
+      "ts": 1798170338698,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzUxYzVmMTZhNzBmODE5ODcwZThjMjMud2VicA&s=35jdd_bxpUtWqIbsZ3CBIcTS32qNBS1t",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0a819dfc5",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5100,17 +5110,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "92a69b19c0",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798082437982,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
