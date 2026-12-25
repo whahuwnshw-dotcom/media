@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4bfed5847f",
+      "type": "anime",
+      "title": "Anime baru: Youkai Ningen Bem: Part II",
+      "body": "Youkai Ningen Bem: Part II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/youkai-ningen-bem-part-ii-ova-sub-indo",
+      "ts": 1798170936441,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YmY0ZTBmMTM0ZmQxZmZiMzM0NTEzY2Qud2VicA&s=tYBuJqweaAMWztmd9vnYdGi446MGzWiT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c519c4d86",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5098,17 +5108,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/05/Yuusha-Party-wo-Kubi-ni-Natta-node-Kokyou-ni-Kaettara-Member-Zenin-ga-Tsuite-Kitan-da-ga-212x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 12.3"
-    },
-    {
-      "id": "1ee1a3fe0b",
-      "type": "komik",
-      "title": "Komik baru: Zombie Apocalypse 82-08",
-      "body": "Zombie Apocalypse 82-08 Chapter 138 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-apocalypse-82-08?src=komikstation",
-      "ts": 1798084242479,
-      "thumb": "https://komikstation.org/wp-content/uploads/2023/09/Zombie-Apocalypse-82-08-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 138"
     }
   ],
   "seen": {
