@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3543042d52",
+      "type": "anime",
+      "title": "Anime baru: Sora wa Akai Kawa no Hotori",
+      "body": "Sora wa Akai Kawa no Hotori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sora-wa-akai-kawa-no-hotori-sub-indo",
+      "ts": 1798212338613,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTkwMDNiMzVjZjAzYWEyNjQ0Y2I0MjYuanBn&s=Jy3de8yU3HPEalCtNsUuU60aDIbPUgBk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a18ba7fa9e",
       "type": "anime",
       "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
@@ -5103,16 +5113,6 @@
       "ts": 1798128046259,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNmYyMTU5YmJlNWM4MTIzOTYyYjgyMzQuanBn&s=P0VRyFrrTtrS2HulCeWV-tJz8SdxJ4ih",
       "tag": "Anime baru"
-    },
-    {
-      "id": "19d771137a",
-      "type": "anime",
-      "title": "Baru tayang: Koori no Jouheki 2nd Season",
-      "body": "Koori no Jouheki 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6538",
-      "ts": 1798127742959,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjVhZDQxZWZlYTFlZGUwMTY4NGY4MjhkZDI4NTAzM2UuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
