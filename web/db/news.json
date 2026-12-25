@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e4173560bd",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798170939764,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "4bfed5847f",
       "type": "anime",
       "title": "Anime baru: Youkai Ningen Bem: Part II",
@@ -5097,17 +5108,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 16"
-    },
-    {
-      "id": "d97d6a94c4",
-      "type": "komik",
-      "title": "Komik baru: Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuite Kitan da g",
-      "body": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuite Kitan da ga Chapter 12.3 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/yuusha-party-wo-kubi-ni-natta-node-kokyou-ni-kaettara-member-zenin-ga-tsuite-kitan-da-ga?src=komikstation",
-      "ts": 1798084244391,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/05/Yuusha-Party-wo-Kubi-ni-Natta-node-Kokyou-ni-Kaettara-Member-Zenin-ga-Tsuite-Kitan-da-ga-212x300.jpg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 12.3"
     }
   ],
   "seen": {
