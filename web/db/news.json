@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2f82c98944",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 19 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798167338148,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 19"
+    },
+    {
       "id": "0c6c1aa287",
       "type": "anime",
       "title": "Anime baru: SHAMAN KING: FLOWERS",
@@ -5103,17 +5114,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "afc6523306",
-      "type": "anime",
-      "title": "Baru tayang: Juuou Mujin Dandivine",
-      "body": "Juuou Mujin Dandivine Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2785",
-      "ts": 1798063253834,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
