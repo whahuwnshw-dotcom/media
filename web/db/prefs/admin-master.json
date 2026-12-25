@@ -21,5 +21,9 @@
   "METEOR": true,
   "AUTO_UPDATE": true,
   "SKIN": "halloween",
-  "SEC_SEEN": "1798210819317"
+  "SEC_SEEN": "1798210819317",
+  "TASTE": {
+    "Slice Of Life": 1,
+    "Adult Cast": 1
+  }
 }
