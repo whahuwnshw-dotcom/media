@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "338b8e6661",
+      "type": "donghua",
+      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
+      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 25 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3237",
+      "ts": 1798169739502,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 25"
+    },
+    {
       "id": "7b9dc27a3b",
       "type": "anime",
       "title": "Anime baru: Xiao Bing Chuanqi",
@@ -5100,16 +5111,6 @@
       "href": "/anime-indo/n/tensei-kizoku-kantei-skill-de-nariagaru-season-2-sub-indo",
       "ts": 1798081843011,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmY3MWE1OGUyYjkyMThjMjE2NGYyMTcucG5n&s=r3LHJPwkuQeOcXdKQf6G_rR0-zIoMAg7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ef08a7c744",
-      "type": "anime",
-      "title": "Anime baru: Beyond Time's Gaze 2",
-      "body": "Beyond Time's Gaze 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/beyond-time-s-gaze-2-pd64d9",
-      "ts": 1798081841243,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
       "tag": "Anime baru"
     }
   ],
