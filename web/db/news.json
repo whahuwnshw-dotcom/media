@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a3512db4e4",
+      "type": "anime",
+      "title": "Baru tayang: Hotaru no Yomeiri",
+      "body": "Hotaru no Yomeiri Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2791",
+      "ts": 1798214451503,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "e0559e595a",
       "type": "anime",
       "title": "Baru tayang: kusuriya no hitorigoto season 3",
@@ -5103,16 +5114,6 @@
       "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
       "ts": 1798129249027,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7ad1db359",
-      "type": "anime",
-      "title": "Anime baru: Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "body": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu-sub-indo",
-      "ts": 1798129247081,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjU4ZjdiZGQ1YWE5NGUyMzY1ZjI4MzMuanBn&s=TSCxGuR_E2rC4cWmr4GV8SL8HTKKK2-_",
       "tag": "Anime baru"
     }
   ],
