@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "98bb8dc110",
+      "type": "anime",
+      "title": "Anime baru: MAPS: Densetsu no Samayoeru Seijin-tachi",
+      "body": "MAPS: Densetsu no Samayoeru Seijin-tachi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maps-densetsu-no-samayoeru-seijin-tachi-ova-sub-indo",
+      "ts": 1798179342887,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmZmMTg0YTI2MTJkZTJkNDE0YjAwZWUud2VicA&s=iLtgygAbWQu0tzej5WOzEcxV2oT8gAUE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed5c726fe2",
       "type": "anime",
       "title": "Anime baru: Pelican Road: Club Caroucha",
@@ -5080,17 +5090,6 @@
       "ts": 1798093238434,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTdlYzY3NmMwOTI4YTliZTQzODZjNzUuanBn&s=lGXqQD47AuWDsSuoSlBPpeifKhTWEwwt",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f3b37b01c1",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty 3rd Season",
-      "body": "Jade Dynasty 3rd Season Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3221",
-      "ts": 1798092941886,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
