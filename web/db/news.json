@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9a3a6783d7",
+      "type": "anime",
+      "title": "Anime baru: 18if",
+      "body": "18if sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/18if-sub-indo",
+      "ts": 1798191938113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bd3549bbf3",
       "type": "anime",
       "title": "Anime baru: Masou Gakuen HxH Specials",
@@ -5088,16 +5098,6 @@
       "href": "/anime-indo/n/fate-strange-fake-sub-indo",
       "ts": 1798116642365,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTU0MjE3MTg3Zjk4YTk2YWNkZWZlNGMucG5n&s=2ue9XssmgTlscHczYionRgN5YeqGq6cE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7c484585d9",
-      "type": "anime",
-      "title": "Anime baru: Fumetsu no Anata e Season 3",
-      "body": "Fumetsu no Anata e Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fumetsu-no-anata-e-season-3-sub-indo",
-      "ts": 1798116640311,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDJkMjNjMGQ1ODM4NTY3ZTA0M2IyN2IuanBn&s=2wRmiUJp31LztbqAUr5epf4Y-ebZF48z",
       "tag": "Anime baru"
     }
   ],
