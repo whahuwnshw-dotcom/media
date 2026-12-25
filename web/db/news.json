@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b03fda9cf7",
+      "type": "anime",
+      "title": "Anime baru: Tougen Anki",
+      "body": "Tougen Anki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tougen-anki-sub-indo",
+      "ts": 1798196449566,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWQwZDQzNDg4MDEyZGI5ZmJmZGE2MDEuanBn&s=hfYcfJNw0PMYY86JjSE466vQrCnYRmZZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "586a0b6fd9",
       "type": "donghua",
       "title": "Donghua baru: Soul Land 2: The Unrivaled Tang Sect Episode 185 Subtitle Indonesia",
@@ -5091,16 +5101,6 @@
       "href": "/anime-indo/n/chii-fuyo-sub-indo",
       "ts": 1798120847898,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "98963c5b46",
-      "type": "anime",
-      "title": "Anime baru: BLUE EYE SAMURAI",
-      "body": "BLUE EYE SAMURAI sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/blue-eye-samurai-sub-indo",
-      "ts": 1798120846133,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNDkzNGY4MzBkM2M0ZTViOTM4YmNhZmEud2VicA&s=eh_VfyZzxXfGfeKWEBCPsR-o5ePvEGbY",
       "tag": "Anime baru"
     }
   ],
