@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0222defca6",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798170013337,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "338b8e6661",
       "type": "donghua",
       "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
@@ -5102,16 +5112,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "63a13b0b40",
-      "type": "anime",
-      "title": "Anime baru: Tensei Kizoku, Kantei Skill de Nariagaru Season 2",
-      "body": "Tensei Kizoku, Kantei Skill de Nariagaru Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-kizoku-kantei-skill-de-nariagaru-season-2-sub-indo",
-      "ts": 1798081843011,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmY3MWE1OGUyYjkyMThjMjE2NGYyMTcucG5n&s=r3LHJPwkuQeOcXdKQf6G_rR0-zIoMAg7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
