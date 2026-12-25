@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1c011099c6",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2783",
+      "ts": 1798180248382,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "9637c45f3c",
       "type": "donghua",
       "title": "Donghua baru: Cang Yuan Tu 3",
@@ -5080,16 +5091,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 21"
-    },
-    {
-      "id": "3d659f8739",
-      "type": "anime",
-      "title": "Anime baru: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3",
-      "body": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-season-3-sub-indo",
-      "ts": 1798094438981,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzYxM2RjZjMzMTFjYzA0Y2FlNWFiZmYuanBn&s=A5TxuxowVPTzzMTTnpFSELRZuxW2YnSn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
