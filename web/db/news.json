@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2e1fe07d5",
+      "type": "anime",
+      "title": "Anime baru: MAPS",
+      "body": "MAPS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maps-ova-sub-indo",
+      "ts": 1798184135165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTMxZmJmYjU2NDg4ZTg5ZTNlNTRhNDQud2VicA&s=jIEqIOkXCxBGlW2KPUXBsB9bY3u9NLJo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ba9ddaf303",
       "type": "anime",
       "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
@@ -5084,16 +5094,6 @@
       "href": "/anime-indo/n/kamiina-botan-yoeru-sugata-wa-yuri-no-hana-sub-indo",
       "ts": 1798101339877,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGQ2Y2YxY2MwMzM5MDQ2OTdiZmJhODkuanBn&s=N-mKBqmpLdWEhlVtC1oroqyCe5mLLGLw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5aa2b6c6ff",
-      "type": "anime",
-      "title": "Anime baru: Oni no Hanayome",
-      "body": "Oni no Hanayome sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/oni-no-hanayome-sub-indo",
-      "ts": 1798101336463,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZGY3OWFjMzkyYWIwYjI3MTVhMGVmOWQuanBn&s=yO1Lt8mhmrwL5G5cwZfTOuGkxCAuAFDc",
       "tag": "Anime baru"
     }
   ],
