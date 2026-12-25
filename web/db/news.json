@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4a4a71e692",
+      "type": "anime",
+      "title": "Anime baru: Tako ni Natta Okaa-san",
+      "body": "Tako ni Natta Okaa-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tako-ni-natta-okaa-san-special-sub-indo",
+      "ts": 1798171841866,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODgzNWNjNzBkOWJlM2JlY2NlYzY1MDQud2VicA&s=hr_X0L_cTHCpLxNP6nbCuiCdGiySMfHi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d146332d6f",
       "type": "anime",
       "title": "Anime baru: SHAMAN KING: FLOWERS",
@@ -5094,17 +5104,6 @@
       "body": "Jade Dynasty Episode 21 sudah tersedia, tonton sekarang!",
       "href": "/donghua/x/3219",
       "ts": 1798085438457,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 21"
-    },
-    {
-      "id": "0d49446914",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasty",
-      "body": "Jade Dynasty Episode 21 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3219",
-      "ts": 1798085435637,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 21"
