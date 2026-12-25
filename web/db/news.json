@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed5c726fe2",
+      "type": "anime",
+      "title": "Anime baru: Pelican Road: Club Caroucha",
+      "body": "Pelican Road: Club Caroucha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pelican-road-club-caroucha-ova-sub-indo",
+      "ts": 1798179038423,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzBlNjUxZGI4M2M3MjE5M2M4NTljNzcud2VicA&s=NN59D4rmoR2ZgbT-eBmxeVINT3y_XjoW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df84ea82d5",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5081,16 +5091,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "10a0cb6ef6",
-      "type": "anime",
-      "title": "Anime baru: Mushoku Tensei: Isekai Ittara Honki Dasu Season 3",
-      "body": "Mushoku Tensei: Isekai Ittara Honki Dasu Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mushoku-tensei-isekai-ittara-honki-dasu-season-3-sub-indo",
-      "ts": 1798092938435,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTY0MTJlMDI5YTg2MTg5ZWQ2OWQ2ZWUuanBn&s=rY8pH5s7fxxOoUhWBsJU8M_NMpklzoXw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
