@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d55b503ad5",
+      "type": "komik",
+      "title": "Komik baru: Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukand",
+      "body": "Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen’in ni Horerareta Ken Chapter 3 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutteitara-zenin-ni-horerareta-ken?src=komikstation",
+      "ts": 1798224340695,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Umanori-Sarete-Tairyoku-ga-Nakunaru-made-Yarareru-Akuyaku-Kondo-wa-Shujinkou-no-Koukando-o-Agemakutteitara-Zenin-ni-Horerareta-Ken-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 3"
+    },
+    {
       "id": "03d8785585",
       "type": "komik",
       "title": "Komik baru: Devouring the Nine Heavens",
@@ -5106,16 +5117,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1790898519935-qot7ryl6.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "c1defdb541",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang de Richang Shenghuo 5",
-      "body": "Xian Wang de Richang Shenghuo 5 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-5-ona-sub-indo",
-      "ts": 1798131938427,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTcxMmM2YTA2YzNjZmFhN2M0YWZlYTAud2VicA&s=-a9AxMWI7QVvvBqXC-Qs4DJ1pBGMtDWb",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
