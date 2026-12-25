@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "974b011d59",
+      "type": "anime",
+      "title": "Anime baru: Fantasista Stella",
+      "body": "Fantasista Stella sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fantasista-stella-ova-sub-indo",
+      "ts": 1798186539206,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2YxYTMyYjc2ZWU0NjJhYjBhZTk5MjIud2VicA&s=Rx4bgtaBgkZW8v26o7uNi_1DUjKE5c91",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f4400d3274",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/sword-art-online-ii-sub-indo",
       "ts": 1798104039891,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjNkNjM0MTYwYmMwZTVhYjVlZGFiYjMuanBn&s=LaWZzImA61BADnitLlHz4u3mb3sCa9wd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9baf788cf5",
-      "type": "anime",
-      "title": "Anime baru: Undead Unluck: Winter-hen",
-      "body": "Undead Unluck: Winter-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/undead-unluck-winter-hen-sub-indo",
-      "ts": 1798104038178,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Njk4OGZhYjU4YmU0NDQ3MmVmMzU4ZjkuanBn&s=682gMJalTODqCyMWfgeQSZPDC7lbcrp5",
       "tag": "Anime baru"
     }
   ],
