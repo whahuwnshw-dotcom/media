@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e41199678",
+      "type": "anime",
+      "title": "Anime baru: Sengoku Youko",
+      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-youko-sub-indo",
+      "ts": 1798162242414,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2bd733bedc",
       "type": "anime",
       "title": "Anime baru: Xian Di Guilai",
@@ -5110,17 +5120,6 @@
       "ts": 1798034136373,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
       "tag": "Anime baru",
-      "ep": "Episode 12"
-    },
-    {
-      "id": "1ab0a2fffb",
-      "type": "anime",
-      "title": "Baru tayang: Sekai Saikyou no Majo, Hajimemashita",
-      "body": "Sekai Saikyou no Majo, Hajimemashita Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2772",
-      "ts": 1798033841708,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570002434-b29us8fk.jpg",
-      "tag": "Baru tayang",
       "ep": "Episode 12"
     }
   ],
