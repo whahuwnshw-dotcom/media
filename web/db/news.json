@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a45b09db6f",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798171255145,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "8139b3f958",
       "type": "anime",
       "title": "Anime baru: Gundam Build Fighters: Battlogue",
@@ -5096,16 +5107,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611633835-uexc7wvc.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 19"
-    },
-    {
-      "id": "2af71827db",
-      "type": "anime",
-      "title": "Anime baru: Hikaru ga Shinda Natsu",
-      "body": "Hikaru ga Shinda Natsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hikaru-ga-shinda-natsu-sub-indo",
-      "ts": 1798085135222,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjU0ZGI2ZmQ5MWUyZjZhZDM3NWQyZDIuanBn&s=9hdpJgXqihEl4QgUe5a9YCeLTVQKwYqi",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
