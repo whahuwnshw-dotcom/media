@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "78a5a5b21d",
+      "type": "anime",
+      "title": "Anime baru: Last Orders",
+      "body": "Last Orders sudah tersedia, tonton sekarang!",
+      "href": "/anime/last-orders-et9jed",
+      "ts": 1798182640414,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vbjIxMDE5LUNnRTE0MlNFSWRVQy5wbmc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dcb1c2a6d4",
       "type": "drama",
       "title": "Drama baru: Movie Scene (2026) WEBDL",
@@ -5082,16 +5092,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/cf9aaef5c95b49519902ec69b33d538f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=28c617b6&x-expires=1798185600&x-signature=7I88ydLyeR%2Bnrr1M5P5GuMAdq%2Fk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "91dda1606d",
-      "type": "anime",
-      "title": "Anime baru: Yowa Yowa Sensei",
-      "body": "Yowa Yowa Sensei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yowayowa-sensei-sub-indo",
-      "ts": 1798099250726,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wM2YyM2E5YmU5OGQ2NWU1MjY4Mjg0ZjcuanBn&s=cpVM4FONXW2xwOhuoaDdSLIAhQwCHFdD",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
