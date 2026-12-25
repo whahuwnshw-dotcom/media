@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c81c010751",
+      "type": "anime",
+      "title": "Anime baru: SHAMAN KING: FLOWERS",
+      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
+      "ts": 1798163439002,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57559d55fd",
       "type": "anime",
       "title": "Anime baru: Fate/Grand Order CMs",
@@ -5106,17 +5116,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 12"
-    },
-    {
-      "id": "cb7bb6c3b6",
-      "type": "drama",
-      "title": "Drama baru: Liao Zhai Episode 21",
-      "body": "Liao Zhai Episode 21 Episode 21 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.liao-zhai",
-      "ts": 1798039238312,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 21"
     }
   ],
   "seen": {
