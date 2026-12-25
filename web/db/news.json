@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bdd9585f1c",
+      "type": "drama",
+      "title": "Drama baru: The Guangzhou Age Episode 20",
+      "body": "The Guangzhou Age Episode 20 Episode 20 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.the-guangzhou-age",
+      "ts": 1798190742131,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 20"
+    },
+    {
       "id": "c35471748a",
       "type": "anime",
       "title": "Anime baru: Morita-san wa Mukuchi",
@@ -5087,16 +5098,6 @@
       "href": "/anime-indo/n/kaya-chan-wa-kowakunai-sub-indo",
       "ts": 1798115735417,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOWIxMWM2OWJhN2I2NTg5YTU0NGYxZGUuanBn&s=9-u0whwHoOw_PEpnriylhOEtNosSfnyV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d567f88880",
-      "type": "anime",
-      "title": "Anime baru: Hime-sama, \"Goumon\" no Jikan desu 2nd Season",
-      "body": "Hime-sama, \"Goumon\" no Jikan desu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/himesama-goumon-no-jikan-desu-season-2-sub-indo",
-      "ts": 1798114840545,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDAyYzJjYWU0ZjNhMTQ2NWIyMTMwODAucG5n&s=k8rhqPAf2PczFLUnBPL3Sk7p-GH2oU1J",
       "tag": "Anime baru"
     }
   ],
