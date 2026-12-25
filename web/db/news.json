@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6ed58aa173",
+      "type": "anime",
+      "title": "Anime baru: Lian Qi Shiwan Nian",
+      "body": "Lian Qi Shiwan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lian-qi-shiwan-nian-ona-sub-indo",
+      "ts": 1798217138342,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmQxMWFmYzQ4NzVmM2MwMGY5NjUyZTcud2VicA&s=NpS00Z_Ha6Al5JgyPQvYFn0a_ZTdL3gj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1598170f87",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 14",
@@ -5108,16 +5118,6 @@
       "href": "/anime-indo/n/cinderella-express-ova-sub-indo",
       "ts": 1798130740607,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjZiMTUyZTcxNzYxZDBjZTI4Nzc3YWMud2VicA&s=QqM1-BcIYCPHi-GVCYqvO32qIZCuyjAM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f315749d62",
-      "type": "anime",
-      "title": "Anime baru: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
-      "ts": 1798130738574,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
       "tag": "Anime baru"
     }
   ],
