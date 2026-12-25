@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "919221dd4a",
+      "type": "anime",
+      "title": "Anime baru: Yuri Seijin Naoko-san",
+      "body": "Yuri Seijin Naoko-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuri-seijin-naoko-san-ova-sub-indo",
+      "ts": 1798183241630,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWRmNjk1YTcwYzNmNTAzNWI5YmUxMmMud2VicA&s=DhRx4KusadrcDXt1FCuziAAIF7Aw-ik_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3dbd2cf469",
       "type": "anime",
       "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
@@ -5082,16 +5092,6 @@
       "href": "/anime-indo/n/sayonara-lara-sub-indo",
       "ts": 1798100737499,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YmRmZDEzZWUwNWJlZTkzNzA1NDdjZTQuanBn&s=KMq7lx9cPHOEjaFvXaXr5TEl6v-gzLaY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f3f0d932fc",
-      "type": "anime",
-      "title": "Anime baru: Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
-      "body": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sekai-saikyou-no-kouei-meikyuukoku-no-shinjin-tansakusha-sub-indo",
-      "ts": 1798100735761,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjQ2NmQwNzA5MjJmZmI4ZWNhZjBhZjcucG5n&s=z1YHxkLg8E7LkTtVBPnPHwqcRjZs39Of",
       "tag": "Anime baru"
     }
   ],
