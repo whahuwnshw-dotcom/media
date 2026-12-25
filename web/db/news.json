@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0a1d5027e6",
+      "type": "anime",
+      "title": "Anime baru: Zanting! Zhi Xu Chongzu",
+      "body": "Zanting! Zhi Xu Chongzu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zanting-zhi-xu-chongzu-ona-sub-indo",
+      "ts": 1798176038173,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTJkMmU4Mjg3NTQ2ODU0ODc4NmRhNmIud2VicA&s=z1cTf89GdC6nE6bPEK_RBhg2Z7PNH-wE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed8e54417c",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5087,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 19"
-    },
-    {
-      "id": "c1670a2a1b",
-      "type": "anime",
-      "title": "Anime baru: World Destruction: Sekai Bokumetsu no Rokunin",
-      "body": "World Destruction: Sekai Bokumetsu no Rokunin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/world-destruction-sekai-bokumetsu-no-rokunin-sub-indo",
-      "ts": 1798089640183,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMjkyMjBmYmQ3NmEwYjA0ODgzYzg0MmIucG5n&s=_egRI86b_tZd28_B-xkWmMyna_SrHH1K",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
