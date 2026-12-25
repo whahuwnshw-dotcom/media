@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8cb18e0b88",
+      "type": "donghua",
+      "title": "Donghua baru: Cang Yuan Tu 3",
+      "body": "Cang Yuan Tu 3 Episode 28 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3224",
+      "ts": 1798179344623,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 28"
+    },
+    {
       "id": "98bb8dc110",
       "type": "anime",
       "title": "Anime baru: MAPS: Densetsu no Samayoeru Seijin-tachi",
@@ -5080,16 +5091,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611839875-vorppv6r.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 16"
-    },
-    {
-      "id": "e0df58f12b",
-      "type": "anime",
-      "title": "Anime baru: Tensei Shitara Slime Datta Ken Season 4",
-      "body": "Tensei Shitara Slime Datta Ken Season 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-shitara-slime-datta-ken-season-4-sub-indo",
-      "ts": 1798093238434,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTdlYzY3NmMwOTI4YTliZTQzODZjNzUuanBn&s=lGXqQD47AuWDsSuoSlBPpeifKhTWEwwt",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
