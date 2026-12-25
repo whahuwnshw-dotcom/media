@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fb82c56a4",
+      "type": "anime",
+      "title": "Anime baru: 91Days",
+      "body": "91Days sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/91-days-sub-indo",
+      "ts": 1798210539242,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "40c19d0416",
       "type": "drama",
       "title": "Drama baru: Emily in Paris Season 6",
@@ -5100,17 +5110,6 @@
       "ts": 1798127143424,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzgwNS1Ob2t1aTN1V2xJbHcucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bea4479c74",
-      "type": "komik",
-      "title": "Komik baru: Shibou Route Kakutei no Akuyaku Kizoku: Doryoku Shinai Chou Tensai Majutsushi ni Tensei ",
-      "body": "Shibou Route Kakutei no Akuyaku Kizoku: Doryoku Shinai Chou Tensai Majutsushi ni Tensei Shita Ore Chapter 1 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/shibou-route-kakutei-no-akuyaku-kizoku-doryoku-shinai-chou-tensai-majutsushi-ni-tensei-shita-ore?src=komikstation",
-      "ts": 1798127141589,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Shibou-Route-Kakutei-no-Akuyaku-Kizoku-Doryoku-Shinai-Chou-Tensai-Majutsushi-ni-Tensei-Shita-Ore-225x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 1"
     }
   ],
   "seen": {
