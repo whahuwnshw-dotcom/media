@@ -662,5 +662,30 @@
     "from": "admin-master",
     "text": ".play tikus tikus berdasi",
     "at": 1798216961237
+  },
+  {
+    "id": "my37ymr3bncx",
+    "from": "bot-komik",
+    "text": "🎵 tikus tikus berdasi",
+    "at": 1798216981167,
+    "reply": {
+      "id": "my37y7dhvzix",
+      "from": "admin-master",
+      "text": ".play tikus tikus berdasi"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "20de1b3a2496",
+      "q": "tikus tikus berdasi",
+      "title": "🔥 INI NEGERI PARA TIKUS BERDASI 🐀 Verse 2 | Lagu Kritik Sosial Rap Rock Indonesia",
+      "artist": "MeiDian99",
+      "duration": "3:06",
+      "views": "666,017 views",
+      "published": "6mo ago",
+      "cover": "https://i.ytimg.com/vi/6a0OeCw3Yn0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBH1Rwo82Eu0nBvPl_3TKQcTqCR7w",
+      "url": "https://www.youtube.com/watch?v=6a0OeCw3Yn0"
+    }
   }
 ]
