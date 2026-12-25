@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "98a6a501ba",
+      "type": "drama",
+      "title": "Drama baru: Teman, paman miliardermu memulainya!",
+      "body": "Teman, paman miliardermu memulainya! Episode 66 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719241074472129544",
+      "ts": 1798185344802,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/2f6eeea338eb4d89ba71621de72f140d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=af1dd650&x-expires=1798268400&x-signature=qi0%2FcRHP3FlV1tAIc0dPmB0tqIM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 66"
+    },
+    {
       "id": "643e79d057",
       "type": "drama",
       "title": "Drama baru: Si bisu: satu kata bencana",
@@ -5085,16 +5096,6 @@
       "href": "/anime-indo/n/yi-zhan-cangqiong-sub-indo",
       "ts": 1798103446753,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTg3YTBjM2ZhNzViMjBjNTY2YThhNzIud2VicA&s=CLMU6SmASkHFofWGuqb8q7lcESBiGmP4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "953a073c53",
-      "type": "anime",
-      "title": "Anime baru: Uruwashi no Yoi no Tsuki",
-      "body": "Uruwashi no Yoi no Tsuki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uruwashi-no-yoi-no-tsuki-sub-indo",
-      "ts": 1798103444835,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjRmZGU1ZmJlZGJkYmZlZDY0MDlmMzAuanBn&s=VH98K2tj7LC6QzDmxF69STrkqsah2w-I",
       "tag": "Anime baru"
     }
   ],
