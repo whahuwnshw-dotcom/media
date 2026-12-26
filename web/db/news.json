@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8c989c3b08",
+      "type": "anime",
+      "title": "Anime baru: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fx-senshi-kurumi-chan-sub-indo",
+      "ts": 1798288242366,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmMzNGYwMGFiNTE1NGE0YWY2MzZkM2UuanBn&s=VcjlUFHQI1t4zeucsUAC7UPiSUip4Xgw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d82d513b09",
       "type": "anime",
       "title": "Anime baru: Jashin-chan Dropkick’",
@@ -5124,16 +5134,6 @@
       "href": "/anime-indo/n/chaofan-jinhua-ona-sub-indo",
       "ts": 1798146940046,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmJlNDI0NjU1NTE2ZDkzNTk1MjQ1MDMud2VicA&s=7TT9-WCJ6YAQtdkJro8tG_y4LjIWpvdA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0adfe70de4",
-      "type": "anime",
-      "title": "Anime baru: Kami wa Game ni Ueteiru.",
-      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
-      "ts": 1798146938275,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
       "tag": "Anime baru"
     }
   ],
