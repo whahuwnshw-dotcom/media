@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "de6c46c427",
+      "type": "anime",
+      "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
+      "body": "Seitokai ni mo Ana wa Aru! Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2949",
+      "ts": 1798322457405,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791089713701-pt6pdec0.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "046c2e680a",
       "type": "anime",
       "title": "Baru tayang: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore ",
@@ -5135,17 +5146,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
       "tag": "Donghua",
       "ep": "Episode 578"
-    },
-    {
-      "id": "e4173560bd",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798170939764,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
