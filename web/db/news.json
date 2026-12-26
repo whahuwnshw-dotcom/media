@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0d509ac10",
+      "type": "anime",
+      "title": "Baru tayang: Ghost Meets Gal!",
+      "body": "Ghost Meets Gal! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6634",
+      "ts": 1798248935692,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWE4MTM1MDc2MDJlNTlkZDMxZDY5N2YwY2FlMDc1YjQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e9c7b9ec10",
       "type": "donghua",
       "title": "Donghua baru: A Good Day to Ascend Episode 26 Subtitle Indonesia",
@@ -5111,17 +5121,6 @@
       "ts": 1798134641784,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjkwNTQzZjcyMDUzMTZiMzFhZTM5MDYud2VicA&s=ToVNwBKcyQtVpEUkDNhmjJtL5U7eR_yZ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "143c20ca6a",
-      "type": "donghua",
-      "title": "Donghua baru: The First Order Season 2 Episode 03 Subtitle Indonesia",
-      "body": "The First Order Season 2 Episode 03 Subtitle Indonesia Episode 03 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-first-order-season-2-episode-03-subtitle-indonesia",
-      "ts": 1798134640074,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/The-First-Order-Season-2-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 03"
     }
   ],
   "seen": {
