@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798284380118,
+      "ip": "32.202.139.23",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfm": "cors",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "my4d5ssp.6e5…(58)",
+        "sesExp": 1798286179849,
+        "akey": "B9ndSR…(44)",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "32.202.139.23"
+      }
+    },
+    {
       "t": 1798284380038,
       "ip": "32.202.139.23",
       "dev": "",
@@ -10002,32 +10035,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "54.196.67.38"
-      }
-    },
-    {
-      "t": 1798239315661,
-      "ip": "114.79.3.219",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo3",
-      "ua": "WhatsApp/2.23.20.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "WhatsApp/2.23.20.0",
-        "lang": "in",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.3.219"
       }
     }
   ],
