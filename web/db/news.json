@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e13865eb7f",
+      "type": "anime",
+      "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
+      "body": "BLADE RUNNER: BLACK LOTUS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/blade-runner-black-lotus-sub-indo",
+      "ts": 1798302938101,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzBkNGU5MmYzODM4ZjM3ZmU5ZTRjMTcuanBn&s=VPWDwteTGFxd_N9agQ55BN7bv00ua6oX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e360541e1",
       "type": "anime",
       "title": "Anime baru: Huowang",
@@ -5144,16 +5154,6 @@
       "href": "/anime/manabu-no-natsuyasumi-68qy63",
       "ts": 1798161338104,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vMTAxODgyLWJsemR4VHlYSmMxWi5qcGc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b822a9a0d5",
-      "type": "anime",
-      "title": "Anime baru: Ling Tian Du Zun",
-      "body": "Ling Tian Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ling-tian-du-zun-ona-sub-indo",
-      "ts": 1798161037637,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGZiYTFkYTA2NGViMjM3OTJjMDk0M2Yud2VicA&s=TeEeQwpKvQtb0fyWZ3XlwivwvIxlN-KB",
       "tag": "Anime baru"
     }
   ],
