@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cfce8a6370",
+      "type": "anime",
+      "title": "Baru tayang: Shuiro no Kamen",
+      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6600",
+      "ts": 1798279535593,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjE0ZWJhOGQ2ZjUxODVkOGQyNzQxZWM0YzZlOGQyYTYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "61f9370708",
       "type": "anime",
       "title": "Anime baru: The Vermilion Mask",
@@ -5124,17 +5134,6 @@
       "href": "/drama/detail/s3.movie-asoka-2001-bluray",
       "ts": 1798138854711,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796568492-9499-MV5BY2Y1ZTc1NjAtNDkyYy00ODQ0LThkZTUtZTc4Nzc2ZjBlZDA1XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "fd5f810629",
-      "type": "drama",
-      "title": "Drama baru: Movie Prahaar: The Untold Story of Ujjwal Nikam (2026) WEBDL",
-      "body": "Movie Prahaar: The Untold Story of Ujjwal Nikam (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-prahaar-the-untold-story-of-ujjwal-nikam-2026-webdl",
-      "ts": 1798138852767,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796976152-8320-MV5BODc2MTM1YjgtZjIyOC00ZTA2LWJmMTUtOGJiMzQwNGUzMjZkXkEyXkFqcGc@._V1_QL75_UY562_CR360380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
