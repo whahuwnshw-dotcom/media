@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e1e755f31f",
+      "type": "anime",
+      "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
+      "body": "BLADE RUNNER: BLACK LOTUS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/blade-runner-black-lotus-sub-indo",
+      "ts": 1798298440461,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzBkNGU5MmYzODM4ZjM3ZmU5ZTRjMTcuanBn&s=VPWDwteTGFxd_N9agQ55BN7bv00ua6oX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ef4d6838ae",
       "type": "anime",
       "title": "Anime baru: #I'm Looking For a Zombie",
@@ -5138,16 +5148,6 @@
       "href": "/anime-indo/n/sengoku-youko-sub-indo",
       "ts": 1798156236588,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0b5e55d316",
-      "type": "anime",
-      "title": "Anime baru: Ayane-chan High Kick!",
-      "body": "Ayane-chan High Kick! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ayane-chan-high-kick-sub-indo",
-      "ts": 1798155940609,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTYwYjJmODgwNmM5MGNjN2ZlMzAyZTIuanBn&s=OOOvz9bllA0fPfqtbXiO24HUNjPJZyrJ",
       "tag": "Anime baru"
     }
   ],
