@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8392ba9517",
+      "type": "anime",
+      "title": "Anime baru: Chii Fuyo",
+      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chii-fuyo-sub-indo",
+      "ts": 1798286736576,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2288405204",
       "type": "anime",
       "title": "Baru tayang: Uchi no Otouto-domo ga Sumimasen",
@@ -5124,16 +5134,6 @@
       "href": "/anime-indo/n/lian-qi-shiwan-nian-ona-sub-indo",
       "ts": 1798143940148,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmQxMWFmYzQ4NzVmM2MwMGY5NjUyZTcud2VicA&s=NpS00Z_Ha6Al5JgyPQvYFn0a_ZTdL3gj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7091b386b9",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Shiawase na Kekkon",
-      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
-      "ts": 1798143638719,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
       "tag": "Anime baru"
     }
   ],
