@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "978b549d60",
+      "type": "anime",
+      "title": "Anime baru: Psyren",
+      "body": "Psyren sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/psyren-sub-indo",
+      "ts": 1798286739910,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGZkZDgzNTljNThlNTNkYWI0ZDM0ODQuanBn&s=azzoBmTO8X7xqSebO8kyoilJVd76J7dX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cb9572c4b8",
       "type": "anime",
       "title": "Anime baru: Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -5124,16 +5134,6 @@
       "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
       "ts": 1798144535570,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c80f649d13",
-      "type": "anime",
-      "title": "Anime baru: Wan Jie Du Zun 3",
-      "body": "Wan Jie Du Zun 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wan-jie-du-zun-3-ona-sub-indo",
-      "ts": 1798144241642,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjhhOWVmMDYzZTY0MDlkYWFlZGRmMTgud2VicA&s=rqLnQG_b-CgTafO7lcV3Ipc58bmWgB-H",
       "tag": "Anime baru"
     }
   ],
