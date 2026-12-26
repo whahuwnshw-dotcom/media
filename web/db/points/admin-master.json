@@ -1,6 +1,11 @@
 {
-  "balance": 100,
+  "balance": 10100,
   "log": [
+    {
+      "at": 1798303915278,
+      "delta": 10000,
+      "why": "Tambah poin owner"
+    },
     {
       "at": 1798255615496,
       "delta": 50,
