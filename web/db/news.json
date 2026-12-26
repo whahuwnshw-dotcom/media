@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef4d6838ae",
+      "type": "anime",
+      "title": "Anime baru: #I'm Looking For a Zombie",
+      "body": "#I'm Looking For a Zombie sudah tersedia, tonton sekarang!",
+      "href": "/anime/i-m-looking-for-a-zombie-x8c3u5",
+      "ts": 1798298438750,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c777f1aa7",
       "type": "drama",
       "title": "Drama baru: Movie Ghost Soldier (2026) WEBDL",
@@ -5138,16 +5148,6 @@
       "href": "/anime-indo/n/ayane-chan-high-kick-sub-indo",
       "ts": 1798155940609,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTYwYjJmODgwNmM5MGNjN2ZlMzAyZTIuanBn&s=OOOvz9bllA0fPfqtbXiO24HUNjPJZyrJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c9d2484546",
-      "type": "anime",
-      "title": "Anime baru: Duel Masters",
-      "body": "Duel Masters sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/duel-masters-sub-indo",
-      "ts": 1798155938838,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGFjODA1MDgzOTRmNDg5NzkwZThiNDMud2VicA&s=_LFINEI1FnDRABnSvs_t3C0TPCPv9E1m",
       "tag": "Anime baru"
     }
   ],
