@@ -21,7 +21,9 @@
   "outgoing": [],
   "likedBy": [],
   "followers": [],
-  "following": [],
+  "following": [
+    "admin-master"
+  ],
   "checkins": {},
   "dmRead": {},
   "watchSecs": 28
