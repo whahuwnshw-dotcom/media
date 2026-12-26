@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1ae39c3dfb",
+      "type": "anime",
+      "title": "Anime baru: Marronnier Oukoku no Shichinin no Kishi",
+      "body": "Marronnier Oukoku no Shichinin no Kishi Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2787",
+      "ts": 1798303241289,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "14bad95f49",
       "type": "anime",
       "title": "Baru tayang: Huowang",
@@ -5144,16 +5155,6 @@
       "href": "/anime-indo/n/xian-di-guilai-ona-sub-indo",
       "ts": 1798161937602,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWEyNTYxNzE3ZWEyM2ViMmJmMWY2YjIud2VicA&s=EU54ak9qrUpi_gBdelQtjeY68Id-YTms",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "77274323a4",
-      "type": "anime",
-      "title": "Anime baru: Yao Shen Ji 9",
-      "body": "Yao Shen Ji 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yao-shen-ji-9-ona-sub-indo",
-      "ts": 1798161935738,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmViNzZiNzU5YTU4YjViNWZjYmJkODgud2VicA&s=R7Yoqe7Ty8nWy1Ex-Q1QPWU9wU2j94GB",
       "tag": "Anime baru"
     }
   ],
