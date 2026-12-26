@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b2393424dd",
+      "type": "anime",
+      "title": "Anime baru: Ao no hako season 2",
+      "body": "Ao no hako season 2 Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2520",
+      "ts": 1798252838837,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1791109435205-hgl6fq63.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "f0d509ac10",
       "type": "anime",
       "title": "Baru tayang: Ghost Meets Gal!",
@@ -5110,16 +5121,6 @@
       "href": "/anime-indo/n/kekkon-yubiwa-monogatari-season-2-sub-indo",
       "ts": 1798134643525,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTgxMGE2NzEzMGE4ZGUzMGRlZDc1YTEucG5n&s=jPPJJXhqfk2JpeVY1b_Fjk1cKOxaoDhX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f7001705c1",
-      "type": "anime",
-      "title": "Anime baru: Tsue to Tsurugi no Wistoria Recap",
-      "body": "Tsue to Tsurugi no Wistoria Recap sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsue-to-tsurugi-no-wistoria-recap-sub-indo",
-      "ts": 1798134641784,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjkwNTQzZjcyMDUzMTZiMzFhZTM5MDYud2VicA&s=ToVNwBKcyQtVpEUkDNhmjJtL5U7eR_yZ",
       "tag": "Anime baru"
     }
   ],
