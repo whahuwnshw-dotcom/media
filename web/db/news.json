@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5eaeeca62b",
+      "type": "anime",
+      "title": "Anime baru: Idaten Jump",
+      "body": "Idaten Jump sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/idaten-jump-sub-indo",
+      "ts": 1798284940642,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2Y1NDY5MjYwNGIzNGVlMmMyZWY3ZjYuanBn&s=QQM16URp0mExeo6e2HaUgl4QcPFwCsAl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd12d0a5a6",
       "type": "anime",
       "title": "Anime baru: Imouto sae Ireba Ii.",
@@ -5125,16 +5135,6 @@
       "href": "/anime-indo/n/azur-lane-queens-orders-sub-indo",
       "ts": 1798141541060,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzVmNjBmMTVjYThmYmExMzNkMTFjYTAucG5n&s=WJf75Ht12Z8w4rtB2BEhQvQZrawitL_y",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d504f24401",
-      "type": "anime",
-      "title": "Anime baru: Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
-      "body": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toumei-otoko-to-ningen-onna-sonouchi-fuufu-ni-naru-futari-sub-indo",
-      "ts": 1798141240336,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDY0OWZkZjBiZjRjYzk0N2I4MDE5MGUud2VicA&s=Wv0b5YwFq9NwImW9i68HIQNhmVEDoEss",
       "tag": "Anime baru"
     }
   ],
