@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "452505e79f",
+      "type": "anime",
+      "title": "Baru tayang: Ao no hako season 2",
+      "body": "Ao no hako season 2 Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2520",
+      "ts": 1798304450589,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1791109435205-hgl6fq63.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "cb8e19b8c9",
       "type": "anime",
       "title": "Anime baru: Shuiro no Kamen",
@@ -5146,16 +5157,6 @@
       "href": "/anime-indo/n/jun-you-yun-season-2-ona-sub-indo",
       "ts": 1798162840764,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTA3NDNiNTIwOGEzMmRjOTY2YjAwYTEud2VicA&s=TwEzBD4y_LfCzilX08RGXtzX1nxEG_QM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7a1c1e7a6",
-      "type": "anime",
-      "title": "Anime baru: Sengoku Youko",
-      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-youko-sub-indo",
-      "ts": 1798162839117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
       "tag": "Anime baru"
     }
   ],
