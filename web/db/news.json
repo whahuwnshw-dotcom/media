@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e86795c589",
+      "type": "anime",
+      "title": "Anime baru: Koori no Jouheki Season 2",
+      "body": "Koori no Jouheki Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koori-no-jouheki-season-2-sub-indo",
+      "ts": 1798284641242,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNjZWNmODU4MmM5ZDI0ZTJmODhhZmYuanBn&s=ttBAYYAZkHhPuKsC3wGuAA3AcdOsHgZ4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f500ffa936",
       "type": "anime",
       "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu Season 2",
@@ -5125,16 +5135,6 @@
       "href": "/anime-indo/n/fanren-xiu-xian-zhuan-xinghai-feichi-ona-sub-indo",
       "ts": 1798140335646,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MDRlNmZkZTU4MDAzYTE3Mjg4YWZkM2Uud2VicA&s=v7XLv3YdUu-yYbeLAHUeaqRBSy-IvLry",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2f300dd875",
-      "type": "anime",
-      "title": "Anime baru: GANGLION",
-      "body": "GANGLION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ganglion-sub-indo",
-      "ts": 1798140040621,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZGJjYzJkYzA0M2RmYzFkYjI3MTNjOTIud2VicA&s=l6PzKfItIctH4hbyj9kMIN7BQ2eej9TX",
       "tag": "Anime baru"
     }
   ],
