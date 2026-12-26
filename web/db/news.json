@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "03a1cf2699",
+      "type": "anime",
+      "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2780",
+      "ts": 1798302336045,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "d366a1a946",
       "type": "anime",
       "title": "Anime baru: Black Clover Season 2",
@@ -5143,16 +5154,6 @@
       "href": "/anime-indo/n/ochamegami-monogatari-korokoro-poron-sub-indo",
       "ts": 1798159837546,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTc4MjhmZTc4ZGYzMTU3Mjg3MmJmZTIud2VicA&s=Q_EKG1-Qgqq4A0uKI2VreMteObL1R3m0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7d6d6003ae",
-      "type": "anime",
-      "title": "Anime baru: Kimi to Idol Precure♪",
-      "body": "Kimi to Idol Precure♪ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-to-idol-precure-sub-indo",
-      "ts": 1798159540441,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODZlMDdlOGE3NjIxY2JmN2Y4OWQzNWIud2VicA&s=TqocYcIHRr0um5CERXU2ckDEStQf459l",
       "tag": "Anime baru"
     }
   ],
