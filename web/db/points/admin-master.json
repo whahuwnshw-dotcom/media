@@ -1,6 +1,11 @@
 {
-  "balance": 15700,
+  "balance": 15300,
   "log": [
+    {
+      "at": 1798326569893,
+      "delta": -400,
+      "why": "Beli Guguran Sakura"
+    },
     {
       "at": 1798322232701,
       "delta": -600,
@@ -41,6 +46,7 @@
   "owned": [
     "nm-pelangi",
     "sb-sultan",
-    "bd-emas"
+    "bd-emas",
+    "an-sakura"
   ]
 }
