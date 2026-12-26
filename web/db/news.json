@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e7ccb6831",
+      "type": "anime",
+      "title": "Anime baru: Ao no Exorcist S2: Kyoto Fujouou-hen",
+      "body": "Ao no Exorcist S2: Kyoto Fujouou-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-exorcist-s2-kyoto-fujouou-hen-sub-indo",
+      "ts": 1798321541430,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWJiMTlmODVjMTBlZWZiZjhhMTQxYWIuanBn&s=uTk9M_YSchJHvI9DmgDUueVEHGioQ7Ub",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9bab792e00",
       "type": "anime",
       "title": "Anime baru: Ao no Miburo: Serizawa Ansatsu-hen",
@@ -5138,17 +5148,6 @@
       "ts": 1798170013337,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
       "tag": "Anime baru"
-    },
-    {
-      "id": "338b8e6661",
-      "type": "donghua",
-      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
-      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3237",
-      "ts": 1798169739502,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
