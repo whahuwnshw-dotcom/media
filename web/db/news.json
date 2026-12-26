@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d690057cf6",
+      "type": "anime",
+      "title": "Anime baru: Bai Yao Pu: Luoyang Pian",
+      "body": "Bai Yao Pu: Luoyang Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bai-yao-pu-luoyang-pian-ona-sub-indo",
+      "ts": 1798324245064,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2RlYTk3YmQ5NDk5YjczYTNkYTUwNGIud2VicA&s=nIu9aF3dt4KOQMVGmww8FxTzUM3PzhmK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f81f04ebf6",
       "type": "anime",
       "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute! 2nd season",
@@ -5131,17 +5141,6 @@
       "ts": 1798172137982,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmY0MzRiNjAwMDQzMjY3YzFmNjYzNjAud2VicA&s=ywrF2QfDD-tQ9EAgeZYYiHaytpJhKhwU",
       "tag": "Anime baru"
-    },
-    {
-      "id": "16523a6207",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798171846696,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
