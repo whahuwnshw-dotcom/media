@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e4b16071e",
+      "type": "anime",
+      "title": "Anime baru: Golden Kamuy 4th Season",
+      "body": "Golden Kamuy 4th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-kamuy-season-4-sub-indo",
+      "ts": 1798326937862,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTdhN2RmYjYyOGZiN2FiNGEzOTQ4MDkuanBn&s=qFJ45suSk2kxAnsYaHoHYyGIV58BShbA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "93714852bc",
       "type": "anime",
       "title": "Anime baru: Generation of Chaos III: Toki no Fuuin",
@@ -5124,16 +5134,6 @@
       "href": "/anime-indo/n/xiuluo-wushen-2-ona-sub-indo",
       "ts": 1798174242503,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTIzNGEyOWIzZWY3OWU3ZDA1OTk0MDQud2VicA&s=JC_6l52AjGDLig1aUuTRZi8bFrwf0j5b",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "70fe4bad5f",
-      "type": "anime",
-      "title": "Anime baru: Vampire Dormitory",
-      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
-      "ts": 1798174240686,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
       "tag": "Anime baru"
     }
   ],
