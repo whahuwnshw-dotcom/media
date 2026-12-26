@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "44c317e2f4",
+      "type": "anime",
+      "title": "Anime baru: Dosanko Gal wa Namara Menkoi",
+      "body": "Dosanko Gal wa Namara Menkoi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dosanko-gal-wa-namara-menkoi-sub-indo",
+      "ts": 1798300245188,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDczYmFmMDEwMjViZDYxYjJiZmI4NGQuanBn&s=NVomLnobUn-K5tLVZvO01mjy67VVtEl1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ba940687b6",
       "type": "drama",
       "title": "Drama baru: Nikahi paman mantan kursi roda",
@@ -5140,16 +5150,6 @@
       "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
       "ts": 1798158042766,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2525b5daec",
-      "type": "anime",
-      "title": "Anime baru: What's Michael? 2",
-      "body": "What's Michael? 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/what-s-michael-2-ova-sub-indo",
-      "ts": 1798158040803,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTA0NDc5OWE2ODdlOTgzZTg2Y2M4MDkud2VicA&s=sQ-stGwATopWYmaR50FNPYq-QxC9c06k",
       "tag": "Anime baru"
     }
   ],
