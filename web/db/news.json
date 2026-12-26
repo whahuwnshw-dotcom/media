@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e4d6dc3d77",
+      "type": "anime",
+      "title": "Anime baru: Gin no Guardian",
+      "body": "Gin no Guardian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gin-no-guardian-sub-indo-2",
+      "ts": 1798302939856,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=-Lsi-a2uodT51i2YB2Y5lPV8kHVraunw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e13865eb7f",
       "type": "anime",
       "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
@@ -5144,16 +5154,6 @@
       "href": "/anime/warriors-brisk-in-snow-zgdmxx",
       "ts": 1798161638576,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "01c3d4ad2c",
-      "type": "anime",
-      "title": "Anime baru: Manabu no Natsuyasumi",
-      "body": "Manabu no Natsuyasumi sudah tersedia, tonton sekarang!",
-      "href": "/anime/manabu-no-natsuyasumi-68qy63",
-      "ts": 1798161338104,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vMTAxODgyLWJsemR4VHlYSmMxWi5qcGc",
       "tag": "Anime baru"
     }
   ],
