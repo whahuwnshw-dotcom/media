@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2e748a0d12",
+      "type": "drama",
+      "title": "Drama baru: Lord of the Flies 2026",
+      "body": "Lord of the Flies 2026 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.lord-of-the-flies-2026",
+      "ts": 1798270242295,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798270145-5368-MV5BZTNkYmE5ZGQtMTUzNi00ZDE3LWE5YWQtODk4N2Q3Yzc0YzViXkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "10bea87cfc",
       "type": "anime",
       "title": "Anime baru: Tensei Kizoku, Kantei Skill de Nariagaru Season 3",
@@ -5121,16 +5132,6 @@
       "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
       "ts": 1798137644874,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75d7f33995",
-      "type": "anime",
-      "title": "Anime baru: Let’s Play: Quest Darake no My Life",
-      "body": "Let’s Play: Quest Darake no My Life sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lets-play-quest-darake-no-my-life-sub-indo",
-      "ts": 1798137643122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGFlY2U4ODRmMGVmYzk1Mjg3NGZiMWQuanBn&s=UYMBBF_GyVce8R1PfKgcKQuHkLQfs_gL",
       "tag": "Anime baru"
     }
   ],
