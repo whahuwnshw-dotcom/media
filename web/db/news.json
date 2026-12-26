@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ca5da69d3e",
+      "type": "anime",
+      "title": "Anime baru: Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya",
+      "body": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6718",
+      "ts": 1798307138125,
+      "tag": "Anime baru"
+    },
+    {
       "id": "7262f113cb",
       "type": "anime",
       "title": "Baru tayang: Rakshasa Street 5",
@@ -5139,17 +5148,6 @@
       "ts": 1798164641518,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d4165cbdee",
-      "type": "donghua",
-      "title": "Donghua baru: The Great Ruler Chibi: Kota Kecil Great Qian Episode 45 Subtitle Indonesia",
-      "body": "The Great Ruler Chibi: Kota Kecil Great Qian Episode 45 Subtitle Indonesia Episode 45 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-great-ruler-chibi-kota-kecil-great-qian-episode-45-subtitle-indonesia",
-      "ts": 1798164639798,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 45"
     }
   ],
   "seen": {
