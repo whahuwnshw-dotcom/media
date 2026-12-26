@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c9e269e02",
+      "type": "anime",
+      "title": "Anime baru: Black Clover",
+      "body": "Black Clover sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-clover-sub-indo",
+      "ts": 1798299042870,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjMyNjI2YmFiMjRhMjQ5Mjk2YjBhZWQucG5n&s=hjcdzpGmNzO7xgvGDaLjtULtBTDpFL-W",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d477d0b1d",
       "type": "drama",
       "title": "Drama baru: Mission: Mompossible Episode 58",
@@ -5139,16 +5149,6 @@
       "href": "/anime-indo/n/tian-ying-ona-sub-indo",
       "ts": 1798156538535,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGVkNDhlNjc4ZGY3NmZkODgzYTQxMTAud2VicA&s=YE3yejhZpncbodeVTrdJQadMtdY81dqj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "89050f52db",
-      "type": "anime",
-      "title": "Anime baru: Wushen Zhuzai",
-      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
-      "ts": 1798156238371,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
       "tag": "Anime baru"
     }
   ],
