@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d002e8506e",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798328740497,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7e938cbf89",
       "type": "anime",
       "title": "Anime baru: Xiang Chong Nai Xiong",
@@ -5119,17 +5129,6 @@
       "ts": 1798176943321,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTQyMWI2MDFmYTc2YmNmMzU4Y2ZlOWUucG5n&s=PjZpIIfcDe1tJmdU3Tyh07-6HdWlNq9h",
       "tag": "Anime baru"
-    },
-    {
-      "id": "967342840f",
-      "type": "komik",
-      "title": "Komik baru: Yane no Shita no Artemis",
-      "body": "Yane no Shita no Artemis Chapter 11 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/yane-no-shita-no-artemis?src=komikstation",
-      "ts": 1798176941587,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 11"
     }
   ],
   "seen": {
