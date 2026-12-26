@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "05db821b01",
+      "type": "drama",
+      "title": "Drama baru: Enam rahasia kecil di Akademi Blackthorn",
+      "body": "Enam rahasia kecil di Akademi Blackthorn Episode 90 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719241679320192020",
+      "ts": 1798315248302,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/b14879a8f3924e25bf6447123e178420~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=282c7b31&x-expires=1798401600&x-signature=Bb2yCNvslnlcEiu%2FVamP3DskbHo%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 90"
+    },
+    {
       "id": "945f52c593",
       "type": "anime",
       "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute! 2nd season",
@@ -5142,17 +5153,6 @@
       "ts": 1798167336458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e76b2a47e8",
-      "type": "donghua",
-      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
-      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 18 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3237",
-      "ts": 1798167040142,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 18"
     }
   ],
   "seen": {
