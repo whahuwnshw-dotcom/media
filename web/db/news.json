@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8ec496e53c",
+      "type": "anime",
+      "title": "Anime baru: DOG SIGNAL",
+      "body": "DOG SIGNAL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dog-signal-sub-indo",
+      "ts": 1798296049767,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzM2YjY1OGJiNjFlYzNmNGY5ZWE4ZTQuanBn&s=8ndDVP6W-Gdv2QQoamqkfTIl3IGljs4a",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a43616437d",
       "type": "komik",
       "title": "Komik baru: Saijaku Maou no Shinimodori Saiseitan",
@@ -5133,16 +5143,6 @@
       "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
       "ts": 1798154439809,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd18ce82c7",
-      "type": "anime",
-      "title": "Anime baru: Zanting! Zhi Xu Chongzu",
-      "body": "Zanting! Zhi Xu Chongzu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zanting-zhi-xu-chongzu-ona-sub-indo",
-      "ts": 1798154438022,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTJkMmU4Mjg3NTQ2ODU0ODc4NmRhNmIud2VicA&s=z1cTf89GdC6nE6bPEK_RBhg2Z7PNH-wE",
       "tag": "Anime baru"
     }
   ],
