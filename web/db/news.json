@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fc0b111fae",
+      "type": "anime",
+      "title": "Anime baru: Major S4",
+      "body": "Major S4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/major-s4-sub-indo",
+      "ts": 1798309846960,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTgxNTY4MjY5MzYyZWRiMDFkMmI2NjQucG5n&s=qowHGpY1OJrMMAQpI8K2Y8JyMhzs4SnP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e336d71a49",
       "type": "anime",
       "title": "Anime baru: Major S2",
@@ -5134,16 +5144,6 @@
       "href": "/anime-indo/n/yuri-seijin-naoko-san-2012-sub-indo",
       "ts": 1798165537335,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzg5YWQzOTQ5OWI4NTE2Yzk3Mjk0YzUucG5n&s=L1gnMEjygU1Pc8MCagdeDf306pSAj-Zw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f6cf819ed9",
-      "type": "anime",
-      "title": "Anime baru: Hifuu Club Activity Record: The Sealed Esoteric History",
-      "body": "Hifuu Club Activity Record: The Sealed Esoteric History sudah tersedia, tonton sekarang!",
-      "href": "/anime/hifuu-club-activity-record-the-sealed-esoteric-history-26rmma",
-      "ts": 1798165535636,
-      "thumb": "/api/img/aHR0cHM6Ly9teWFuaW1lbGlzdC5uZXQvaW1hZ2VzL2FuaW1lLzkvODg2NzZsLmpwZw",
       "tag": "Anime baru"
     }
   ],
