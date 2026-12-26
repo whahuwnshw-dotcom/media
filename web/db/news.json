@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "275628bbde",
+      "type": "komik",
+      "title": "Komik baru: Zero no Shiki: Fukushuu no Keiyakusha",
+      "body": "Zero no Shiki: Fukushuu no Keiyakusha Chapter 15 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zero-no-shiki-fukushuu-no-keiyakusha?src=komikstation",
+      "ts": 1798267838350,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Zero-no-Shiki-Fukushuu-no-Keiyakusha-211x300.jpg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 15"
+    },
+    {
       "id": "2810e74130",
       "type": "anime",
       "title": "Anime baru: Toaru Anbu no Item",
@@ -5119,16 +5130,6 @@
       "ts": 1798136442605,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzU0ZWUwZTJkNTM1NThiOTAzZjNmYmZiYzI0NzMyMGYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "9ef08e08c7",
-      "type": "anime",
-      "title": "Anime baru: Isekai Quartet 3",
-      "body": "Isekai Quartet 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-quartet-season-3-sub-indo",
-      "ts": 1798136141991,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTI4MmFjZjQ0NDg5OWQ1ZWZiZWI0ODMuanBn&s=dP6g1I5teUsy025C78FwZdcAy7VLQmUd",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
