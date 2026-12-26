@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "790ac13a64",
+      "type": "anime",
+      "title": "Anime baru: Lupin III: PART IV",
+      "body": "Lupin III: PART IV sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lupin-iii-2015-sub-indo",
+      "ts": 1798307141600,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDcyZTg3MDE3Njk2YjRiMTU0YzVjMjcucG5n&s=0UriZ6-OUlAfsKMq-EqSKla7IwLihKbe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4f97452945",
       "type": "anime",
       "title": "Anime baru: Lupin III: PART 5",
@@ -5138,16 +5148,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 8"
-    },
-    {
-      "id": "10c5f67062",
-      "type": "anime",
-      "title": "Anime baru: Xian Jian Qi Xia Zhuan 3",
-      "body": "Xian Jian Qi Xia Zhuan 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-jian-qi-xia-zhuan-3-ona-sub-indo",
-      "ts": 1798164643266,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmI5Zjg1MzUwMGEwMGJlN2JiMTk5NGMud2VicA&s=wjs8_XrV-ehaejt88mNFZ7isw7UBtR81",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
