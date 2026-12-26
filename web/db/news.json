@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "289657bdc9",
+      "type": "anime",
+      "title": "Anime baru: Grotesqqque",
+      "body": "Grotesqqque sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6716",
+      "ts": 1798305936656,
+      "tag": "Anime baru"
+    },
+    {
       "id": "c303360751",
       "type": "anime",
       "title": "Anime baru: Nodame Cantabile: Paris-hen",
@@ -5147,17 +5156,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/The-Great-Ruler-3D-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 105"
-    },
-    {
-      "id": "49bfba1842",
-      "type": "donghua",
-      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
-      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3237",
-      "ts": 1798163442873,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
