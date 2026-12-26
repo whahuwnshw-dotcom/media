@@ -3,5 +3,13 @@
     "n3q": "720p|",
     "donghua": "D-Tube|"
   },
-  "NSFW": true
+  "NSFW": true,
+  "TASTE": {
+    "Donghua": 1,
+    "Action": 1,
+    "Adventure": 1,
+    "Fantasy": 1,
+    "Historical": 1,
+    "Martial Arts": 1
+  }
 }
