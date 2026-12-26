@@ -74,5 +74,16 @@
       "dev": "abeca1f9fc1c009a63371c5cda161094",
       "cty": "ID"
     }
+  ],
+  "1798326839777": [
+    {
+      "sid": "1vuFkZy_1Lr2",
+      "name": "Chrome · Android",
+      "t": 1798326843028,
+      "ip": "114.79.5.123",
+      "ua": "Mozilla/5.0 (Linux; U; Android 13; in; Infinix X6528B Build/X6528B-F069ZAaAbAcAdAeBgBhBi-T-OP-240717V479) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chr",
+      "dev": "b26308ad6687e06e71676bbf7ddbcf97",
+      "cty": "ID"
+    }
   ]
 }
