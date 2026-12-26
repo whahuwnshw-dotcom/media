@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68c3d77c39",
+      "type": "anime",
+      "title": "Anime baru: Kamisama Dolls Specials",
+      "body": "Kamisama Dolls Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamisama-dolls-specials-special-sub-indo",
+      "ts": 1798328440950,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWYyODA0MTllYzA5NjE1MmZmZWU3NTIud2VicA&s=l3TG3pSu5zst4Oik-2AAsfpY2qP_Z1kV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ac47dd34f",
       "type": "anime",
       "title": "Anime baru: Kemono to Chat",
@@ -5121,17 +5131,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 7"
-    },
-    {
-      "id": "2f9668b950",
-      "type": "komik",
-      "title": "Komik baru: Worst Gaiden Mr. Zetton",
-      "body": "Worst Gaiden Mr. Zetton Chapter 79 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/worst-gaiden-mr-zetton?src=komikstation",
-      "ts": 1798176937881,
-      "thumb": "https://komikstation.org/wp-content/uploads/2022/05/Worst-Gaiden-Mr.-Zetton-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 79"
     }
   ],
   "seen": {
