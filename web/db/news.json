@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e360541e1",
+      "type": "anime",
+      "title": "Anime baru: Huowang",
+      "body": "Huowang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6712",
+      "ts": 1798302936470,
+      "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL3Bvc3Rlci8xNzk4MzAyNDg0X2MwMDZhYmUzZmZkMi5qcGc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19d0ebc22b",
       "type": "anime",
       "title": "Anime baru: Fuufu Ijou, Koibito Miman.",
@@ -5144,16 +5154,6 @@
       "href": "/anime-indo/n/ling-tian-du-zun-ona-sub-indo",
       "ts": 1798161037637,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGZiYTFkYTA2NGViMjM3OTJjMDk0M2Yud2VicA&s=TeEeQwpKvQtb0fyWZ3XlwivwvIxlN-KB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "de4fbd66ba",
-      "type": "anime",
-      "title": "Anime baru: Sentou Yousei Yukikaze",
-      "body": "Sentou Yousei Yukikaze sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sentou-yousei-yukikaze-ova-sub-indo",
-      "ts": 1798160741411,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmNjMmExMTU5OGY5ZGU0ZWY0YWE2Yzcud2VicA&s=cziWnjyZjKm9QsirfMJYJ8uikY2mcPz9",
       "tag": "Anime baru"
     }
   ],
