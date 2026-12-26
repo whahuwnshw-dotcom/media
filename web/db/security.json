@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1798303694947,
+      "ip": "54.183.149.156",
+      "dev": "8c121b769c7deb31c988617b4d964f2b",
+      "site": "komik2-2qmwiawxp-branpedias-projects-878fde53.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-2qmwiawxp-branpedias-projects-878fde53.vercel.app",
+        "ref": "https://komik2-2qmwiawxp-branpedias-projects-878fde53.vercel.app/",
+        "ver": "2",
+        "dv": "8c121b76…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "54.183.149.156"
+      }
+    },
+    {
       "t": 1798303604234,
       "ip": "114.79.1.71",
       "dev": "96097ebbc30eede01893a82028751a85",
@@ -10004,39 +10036,6 @@
         "cty": "ID",
         "city": "Jakarta",
         "xff": "114.79.1.71"
-      }
-    },
-    {
-      "t": 1798258235470,
-      "ip": "3.230.135.148",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/donghua2",
-      "ua": "subs-check",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": true,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (kunci API)",
-        "sfm": "cors",
-        "org": "https://komik2-ten.vercel.app",
-        "ref": "https://komik2-ten.vercel.app/",
-        "ver": "3",
-        "ses": "my3xlfh5.649…(58)",
-        "sesExp": 1798260035225,
-        "akey": "B9ndSR…(44)",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "3.230.135.148"
       }
     }
   ],
