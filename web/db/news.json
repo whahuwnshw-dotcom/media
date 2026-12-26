@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd12d0a5a6",
+      "type": "anime",
+      "title": "Anime baru: Imouto sae Ireba Ii.",
+      "body": "Imouto sae Ireba Ii. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/imouto-sae-ireba-sub-indo",
+      "ts": 1798284938952,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2U1N2ViMDk1N2NlZTE3MmJhMDAzYjQuanBn&s=2I-20rOYKZv8tn2QVdylbt8_WMjIjO95",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f83dfb88f",
       "type": "anime",
       "title": "Anime baru: Happy Sugar Life",
@@ -5125,16 +5135,6 @@
       "href": "/anime-indo/n/toumei-otoko-to-ningen-onna-sonouchi-fuufu-ni-naru-futari-sub-indo",
       "ts": 1798141240336,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDY0OWZkZjBiZjRjYzk0N2I4MDE5MGUud2VicA&s=Wv0b5YwFq9NwImW9i68HIQNhmVEDoEss",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cd7346ffee",
-      "type": "anime",
-      "title": "Anime baru: Watashi no Shiawase na Kekkon",
-      "body": "Watashi no Shiawase na Kekkon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/watashi-no-shiawase-na-kekkon-sub-indo",
-      "ts": 1798141237540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2VmOTY0MWIyNmEwN2Q5N2I5ZTU2ZDUucG5n&s=Cp87GSzvpX4vo8ZMAW4-C_iunKgSMegn",
       "tag": "Anime baru"
     }
   ],
