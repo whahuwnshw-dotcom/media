@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "039438aab1",
+      "type": "donghua",
+      "title": "Donghua baru: Huowang",
+      "body": "Huowang Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3665",
+      "ts": 1798311340777,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "53a53a530d",
       "type": "anime",
       "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
@@ -5137,16 +5148,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 14"
-    },
-    {
-      "id": "4164840872",
-      "type": "anime",
-      "title": "Anime baru: Honghuang Ling Zun",
-      "body": "Honghuang Ling Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/honghuang-ling-zun-ona-sub-indo",
-      "ts": 1798165847899,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWY2Yjk2NDMzZmEzMjBlNWZmNThhZTUud2VicA&s=ZmbkXhTB2UN1ChjF4GkEDAUHaNp7My9B",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
