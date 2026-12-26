@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fc63803357",
+      "type": "anime",
+      "title": "Anime baru: Jing Cui Xian Zun",
+      "body": "Jing Cui Xian Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jing-cui-xian-zun-ona-sub-indo",
+      "ts": 1798321243083,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2IyODQyZmYzZjVlMmFjNGQ1OGNjNzcud2VicA&s=gN07wEpLsh4U5H76cpvHVsySr8PUsKMF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a6441f4697",
       "type": "anime",
       "title": "Anime baru: Kai Feng Qitan: Zhege Baogong Bu Taixing",
@@ -5140,16 +5150,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 23"
-    },
-    {
-      "id": "552ec57b0f",
-      "type": "anime",
-      "title": "Anime baru: Papa to♥KISS IN THE DARK",
-      "body": "Papa to♥KISS IN THE DARK sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/papa-to-kiss-in-the-dark-ova-sub-indo",
-      "ts": 1798169138718,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjAwYjJlNzcwODExZjNkYjY4ZGNiYWQud2VicA&s=I5X7DdouYR6vmZ-AT42a1UEwUUWlcK0B",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
