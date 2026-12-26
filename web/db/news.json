@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f97452945",
+      "type": "anime",
+      "title": "Anime baru: Lupin III: PART 5",
+      "body": "Lupin III: PART 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lupin-iii-part-5-sub-indo",
+      "ts": 1798307139871,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmYyZjA0MDI3YmI2ZTExMjZjMGQ4NjkuanBn&s=rNatshjKNYUFGI5oh0PLyzGJmtLMysUh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca5da69d3e",
       "type": "anime",
       "title": "Anime baru: Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya",
@@ -5137,16 +5147,6 @@
       "href": "/anime-indo/n/xian-jian-qi-xia-zhuan-3-ona-sub-indo",
       "ts": 1798164643266,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmI5Zjg1MzUwMGEwMGJlN2JiMTk5NGMud2VicA&s=wjs8_XrV-ehaejt88mNFZ7isw7UBtR81",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b215c7a7f2",
-      "type": "anime",
-      "title": "Anime baru: SHAMAN KING: FLOWERS",
-      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
-      "ts": 1798164641518,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
       "tag": "Anime baru"
     }
   ],
