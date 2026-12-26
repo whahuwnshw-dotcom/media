@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4163297bda",
+      "type": "anime",
+      "title": "Anime baru: Cardfight!! Vanguard",
+      "body": "Cardfight!! Vanguard sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cardfight-vanguard-sub-indo",
+      "ts": 1798325139113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNjhlM2Q0MzZmYzNkYmFhYmVlNTljNGUud2VicA&s=WknDhaXNFag-EYBBM98PYALfY29Sqva2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a00966df94",
       "type": "anime",
       "title": "Anime baru: Baka to Test to Shoukanjuu Specials",
@@ -5130,16 +5140,6 @@
       "href": "/anime-indo/n/egao-no-taenai-shokuba-desu-sub-indo",
       "ts": 1798172142191,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODVkMWQxNWVmZDc0ODYzNTA2OTBjNWUucG5n&s=FdzYZGIMrFJuxmppwSBWsttco8Ec_4ae",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "038b693034",
-      "type": "anime",
-      "title": "Anime baru: Xiuluo Wushen 2",
-      "body": "Xiuluo Wushen 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiuluo-wushen-2-ona-sub-indo",
-      "ts": 1798172140347,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTIzNGEyOWIzZWY3OWU3ZDA1OTk0MDQud2VicA&s=JC_6l52AjGDLig1aUuTRZi8bFrwf0j5b",
       "tag": "Anime baru"
     }
   ],
