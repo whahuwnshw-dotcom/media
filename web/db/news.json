@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4b1ec7a3b2",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 58",
+      "body": "Mission: Mompossible Episode 58 Episode 58 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1798297844157,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 58"
+    },
+    {
       "id": "db805165cb",
       "type": "anime",
       "title": "Anime baru: BanG Dream! 5th Anniversary Animation: CiRCLE Thanks Party!",
@@ -5134,16 +5145,6 @@
       "href": "/anime-indo/n/cat-s-eye-2025-ona-sub-indo",
       "ts": 1798155338677,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2RmZjI2YWM0MmE5OGNhMTliZmMzNTIud2VicA&s=s9OoJiEMZYXphKvkEH6PWmR4nXOyTvbV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4b68ca08a6",
-      "type": "anime",
-      "title": "Anime baru: Welsh & Shedar",
-      "body": "Welsh & Shedar sudah tersedia, tonton sekarang!",
-      "href": "/anime/welsh-shedar-yqahut",
-      "ts": 1798155336939,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg5NS1PZng0RlNLRmE0Q1EuanBn",
       "tag": "Anime baru"
     }
   ],
