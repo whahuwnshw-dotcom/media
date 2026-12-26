@@ -1,6 +1,11 @@
 {
-  "balance": 16300,
+  "balance": 15700,
   "log": [
+    {
+      "at": 1798322232701,
+      "delta": -600,
+      "why": "Beli Emas"
+    },
     {
       "at": 1798304315586,
       "delta": -3000,
@@ -35,6 +40,7 @@
   "lastClaim": "2026-12-26",
   "owned": [
     "nm-pelangi",
-    "sb-sultan"
+    "sb-sultan",
+    "bd-emas"
   ]
 }
