@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1f6935ae96",
+      "type": "komik",
+      "title": "Komik baru: World Trigger",
+      "body": "World Trigger Chapter 265 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/world-trigger?src=komikstation",
+      "ts": 1798267841712,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/05/World-Trigger-191x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 265"
+    },
+    {
       "id": "3b1cf43322",
       "type": "komik",
       "title": "Komik baru: Zombie Prison",
@@ -5120,16 +5131,6 @@
       "href": "/anime-indo/n/gachiakuta-sub-indo",
       "ts": 1798136446084,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzQ3ZjMwNTAzZTUxZWNiMWQyNDM1OTUuanBn&s=YYyHlpf63So8DhI9MLURzbATCvc2kLaK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "040bf5a89e",
-      "type": "anime",
-      "title": "Anime baru: Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou ",
-      "body": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou wo Mezasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mikata-ga-yowasugite-hojo-mahou-ni-tesshiteita-kyuutei-mahoushi-tsuihou-sarete-saikyou-wo-mezashimasu-sub-indo",
-      "ts": 1798136444355,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzE3NTAzMDg2M2FiZjVkOTE3YWU2NzMuanBn&s=jCJhuQJ3JCo2-EhxGaKpOABrkea_xQKX",
       "tag": "Anime baru"
     }
   ],
