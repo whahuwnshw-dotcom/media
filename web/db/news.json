@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "cb8e19b8c9",
+      "type": "anime",
+      "title": "Anime baru: Shuiro no Kamen",
+      "body": "Shuiro no Kamen Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3019",
+      "ts": 1798304448940,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791641648931-qg876iim.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "80f0da4ee5",
       "type": "anime",
       "title": "Anime baru: Nodame Cantabile Finale",
@@ -5145,16 +5156,6 @@
       "href": "/anime-indo/n/sengoku-youko-sub-indo",
       "ts": 1798162839117,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "19ee97b9a5",
-      "type": "anime",
-      "title": "Anime baru: Tetsuryou! Meet with Tetsudou Musume",
-      "body": "Tetsuryou! Meet with Tetsudou Musume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tetsuryou-meet-with-tetsudou-musume-sub-indo",
-      "ts": 1798162837031,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTlhNWIyYjk2NmQ2NzkzMDYzOThlYzgud2VicA&s=PJpUS7QyN_vbEMw6cQwAN3SUz_Aafi82",
       "tag": "Anime baru"
     }
   ],
