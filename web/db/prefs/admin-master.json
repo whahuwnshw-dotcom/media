@@ -43,5 +43,17 @@
     "Super Power": 1,
     "Psychological": 1,
     "Thriller": 1
-  }
+  },
+  "PLAYLISTS": [
+    {
+      "n": "Animeku",
+      "items": [
+        {
+          "h": "/anime-indo/x/399",
+          "t": "5-toubun no Hanayome",
+          "c": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1772426005186-1uwm3t9t.jpg"
+        }
+      ]
+    }
+  ]
 }
