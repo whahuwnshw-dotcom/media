@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c152281d03",
+      "type": "anime",
+      "title": "Anime baru: Gin no Guardian",
+      "body": "Gin no Guardian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gin-no-guardian-ii-sub-indo",
+      "ts": 1798302941553,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=-Lsi-a2uodT51i2YB2Y5lPV8kHVraunw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e4d6dc3d77",
       "type": "anime",
       "title": "Anime baru: Gin no Guardian",
@@ -5144,16 +5154,6 @@
       "href": "/anime-indo/n/ganbare-douki-chan-special-sub-indo",
       "ts": 1798161640237,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTQyZjU2OGNkNWNlNTdiMzUxYzVjNDQud2VicA&s=w5m2bI75O4iuvbLrYO9XKo-jw7DUltlr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5c0cd528d6",
-      "type": "anime",
-      "title": "Anime baru: Warriors Brisk in Snow",
-      "body": "Warriors Brisk in Snow sudah tersedia, tonton sekarang!",
-      "href": "/anime/warriors-brisk-in-snow-zgdmxx",
-      "ts": 1798161638576,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
       "tag": "Anime baru"
     }
   ],
