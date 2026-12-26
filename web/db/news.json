@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "84dfd8d610",
+      "type": "anime",
+      "title": "Anime baru: Kyuujitsu no Warumono-san",
+      "body": "Kyuujitsu no Warumono-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyuujitsu-no-warumono-san-sub-indo",
+      "ts": 1798307143351,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZWIyOTYwM2YxNzMyY2ZiMjU2ODUxNWUuanBn&s=pxJiaN0g7Tn_wLHgz919p8_hG8Q2qQ4k",
+      "tag": "Anime baru"
+    },
+    {
       "id": "790ac13a64",
       "type": "anime",
       "title": "Anime baru: Lupin III: PART IV",
@@ -5137,17 +5147,6 @@
       "ts": 1798164937901,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTJhZTM0ZmM1ZTNkYTUwYWFmYjc0OWIud2VicA&s=eJfMrSbARI8vGaQtQ2a0QdHtHOK2FgNa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9b795657cd",
-      "type": "donghua",
-      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
-      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3237",
-      "ts": 1798164645408,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
