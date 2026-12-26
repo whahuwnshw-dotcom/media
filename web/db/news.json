@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3312245c7d",
+      "type": "anime",
+      "title": "Anime baru: The First Order 2",
+      "body": "The First Order 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-first-order-2-br4xyx",
+      "ts": 1798254941412,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI4My1wdmFPN2gxQ1l6cHIuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "46939e17de",
       "type": "donghua",
       "title": "Donghua baru: Beyond Time’s Gaze Episode 54 Subtitle Indonesia",
@@ -5112,16 +5122,6 @@
       "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
       "ts": 1798134935659,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75ff3d6d50",
-      "type": "anime",
-      "title": "Anime baru: SPY×FAMILY Season 3",
-      "body": "SPY×FAMILY Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/spy-x-family-season-3-sub-indo",
-      "ts": 1798134645217,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTI2ZDE3ODZjNTM1OTNmMGM1MzEwOGQuanBn&s=M6d16YvUqCnmTZBPryTbXhufTJNl619B",
       "tag": "Anime baru"
     }
   ],
