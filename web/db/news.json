@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "806400ca19",
+      "type": "anime",
+      "title": "Anime baru: Hakaima Sadamitsu",
+      "body": "Hakaima Sadamitsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakaima-sadamitsu-sub-indo",
+      "ts": 1798327242053,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTY2NmM3MmZiMjk5ZmZlNDFmZTYyYzYud2VicA&s=p-90w3j4rFMaqa1lNipNVBTiCdUUsVbe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eaa33d01f7",
       "type": "anime",
       "title": "Anime baru: Hanbun no Tsuki ga Noboru Sora",
@@ -5123,16 +5133,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798173840-3519-O8WNXP_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "5be56b2a68",
-      "type": "anime",
-      "title": "Anime baru: Vampire Dormitory",
-      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
-      "ts": 1798174535211,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
