@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e8ab6a14c8",
+      "type": "anime",
+      "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
+      "body": "BLADE RUNNER: BLACK LOTUS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/blade-runner-black-lotus-sub-indo",
+      "ts": 1798299645485,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzBkNGU5MmYzODM4ZjM3ZmU5ZTRjMTcuanBn&s=VPWDwteTGFxd_N9agQ55BN7bv00ua6oX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b6816cd227",
       "type": "anime",
       "title": "Baru tayang: Marronnier Oukoku no Shichinin no Kishi",
@@ -5139,16 +5149,6 @@
       "href": "/anime-indo/n/shinshaku-sengoku-eiyuu-densetsu-sanada-juu-yuushi-special-sub-indo",
       "ts": 1798157738220,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTM5YmE0ZDg0YjViYTkwYzAzOWU3NDgud2VicA&s=e86BS3MSvXSHM3W7Dv1oODsPiL-9_-78",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dccd616424",
-      "type": "anime",
-      "title": "Anime baru: Wushen Zhuzai",
-      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
-      "ts": 1798157440039,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
       "tag": "Anime baru"
     }
   ],
