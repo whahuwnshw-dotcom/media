@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "61f9370708",
+      "type": "anime",
+      "title": "Anime baru: The Vermilion Mask",
+      "body": "The Vermilion Mask sudah tersedia, tonton sekarang!",
+      "href": "/anime/the-vermilion-mask-5577y8",
+      "ts": 1798278337828,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "90daaef9b2",
       "type": "drama",
       "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
@@ -5125,17 +5135,6 @@
       "href": "/drama/detail/s3.movie-prahaar-the-untold-story-of-ujjwal-nikam-2026-webdl",
       "ts": 1798138852767,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796976152-8320-MV5BODc2MTM1YjgtZjIyOC00ZTA2LWJmMTUtOGJiMzQwNGUzMjZkXkEyXkFqcGc@._V1_QL75_UY562_CR360380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "51ea55e0cd",
-      "type": "drama",
-      "title": "Drama baru: Movie I Play Rocky (2026) WEBDL",
-      "body": "Movie I Play Rocky (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-i-play-rocky-2026-webdl",
-      "ts": 1798138850949,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797340731-5264-MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
