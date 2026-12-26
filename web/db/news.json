@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7262f113cb",
+      "type": "anime",
+      "title": "Baru tayang: Rakshasa Street 5",
+      "body": "Rakshasa Street 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6717",
+      "ts": 1798306838693,
+      "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL3Bvc3Rlci8xNzk4MzA2MjYxX2I1N2ZjYWNjMzkzZC5qcGc",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "65f7e64637",
       "type": "anime",
       "title": "Anime baru: Nodame Cantabile Finale",
@@ -5140,17 +5150,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 45"
-    },
-    {
-      "id": "c2c59b67f8",
-      "type": "drama",
-      "title": "Drama baru: Baru bebas penjara, harta milyaran",
-      "body": "Baru bebas penjara, harta milyaran Episode 54 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7714786241425970184",
-      "ts": 1798164336822,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/61c8050927db402389d58153a0092441~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a43c101e&x-expires=1798250400&x-signature=LF5Olefkh7%2BodoprNcDWWqAOMos%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 54"
     }
   ],
   "seen": {
