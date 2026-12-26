@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4d477d0b1d",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 58",
+      "body": "Mission: Mompossible Episode 58 Episode 58 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1798298442143,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 58"
+    },
+    {
       "id": "e1e755f31f",
       "type": "anime",
       "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
@@ -5138,16 +5149,6 @@
       "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
       "ts": 1798156238371,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b2bcb5e1e9",
-      "type": "anime",
-      "title": "Anime baru: Sengoku Youko",
-      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-youko-sub-indo",
-      "ts": 1798156236588,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
       "tag": "Anime baru"
     }
   ],
