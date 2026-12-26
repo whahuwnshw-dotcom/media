@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9e5e2463c2",
+      "type": "komik",
+      "title": "Komik baru: Yua-san wa (Kakko) Kawaii",
+      "body": "Yua-san wa (Kakko) Kawaii Chapter 1 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/yua-san-wa-kakko-kawaii?src=komikstation",
+      "ts": 1798296044597,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/04/Yua-san-wa-Kakko-Kawaii-240x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 1"
+    },
+    {
       "id": "0fa0d55440",
       "type": "anime",
       "title": "Anime baru: 2.43: Seiin Koukou Danshi Volley-bu",
@@ -5130,16 +5141,6 @@
       "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
       "ts": 1798154141591,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "45b6d04401",
-      "type": "anime",
-      "title": "Anime baru: Wushen Zhuzai",
-      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
-      "ts": 1798154138000,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
       "tag": "Anime baru"
     }
   ],
