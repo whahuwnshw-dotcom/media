@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0cff6cd48d",
+      "type": "anime",
+      "title": "Anime baru: Migi to Dali",
+      "body": "Migi to Dali sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/migi-to-dali-sub-indo",
+      "ts": 1798315841953,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjNiMGI4MGRiMGRiYzVkNzc5OWUxMDMuanBn&s=eIjL428F7nyjjA9YF4aeQ_zqGqMtS1pP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ee2dc11638",
       "type": "anime",
       "title": "Anime baru: MM!",
@@ -5141,16 +5151,6 @@
       "href": "/anime-indo/n/xian-jian-qi-xia-zhuan-3-ona-sub-indo",
       "ts": 1798167648360,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYmI5Zjg1MzUwMGEwMGJlN2JiMTk5NGMud2VicA&s=wjs8_XrV-ehaejt88mNFZ7isw7UBtR81",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dc30a5da9b",
-      "type": "anime",
-      "title": "Anime baru: Xiao Bing Chuanqi",
-      "body": "Xiao Bing Chuanqi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiao-bing-chuanqi-ona-sub-indo",
-      "ts": 1798167646615,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDk2MzQyZTFjMmJlOTdlODRmYWNkNzQud2VicA&s=K5Sulx6jqCwGYzYwzd5L_4NgK31MFI_N",
       "tag": "Anime baru"
     }
   ],
