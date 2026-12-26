@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e3ddadb399",
+      "type": "anime",
+      "title": "Anime baru: Saihate no Paladin",
+      "body": "Saihate no Paladin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saihate-no-paladin-sub-indo",
+      "ts": 1798325441723,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmMxNmMxMjM0NGRhYjNmNDU3Zjg4MzYuanBn&s=q5DMpI-ztcCA_yEtawxF_FWFUShH5gxA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2d75f8ca9c",
       "type": "anime",
       "title": "Anime baru: Golden Kamuy 4th Season",
@@ -5130,16 +5140,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 14"
-    },
-    {
-      "id": "0ae41f0dd4",
-      "type": "anime",
-      "title": "Anime baru: Shiawase no Katachi",
-      "body": "Shiawase no Katachi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shiawase-no-katachi-ova-sub-indo",
-      "ts": 1798172737010,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMDIxYmNhYzQ2MGUzZjE2YjhlNmRhYjkud2VicA&s=qryn-FqEfU2VAyjoh-dTuM2jHldiho8Y",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
