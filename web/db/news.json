@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6cf922e886",
+      "type": "anime",
+      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
+      "ts": 1798286139821,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0e90a7a31e",
       "type": "anime",
       "title": "Anime baru: Tank Chair",
@@ -5124,17 +5134,6 @@
       "ts": 1798142743231,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjMxYWNmZGUwOGEzMDQ4ZjZjOTUwZDIud2VicA&s=bYZHw_406m--lEmFFQl13QWhmt5LqcIi",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7b9f9d6b4d",
-      "type": "anime",
-      "title": "Baru tayang: Koori no jouheki season 2",
-      "body": "Koori no jouheki season 2 Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2522",
-      "ts": 1798142450385,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1783187767585-igq27p8q.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
