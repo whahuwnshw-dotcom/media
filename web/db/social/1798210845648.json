@@ -18,7 +18,9 @@
   },
   "friends": [],
   "incoming": [],
-  "outgoing": [],
+  "outgoing": [
+    "admin-master"
+  ],
   "likedBy": [],
   "followers": [],
   "following": [
