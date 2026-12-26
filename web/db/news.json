@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b6816cd227",
+      "type": "anime",
+      "title": "Baru tayang: Marronnier Oukoku no Shichinin no Kishi",
+      "body": "Marronnier Oukoku no Shichinin no Kishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6627",
+      "ts": 1798299643636,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjBlZDQ0NWI0ZTVhNzEwYzA1YWZjN2YxYzk3OWQwM2IuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3eaa5c74d1",
       "type": "anime",
       "title": "Baru tayang: Black Clover 2nd Season",
@@ -5139,16 +5149,6 @@
       "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
       "ts": 1798157440039,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9d4e76f371",
-      "type": "anime",
-      "title": "Anime baru: What's Michael?",
-      "body": "What's Michael? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/what-s-michael-ova-sub-indo",
-      "ts": 1798157134938,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmNhZmM4ZTVkOWM4OGU5MDU3ODQ5YmUud2VicA&s=pUuogF_xQcuEJZCTrKs8Rf-RD1KSKPP3",
       "tag": "Anime baru"
     }
   ],
