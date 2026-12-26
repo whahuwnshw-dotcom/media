@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df26670914",
+      "type": "anime",
+      "title": "Anime baru: Arakawa Under the Bridge",
+      "body": "Arakawa Under the Bridge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
+      "ts": 1798300248743,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=IRU6xMPngIPFxGHOuzSTJk5zBUKGnOg5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a1c0c8ec41",
       "type": "anime",
       "title": "Anime baru: DOG SIGNAL",
@@ -5139,16 +5149,6 @@
       "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/sengoku-youko-sub-indo",
       "ts": 1798158336008,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c0e3a73dc0",
-      "type": "anime",
-      "title": "Anime baru: Sengoku Youko",
-      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-youko-sub-indo",
-      "ts": 1798158047923,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
       "tag": "Anime baru"
     }
