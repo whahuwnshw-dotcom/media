@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c1fbe1ddf",
+      "type": "anime",
+      "title": "Anime baru: Di Yi Xulie",
+      "body": "Di Yi Xulie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6713",
+      "ts": 1798303538420,
+      "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL2NvdmVyLzE3OTgzMDMwOTNfZmY0ZDIwMjAzN2Y2LmpwZw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ae39c3dfb",
       "type": "anime",
       "title": "Anime baru: Marronnier Oukoku no Shichinin no Kishi",
@@ -5145,16 +5155,6 @@
       "href": "/anime-indo/n/sengoku-youko-sub-indo",
       "ts": 1798162242414,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2bd733bedc",
-      "type": "anime",
-      "title": "Anime baru: Xian Di Guilai",
-      "body": "Xian Di Guilai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-di-guilai-ona-sub-indo",
-      "ts": 1798161937602,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWEyNTYxNzE3ZWEyM2ViMmJmMWY2YjIud2VicA&s=EU54ak9qrUpi_gBdelQtjeY68Id-YTms",
       "tag": "Anime baru"
     }
   ],
