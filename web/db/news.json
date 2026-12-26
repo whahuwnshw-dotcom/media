@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76b565e478",
+      "type": "anime",
+      "title": "Anime baru: A Good Day to Ascend",
+      "body": "A Good Day to Ascend sudah tersedia, tonton sekarang!",
+      "href": "/anime/a-good-day-to-ascend-2449xn",
+      "ts": 1798248335612,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDI2MC1tMmZnNU93ZHV3U3QuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d246192c8",
       "type": "anime",
       "title": "Anime baru: RILAKKUMA",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/wandance-sub-indo",
       "ts": 1798134342284,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDZiMTYxMTkzNjIxZjEzMGRlOTExYWEuanBn&s=Xz8GeD_v6lnKUG_A1CZegvYRRFbyYmcQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a474c2b246",
-      "type": "anime",
-      "title": "Anime baru: Uchuu Densetsu Ulysses 31",
-      "body": "Uchuu Densetsu Ulysses 31 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uchuu-densetsu-ulysses-31-sub-indo",
-      "ts": 1798134340462,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjgzMTJmM2YxNDUxODM4OGM5OTFmYzYud2VicA&s=hf-A5V29ufr_vXX6lf5oAGjnvwilsnhH",
       "tag": "Anime baru"
     }
   ],
