@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9c856e3a12",
+      "type": "anime",
+      "title": "Anime baru: Mahou Shoujo Site",
+      "body": "Mahou Shoujo Site sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahou-shoujo-site-sub-indo",
+      "ts": 1798291847144,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzg2ZjllNDYyNWJhZThlMDNkZmJiMGIucG5n&s=O3cMigw212yisu5v08ZC0X8zp0UWI3uj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a918900db7",
       "type": "anime",
       "title": "Anime baru: Mahou Shoujo Site",
@@ -5129,16 +5139,6 @@
       "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
       "ts": 1798152045436,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "163f6eda73",
-      "type": "anime",
-      "title": "Anime baru: Onee-chan Gokko",
-      "body": "Onee-chan Gokko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/onee-chan-gokko-ona-sub-indo",
-      "ts": 1798152043753,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGQ0ODFlYjE2OTA2OTA3MmQwZDA1NWUud2VicA&s=KUW2Da7BwkY7563QRK8AIhYzXzbMbtb_",
       "tag": "Anime baru"
     }
   ],
