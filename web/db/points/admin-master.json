@@ -1,6 +1,11 @@
 {
-  "balance": 19300,
+  "balance": 16300,
   "log": [
+    {
+      "at": 1798304315586,
+      "delta": -3000,
+      "why": "Beli Sultan"
+    },
     {
       "at": 1798303980897,
       "delta": -800,
@@ -29,6 +34,7 @@
   ],
   "lastClaim": "2026-12-26",
   "owned": [
-    "nm-pelangi"
+    "nm-pelangi",
+    "sb-sultan"
   ]
 }
