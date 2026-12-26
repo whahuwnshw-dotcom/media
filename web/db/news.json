@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2b0026652",
+      "type": "anime",
+      "title": "Anime baru: Dog Days'': Limone Resort Tenbou Onsen!",
+      "body": "Dog Days'': Limone Resort Tenbou Onsen! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dog-days-limone-resort-tenbou-onsen-ova-sub-indo",
+      "ts": 1798325737279,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzkxZWQzOTdmNjg4Y2FhMWQ4MzdmMDQud2VicA&s=OsnCUHP-k9xJOxhHfL7yW_FbCnYB7DYB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a102aa4a82",
       "type": "anime",
       "title": "Anime baru: Golden Kamuy 4th Season",
@@ -5129,16 +5139,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 15"
-    },
-    {
-      "id": "3e9bffb77d",
-      "type": "anime",
-      "title": "Anime baru: SHAMAN KING: FLOWERS",
-      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
-      "ts": 1798173042371,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
