@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65f7e64637",
+      "type": "anime",
+      "title": "Anime baru: Nodame Cantabile Finale",
+      "body": "Nodame Cantabile Finale sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nodame-cantabile-finale-sub-indo",
+      "ts": 1798306540597,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjJjNDk0YTUzYzQ1MDhlNGE3M2MyNDguanBn&s=8Q1en1ICdbs4AnKpBoxw2UJAN-N7trxW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0ef1911e85",
       "type": "anime",
       "title": "Anime baru: Nodame Cantabile: Paris-hen",
@@ -5141,16 +5151,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/61c8050927db402389d58153a0092441~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a43c101e&x-expires=1798250400&x-signature=LF5Olefkh7%2BodoprNcDWWqAOMos%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 54"
-    },
-    {
-      "id": "be8bc99407",
-      "type": "anime",
-      "title": "Anime baru: Gu Wei Nan Ting",
-      "body": "Gu Wei Nan Ting sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gu-wei-nan-ting-ona-sub-indo",
-      "ts": 1798164335109,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOWMxYjM2NjM3ZmZiNThkOTA5NTBiZWIud2VicA&s=zVVOhTcSPgEtH9lQ-WDAUupngabWU___",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
