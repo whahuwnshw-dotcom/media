@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e938cbf89",
+      "type": "anime",
+      "title": "Anime baru: Xiang Chong Nai Xiong",
+      "body": "Xiang Chong Nai Xiong sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
+      "ts": 1798328738634,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "68c3d77c39",
       "type": "anime",
       "title": "Anime baru: Kamisama Dolls Specials",
@@ -5120,17 +5130,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 11"
-    },
-    {
-      "id": "03b5a229a1",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 7 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798176939640,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 7"
     }
   ],
   "seen": {
