@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a073a0961f",
+      "type": "komik",
+      "title": "Komik baru: The Young Werther’s Fraudulent Marriage",
+      "body": "The Young Werther’s Fraudulent Marriage Chapter 6 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-young-werthers-fraudulent-marriage?src=komikstation",
+      "ts": 1798296046303,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/04/The-Young-Werthers-Fraudulent-Marriage-210x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 6"
+    },
+    {
       "id": "9e5e2463c2",
       "type": "komik",
       "title": "Komik baru: Yua-san wa (Kakko) Kawaii",
@@ -5131,16 +5142,6 @@
       "href": "/anime-indo/n/temple-specials-special-sub-indo",
       "ts": 1798154143226,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MjYxNjgwMDA4ZWQzN2U2NzM3ZmUyMjkud2VicA&s=7YfrxHiMGG51Ih1zrIHN20X79YOrzR6e",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "837467206b",
-      "type": "anime",
-      "title": "Anime baru: Kami wa Game ni Ueteiru.",
-      "body": "Kami wa Game ni Ueteiru. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
-      "ts": 1798154141591,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
       "tag": "Anime baru"
     }
   ],
