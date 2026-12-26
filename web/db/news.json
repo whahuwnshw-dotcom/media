@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "90daaef9b2",
+      "type": "drama",
+      "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
+      "body": "Diklaim tunangan mafia kakak perempuannya Episode 57 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719319479338996744",
+      "ts": 1798277139470,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=cfa234e5&x-expires=1798362000&x-signature=lHIyaQ3UJiTsShLNQVPAdlQOmEE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 57"
+    },
+    {
       "id": "c781975d11",
       "type": "anime",
       "title": "Anime baru: Isekai Meikyuu de Harem wo",
@@ -5127,16 +5138,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797340731-5264-MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "95f9e62e9e",
-      "type": "anime",
-      "title": "Anime baru: Yume Senshi Wingman",
-      "body": "Yume Senshi Wingman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yume-senshi-wingman-sub-indo",
-      "ts": 1798138849183,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjc3YmVjNWJhZjg2MzcxNjFhM2M1NTcud2VicA&s=pgHT5VguLBV1YU3rv7jSjrX9icfUjDI6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
