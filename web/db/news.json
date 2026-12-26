@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c50cdbabc1",
+      "type": "anime",
+      "title": "Anime baru: Dog Days'",
+      "body": "Dog Days' sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dog-days-season-2-sub-indo",
+      "ts": 1798296053336,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzQ3ZWYxY2VlMTBhMGNhMTVlZDM3YWIucG5n&s=hdVhsJEsxUShi9hZ4HkDCrDY3iMfEEfA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "004e71ce8c",
       "type": "anime",
       "title": "Anime baru: Dog Days''",
@@ -5133,16 +5143,6 @@
       "href": "/anime-indo/n/wushen-zhuzai-ona-sub-indo",
       "ts": 1798154738405,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYmRjNjEwMDYxZDRlYmY0N2U4N2JkZDQud2VicA&s=KPtmnafe1i2qqtYi8T8D9Y_vnyB4cNeJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "760d80894c",
-      "type": "anime",
-      "title": "Anime baru: Kono Subarashii Sekai ni Bakuen wo!",
-      "body": "Kono Subarashii Sekai ni Bakuen wo! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-subarashii-sekai-ni-bakuen-wo-sub-indo",
-      "ts": 1798154736600,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjA0MzcxNGRmNzUwODEzMzVlN2NlOWIuanBn&s=5_P2edtcxdIfIng-RzXbDBhlYDma7a0R",
       "tag": "Anime baru"
     }
   ],
