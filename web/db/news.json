@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "046c2e680a",
+      "type": "anime",
+      "title": "Baru tayang: Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore ",
+      "body": "Kashita Maryoku wa \"Ribobarai\" de Kyousei Choushuu ~Youzumi to Party Tsuihousareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.~ Episode 12 sudah ters",
+      "href": "/anime-indo/x/2950",
+      "ts": 1798322455696,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "ab2a0404a8",
       "type": "anime",
       "title": "Anime baru: Oshiete! Galko-chan: Natsuyasumitte Hontou Desu ka?",
@@ -5135,16 +5146,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 6"
-    },
-    {
-      "id": "4bfed5847f",
-      "type": "anime",
-      "title": "Anime baru: Youkai Ningen Bem: Part II",
-      "body": "Youkai Ningen Bem: Part II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youkai-ningen-bem-part-ii-ova-sub-indo",
-      "ts": 1798170936441,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YmY0ZTBmMTM0ZmQxZmZiMzM0NTEzY2Qud2VicA&s=tYBuJqweaAMWztmd9vnYdGi446MGzWiT",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
