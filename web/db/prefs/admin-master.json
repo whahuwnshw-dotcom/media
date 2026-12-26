@@ -26,18 +26,20 @@
     "Romance": 21,
     "Historical": 15,
     "Fantasy": 7,
-    "Action": 6,
-    "School": 5,
+    "Action": 7,
+    "School": 6,
     "Slice Of Life": 4,
     "Adventure": 4,
+    "Shounen": 4,
     "Adult Cast": 3,
-    "Shounen": 3,
     "Comedy": 3,
+    "Drama": 2,
+    "Sequel": 2,
     "Iyashikei": 1,
     "Demons": 1,
     "Magic": 1,
     "Super Power": 1,
-    "Drama": 1,
-    "Sequel": 1
+    "Supernatural": 1,
+    "Time Travel": 1
   }
 }
