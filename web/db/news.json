@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "95ec19e7cf",
+      "type": "anime",
+      "title": "Anime baru: Bouken! Iczer 3",
+      "body": "Bouken! Iczer 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bouken-iczer-3-ova-sub-indo",
+      "ts": 1798325143917,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2FhNjNiNmFkYjk5NmIzMmIwNDBhNWMud2VicA&s=nTYIMQbkJiWCV4GEhX9_id16HTrnVaYU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "45b94d92ca",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5131,16 +5141,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "88f04ed4f6",
-      "type": "anime",
-      "title": "Anime baru: SHAMAN KING: FLOWERS",
-      "body": "SHAMAN KING: FLOWERS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
-      "ts": 1798172438229,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
