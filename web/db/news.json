@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a8f56d5cc",
+      "type": "anime",
+      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute!",
+      "body": "Kage no Jitsuryokusha ni Naritakute! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-sub-indo",
+      "ts": 1798323646731,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTAxNzhhYTExNTBlM2VkN2UzNTlhZjEuanBn&s=b6ATM0C8LpRX23ZdaaGvvISHLYIbkjz0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0c1fa8f2c0",
       "type": "anime",
       "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute! 2nd season",
@@ -5132,17 +5142,6 @@
       "ts": 1798171840100,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
       "tag": "Anime baru"
-    },
-    {
-      "id": "929c55a905",
-      "type": "donghua",
-      "title": "Donghua baru: Supreme God Emperor Episode 669 Subtitle Indonesia",
-      "body": "Supreme God Emperor Episode 669 Subtitle Indonesia Episode 669 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/supreme-god-emperor-episode-669-subtitle-indonesia",
-      "ts": 1798171838414,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 669"
     }
   ],
   "seen": {
