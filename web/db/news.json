@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd4daba592",
+      "type": "anime",
+      "title": "Anime baru: Loups=Garous Picture Drama",
+      "body": "Loups=Garous Picture Drama sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/loups-garous-picture-drama-special-sub-indo",
+      "ts": 1798322734800,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzg2ZWY1NWY0ZGQ3OTJlM2ZjNDkzOTkud2VicA&s=Kb310NLyavaCqSOG26Giqk-CBpZ2DPln",
+      "tag": "Anime baru"
+    },
+    {
       "id": "de6c46c427",
       "type": "anime",
       "title": "Baru tayang: Seitokai ni mo Ana wa Aru!",
@@ -5135,17 +5145,6 @@
       "ts": 1798171248478,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDIxMS1MTUJ5cW4xU1B5Z2IucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ae8209d08e",
-      "type": "donghua",
-      "title": "Donghua baru: Against the Sky Supreme Episode 578 Subtitle Indonesia",
-      "body": "Against the Sky Supreme Episode 578 Subtitle Indonesia Episode 578 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/against-the-sky-supreme-episode-578-subtitle-indonesia",
-      "ts": 1798171246801,
-      "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
-      "tag": "Donghua",
-      "ep": "Episode 578"
     }
   ],
   "seen": {
