@@ -25,11 +25,11 @@
   "TASTE": {
     "Romance": 20,
     "Historical": 15,
-    "Action": 5,
-    "Fantasy": 5,
+    "Action": 6,
+    "Fantasy": 6,
+    "School": 5,
     "Slice Of Life": 4,
     "Adventure": 4,
-    "School": 4,
     "Adult Cast": 3,
     "Shounen": 3,
     "Comedy": 3,
@@ -37,6 +37,7 @@
     "Demons": 1,
     "Magic": 1,
     "Super Power": 1,
-    "Drama": 1
+    "Drama": 1,
+    "Sequel": 1
   }
 }
