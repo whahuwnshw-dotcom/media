@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6496ac32e",
+      "type": "anime",
+      "title": "Anime baru: Toaru Anbu no Item",
+      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
+      "ts": 1798289739506,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "263e8f639d",
       "type": "anime",
       "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5124,16 +5134,6 @@
       "href": "/anime-indo/n/kami-wa-game-ni-ueteiru-sub-indo",
       "ts": 1798149937062,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOGUwNzk1YjAyYzU4OWIwMjk1M2I0NDkuanBn&s=i-yVhnlN71hvli5mK0WNi7j3NmGfLjhU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5253b695f3",
-      "type": "anime",
-      "title": "Anime baru: San Xian Lun Hui",
-      "body": "San Xian Lun Hui sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/san-xian-lun-hui-ona-sub-indo",
-      "ts": 1798149935386,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzU2Y2Y3YjJhNTU1NWUyOTE1M2VhYTEud2VicA&s=mKfWPAh9GYW1WIi-WO8fTB8BnIAYZNhd",
       "tag": "Anime baru"
     }
   ],
