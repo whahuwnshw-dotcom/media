@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "80f0da4ee5",
+      "type": "anime",
+      "title": "Anime baru: Nodame Cantabile Finale",
+      "body": "Nodame Cantabile Finale sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nodame-cantabile-finale-sub-indo",
+      "ts": 1798304447252,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjJjNDk0YTUzYzQ1MDhlNGE3M2MyNDguanBn&s=8Q1en1ICdbs4AnKpBoxw2UJAN-N7trxW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c3bc03b181",
       "type": "anime",
       "title": "Anime baru: Nodame Cantabile",
@@ -5145,16 +5155,6 @@
       "href": "/anime-indo/n/tetsuryou-meet-with-tetsudou-musume-sub-indo",
       "ts": 1798162837031,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTlhNWIyYjk2NmQ2NzkzMDYzOThlYzgud2VicA&s=PJpUS7QyN_vbEMw6cQwAN3SUz_Aafi82",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2c95689f58",
-      "type": "anime",
-      "title": "Anime baru: Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
-      "body": "Omae wa Mada Gunma wo Shiranai: Reiwa-ban sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/omae-wa-mada-gunma-wo-shiranai-reiwa-ban-sub-indo",
-      "ts": 1798162538507,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTY5NGYyMTZlOWJkZDdlZDUzODMyYzUud2VicA&s=LHKEa7_Urvui2lPkb6NyCfXz0kmoIsKJ",
       "tag": "Anime baru"
     }
   ],
