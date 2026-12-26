@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798297244622,
+      "ip": "34.229.182.153",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfm": "cors",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "my4ktj60.cff…(58)",
+        "sesExp": 1798299044424,
+        "akey": "B9ndSR…(44)",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "34.229.182.153"
+      }
+    },
+    {
       "t": 1798296934061,
       "ip": "34.229.182.153",
       "dev": "",
@@ -10019,31 +10052,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "54.82.247.160"
-      }
-    },
-    {
-      "t": 1798251149459,
-      "ip": "34.205.37.227",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "34.205.37.227"
       }
     }
   ],
