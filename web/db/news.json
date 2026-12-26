@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e01413cb62",
+      "type": "anime",
+      "title": "Anime baru: Even the Student Council Has Its Holes!",
+      "body": "Even the Student Council Has Its Holes! sudah tersedia, tonton sekarang!",
+      "href": "/anime/even-the-student-council-has-its-holes-6ayeba",
+      "ts": 1798305039055,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5MTY1Ni14Rkh0eE04U1VUZFUucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10042779ff",
       "type": "anime",
       "title": "Anime baru: PSYREN",
@@ -5150,16 +5160,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "449c70ad89",
-      "type": "anime",
-      "title": "Anime baru: Sengoku Youko",
-      "body": "Sengoku Youko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-youko-sub-indo",
-      "ts": 1798163142565,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc2YWU4MDZkMmJiYzVjMzBmZjJmYjEuanBn&s=CpXzT_3k970EoTnMyB4EnkdY0P83Cu_x",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
