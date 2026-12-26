@@ -1,6 +1,11 @@
 {
-  "balance": 20100,
+  "balance": 19300,
   "log": [
+    {
+      "at": 1798303980897,
+      "delta": -800,
+      "why": "Beli Pelangi"
+    },
     {
       "at": 1798303919194,
       "delta": 10000,
@@ -22,5 +27,8 @@
       "why": "Klaim harian"
     }
   ],
-  "lastClaim": "2026-12-26"
+  "lastClaim": "2026-12-26",
+  "owned": [
+    "nm-pelangi"
+  ]
 }
