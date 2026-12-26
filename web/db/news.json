@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b2046e723",
+      "type": "anime",
+      "title": "Anime baru: Shuiro no Kamen",
+      "body": "Shuiro no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shuiro-no-kamen-sub-indo",
+      "ts": 1798281638293,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODc3NGQxODE1MGIxZmMxMTY1YzdmM2Mud2VicA&s=7SjOJAtmG24Dz5xzlbmu5I_mRNxDFEiO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cfce8a6370",
       "type": "anime",
       "title": "Baru tayang: Shuiro no Kamen",
@@ -5125,17 +5135,6 @@
       "ts": 1798139135716,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNGM0M2U2NTg0OTgyNjY1OGQwZDY4NWMud2VicA&s=Fh8vI8Pr7soWcKWS0SZJ_4EQN8OkMh73",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9f037a8898",
-      "type": "drama",
-      "title": "Drama baru: Movie Asoka (2001) BluRay",
-      "body": "Movie Asoka (2001) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-asoka-2001-bluray",
-      "ts": 1798138854711,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796568492-9499-MV5BY2Y1ZTc1NjAtNDkyYy00ODQ0LThkZTUtZTc4Nzc2ZjBlZDA1XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
