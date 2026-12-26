@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c2ee0dd7aa",
+      "type": "anime",
+      "title": "Anime baru: Ghost Meets Gal!",
+      "body": "Ghost Meets Gal! sudah tersedia, tonton sekarang!",
+      "href": "/anime/ghost-meets-gal-edqybj",
+      "ts": 1798243247651,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDcwMy1pWG9hVkg2VWtpWmQucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "89bee2c6bf",
       "type": "anime",
       "title": "Anime baru: Hotaru no Yomeiri",
@@ -5110,16 +5120,6 @@
       "href": "/anime-indo/n/yong-sheng-5-ona-sub-indo",
       "ts": 1798134338355,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODU2YmEwM2Y0YzI5MjRmNmNmODQ5Yjkud2VicA&s=NN9BtDBcubJRH8mVEDSat2fn7Bd9W9d2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9d0fa2658e",
-      "type": "anime",
-      "title": "Anime baru: STAR DRIVER: Kagayaki no Takuto",
-      "body": "STAR DRIVER: Kagayaki no Takuto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/star-driver-kagayaki-no-takuto-sub-indo",
-      "ts": 1798134038477,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OWU1OGY0M2I5MGE2ZTY0ZTRmYjBlMzEud2VicA&s=4pSsaBLrx-rGmvI7nDOf6AR1EJ-dnmVa",
       "tag": "Anime baru"
     }
   ],
