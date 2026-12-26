@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "f8274da043",
+      "type": "anime",
+      "title": "Anime baru: Rakshasa Street 5",
+      "body": "Rakshasa Street 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6717",
+      "ts": 1798306537155,
+      "tag": "Anime baru"
+    },
+    {
       "id": "8603ad1ec9",
       "type": "anime",
       "title": "Anime baru: HORROR COLLECTOR",
@@ -5143,17 +5152,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774921106534-fz6ci93c.webp",
       "tag": "Baru tayang",
       "ep": "Episode 288"
-    },
-    {
-      "id": "76149e5cde",
-      "type": "donghua",
-      "title": "Donghua baru: Shixiong A Shixiong: Zuizhong Ji",
-      "body": "Shixiong A Shixiong: Zuizhong Ji Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3237",
-      "ts": 1798164049870,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793614412180-zrcmdk1n.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
