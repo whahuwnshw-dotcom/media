@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d12a1c2258",
+      "type": "anime",
+      "title": "Anime baru: Tank Chair",
+      "body": "Tank Chair sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tank-chair-sub-indo",
+      "ts": 1798285240536,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5eaeeca62b",
       "type": "anime",
       "title": "Anime baru: Idaten Jump",
@@ -5125,16 +5135,6 @@
       "href": "/anime-indo/n/yoroi-shinden-samurai-troopers-sub-indo",
       "ts": 1798141837575,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjA3OTk1OWVjZDA3NWRhMDQyMGMzMTEud2VicA&s=xwYKBGdNQcPLDF4Q9aU3QE1CphEiMmIh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7e71b036f2",
-      "type": "anime",
-      "title": "Anime baru: OVA Azur Lane: Queen's Orders",
-      "body": "OVA Azur Lane: Queen's Orders sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/azur-lane-queens-orders-sub-indo",
-      "ts": 1798141541060,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzVmNjBmMTVjYThmYmExMzNkMTFjYTAucG5n&s=WJf75Ht12Z8w4rtB2BEhQvQZrawitL_y",
       "tag": "Anime baru"
     }
   ],
