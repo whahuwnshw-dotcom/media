@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3758aefdc2",
+      "type": "anime",
+      "title": "Baru tayang: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6494",
+      "ts": 1798389043997,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "f1ad18de33",
       "type": "anime",
       "title": "Anime baru: HOTEL INHUMANS Season 2",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-season-2-sub-indo",
       "ts": 1798321537909,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTQ5ZTIyOTQ5YTc5MDc3YjRhNmRlMTQuanBn&s=jKSLaDZWwErpUbuETNssZ6H2j1LDQkFS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ec9a6dfec4",
-      "type": "anime",
-      "title": "Anime baru: Jin Can Wangshi",
-      "body": "Jin Can Wangshi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jin-can-wangshi-ona-sub-indo",
-      "ts": 1798321244776,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mM2ZkZTMzNDhlMTU5MTY0YTMwY2MzNjMud2VicA&s=3BjK7mqpWRGu8z2H4s7Wv0BleOPF8_cP",
       "tag": "Anime baru"
     }
   ],
