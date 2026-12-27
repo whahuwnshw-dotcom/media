@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "81783552a7",
+      "type": "anime",
+      "title": "Anime baru: Umayuru: Full Gate!",
+      "body": "Umayuru: Full Gate! sudah tersedia, tonton sekarang!",
+      "href": "/anime/umayuru-full-gate-bupz4n",
+      "ts": 1798375537868,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNTgzNS1CMHNlU3c5M1Y1cU0ucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a405dd7b2b",
       "type": "anime",
       "title": "Anime baru: Shokugeki no Souma: San no Sara",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/shuiro-no-kamen-sub-indo",
       "ts": 1798289138259,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODc3NGQxODE1MGIxZmMxMTY1YzdmM2Mud2VicA&s=7SjOJAtmG24Dz5xzlbmu5I_mRNxDFEiO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fc7d15d137",
-      "type": "anime",
-      "title": "Anime baru: Tougen Anki: Nikko Kegon no Taki-hen",
-      "body": "Tougen Anki: Nikko Kegon no Taki-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tougen-anki-nikko-kegon-no-taki-hen-sub-indo",
-      "ts": 1798288841507,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjQ4NWIzNzc0ZDgwOGZlOTQwMGE2YjMuanBn&s=pcpbm2-1KrMKh-MEhghk-Z60ljPQT256",
       "tag": "Anime baru"
     }
   ],
