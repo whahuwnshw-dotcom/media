@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "25108e999f",
+      "type": "anime",
+      "title": "Anime baru: Silent Witch: Chinmoku no Majo no Kakushigoto - Sennyuu Kiroku",
+      "body": "Silent Witch: Chinmoku no Majo no Kakushigoto - Sennyuu Kiroku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/silent-witch-chinmoku-no-majo-no-kakushigoto-sennyuu-kiroku-sub-indo",
+      "ts": 1798379739463,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTM0MTNhZDNmNWQ3NDljZGJhYTExMzYud2VicA&s=wWp4hlqGOR2twylYNkHTwp04yuqXizdM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cef5c51d97",
       "type": "anime",
       "title": "Anime baru: VINLAND SAGA",
@@ -5054,17 +5064,6 @@
       "ts": 1798299042870,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjMyNjI2YmFiMjRhMjQ5Mjk2YjBhZWQucG5n&s=hjcdzpGmNzO7xgvGDaLjtULtBTDpFL-W",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4d477d0b1d",
-      "type": "drama",
-      "title": "Drama baru: Mission: Mompossible Episode 58",
-      "body": "Mission: Mompossible Episode 58 Episode 58 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mission-mompossible",
-      "ts": 1798298442143,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 58"
     }
   ],
   "seen": {
