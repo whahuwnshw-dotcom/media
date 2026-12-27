@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a0fc32c904",
+      "type": "anime",
+      "title": "Anime baru: Gundam vs Hello Kitty",
+      "body": "Gundam vs Hello Kitty sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-vs-hello-kitty-ona-sub-indo",
+      "ts": 1798377041039,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTBlNzc5YjgzZTBkMjIwMWU0NjkyMjMud2VicA&s=bCi3OMfMJuXkfDEHM2zWtoyPjoWmqXVa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4a07ad75f3",
       "type": "anime",
       "title": "Anime baru: Kami nomi zo Shiru Sekai: Megami-hen",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/mahou-shoujo-tokushusen-asuka-sub-indo",
       "ts": 1798291848799,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODI5MjRmYmRmOThjNTIwN2Y2M2JiODMuanBn&s=oFUdUNMN_12AZhVf7dpKh9SwEkKaPtPg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9c856e3a12",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Site",
-      "body": "Mahou Shoujo Site sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-shoujo-site-sub-indo",
-      "ts": 1798291847144,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzg2ZjllNDYyNWJhZThlMDNkZmJiMGIucG5n&s=O3cMigw212yisu5v08ZC0X8zp0UWI3uj",
       "tag": "Anime baru"
     }
   ],
