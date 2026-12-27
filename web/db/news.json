@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d915060c71",
+      "type": "anime",
+      "title": "Anime baru: Hakumei to Mikochi",
+      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
+      "ts": 1798365339119,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ec9382359",
       "type": "anime",
       "title": "Anime baru: Machikado Mazoku",
@@ -5061,17 +5071,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 5"
-    },
-    {
-      "id": "6b576e3d0a",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 15",
-      "body": "True Love in Disguise Episode 15 Episode 15 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1798270838353,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 15"
     }
   ],
   "seen": {
