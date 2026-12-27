@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "849fd263f7",
+      "type": "anime",
+      "title": "Anime baru: Sakura Trick",
+      "body": "Sakura Trick sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sakura-trick-sub-indo",
+      "ts": 1798413935596,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWEyMzk0ODAyMjc2MDg4MjhkNTk1YzcucG5n&s=z0hPB2Hor33hqh3J37vNchwHyeKq0WSb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e12d3496b7",
       "type": "anime",
       "title": "Anime baru: Ta Bu Dang Nüzhu Hen Duonian",
@@ -5050,17 +5060,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "ca45f8f6a1",
-      "type": "donghua",
-      "title": "Donghua baru: Rakshasa Street S2",
-      "body": "Rakshasa Street S2 Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3747",
-      "ts": 1798346444474,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
