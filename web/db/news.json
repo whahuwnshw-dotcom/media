@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3fdfe6a020",
+      "type": "anime",
+      "title": "Anime baru: Plunderer",
+      "body": "Plunderer sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/plunderer-sub-indo",
+      "ts": 1798409738859,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTcyZWMzZDIxNzc5ZmZhNWQ5M2E3OGYuanBn&s=IErJRT6Nkk809opDpQZYO5owJoM_5L7A",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9dbaa78179",
       "type": "anime",
       "title": "Anime baru: Xian Ni Movie: Shenlin Zhi Zhan",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/yichang-shengwu-jianwen-lu-ona-sub-indo",
       "ts": 1798343142265,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzc4YThmNGMwMjJmOGMxZjFhNjk4ZGIud2VicA&s=oaZErOI77t42R3TBw7zDcN6IIvA3tpcl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "120d2d8b60",
-      "type": "anime",
-      "title": "Anime baru: Deadman Wonderland",
-      "body": "Deadman Wonderland sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/deadman-wonderland-sub-indo",
-      "ts": 1798343140482,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNDdjN2RiNzI2MTg2MTE4YmMwODZjZmMucG5n&s=T9lcT9EXzT6iOvuemVpQioBqC91enz2P",
       "tag": "Anime baru"
     }
   ],
