@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8374796f2c",
+      "type": "anime",
+      "title": "Anime baru: Kitsutsuki Tantei Dokoro",
+      "body": "Kitsutsuki Tantei Dokoro sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kitsutsuki-tantei-dokoro-sub-indo",
+      "ts": 1798399849247,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWY1ZDI4YTRkYjc1ZjQ2NTZlZGIxMDguanBn&s=zSQ9EeZIAO9S_YoSAiZ1KhsX98XAiUTz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "82172afef2",
       "type": "anime",
       "title": "Anime baru: Koi wa Ameagari no You ni",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/chihayafuru-2-waga-miyo-ni-furu-nagame-shima-ni-ova-sub-indo",
       "ts": 1798332041342,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODZmMDEzNmZlMWU1NGNjZDVhNjUwM2Eud2VicA&s=JL_2DyGeofnJyPfKtdmO9dmnrhp1yBz9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e281dbde0f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798332038153,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
