@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "122e8832b8",
+      "type": "anime",
+      "title": "Anime baru: Ore Monogatari!!",
+      "body": "Ore Monogatari!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ore-monogatari-sub-indo",
+      "ts": 1798408239805,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTRkNDMyNDhiMGNlNTlmZjdjZmEyOTUucG5n&s=nN1F7krfleHlS8TcJy_k5n61WojQN5_z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f21e2c54fa",
       "type": "anime",
       "title": "Anime baru: Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798341037255,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ebdb0499bb",
-      "type": "anime",
-      "title": "Anime baru: Walkure Romanze",
-      "body": "Walkure Romanze sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/walkure-romanze-sub-indo-2",
-      "ts": 1798340788788,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODY5NzE1YjYxMDk3MzNkN2Y4ZjAyMjQuanBn&s=5RUb_009uTYVrAqL3DUAl9u8c4nwmnrm",
       "tag": "Anime baru"
     }
   ],
