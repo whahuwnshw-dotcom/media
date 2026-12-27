@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb0294551d",
+      "type": "anime",
+      "title": "Anime baru: K-ON!! S2",
+      "body": "K-ON!! S2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/k-on-s2-sub-indo",
+      "ts": 1798357838302,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU2NzY3OWZiZjE4MWFlMTA1Yjg4MmEucG5n&s=yQ1oQPp4XOY_AxAu1Lx_a_gf7nIei-0Y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "078aa47a77",
       "type": "anime",
       "title": "Anime baru: Karasu wa Aruji wo Erabanai",
@@ -5081,16 +5091,6 @@
       "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
       "ts": 1798219542033,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c3d19dbe61",
-      "type": "anime",
-      "title": "Anime baru: Akagami no Shirayuki-hime",
-      "body": "Akagami no Shirayuki-hime sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akagami-no-shirayuki-hime-sub-indo",
-      "ts": 1798218045428,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWFhNDkyYmZjNTc5ZGExZTQ0YjVlMjUuanBn&s=AloucPHIBo4CVSFkLwOBP1JD9vtt1IDG",
       "tag": "Anime baru"
     }
   ],
