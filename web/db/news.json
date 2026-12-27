@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf6a1d4562",
+      "type": "anime",
+      "title": "Anime baru: Yakusoku no Neverland 2",
+      "body": "Yakusoku no Neverland 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yakusoku-no-neverland-2-sub-indo",
+      "ts": 1798382743564,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTM4MjhiYTRmY2NiMDg2MjU3YTg2MjQuanBn&s=njcRmlRpVmFpPKGhHWfT1a_luHejijTS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "230c012141",
       "type": "anime",
       "title": "Anime baru: Yofukashi no Uta",
@@ -5050,17 +5060,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791641648931-qg876iim.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "2184ccc279",
-      "type": "anime",
-      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2822",
-      "ts": 1798304452329,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
