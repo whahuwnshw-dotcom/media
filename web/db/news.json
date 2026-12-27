@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1901f83af",
+      "type": "anime",
+      "title": "Anime baru: Renegade Immortal",
+      "body": "Renegade Immortal sudah tersedia, tonton sekarang!",
+      "href": "/anime/renegade-immortal-f7cdsg",
+      "ts": 1798381240050,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY1My0xd0hiQ1Z2QUJHT3IucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4df44aa5f2",
       "type": "anime",
       "title": "Baru tayang: Dragon Ball Super: Beerus",
@@ -5053,17 +5063,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "d366a1a946",
-      "type": "anime",
-      "title": "Anime baru: Black Clover Season 2",
-      "body": "Black Clover Season 2 Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2025",
-      "ts": 1798301135306,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/9/1776952793369-iiauhd2i.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
