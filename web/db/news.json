@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5e77a3c67e",
+      "type": "anime",
+      "title": "Anime baru: Shoujo☆Kageki Revue Starlight",
+      "body": "Shoujo☆Kageki Revue Starlight sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shoujokageki-revue-starlight-sub-indo",
+      "ts": 1798399845712,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2Q1ZDJlYmQwN2MxYTNiYmFmNzFmNDkucG5n&s=4WRAeZ1RDuKhabKFj2YJzG5eVekSzIvA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38495ef3ff",
       "type": "drama",
       "title": "Drama baru: Tantara Episode 22 END",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/soukou-kihei-votoms-red-shoulder-document-yabou-no-roots-ova-sub-indo",
       "ts": 1798331735922,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjdhMGNjNGYxZmUzYThhNTZmOTBkODUud2VicA&s=UaMfhI1Gt0mLkSp6NirNOiRZEntk88qC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "676b4a429a",
-      "type": "anime",
-      "title": "Anime baru: Ayakashi Triangle",
-      "body": "Ayakashi Triangle sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ayakashi-triangle-sub-indo",
-      "ts": 1798331445802,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzM3NDUxZTIxZTdhNjY2OGUwNjljMTMucG5n&s=PAn3bwaD3ZX8Xbna4YPqF-bnc8XymyuI",
       "tag": "Anime baru"
     }
   ],
