@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fcde8dc705",
+      "type": "anime",
+      "title": "Anime baru: Long Zu 2",
+      "body": "Long Zu 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/long-zu-2-ona-sub-indo",
+      "ts": 1798351841858,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDZlMmIzY2UwNmNkMDQ1YmZlNjU4NTQud2VicA&s=pdQ7ocOlC2aixcWBBuTg5viMxlOMef7S",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f868d99cf8",
       "type": "anime",
       "title": "Anime baru: Haikyuu!!",
@@ -5086,16 +5096,6 @@
       "href": "/anime-indo/n/sora-wa-akai-kawa-no-hotori-sub-indo",
       "ts": 1798212338613,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTkwMDNiMzVjZjAzYWEyNjQ0Y2I0MjYuanBn&s=Jy3de8yU3HPEalCtNsUuU60aDIbPUgBk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a18ba7fa9e",
-      "type": "anime",
-      "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
-      "body": "Zongmen Li Chule Wo Dou Shi Wodi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
-      "ts": 1798212038316,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
       "tag": "Anime baru"
     }
   ],
