@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "930b415b9b",
+      "type": "anime",
+      "title": "Anime baru: Engage Kiss",
+      "body": "Engage Kiss sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/engage-kiss-sub-indo",
+      "ts": 1798385736364,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDRiNDFiMTNiOThhODQ1YWEzOWM5ZTcuanBn&s=2EPX6_ymq9e4GGGE8rk_3JFTEmsFnM4v",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2899e01a3d",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5053,17 +5063,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 6"
-    },
-    {
-      "id": "53a53a530d",
-      "type": "anime",
-      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2949",
-      "ts": 1798311339011,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791089713701-pt6pdec0.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
