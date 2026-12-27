@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3cd3af3d31",
+      "type": "anime",
+      "title": "Anime baru: Basquash!",
+      "body": "Basquash! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/basquash-sub-indo",
+      "ts": 1798335336574,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGE0ZjNjZjA1MjdiZThkZjgzODNkZTkud2VicA&s=o771GO5DGSLKq3JU7gqERtfFGZFHRefa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "62232ccab7",
       "type": "anime",
       "title": "Anime baru: Majokko Megu-chan",
@@ -5101,16 +5111,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796371440-4309-ArrxDE_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "a9b166d5b0",
-      "type": "anime",
-      "title": "Anime baru: Beyond Time's Gaze 2",
-      "body": "Beyond Time's Gaze 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/beyond-time-s-gaze-2-pd64d9",
-      "ts": 1798182938108,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
