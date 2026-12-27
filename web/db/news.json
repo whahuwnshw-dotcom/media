@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5fd17bc990",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798380638941,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10db9ed117",
       "type": "anime",
       "title": "Anime baru: VINLAND SAGA SEASON 2",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
       "ts": 1798300248743,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=IRU6xMPngIPFxGHOuzSTJk5zBUKGnOg5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a1c0c8ec41",
-      "type": "anime",
-      "title": "Anime baru: DOG SIGNAL",
-      "body": "DOG SIGNAL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dog-signal-sub-indo",
-      "ts": 1798300246913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzM2YjY1OGJiNjFlYzNmNGY5ZWE4ZTQuanBn&s=8ndDVP6W-Gdv2QQoamqkfTIl3IGljs4a",
       "tag": "Anime baru"
     }
   ],
