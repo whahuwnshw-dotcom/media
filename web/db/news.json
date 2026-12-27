@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5f5661b1e9",
+      "type": "anime",
+      "title": "Anime baru: Nobunagun",
+      "body": "Nobunagun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nobunagun-sub-indo",
+      "ts": 1798406741077,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzRmNWYwZTc0ZTQ1M2U4OWI4ZTNhODYuanBn&s=472cRPh4c4AQz8AMdI-0xN1GLKinSl2u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff5d30d045",
       "type": "anime",
       "title": "Anime baru: Oda Cinnamon Nobunaga",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
       "ts": 1798339840713,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7f2f00d94",
-      "type": "anime",
-      "title": "Anime baru: Haiyore! Nyaruko-san",
-      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
-      "ts": 1798339838930,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
       "tag": "Anime baru"
     }
   ],
