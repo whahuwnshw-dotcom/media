@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "230c012141",
+      "type": "anime",
+      "title": "Anime baru: Yofukashi no Uta",
+      "body": "Yofukashi no Uta sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yofukashi-no-uta-sub-indo",
+      "ts": 1798382741584,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMmE5MjA0OGM1NTM3NWNhMTBhZjhjMWMuanBn&s=-MmRCQGfBackRxC4okzjMWneixJZVo0h",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cb2ba3ce69",
       "type": "anime",
       "title": "Anime baru: Full Clearing Another World under a Goddess with Zero Believers",
@@ -5049,17 +5059,6 @@
       "href": "/anime-indo/x/2822",
       "ts": 1798304452329,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1789913780500-ijh1phwd.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
-    },
-    {
-      "id": "452505e79f",
-      "type": "anime",
-      "title": "Baru tayang: Ao no hako season 2",
-      "body": "Ao no hako season 2 Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2520",
-      "ts": 1798304450589,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1791109435205-hgl6fq63.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
     }
