@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c23bebd01",
+      "type": "anime",
+      "title": "Anime baru: Kuzu no Honkai",
+      "body": "Kuzu no Honkai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuzu-no-honkai-sub-indo",
+      "ts": 1798401041762,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzgwYjFiMWJlNWZhZjcyOTJjYjY3MTMuanBn&s=5Vw8cV6zlI1oc_l8N6YiXNKijVQd58nz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2e749a560",
       "type": "anime",
       "title": "Anime baru: Dark Summoner to Dekiteiru",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/synduality-noir-sub-indo",
       "ts": 1798332939282,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIyMzFmZTc3ZDM1MDJlOTU4ODIyY2UuanBn&s=pJyT_paw3V8nPFM960VnjdDnadA8BDdv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "53a5d8b69e",
-      "type": "anime",
-      "title": "Anime baru: Tate no Yuusha no Nariagari Season 2",
-      "body": "Tate no Yuusha no Nariagari Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-s2-sub-indo",
-      "ts": 1798332937502,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNGY4MzNlNzIzNTQyMmNiOTJlNWExMjMucG5n&s=E7qf6K7HxBwb8iZqwXFV9GXteUu4kq5_",
       "tag": "Anime baru"
     }
   ],
