@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0b6494a939",
+      "type": "anime",
+      "title": "Anime baru: Tate no Yuusha no Nariagari",
+      "body": "Tate no Yuusha no Nariagari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-sub-indo",
+      "ts": 1798376449540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTJlNDE5NDViOTZkNThkZDZkY2Y1ZDcuanBn&s=cdsgGzA4ES-e2j5UWygicUb0ko6tv4WQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0d35a282b",
       "type": "anime",
       "title": "Anime baru: #I'm Looking For a Zombie",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-part-2-sub-indo",
       "ts": 1798289741324,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjljNDVhY2U4OGQzZDY3NTJhYzBkNTgud2VicA&s=aJxkkCkbJ664nyDmmHC6nu2PcPm7qnUj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c6496ac32e",
-      "type": "anime",
-      "title": "Anime baru: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
-      "ts": 1798289739506,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
       "tag": "Anime baru"
     }
   ],
