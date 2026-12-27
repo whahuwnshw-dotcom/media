@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3eaac38da5",
+      "type": "anime",
+      "title": "Anime baru: Xing Yu Siwan Nian",
+      "body": "Xing Yu Siwan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-yu-siwan-nian-ona-sub-indo",
+      "ts": 1798350637159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzZlMzE3MDZmNjFkY2YzNWYwN2QxZTgud2VicA&s=xlk3gcgOP58JcPXIdFbzvNIvdjht-v18",
+      "tag": "Anime baru"
+    },
+    {
       "id": "643112c99b",
       "type": "anime",
       "title": "Anime baru: Yubisaki to Renren",
@@ -5090,16 +5100,6 @@
       "href": "/anime-indo/n/91-days-sub-indo",
       "ts": 1798209640267,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6297d1bd42",
-      "type": "anime",
-      "title": "Anime baru: 0-saiji Start Dash Monogatari Season 2",
-      "body": "0-saiji Start Dash Monogatari Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/0-saiji-start-dash-monogatari-season-2-sub-indo",
-      "ts": 1798209044953,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS8wNzU2MTg2MS03ZmYyLWNjMjItODMwNS00MmEzNzkyZWY3OTQud2VicA&s=P_yH_PbUGq2VFvHeuwVj3RUrm1eiprV_",
       "tag": "Anime baru"
     }
   ],
