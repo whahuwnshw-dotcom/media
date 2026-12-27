@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ff7fe5c58f",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 59",
+      "body": "Mission: Mompossible Episode 59 Episode 59 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1798387544447,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 59"
+    },
+    {
       "id": "64de46bed1",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 16",
@@ -5046,16 +5057,6 @@
       "href": "/anime-indo/n/migi-to-dali-sub-indo",
       "ts": 1798315841953,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjNiMGI4MGRiMGRiYzVkNzc5OWUxMDMuanBn&s=eIjL428F7nyjjA9YF4aeQ_zqGqMtS1pP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ee2dc11638",
-      "type": "anime",
-      "title": "Anime baru: MM!",
-      "body": "MM! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mm-sub-indo",
-      "ts": 1798315840268,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWFiMTYwYjk3NjA4ZmMzN2JlYjk2MDYuanBn&s=CgoZEEjvDSbQnTKwF9I6ht2rw3ZmKrwe",
       "tag": "Anime baru"
     }
   ],
