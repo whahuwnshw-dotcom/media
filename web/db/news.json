@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "405452d32b",
+      "type": "anime",
+      "title": "Anime baru: Bocchi the Rock!",
+      "body": "Bocchi the Rock! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bocchi-the-rock-sub-indo",
+      "ts": 1798385739867,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDE2NTIxYzhmYTk4M2QwYTZkZjYxMzAucG5n&s=M7dEjYo3PWbWB2GpoIlxITqRAyOoxseR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da8495615f",
       "type": "anime",
       "title": "Anime baru: Dororo",
@@ -5049,17 +5059,6 @@
       "href": "/drama/detail/s3.movie-god-skin-2026-webdl",
       "ts": 1798311647909,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798131243-1305-MV5BOGVlMzc4ODctZmJhMC00YjFjLTg3NmUtNGZhMDM0NGFlNWQ2XkEyXkFqcGc@._V1_QL75_UY414_CR70280414_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "01c782be36",
-      "type": "drama",
-      "title": "Drama baru: Us in Wonderland Episode 4",
-      "body": "Us in Wonderland Episode 4 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.us-in-wonderland",
-      "ts": 1798311646115,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798173840-3519-O8WNXP_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
