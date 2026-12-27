@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4cd2cfe434",
+      "type": "donghua",
+      "title": "Donghua baru: Renegade Immortal",
+      "body": "Renegade Immortal Episode 173 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/330",
+      "ts": 1798377345810,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1773539398240-vtslfg7w.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 173"
+    },
+    {
       "id": "b4f9e51cc1",
       "type": "anime",
       "title": "Anime baru: Tanuki to Kitsune",
@@ -5058,16 +5069,6 @@
       "href": "/anime-indo/n/mahou-shoujo-madokamagica-sub-indo",
       "ts": 1798293339451,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTI5MzBiZGMxYTU4YzdhMWZiYTQ5MDUuanBn&s=96zPuxIqqo6HewEKkDu51Q6N-RFL5IjL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a38d36f0a9",
-      "type": "anime",
-      "title": "Anime baru: Beyond Time's Gaze 2",
-      "body": "Beyond Time's Gaze 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/beyond-time-s-gaze-2-pd64d9",
-      "ts": 1798293337773,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
       "tag": "Anime baru"
     }
   ],
