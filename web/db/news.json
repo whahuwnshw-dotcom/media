@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f868d99cf8",
+      "type": "anime",
+      "title": "Anime baru: Haikyuu!!",
+      "body": "Haikyuu!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haikyuu-sub-indo",
+      "ts": 1798351838692,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZWY0MzEyYTk1N2M0MTg0N2U5N2YzNWEucG5n&s=TgN4K855eS5iHp2CSjFjj6Mo6MEgl64b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "275e1ef86d",
       "type": "anime",
       "title": "Anime baru: Mameneko",
@@ -5087,17 +5097,6 @@
       "ts": 1798212038316,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6740960c1b",
-      "type": "drama",
-      "title": "Drama baru: Emily in Paris Season 6 Episode 5",
-      "body": "Emily in Paris Season 6 Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.emily-in-paris-season-6",
-      "ts": 1798210847206,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798210014-8374-MV5BMWNiNmUyNDgtY2E2MC00ZDc2LTlkZWMtNWI0MjQxMjUxY2QwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
