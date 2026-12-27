@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2db0ab5552",
+      "type": "anime",
+      "title": "Anime baru: Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+      "body": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hagane-no-renkinjutsushi-fullmetal-alchemist-sub-indo",
+      "ts": 1798347336124,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2I0YjZlYzJiZWJkMjIyN2VlNmE5MWYuanBn&s=z2eO6OTTZ4HpHrciFKKdztBOxJKCHDSJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "296d4f56c3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5097,17 +5107,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798203293-9660-MV5BZTlkYTI0YmUtMDI3OS00NWY0LTkxMDQtMWMzY2Q3NDRhZTE2XkEyXkFqcGc@._V1_QL75_UX280_CR025280280_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "2e86a9f1ed",
-      "type": "drama",
-      "title": "Drama baru: Harry Potter Season 1 Episode 2",
-      "body": "Harry Potter Season 1 Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.harry-potter-season-1",
-      "ts": 1798203040363,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798202879-2468-MV5BMjAxY2M0NzAtZDZmZS00OTMxLWExODEtZTBlYmZkZjNiNzQzXkEyXkFqcGc@._V1_QL75_UY562_CR910380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
