@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "08c474cfa9",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Ghoul",
+      "body": "Tokyo Ghoul sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
+      "ts": 1798378539458,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0270d6b9fe",
       "type": "anime",
       "title": "Anime baru: VINLAND SAGA",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/dog-days-season-2-sub-indo",
       "ts": 1798296053336,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzQ3ZWYxY2VlMTBhMGNhMTVlZDM3YWIucG5n&s=hdVhsJEsxUShi9hZ4HkDCrDY3iMfEEfA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "004e71ce8c",
-      "type": "anime",
-      "title": "Anime baru: Dog Days''",
-      "body": "Dog Days'' sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dog-days-season-3-sub-indo",
-      "ts": 1798296051484,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YjFlMWJhNTY1ZGJmOTY4YTQ1YmVkZTcucG5n&s=qRQqIH3IYHO-mSEcf1_xmuDQ6JQnwIoj",
       "tag": "Anime baru"
     }
   ],
