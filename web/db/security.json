@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798369807442,
+      "ip": "114.125.1.171",
+      "dev": "020c5c98c82ab046d401eb09d84efb49",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "2",
+        "dv": "020c5c98…(32)",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+        "cty": "ID",
+        "city": "Pekanbaru",
+        "xff": "114.125.1.171"
+      }
+    },
+    {
       "t": 1798369582724,
       "ip": "36.83.47.207",
       "dev": "d7b685550d9585dbecef4014c72e7108",
@@ -9983,31 +10016,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "3.237.100.75"
-      }
-    },
-    {
-      "t": 1798337549279,
-      "ip": "3.91.134.93",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "3.91.134.93"
       }
     }
   ],
