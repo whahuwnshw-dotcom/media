@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b5004a3863",
+      "type": "anime",
+      "title": "Anime baru: HUNTER×HUNTER (2011)",
+      "body": "HUNTER×HUNTER (2011) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hunterhunter-2011-sub-indo",
+      "ts": 1798393840641,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTljMDA2MDQwOWU3ODdiMDNhODYxODMucG5n&s=71CuscoTF3y5GjfoB964aFyVigZbIA4u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "465a190db6",
       "type": "anime",
       "title": "Anime baru: Hyouka",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/denei-shoujo-video-girl-ai-ova-sub-indo",
       "ts": 1798325438268,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWVkZDk3NjYyMGU0NTI4YzkxNjNlYmEud2VicA&s=yho51d-k_zfEFdi4phQyqTV5iAU2elTS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "95ec19e7cf",
-      "type": "anime",
-      "title": "Anime baru: Bouken! Iczer 3",
-      "body": "Bouken! Iczer 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bouken-iczer-3-ova-sub-indo",
-      "ts": 1798325143917,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2FhNjNiNmFkYjk5NmIzMmIwNDBhNWMud2VicA&s=nTYIMQbkJiWCV4GEhX9_id16HTrnVaYU",
       "tag": "Anime baru"
     }
   ],
