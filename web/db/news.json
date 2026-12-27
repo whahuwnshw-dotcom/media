@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0e11fe798",
+      "type": "anime",
+      "title": "Anime baru: AOTU Shijie Reborn",
+      "body": "AOTU Shijie Reborn sudah tersedia, tonton sekarang!",
+      "href": "/anime/aotu-shijie-reborn-tpwkbt",
+      "ts": 1798371044346,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4ODAzNi1ZOFhOMVA2Y2c5S3UucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "19bc429b8a",
       "type": "anime",
       "title": "Anime baru: Yuuki Yuuna wa Yuusha de Aru: Hidamari",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/kyouran-reijou-nia-liston-sub-indo",
       "ts": 1798286449152,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjRmYzE1OGU2MTZjNGE3NmEwZjAxOTEuanBn&s=frz3aJkEQ6a1TCimamqChq6crmtjle2T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6cf922e886",
-      "type": "anime",
-      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
-      "ts": 1798286139821,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
       "tag": "Anime baru"
     }
   ],
