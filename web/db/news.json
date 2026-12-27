@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4f9e51cc1",
+      "type": "anime",
+      "title": "Anime baru: Tanuki to Kitsune",
+      "body": "Tanuki to Kitsune sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tanuki-to-kitsune-ona-sub-indo",
+      "ts": 1798377344006,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTUyMjM1YjdiOGFhMmQ5NmU4NjMwNGEud2VicA&s=7yApi1_tMc8Aky39h5x21qRS9-HSjNZ1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "30d5f8160c",
       "type": "anime",
       "title": "Anime baru: To LOVE-Ru",
@@ -5058,16 +5068,6 @@
       "href": "/anime/beyond-time-s-gaze-2-pd64d9",
       "ts": 1798293337773,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fc8e1fad8b",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Site",
-      "body": "Mahou Shoujo Site sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-shoujo-site-sub-indo",
-      "ts": 1798292439700,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Yzg2ZjllNDYyNWJhZThlMDNkZmJiMGIucG5n&s=O3cMigw212yisu5v08ZC0X8zp0UWI3uj",
       "tag": "Anime baru"
     }
   ],
