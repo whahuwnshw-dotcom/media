@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b6ae747f16",
+      "type": "anime",
+      "title": "Anime baru: Meitantei Precure",
+      "body": "Meitantei Precure Episode 47 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2418",
+      "ts": 1798384245003,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 47"
+    },
+    {
       "id": "29c55b56cc",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5053,15 +5064,6 @@
       "href": "/anime-indo/n/lupin-iii-part-5-sub-indo",
       "ts": 1798307139871,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmYyZjA0MDI3YmI2ZTExMjZjMGQ4NjkuanBn&s=rNatshjKNYUFGI5oh0PLyzGJmtLMysUh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca5da69d3e",
-      "type": "anime",
-      "title": "Anime baru: Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya",
-      "body": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6718",
-      "ts": 1798307138125,
       "tag": "Anime baru"
     }
   ],
