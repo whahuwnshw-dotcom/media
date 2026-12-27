@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "052d59db37",
+      "type": "anime",
+      "title": "Anime baru: Flying Witch Petit",
+      "body": "Flying Witch Petit sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/flying-witch-petit-ona-sub-indo",
+      "ts": 1798339237186,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTlkNGI5NjQzYmQwMjhjMmFkZjlkMjUud2VicA&s=iphmINXN3rUSW4BI3Hhq8PRow56KuSJ7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5cfaa225cc",
       "type": "anime",
       "title": "Anime baru: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
@@ -5098,16 +5108,6 @@
       "href": "/anime-indo/n/nurse-witch-komugi-chan-magikarte-ova-sub-indo",
       "ts": 1798189247340,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzUyOTBhZTZjMTI5NmMzNzAxMTEwMmYud2VicA&s=mowmxoKhqSXMyAzn6l2ypSg8EOppy381",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b16172a91c",
-      "type": "anime",
-      "title": "Anime baru: Umi Monogatari: Anata ga Ite Kureta Koto",
-      "body": "Umi Monogatari: Anata ga Ite Kureta Koto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/umi-monogatari-anata-ga-ite-kureta-koto-sub-indo",
-      "ts": 1798188936684,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODU4MTc1Yjk1ZTMwMzU4NmY1YzkyYzgud2VicA&s=4yubiDvo-cbdXLWaA04gdLod4Z6m2moD",
       "tag": "Anime baru"
     }
   ],
