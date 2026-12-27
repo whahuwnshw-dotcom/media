@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "373a49ff95",
+      "type": "anime",
+      "title": "Anime baru: SCARLET NEXUS",
+      "body": "SCARLET NEXUS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/scarlet-nexus-sub-indo",
+      "ts": 1798415141632,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDEwY2IzYjI4M2NmN2YwYmEwN2YxYWIucG5n&s=DfR6gypMLUCCVss-gMZ4l0nwOemm55we",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9fe6094b9d",
       "type": "anime",
       "title": "Anime baru: Senjou no Valkyria: SenVal Gekijou",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798348840895,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d3f6c408ac",
-      "type": "anime",
-      "title": "Anime baru: Xing Yu Siwan Nian",
-      "body": "Xing Yu Siwan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yu-siwan-nian-ona-sub-indo",
-      "ts": 1798348839146,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzZlMzE3MDZmNjFkY2YzNWYwN2QxZTgud2VicA&s=xlk3gcgOP58JcPXIdFbzvNIvdjht-v18",
       "tag": "Anime baru"
     }
   ],
