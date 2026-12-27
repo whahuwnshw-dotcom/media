@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "837c0c169a",
+      "type": "donghua",
+      "title": "Donghua baru: Absolute Resonance Episode 02 Subtitle Indonesia",
+      "body": "Absolute Resonance Episode 02 Subtitle Indonesia Episode 02 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/absolute-resonance-episode-02-subtitle-indonesia",
+      "ts": 1798337440076,
+      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/a_100571633_m_601_m9_0_0.jpg",
+      "tag": "Donghua",
+      "ep": "Episode 02"
+    },
+    {
       "id": "8f83a79ba9",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5096,16 +5107,6 @@
       "href": "/anime-indo/n/zi-jin-yu-miao-fang-ona-sub-indo",
       "ts": 1798186540905,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTFkNzM5YTRmNjNjM2IyN2U0ZjhmYTQud2VicA&s=MzzX2i637eKL1Mlgb2hOhgaFW2_Vy6XR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "974b011d59",
-      "type": "anime",
-      "title": "Anime baru: Fantasista Stella",
-      "body": "Fantasista Stella sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fantasista-stella-ova-sub-indo",
-      "ts": 1798186539206,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2YxYTMyYjc2ZWU0NjJhYjBhZTk5MjIud2VicA&s=Rx4bgtaBgkZW8v26o7uNi_1DUjKE5c91",
       "tag": "Anime baru"
     }
   ],
