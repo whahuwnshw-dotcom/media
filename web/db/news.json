@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5be4dd38ae",
+      "type": "anime",
+      "title": "Anime baru: Star Detective Precure!",
+      "body": "Star Detective Precure! sudah tersedia, tonton sekarang!",
+      "href": "/anime/star-detective-precure-tnmgxs",
+      "ts": 1798335639804,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjk1Ny1meFpHZ0pUdndYelAuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c94c90941",
       "type": "donghua",
       "title": "Donghua baru: Absolute Resonance Episode 01 Subtitle Indonesia",
@@ -5100,16 +5110,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "919221dd4a",
-      "type": "anime",
-      "title": "Anime baru: Yuri Seijin Naoko-san",
-      "body": "Yuri Seijin Naoko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuri-seijin-naoko-san-ova-sub-indo",
-      "ts": 1798183241630,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWRmNjk1YTcwYzNmNTAzNWI5YmUxMmMud2VicA&s=DhRx4KusadrcDXt1FCuziAAIF7Aw-ik_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
