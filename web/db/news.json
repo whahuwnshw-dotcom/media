@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7cfa67ba72",
+      "type": "drama",
+      "title": "Drama baru: The Guangzhou Age Episode 20",
+      "body": "The Guangzhou Age Episode 20 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.the-guangzhou-age",
+      "ts": 1798399540721,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "af172cf1dd",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5052,16 +5063,6 @@
       "href": "/anime-indo/n/baby-steps-sub-indo",
       "ts": 1798331442270,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGUxZGFjYzk1MmYwNzk5YTFkMWFkYjEuanBn&s=fbcHFZ-7azURX5Tse-l4R2G8HC23vV0o",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a73205cc21",
-      "type": "anime",
-      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
-      "ts": 1798331137274,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
       "tag": "Anime baru"
     }
   ],
