@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "00f17a046c",
+      "type": "anime",
+      "title": "Anime baru: Fruits Basket: 1st Season",
+      "body": "Fruits Basket: 1st Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fruits-basket-1st-season-sub-indo",
+      "ts": 1798345843921,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzgwNzAzMTIwNmY3MDEwYTBiODA0NWYuanBn&s=Raz8xf8EV8Xc7WcGYAd1Kqamh6i77w6l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "37e4ea4bb8",
       "type": "donghua",
       "title": "Donghua baru: Rakshasa Street S2",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/chichi-wa-eiyuu-haha-wa-seirei-musume-no-watashi-wa-tenseisha-sub-indo",
       "ts": 1798198244458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZDQyY2IyZDY2MTY3MmJmYjc5MGE1ODYuanBn&s=OICPfO1g126XTc2mGildnrOSq7JNOZG1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ab69dd5d5",
-      "type": "anime",
-      "title": "Anime baru: Soul Eater Late Show",
-      "body": "Soul Eater Late Show sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soul-eater-late-show-special-sub-indo",
-      "ts": 1798198242828,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTc4M2E3MDc0MmVjNTNmNDFiNDZhMmUud2VicA&s=Q16p99iKthhmLkdUZBgp5qlYHOTh0ehH",
       "tag": "Anime baru"
     }
   ],
