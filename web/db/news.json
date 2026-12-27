@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c108e791ff",
+      "type": "anime",
+      "title": "Anime baru: Ingoku Danchi",
+      "body": "Ingoku Danchi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ingoku-danchi-sub-indo",
+      "ts": 1798335338324,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODJhNWI1NTBjNzJiYTMzOTk5MDVhNzQud2VicA&s=HRplysxMcTNsGA8ydWWHjukjHxjmKRhE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3cd3af3d31",
       "type": "anime",
       "title": "Anime baru: Basquash!",
@@ -5100,17 +5110,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "62098b4064",
-      "type": "drama",
-      "title": "Drama baru: One for All, All for Murder Episode 4",
-      "body": "One for All, All for Murder Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.one-for-all-all-for-murder",
-      "ts": 1798182939954,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796371440-4309-ArrxDE_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
