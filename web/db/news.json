@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ab3412a898",
+      "type": "anime",
+      "title": "Anime baru: Mamotte! Lollipop",
+      "body": "Mamotte! Lollipop sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mamotte-lollipop-sub-indo",
+      "ts": 1798377639316,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDJkMjY3N2M1MTU3N2Y4YzFiODUxZTEud2VicA&s=I3rwJ88jcFu6rIEfq9gU8hvVdLa1AcvH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c3873c9b22",
       "type": "anime",
       "title": "Anime baru: Motto To LOVE-Ru",
@@ -5060,16 +5070,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610520993-k7m4ebbr.jpg",
       "tag": "Anime baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "e31d01aa67",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Ore",
-      "body": "Mahou Shoujo Ore sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-shoujo-ore-sub-indo",
-      "ts": 1798293341197,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTU5MmUzNDY1MWFlMzBjNGRlZTU4ZmQuanBn&s=LARKysewEUXDVwPJoztI3hQEHbT8BeNL",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
