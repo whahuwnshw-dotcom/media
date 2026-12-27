@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "62232ccab7",
+      "type": "anime",
+      "title": "Anime baru: Majokko Megu-chan",
+      "body": "Majokko Megu-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majokko-megu-chan-sub-indo",
+      "ts": 1798335041403,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjY4ZTNiYjJjYjBlM2E4ODBjODMzZWYud2VicA&s=ltWKEgluukVE70CtHak_R4I_v4Q5duyn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df6d583829",
       "type": "anime",
       "title": "Anime baru: Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -5101,17 +5111,6 @@
       "ts": 1798182938108,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7b44514d3e",
-      "type": "drama",
-      "title": "Drama baru: Movie Aadarsha Kutumbam House No 47 (2026) WEBDL",
-      "body": "Movie Aadarsha Kutumbam House No 47 (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-aadarsha-kutumbam-house-no-47-2026-webdl",
-      "ts": 1798182645713,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Aadarsha-Kutumbam-House-No-47-2026.webp?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
