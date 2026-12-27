@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d81fea8a0f",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam SEED DESTINY",
+      "body": "Kidou Senshi Gundam SEED DESTINY sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-seed-destiny-sub-indo",
+      "ts": 1798344592363,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOThiNDk0NDlkMTA2ZmMyMTIwMmI5NTAud2VicA&s=Rj4zNf15-FWahDTGkoucfWiVEfq4cUjI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0baabbaa75",
       "type": "anime",
       "title": "Anime baru: DIABOLIK LOVERS MORE,BLOOD",
@@ -5098,16 +5108,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Soul-Land-2-The-Unrivaled-Tang-Sect-1.webp",
       "tag": "Donghua",
       "ep": "Episode 185"
-    },
-    {
-      "id": "8f529e0750",
-      "type": "anime",
-      "title": "Anime baru: Chanto Suenai Kyuuketsuki-chan",
-      "body": "Chanto Suenai Kyuuketsuki-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chanto-suenai-kyuuketsuki-chan-sub-indo",
-      "ts": 1798196138976,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODcxNmRkYTJkY2QxNzE0ZjUwZTIyMmEuanBn&s=YYRz51Y_YoZx63bhNuqLRzjD7uCP1UR9",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
