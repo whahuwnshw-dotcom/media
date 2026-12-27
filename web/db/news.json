@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "12a3554499",
+      "type": "anime",
+      "title": "Anime baru: Grancrest Senki",
+      "body": "Grancrest Senki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grancrest-senki-sub-indo",
+      "ts": 1798389047404,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTBmNjZjYWFiM2YxOTkxNDIyNGNmNDguanBn&s=yUKldQ6cdcVMxEGz7oh85C4D7ZBDoYvz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9b3c8775fe",
       "type": "anime",
       "title": "Anime baru: Shin Cutey Honey",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/ao-no-exorcist-s2-kyoto-fujouou-hen-sub-indo",
       "ts": 1798321541430,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWJiMTlmODVjMTBlZWZiZjhhMTQxYWIuanBn&s=uTk9M_YSchJHvI9DmgDUueVEHGioQ7Ub",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9bab792e00",
-      "type": "anime",
-      "title": "Anime baru: Ao no Miburo: Serizawa Ansatsu-hen",
-      "body": "Ao no Miburo: Serizawa Ansatsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-no-miburo-serizawa-ansatsu-hen-sub-indo",
-      "ts": 1798321539652,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Y2M5YzUwZWQwMTFiZWEyZmQwNWU1M2UuanBn&s=j14kjuTNBRJ-hKrfxH9gw9C-bdNHekbA",
       "tag": "Anime baru"
     }
   ],
