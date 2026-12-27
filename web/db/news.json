@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "35a67fa753",
+      "type": "anime",
+      "title": "Anime baru: Kyoushoku Soukou Guyver",
+      "body": "Kyoushoku Soukou Guyver sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyoushoku-soukou-guyver-ova-sub-indo",
+      "ts": 1798407341381,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzY0ZTZiYzA0MDM3N2I3ODgwNDY2NDkud2VicA&s=YI--O8JZyN1rUbzXEScwRQN9D_BkuXQ0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "264b69ab40",
       "type": "anime",
       "title": "Anime baru: Oda Cinnamon Nobunaga",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/uchuu-senkan-yamato-2199-sub-indo",
       "ts": 1798340142491,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDk2ODQ4ZmM1ZGJlNzhhNmE1YTM1YjYucG5n&s=JOCgsKGDErP0ceI4UIUthWqKKrvx-9DW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "449bb58908",
-      "type": "anime",
-      "title": "Anime baru: Hajime no Ippo: New Challenger",
-      "body": "Hajime no Ippo: New Challenger sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hajime-no-ippo-new-challenger-sub-indo",
-      "ts": 1798340140769,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTgxZDYzMDFkMDlmNWY2Mjg5NGM5MTQud2VicA&s=Iyv7FL6wyDNIY4NEUZMRt0Ag3NYn_zYY",
       "tag": "Anime baru"
     }
   ],
