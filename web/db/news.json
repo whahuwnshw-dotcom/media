@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0b0d8e221a",
+      "type": "anime",
+      "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
+      "body": "Xian Wang De Richang Shenghuo 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
+      "ts": 1798335339974,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c108e791ff",
       "type": "anime",
       "title": "Anime baru: Ingoku Danchi",
@@ -5099,17 +5109,6 @@
       "ts": 1798183239782,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ef68b87b53",
-      "type": "drama",
-      "title": "Drama baru: Dead or Love Episode 8",
-      "body": "Dead or Love Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dead-or-love",
-      "ts": 1798182941721,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
