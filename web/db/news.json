@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3249688216",
+      "type": "anime",
+      "title": "Anime baru: Log Horizon: Entaku Houkai",
+      "body": "Log Horizon: Entaku Houkai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/log-horizon-entaku-houkai-sub-indo",
+      "ts": 1798364740131,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMWZiODEyYjZkZWExMDBlM2FiYzU4NTEuanBn&s=7S379MdD6yMx1EtWTQmHZzcDRhVG_U55",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5b28dcb058",
       "type": "anime",
       "title": "Anime baru: Kyoukaisenjou no Horizon II",
@@ -5065,17 +5075,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/05/World-Trigger-191x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 265"
-    },
-    {
-      "id": "3b1cf43322",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 8 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798267839957,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 8"
     }
   ],
   "seen": {
