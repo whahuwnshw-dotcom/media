@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d033635f5",
+      "type": "anime",
+      "title": "Anime baru: Saikyosoubi",
+      "body": "Saikyosoubi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saikyosoubi-sub-indo",
+      "ts": 1798384238599,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNDQxY2IwNzhiZDFlNDM0ZjMzZDc5YzkuanBn&s=snToRxuTleJJvZB1FX-IEQNFv9_XnkYM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c473cbd1ee",
       "type": "anime",
       "title": "Anime baru: Yuusha Party wo Tsuihou Sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/nodame-cantabile-finale-sub-indo",
       "ts": 1798306540597,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjJjNDk0YTUzYzQ1MDhlNGE3M2MyNDguanBn&s=8Q1en1ICdbs4AnKpBoxw2UJAN-N7trxW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ef1911e85",
-      "type": "anime",
-      "title": "Anime baru: Nodame Cantabile: Paris-hen",
-      "body": "Nodame Cantabile: Paris-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nodame-cantabile-paris-hen-sub-indo",
-      "ts": 1798306538913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDdmZTk1NmUzNjc3ZmRlMzcwYmUyMTEuanBn&s=QrS5YEge8Pu3OxHvbiZV4lh2bNffVtTQ",
       "tag": "Anime baru"
     }
   ],
