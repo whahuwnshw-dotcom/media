@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "87ed91c953",
+      "type": "anime",
+      "title": "Anime baru: Hitsugi no Chaika",
+      "body": "Hitsugi no Chaika sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hitsugi-no-chaika-sub-indo",
+      "ts": 1798355140666,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmFhMjk1MTY2ZTZlM2I0ZjZkNTczYzguanBn&s=2xDcLjp-6cRWvCU2SghxR3oTDnaYmMBy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "82e4cf3d85",
       "type": "anime",
       "title": "Anime baru: Himouto! Umaru-chan",
@@ -5088,16 +5098,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1790960808597-qcihdki4.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "27c2b5b9e2",
-      "type": "anime",
-      "title": "Baru tayang: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6571",
-      "ts": 1798214448023,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
