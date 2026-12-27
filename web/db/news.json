@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "006d1d86bf",
+      "type": "anime",
+      "title": "Anime baru: Hakumei to Mikochi",
+      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
+      "ts": 1798363845025,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1f5344e62c",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji II",
@@ -5067,17 +5077,6 @@
       "href": "/drama/detail/s3.sidelined-2-intercepted-2025",
       "ts": 1798264535709,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798264532-4070-MV5BZDNkNTI5ZjAtMGFhZC00OTM0LThiZTAtNTlkOGJjZTcwYWUwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "bdf3ee8897",
-      "type": "drama",
-      "title": "Drama baru: Movie Midnight Incense (2026) WEBDL",
-      "body": "Movie Midnight Incense (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-midnight-incense-2026-webdl",
-      "ts": 1798264238110,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798264002-1156-MV5BYTc1YWMyMzAtODA0OC00ZjFkLTlkYTktOGU1NmZkYTI5OWQwXkEyXkFqcGc@._V1_QL75_UX380_CR03380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
