@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe0b8948ca",
+      "type": "anime",
+      "title": "Anime baru: Spirit Circle",
+      "body": "Spirit Circle sudah tersedia, tonton sekarang!",
+      "href": "/anime/spirit-circle-jxhmeh",
+      "ts": 1798364449947,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxOTU0OC1WYVBIaXkxYjdVMlguanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11809bb7b1",
       "type": "komik",
       "title": "Komik baru: Yua-san wa (Kakko) Kawaii",
@@ -5067,16 +5077,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Zero-no-Shiki-Fukushuu-no-Keiyakusha-211x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 15"
-    },
-    {
-      "id": "2810e74130",
-      "type": "anime",
-      "title": "Anime baru: Toaru Anbu no Item",
-      "body": "Toaru Anbu no Item sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
-      "ts": 1798266935723,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
