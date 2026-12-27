@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "952d5e84dd",
+      "type": "anime",
+      "title": "Anime baru: Gal to Kyouryuu",
+      "body": "Gal to Kyouryuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gal-to-kyouryuu-sub-indo",
+      "ts": 1798387837902,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGYwNDYxOGU2MTIxYjQ2NGNlMWQ3OTUucG5n&s=z3emi7nKkp3O0RtFDf2p9AuEpMGK4JRd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff7fe5c58f",
       "type": "drama",
       "title": "Drama baru: Mission: Mompossible Episode 59",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/elfen-lied-sub-indo-1",
       "ts": 1798316137910,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTY1M2VkOTUxOWEyOWU4NTk4MWZhZGIucG5n&s=Y76aFHXd53iC4AkXAYfH8QngR-PV1huH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0cff6cd48d",
-      "type": "anime",
-      "title": "Anime baru: Migi to Dali",
-      "body": "Migi to Dali sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/migi-to-dali-sub-indo",
-      "ts": 1798315841953,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjNiMGI4MGRiMGRiYzVkNzc5OWUxMDMuanBn&s=eIjL428F7nyjjA9YF4aeQ_zqGqMtS1pP",
       "tag": "Anime baru"
     }
   ],
