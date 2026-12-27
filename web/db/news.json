@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "00533589c7",
+      "type": "anime",
+      "title": "Baru tayang: HOTEL INHUMANS 2nd Season",
+      "body": "HOTEL INHUMANS 2nd Season Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2730",
+      "ts": 1798408853942,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788499069360-5lzvgpeg.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 13"
+    },
+    {
       "id": "00388a0dcb",
       "type": "anime",
       "title": "Anime baru: HOTEL INHUMANS 2nd Season",
@@ -5051,16 +5062,6 @@
       "href": "/anime-indo/n/dr-stone-3-new-world-sub-indo",
       "ts": 1798342842477,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODQ5YmJlZDQ3ZmIwMzYxM2Q3ZTc3ZWMuanBn&s=YI5kkYyL9L2hh6HTMS2J8fglzWlMchYZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c2609ff2e",
-      "type": "anime",
-      "title": "Anime baru: Da Zhu Zai 2",
-      "body": "Da Zhu Zai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-zhu-zai-2-ona-sub-indo",
-      "ts": 1798342837095,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmFlZTFkYzljZTljNTYwOTI4YzBkYzIud2VicA&s=Z-lK32Um59NwdHlcO0wxbFKh4vAgh_9K",
       "tag": "Anime baru"
     }
   ],
