@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ccc928a205",
+      "type": "anime",
+      "title": "Anime baru: Love All Play",
+      "body": "Love All Play sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/love-all-play-sub-indo",
+      "ts": 1798401646053,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YWUwOWRhNDk2OGVjNDRmMzIzYWM5MjUuanBn&s=P-pHSsfrsErzH8kGko44dPLb48wMks1x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1916ffc10",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
       "ts": 1798333844574,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4f45e3bb0e",
-      "type": "anime",
-      "title": "Anime baru: Aquarian Age: Sign for Evolution",
-      "body": "Aquarian Age: Sign for Evolution sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aquarian-age-sign-for-evolution-sub-indo",
-      "ts": 1798333842778,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMGNiYjQ5Zjg5NWQzNjJiZWQ1N2IwZDQud2VicA&s=bWtdRws_hl6z24zLAHqx2FwJt9z-Gx94",
       "tag": "Anime baru"
     }
   ],
