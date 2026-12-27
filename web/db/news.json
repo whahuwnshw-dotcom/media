@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "57a2ee973c",
+      "type": "anime",
+      "title": "Anime baru: Meitantei Precure",
+      "body": "Meitantei Precure Episode 38 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2418",
+      "ts": 1798382145288,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 38"
+    },
+    {
       "id": "88a4bf7c92",
       "type": "anime",
       "title": "Anime baru: Kujakuou",
@@ -5051,17 +5062,6 @@
       "ts": 1798303538420,
       "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL2NvdmVyLzE3OTgzMDMwOTNfZmY0ZDIwMjAzN2Y2LmpwZw",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1ae39c3dfb",
-      "type": "anime",
-      "title": "Anime baru: Marronnier Oukoku no Shichinin no Kishi",
-      "body": "Marronnier Oukoku no Shichinin no Kishi Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2787",
-      "ts": 1798303241289,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622894074-02yantvv.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
