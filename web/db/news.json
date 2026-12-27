@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "21a96a55a0",
+      "type": "anime",
+      "title": "Anime baru: Legends of Dawn: The Sacred Stone",
+      "body": "Legends of Dawn: The Sacred Stone sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/legends-of-dawn-the-sacred-stone-sub-indo",
+      "ts": 1798380640745,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjYxYzE2NTQ3MmIyOGNhYmZlZGQxMjMud2VicA&s=a19O5iqxJqr1bHVPQu_lXAEdBBwd3SQL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5fd17bc990",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5055,16 +5065,6 @@
       "ts": 1798300536347,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWQ4YTRmZjllNzQzZTI1ODMxNTUxYTgwNGQ3NzgzOGYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "df26670914",
-      "type": "anime",
-      "title": "Anime baru: Arakawa Under the Bridge",
-      "body": "Arakawa Under the Bridge sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
-      "ts": 1798300248743,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=IRU6xMPngIPFxGHOuzSTJk5zBUKGnOg5",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
