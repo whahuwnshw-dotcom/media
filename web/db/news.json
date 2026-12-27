@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "19d435bf4d",
+      "type": "anime",
+      "title": "Anime baru: High School DxD HERO",
+      "body": "High School DxD HERO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/high-school-dxd-hero-sub-indo",
+      "ts": 1798353941278,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE2ZjI2ZmYzNWY4MTYwZDA3YWIzZjguanBn&s=L-OJ_Boovr7Ab0xuXFwLlGT1SiM08Bq-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2879b5945f",
       "type": "anime",
       "title": "Anime baru: Hanyou no Yashahime",
@@ -5087,16 +5097,6 @@
       "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
       "ts": 1798213240258,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75a9e0fbec",
-      "type": "anime",
-      "title": "Anime baru: 91Days",
-      "body": "91Days sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/91-days-sub-indo",
-      "ts": 1798212940171,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
       "tag": "Anime baru"
     }
   ],
