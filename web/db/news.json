@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f05bf171db",
+      "type": "anime",
+      "title": "Anime baru: Hibike! Euphonium Season 2",
+      "body": "Hibike! Euphonium Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hibike-euphonium-season-2-sub-indo",
+      "ts": 1798370140200,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjk5NDVhMTg3ZDgyNzUyNTM0NzExOTUucG5n&s=yDXwWCJDSjMot3BWlMwVi2c1hMcN222-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3cf51276e7",
       "type": "anime",
       "title": "Anime baru: Monogatari Series: Second Season",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
       "ts": 1798285837364,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ab4b05527",
-      "type": "anime",
-      "title": "Anime baru: Kanata kara",
-      "body": "Kanata kara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kanata-kara-sub-indo",
-      "ts": 1798285538902,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGM3MzFiOTgwM2Y3NTFhNjg3N2E0MTkuanBn&s=k_f8VF-3MmDKRXIRsAol81k2XnV9SARd",
       "tag": "Anime baru"
     }
   ],
