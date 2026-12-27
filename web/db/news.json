@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b932f3a5bf",
+      "type": "anime",
+      "title": "Anime baru: Kami nomi zo Shiru Sekai",
+      "body": "Kami nomi zo Shiru Sekai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kami-nomi-zo-shiru-sekai-sub-indo",
+      "ts": 1798376740920,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzQzMDY3ZTFlYzY1M2EzMmVkOWVmYzIucG5n&s=OjXKsodvDP6fN5XcCZ6FzZo9y3GuPiH2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "55fece6c54",
       "type": "donghua",
       "title": "Baru tayang: Huowang",
@@ -5059,17 +5069,6 @@
       "ts": 1798290938175,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODI5MjRmYmRmOThjNTIwN2Y2M2JiODMuanBn&s=oFUdUNMN_12AZhVf7dpKh9SwEkKaPtPg",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4e23686def",
-      "type": "drama",
-      "title": "Drama baru: The Penthouse: War in Life Episode 16",
-      "body": "The Penthouse: War in Life Episode 16 Episode 16 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-penthouse-war-in-life",
-      "ts": 1798290638570,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797661423-6645-QyBA2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 16"
     }
   ],
   "seen": {
