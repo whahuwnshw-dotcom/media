@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e28c900a6",
+      "type": "anime",
+      "title": "Anime baru: Gal to Kyouryuu",
+      "body": "Gal to Kyouryuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gal-to-kyouryuu-sub-indo",
+      "ts": 1798388398871,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGYwNDYxOGU2MTIxYjQ2NGNlMWQ3OTUucG5n&s=z3emi7nKkp3O0RtFDf2p9AuEpMGK4JRd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0f29758f2",
       "type": "anime",
       "title": "Anime baru: Girls und Panzer",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/elfen-lied-sub-indo-1",
       "ts": 1798318848034,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTY1M2VkOTUxOWEyOWU4NTk4MWZhZGIucG5n&s=Y76aFHXd53iC4AkXAYfH8QngR-PV1huH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "998caebe51",
-      "type": "anime",
-      "title": "Anime baru: Otome wa Boku ni Koishiteru",
-      "body": "Otome wa Boku ni Koishiteru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/otome-wa-boku-ni-koishiteru-sub-indo",
-      "ts": 1798318538787,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjI1ZWIzYzk5NDE5MjBhOTBiN2RmM2QuanBn&s=fPWUgz5r8thpPsCqG1RRVJM5N4lr-3S-",
       "tag": "Anime baru"
     }
   ],
