@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2cf2952dfc",
+      "type": "anime",
+      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6610",
+      "ts": 1798383935731,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNzJmZWJjNzNmMDc0OWJmMzYyNzVmODU2ZTdjMDdlYTAuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "e11ce7b83b",
       "type": "anime",
       "title": "Baru tayang: Diamond no Ace act II -Second Season- Cour 2",
@@ -5051,16 +5061,6 @@
       "href": "/anime/horror-collector-95zpuj",
       "ts": 1798306242675,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzQ3My1wenlhcVY0MzJRa28uanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b463f484ad",
-      "type": "anime",
-      "title": "Anime baru: Kenja no Mago",
-      "body": "Kenja no Mago sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kenja-no-mago-sub-indo",
-      "ts": 1798305943768,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lN2I3MjI0ZDMzOTFhNjIwYjRlN2IyNGYuanBn&s=TXKtg8DG6pV87_89Og19alIhMII7nHXV",
       "tag": "Anime baru"
     }
   ],
