@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "756e5f1fa2",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798361140620,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3f9682054",
       "type": "anime",
       "title": "Anime baru: Mission: Yozakura Family Season 2 Part 2",
@@ -5078,16 +5088,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/A-Good-Day-to-Ascend-Sampul.webp",
       "tag": "Donghua",
       "ep": "Episode 26"
-    },
-    {
-      "id": "76b565e478",
-      "type": "anime",
-      "title": "Anime baru: A Good Day to Ascend",
-      "body": "A Good Day to Ascend sudah tersedia, tonton sekarang!",
-      "href": "/anime/a-good-day-to-ascend-2449xn",
-      "ts": 1798248335612,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDI2MC1tMmZnNU93ZHV3U3QuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
