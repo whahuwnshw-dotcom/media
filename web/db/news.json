@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ca45f8f6a1",
+      "type": "donghua",
+      "title": "Donghua baru: Rakshasa Street S2",
+      "body": "Rakshasa Street S2 Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3747",
+      "ts": 1798346444474,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "90f275c1b5",
       "type": "donghua",
       "title": "Donghua baru: Rakshasa Street S2",
@@ -5099,16 +5110,6 @@
       "ts": 1798201842425,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWFiYTEyNTUwNjg4MjU5ZjgzNGMxMjY5MGViMmEwNzkuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "c1d9986665",
-      "type": "anime",
-      "title": "Anime baru: 91Days",
-      "body": "91Days sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/91-days-sub-indo",
-      "ts": 1798201541543,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
