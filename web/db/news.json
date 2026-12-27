@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bf9dbb20b5",
+      "type": "anime",
+      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
+      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
+      "ts": 1798329647282,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ea93c13ee5",
       "type": "anime",
       "title": "Anime baru: Memories Off 2nd",
@@ -5118,17 +5128,6 @@
       "ts": 1798177241576,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzU3OWMyZTkzM2RiNTZkMmYzYjU5NjQud2VicA&s=_QX0Ex-aG2VeoV38MnqVus7zm46daiOr",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bc5d1571cf",
-      "type": "donghua",
-      "title": "Donghua baru: Lingwu Continent Episode 244 Subtitle Indonesia",
-      "body": "Lingwu Continent Episode 244 Subtitle Indonesia Episode 244 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/lingwu-continent-episode-244-subtitle-indonesia",
-      "ts": 1798177238282,
-      "thumb": "https://anichin.moe/wp-content/uploads/2024/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
-      "tag": "Donghua",
-      "ep": "Episode 244"
     }
   ],
   "seen": {
