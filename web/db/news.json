@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f36e42e14a",
+      "type": "anime",
+      "title": "Anime baru: BanG Dream! Ave Mujica: prima aurora",
+      "body": "BanG Dream! Ave Mujica: prima aurora sudah tersedia, tonton sekarang!",
+      "href": "/anime/bang-dream-ave-mujica-prima-aurora-2ab5hu",
+      "ts": 1798350037287,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NzU0My1VaEloaHQ0R2t1OHoucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8732dc33bb",
       "type": "anime",
       "title": "Anime baru: Haiyore! Nyaruko-san",
@@ -5093,16 +5103,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1793977245234-06vw2lq2.png",
       "tag": "Anime baru",
       "ep": "Episode 9"
-    },
-    {
-      "id": "90ab3d24d9",
-      "type": "anime",
-      "title": "Anime baru: 91Days",
-      "body": "91Days sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/91-days-sub-indo",
-      "ts": 1798207246748,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
