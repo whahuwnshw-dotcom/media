@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ab8c7b2bf",
+      "type": "anime",
+      "title": "Anime baru: Yi Ren Zhi Xia: Xiutie Chongxian",
+      "body": "Yi Ren Zhi Xia: Xiutie Chongxian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-ren-zhi-xia-xiutie-chongxian-ona-sub-indo",
+      "ts": 1798406140187,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDNlMjkyN2JmNzZkMDNjMjI4NDI2NGMud2VicA&s=e5CcIAp5JJdBVO8pGqIBiElLvEQ375AU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7084c890b5",
       "type": "anime",
       "title": "Anime baru: Nobunagun",
@@ -5053,17 +5063,6 @@
       "ts": 1798338646749,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTk0MzkwNzI1MzQwNWViZWYwYzc0YzIucG5n&s=aAZbypq1Wvp3XpweziNeI15p_f8BTknK",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f82377a13c",
-      "type": "donghua",
-      "title": "Donghua baru: Martial Master Episode 721 Subtitle Indonesia",
-      "body": "Martial Master Episode 721 Subtitle Indonesia Episode 721 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/martial-master-episode-721-subtitle-indonesia",
-      "ts": 1798338644966,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
-      "tag": "Donghua",
-      "ep": "Episode 721"
     }
   ],
   "seen": {
