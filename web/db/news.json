@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17fa0b7cab",
+      "type": "anime",
+      "title": "Anime baru: Jungle Taitei: Susume Leo!",
+      "body": "Jungle Taitei: Susume Leo! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jungle-taitei-susume-leo-sub-indo",
+      "ts": 1798344051020,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTQ1NGQ5ZWQ1Yzc4NjM5NTM0OGUwNzMud2VicA&s=EuclWS6gCNTEl4zOHENwIXqieLbXcfu_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "638f7776da",
       "type": "anime",
       "title": "Anime baru: Motto! Ojamajo Doremi",
@@ -5096,16 +5106,6 @@
       "href": "/anime-indo/n/mofa-gongzhu-de-xiao-fannao-sub-indo",
       "ts": 1798195542880,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDQ0MTNjMDhkNzA2YzlmOTUwMmEyNmMuanBn&s=ORuzTXyJh-3uFFOW0hcy7pkROj8OkJ2z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "16cacdbf41",
-      "type": "anime",
-      "title": "Anime baru: ClassicaLoid",
-      "body": "ClassicaLoid sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/classicaloid-sub-indo",
-      "ts": 1798195541213,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTZkZmU5NGJjODk5ODhlOTQ1ZDU4YTIud2VicA&s=_MRvZ5DcfYMXsbs7ZxybEHfEM0NkM746",
       "tag": "Anime baru"
     }
   ],
