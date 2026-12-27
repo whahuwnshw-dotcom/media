@@ -5,15 +5,16 @@
   },
   "NSFW": true,
   "TASTE": {
-    "Action": 4,
-    "Adventure": 4,
-    "Fantasy": 4,
+    "Action": 5,
+    "Adventure": 5,
+    "Fantasy": 5,
+    "Historical": 4,
+    "Martial Arts": 4,
     "Donghua": 3,
-    "Historical": 3,
-    "Martial Arts": 3,
     "Comedy": 1,
     "School": 1,
     "Shounen": 1,
-    "Ecchi": 1
+    "Ecchi": 1,
+    "Drama": 1
   }
 }
