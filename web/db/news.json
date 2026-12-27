@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cef5c51d97",
+      "type": "anime",
+      "title": "Anime baru: VINLAND SAGA",
+      "body": "VINLAND SAGA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/vinland-saga-sub-indo",
+      "ts": 1798379737426,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjkwODA4MjFlOGI3Nzg4NTJjNjE5NGMuanBn&s=ZXq7C1gy3H5H2WzlvnoruU-s8iml3g-q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da48c01803",
       "type": "drama",
       "title": "Drama baru: I Hear Your Voice Episode 4",
@@ -5055,16 +5065,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 58"
-    },
-    {
-      "id": "e1e755f31f",
-      "type": "anime",
-      "title": "Anime baru: BLADE RUNNER: BLACK LOTUS",
-      "body": "BLADE RUNNER: BLACK LOTUS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/blade-runner-black-lotus-sub-indo",
-      "ts": 1798298440461,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzBkNGU5MmYzODM4ZjM3ZmU5ZTRjMTcuanBn&s=VPWDwteTGFxd_N9agQ55BN7bv00ua6oX",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
