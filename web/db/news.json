@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "da8495615f",
+      "type": "anime",
+      "title": "Anime baru: Dororo",
+      "body": "Dororo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dororo-sub-indo",
+      "ts": 1798385738111,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOWE5YTdiZDQyMDVjODNhMmRmZmYxZDUuanBn&s=63DxF4M6E1jLXclVp0I4ANehMHW9O2He",
+      "tag": "Anime baru"
+    },
+    {
       "id": "930b415b9b",
       "type": "anime",
       "title": "Anime baru: Engage Kiss",
@@ -5052,17 +5062,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798173840-3519-O8WNXP_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "039438aab1",
-      "type": "donghua",
-      "title": "Donghua baru: Huowang",
-      "body": "Huowang Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3665",
-      "ts": 1798311340777,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
