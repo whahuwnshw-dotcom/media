@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6e8f56e0e2",
+      "type": "anime",
+      "title": "Baru tayang: Wushen Zhuzai",
+      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5854",
+      "ts": 1798368044764,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "3465f9012e",
       "type": "anime",
       "title": "Anime baru: Mushishi",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/hyouken-no-majutsushi-ga-sekai-wo-suberu-season-2-sub-indo",
       "ts": 1798284643000,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIyMWU4YzViNWZlMGM2OWUxZjQ0ODAud2VicA&s=U5Rq7-SBtAn8TI-ZLBKuiLQAwxa_tG7a",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e86795c589",
-      "type": "anime",
-      "title": "Anime baru: Koori no Jouheki Season 2",
-      "body": "Koori no Jouheki Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koori-no-jouheki-season-2-sub-indo",
-      "ts": 1798284641242,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNjZWNmODU4MmM5ZDI0ZTJmODhhZmYuanBn&s=ttBAYYAZkHhPuKsC3wGuAA3AcdOsHgZ4",
       "tag": "Anime baru"
     }
   ],
