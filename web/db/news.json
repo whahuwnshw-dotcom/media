@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "416247f365",
+      "type": "anime",
+      "title": "Anime baru: BanG Dream! Ave Mujica",
+      "body": "BanG Dream! Ave Mujica sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bang-dream-ave-mujica-sub-indo",
+      "ts": 1798340139123,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2RiOWI0YzcwZjY1YTZiNWM0MTAwMTEuanBn&s=6fylXnRQNpQ0KjjXTfXOQl34lV745Nd8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b7faa61c3",
       "type": "donghua",
       "title": "Donghua baru: Absolute Resonance Episode 03 Subtitle Indonesia",
@@ -5099,16 +5109,6 @@
       "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
       "ts": 1798190443832,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "503f677fe6",
-      "type": "anime",
-      "title": "Anime baru: Hyakka Ryouran: Samurai Girls - Otome♥Ureshi Hazukashi Shoushi no Chigiri",
-      "body": "Hyakka Ryouran: Samurai Girls - Otome♥Ureshi Hazukashi Shoushi no Chigiri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hyakka-ryouran-samurai-girls-otome-ureshi-hazukashi-shoushi-no-chigiri-special-sub-indo",
-      "ts": 1798190442104,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTU0MzA4ZGEzMjczOGE1ODhmZDA0YjEud2VicA&s=BbxZDI4UOEkIbhOhBpiUTF145IINe2PO",
       "tag": "Anime baru"
     }
   ],
