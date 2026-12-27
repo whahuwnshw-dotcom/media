@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa4450848c",
+      "type": "anime",
+      "title": "Anime baru: Plastic Memories",
+      "body": "Plastic Memories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/plastic-memories-sub-indo",
+      "ts": 1798410037011,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmJkMzY2ZDcyM2U0YzM1Zjg4ODNmMzUuanBn&s=xluEGLqTgnq6Z5Yx2JY9GObfFTbhsLid",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e5b76d0bb4",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
       "ts": 1798343439023,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b8f9129397",
-      "type": "anime",
-      "title": "Anime baru: Horangi Deureowayo",
-      "body": "Horangi Deureowayo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/horangi-deureowayo-ona-sub-indo",
-      "ts": 1798343437285,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTE2ZTZjNjNhMTAyODE5YzZkZjQxODYud2VicA&s=saqlja5u441fH0kSo1EskRQ_ZckwWX0I",
       "tag": "Anime baru"
     }
   ],
