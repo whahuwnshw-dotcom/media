@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0ae83f8b23",
+      "type": "anime",
+      "title": "Anime baru: Mahoutsukai ni Taisetsu na Koto: Natsu no Sora",
+      "body": "Mahoutsukai ni Taisetsu na Koto: Natsu no Sora sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoutsukai-ni-taisetsu-na-koto-natsu-no-sora-sub-indo",
+      "ts": 1798365940685,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzE4YzI4ZjAyZGY4OWQ1Y2UyYTRmNTAud2VicA&s=kmrwPhT6JL6zxTw31ab6pxnyzy-KcypP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "47472215b1",
       "type": "anime",
       "title": "Anime baru: Majutsushi Orphen Hagure Tabi",
@@ -5059,17 +5069,6 @@
       "ts": 1798278337828,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "90daaef9b2",
-      "type": "drama",
-      "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
-      "body": "Diklaim tunangan mafia kakak perempuannya Episode 57 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719319479338996744",
-      "ts": 1798277139470,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=cfa234e5&x-expires=1798362000&x-signature=lHIyaQ3UJiTsShLNQVPAdlQOmEE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 57"
     }
   ],
   "seen": {
