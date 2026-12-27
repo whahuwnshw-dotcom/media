@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a668642030",
+      "type": "anime",
+      "title": "Anime baru: One Punch Man 2",
+      "body": "One Punch Man 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-punch-man-2-sub-indo",
+      "ts": 1798368940732,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODk5OWZiODcwNjFiNTIxYjUyMTEzMjIucG5n&s=JLYY3O9Q5Grh6sppNve0oLnDaYzXciJR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dbbbdb7232",
       "type": "anime",
       "title": "Anime baru: Ookami to Koushinryou II",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/tank-chair-sub-indo",
       "ts": 1798285240536,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5eaeeca62b",
-      "type": "anime",
-      "title": "Anime baru: Idaten Jump",
-      "body": "Idaten Jump sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/idaten-jump-sub-indo",
-      "ts": 1798284940642,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2Y1NDY5MjYwNGIzNGVlMmMyZWY3ZjYuanBn&s=QQM16URp0mExeo6e2HaUgl4QcPFwCsAl",
       "tag": "Anime baru"
     }
   ],
