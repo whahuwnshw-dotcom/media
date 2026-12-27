@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8bd4374383",
+      "type": "anime",
+      "title": "Anime baru: Saikin Yatotta Maid ga Ayashii",
+      "body": "Saikin Yatotta Maid ga Ayashii sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saikin-yatotta-maid-ga-ayashii-sub-indo",
+      "ts": 1798413340004,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjFjNDlhNDkwMjU1OTc3N2YwZTc3YmMuanBn&s=PEeFXGo3alrpLJLHegrfNDGGqBP-wHgG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "396836529d",
       "type": "anime",
       "title": "Anime baru: Ore no Sora: Keiji-hen",
@@ -5052,16 +5062,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 5"
-    },
-    {
-      "id": "9551c1bb78",
-      "type": "anime",
-      "title": "Baru tayang: Wan Jie Du Zun",
-      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6171",
-      "ts": 1798346142805,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
