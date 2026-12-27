@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "089ae02cf8",
+      "type": "anime",
+      "title": "Anime baru: World Trigger",
+      "body": "World Trigger sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/world-trigger-sub-indo",
+      "ts": 1798382140032,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYmM4MGNiYjViMzQ5ZTc5NzM3NTkwZjAucG5n&s=J3Y5jH_-2b_ox9SY7x42r2MPtLuMWG_I",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6fb798f9c0",
       "type": "anime",
       "title": "Baru tayang: Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite",
@@ -5050,16 +5060,6 @@
       "body": "Gin no Guardian sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/gin-no-guardian-ii-sub-indo",
       "ts": 1798302941553,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=-Lsi-a2uodT51i2YB2Y5lPV8kHVraunw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e4d6dc3d77",
-      "type": "anime",
-      "title": "Anime baru: Gin no Guardian",
-      "body": "Gin no Guardian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gin-no-guardian-sub-indo-2",
-      "ts": 1798302939856,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=-Lsi-a2uodT51i2YB2Y5lPV8kHVraunw",
       "tag": "Anime baru"
     }
