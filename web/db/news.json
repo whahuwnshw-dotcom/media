@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b88f6ed76a",
+      "type": "anime",
+      "title": "Anime baru: Mob Psycho 100 II",
+      "body": "Mob Psycho 100 II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mob-psycho-100-ii-sub-indo",
+      "ts": 1798367136479,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xM2VkZjI0YzNiMzY2ZmEwYTQ1NzJmZDEuanBn&s=aaLc2HYoINKCdgeTg5scHW-kc9aRvFhO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8be65ff50c",
       "type": "anime",
       "title": "Baru tayang: Rakshasa Street 5",
@@ -5059,17 +5069,6 @@
       "ts": 1798284335734,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTlhNWIyYjk2NmQ2NzkzMDYzOThlYzgud2VicA&s=PJpUS7QyN_vbEMw6cQwAN3SUz_Aafi82",
       "tag": "Anime baru"
-    },
-    {
-      "id": "abda71aa2a",
-      "type": "donghua",
-      "title": "Donghua baru: Wu Dong Qian Kun Season 7 Episode 07 Subtitle Indonesia",
-      "body": "Wu Dong Qian Kun Season 7 Episode 07 Subtitle Indonesia Episode 07 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/wu-dong-qian-kun-season-7-episode-07-subtitle-indonesia",
-      "ts": 1798284044731,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 07"
     }
   ],
   "seen": {
