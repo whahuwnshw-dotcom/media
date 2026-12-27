@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c3d05dc556",
+      "type": "anime",
+      "title": "Anime baru: Sugar Apple Fairy Tale",
+      "body": "Sugar Apple Fairy Tale sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sugar-apple-fairy-tale-sub-indo",
+      "ts": 1798376453053,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTg3YmY4MGZiZTliM2FhNzllNDIyZGQuanBn&s=kSaDrSo7U2yPwIvo7tMEg_clbmHAiJ3Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b9e0828d9",
       "type": "anime",
       "title": "Anime baru: Business Fish",
@@ -5059,17 +5069,6 @@
       "ts": 1798290335647,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMGY0NzMyMWM2MzZmZTQ0OGU2NWYwYTkuanBn&s=Syfw_muKXhfLguln1uvxTQw8yxD0AII_",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9488530d51",
-      "type": "drama",
-      "title": "Drama baru: Liao Zhai Episode 28",
-      "body": "Liao Zhai Episode 28 Episode 28 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.liao-zhai",
-      "ts": 1798290044908,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 28"
     }
   ],
   "seen": {
