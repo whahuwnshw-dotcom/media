@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "edc1e6212a",
+      "type": "anime",
+      "title": "Anime baru: Zaixia \"Yingtai\"",
+      "body": "Zaixia \"Yingtai\" sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zaixia-yingtai-ona-sub-indo",
+      "ts": 1798370141974,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmQ1MDAwNzA1MjFhNjM4ZjgyOGNiMTMud2VicA&s=lg3nrCbH8VTC6bzoLjlf4UnQiIub0O3A",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f05bf171db",
       "type": "anime",
       "title": "Anime baru: Hibike! Euphonium Season 2",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
       "ts": 1798285839174,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjIxNDlhMGZjYjNkYjQ1NTU2N2EwYzAuanBn&s=boYsvq9JCLc7Z8Y-grKabMi2YS6hBA5p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0c94552dcb",
-      "type": "anime",
-      "title": "Anime baru: Tensei Goblin dakedo Shitsumon Aru",
-      "body": "Tensei Goblin dakedo Shitsumon Aru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-goblin-dakedo-shitsumon-aru-sub-indo",
-      "ts": 1798285837364,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTRmNzkyOTE3NWU4OWY5OGI5ZmEwMGQuanBn&s=eV2c6byEpis13cqchT65z69X9rA8smWB",
       "tag": "Anime baru"
     }
   ],
