@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bfbdaddb41",
+      "type": "anime",
+      "title": "Baru tayang: Pokemon Horizons",
+      "body": "Pokemon Horizons Episode 156 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2054",
+      "ts": 1798390856308,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1777197678941-1pxodkp9.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 156"
+    },
+    {
       "id": "6520c89c05",
       "type": "drama",
       "title": "Drama baru: Frisco King Season 1 Episode 3",
@@ -5049,16 +5060,6 @@
       "href": "/anime-indo/n/kirepapa-ova-sub-indo",
       "ts": 1798323935588,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTI0ZmY0NWMwZGY1ZGQ1ZGUxODcyNGIud2VicA&s=3T2iZydA3U3CDpbywI382IWJIR6xKJcf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a8f56d5cc",
-      "type": "anime",
-      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute!",
-      "body": "Kage no Jitsuryokusha ni Naritakute! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-sub-indo",
-      "ts": 1798323646731,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTAxNzhhYTExNTBlM2VkN2UzNTlhZjEuanBn&s=b6ATM0C8LpRX23ZdaaGvvISHLYIbkjz0",
       "tag": "Anime baru"
     }
   ],
