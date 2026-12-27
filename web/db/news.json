@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3c94c90941",
+      "type": "donghua",
+      "title": "Donghua baru: Absolute Resonance Episode 01 Subtitle Indonesia",
+      "body": "Absolute Resonance Episode 01 Subtitle Indonesia Episode 01 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/absolute-resonance-episode-01-subtitle-indonesia",
+      "ts": 1798335638160,
+      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/a_100571633_m_601_m9_0_0.jpg",
+      "tag": "Donghua",
+      "ep": "Episode 01"
+    },
+    {
       "id": "0b0d8e221a",
       "type": "anime",
       "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
@@ -5098,16 +5109,6 @@
       "href": "/anime-indo/n/yuri-seijin-naoko-san-ova-sub-indo",
       "ts": 1798183241630,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWRmNjk1YTcwYzNmNTAzNWI5YmUxMmMud2VicA&s=DhRx4KusadrcDXt1FCuziAAIF7Aw-ik_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3dbd2cf469",
-      "type": "anime",
-      "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
-      "body": "Sekai Saikyou no Majo, Hajimemashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sekai-saikyou-no-majo-hajimemashita-sub-indo",
-      "ts": 1798183239782,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
       "tag": "Anime baru"
     }
   ],
