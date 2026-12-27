@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "34c3b6261b",
+      "type": "anime",
+      "title": "Anime baru: Mushikaburi-hime",
+      "body": "Mushikaburi-hime sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mushikaburi-hime-sub-indo",
+      "ts": 1798404939820,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOWRkYzhmZDkzZjFjZTllYzU0OWUwZGQuanBn&s=1LwRHElX3P2X1496d5jkLmOf4ggLD6Hn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3150d79ef3",
       "type": "anime",
       "title": "Anime baru: One Piece: Yuruganu Seigi! Kaigun no Hokoritakaki Log!",
@@ -5053,17 +5063,6 @@
       "ts": 1798337441745,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2M1NzM5Mzk1YzI5NGE2NGM0ZWI4ZDgud2VicA&s=83mF2nOiXv-AF5KowYalA4tZC625Ei0V",
       "tag": "Anime baru"
-    },
-    {
-      "id": "837c0c169a",
-      "type": "donghua",
-      "title": "Donghua baru: Absolute Resonance Episode 02 Subtitle Indonesia",
-      "body": "Absolute Resonance Episode 02 Subtitle Indonesia Episode 02 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/absolute-resonance-episode-02-subtitle-indonesia",
-      "ts": 1798337440076,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/a_100571633_m_601_m9_0_0.jpg",
-      "tag": "Donghua",
-      "ep": "Episode 02"
     }
   ],
   "seen": {
