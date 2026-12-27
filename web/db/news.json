@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ebdb0499bb",
+      "type": "anime",
+      "title": "Anime baru: Walkure Romanze",
+      "body": "Walkure Romanze sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/walkure-romanze-sub-indo-2",
+      "ts": 1798340788788,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODY5NzE1YjYxMDk3MzNkN2Y4ZjAyMjQuanBn&s=5RUb_009uTYVrAqL3DUAl9u8c4nwmnrm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8db5dd2bf",
       "type": "anime",
       "title": "Anime baru: Wan Jie Shenzhu 2",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/18if-sub-indo",
       "ts": 1798191938113,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bd3549bbf3",
-      "type": "anime",
-      "title": "Anime baru: Masou Gakuen HxH Specials",
-      "body": "Masou Gakuen HxH Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/masou-gakuen-hxh-specials-special-sub-indo",
-      "ts": 1798191340726,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTcwZDQzMWJhZGQ0OTg4ZDBiYjdiOTkud2VicA&s=nkoa8jZxcJ3IKZyXG0DDY9Ew0CrQykHk",
       "tag": "Anime baru"
     }
   ],
