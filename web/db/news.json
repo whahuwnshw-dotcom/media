@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "175daa24ca",
+      "type": "anime",
+      "title": "Anime baru: Hakumei to Mikochi",
+      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
+      "ts": 1798359338573,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c9ac624a1e",
       "type": "drama",
       "title": "Drama baru: Movie Passion (2008) BluRay",
@@ -5083,17 +5093,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Tonari-no-Heya-no-Dwarf-san-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 1"
-    },
-    {
-      "id": "d55b503ad5",
-      "type": "komik",
-      "title": "Komik baru: Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukand",
-      "body": "Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen’in ni Horerareta Ken Chapter 3 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutteitara-zenin-ni-horerareta-ken?src=komikstation",
-      "ts": 1798224340695,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Umanori-Sarete-Tairyoku-ga-Nakunaru-made-Yarareru-Akuyaku-Kondo-wa-Shujinkou-no-Koukando-o-Agemakutteitara-Zenin-ni-Horerareta-Ken-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 3"
     }
   ],
   "seen": {
