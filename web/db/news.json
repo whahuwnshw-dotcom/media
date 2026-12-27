@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe73466b80",
+      "type": "anime",
+      "title": "Anime baru: Juuou Mujin no Fafnir",
+      "body": "Juuou Mujin no Fafnir sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/juuou-mujin-no-fafnir-sub-indo",
+      "ts": 1798397440911,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjU2MzhkMGFmMWZjMzk4Yzg1NjVmZTYuanBn&s=iY9y6RpH-JaTpbX6OmwJ3Qs7XUV5ykCZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54e5147179",
       "type": "anime",
       "title": "Anime baru: Shoujo☆Kageki Revue Starlight",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798328140845,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d2e6c86dce",
-      "type": "anime",
-      "title": "Anime baru: Xiang Chong Nai Xiong",
-      "body": "Xiang Chong Nai Xiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
-      "ts": 1798328139170,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
       "tag": "Anime baru"
     }
   ],
