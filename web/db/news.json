@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65d23073ed",
+      "type": "anime",
+      "title": "Anime baru: Shokugeki no Souma: Ni no Sara",
+      "body": "Shokugeki no Souma: Ni no Sara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shokugeki-no-souma-ni-no-sara-sub-indo",
+      "ts": 1798373738075,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZGE5OTJjNGQ5MjhmODQ1MjJhMDI3YTIuanBn&s=dAL5swfDs15QbZaas44bBfEJUqVbKF-8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0569e5ec06",
       "type": "anime",
       "title": "Anime baru: Shinigami Bocchan to Kuro Maid",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/tantei-wa-mou-shindeiru-season-2-sub-indo",
       "ts": 1798287342083,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGM1NzA4ODBmYTJhY2FhMTdmYzk2Y2UuanBn&s=o0hfLZ7GbWhqabcnARAdUryeKpaTTEBo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3516969f7d",
-      "type": "anime",
-      "title": "Anime baru: Detective Conan",
-      "body": "Detective Conan sudah tersedia, tonton sekarang!",
-      "href": "/anime/detective-conan-5mwqr8",
-      "ts": 1798287338722,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIzNS1NeVlUN0szY2hCZE8uanBn",
       "tag": "Anime baru"
     }
   ],
