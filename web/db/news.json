@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9f605e85f6",
+      "type": "anime",
+      "title": "Anime baru: Haiyore! Nyaruko-san",
+      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
+      "ts": 1798335937751,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6d83fc3a81",
       "type": "anime",
       "title": "Anime baru: Wollum Jogyonim",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/maps-ova-sub-indo",
       "ts": 1798184135165,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTMxZmJmYjU2NDg4ZTg5ZTNlNTRhNDQud2VicA&s=jIEqIOkXCxBGlW2KPUXBsB9bY3u9NLJo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ba9ddaf303",
-      "type": "anime",
-      "title": "Anime baru: Sekai Saikyou no Majo, Hajimemashita",
-      "body": "Sekai Saikyou no Majo, Hajimemashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sekai-saikyou-no-majo-hajimemashita-sub-indo",
-      "ts": 1798183842490,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
       "tag": "Anime baru"
     }
   ],
