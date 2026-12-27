@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2906ca4ca0",
+      "type": "anime",
+      "title": "Anime baru: Shokugeki no Souma: San no Sara",
+      "body": "Shokugeki no Souma: San no Sara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shokugeki-no-souma-san-no-sara-sub-indo",
+      "ts": 1798374335804,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTg1YWNhZGNjNjEwM2FjOWUzMmMyOGEuanBn&s=u5FsxrcPIIsrUIX1U58gUxbqrvTgLie3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "520e9656f8",
       "type": "anime",
       "title": "Anime baru: Onegai My Melody Sukkiri♪",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/jashin-chan-dropkick-sub-indo",
       "ts": 1798287943485,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTM5NmYwNjQzNGYzOTdhZmNlOWM4NWYucG5n&s=465PCDEAVh8wI8dQT4fUqNkgRC1GdJEG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "34c234f53e",
-      "type": "anime",
-      "title": "Anime baru: Jii-san Baa-san Wakagaeru",
-      "body": "Jii-san Baa-san Wakagaeru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jiisan-baasan-wakagaeru-sub-indo",
-      "ts": 1798287941672,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTIzMGQ2ZTQyNDUzMTYzODg1OTMxOTEuanBn&s=T09gjt4FR-IqU3K7Ma9M0NsUIfIsg5yl",
       "tag": "Anime baru"
     }
   ],
