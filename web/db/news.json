@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc1ad2d4d4",
+      "type": "anime",
+      "title": "Baru tayang: Guangyin Zhi Wai 2",
+      "body": "Guangyin Zhi Wai 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6574",
+      "ts": 1798366545385,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "0ae83f8b23",
       "type": "anime",
       "title": "Anime baru: Mahoutsukai ni Taisetsu na Koto: Natsu no Sora",
@@ -5059,16 +5069,6 @@
       "ts": 1798279535593,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjE0ZWJhOGQ2ZjUxODVkOGQyNzQxZWM0YzZlOGQyYTYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "61f9370708",
-      "type": "anime",
-      "title": "Anime baru: The Vermilion Mask",
-      "body": "The Vermilion Mask sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-vermilion-mask-5577y8",
-      "ts": 1798278337828,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NTU3MS1mdmo3dTVHSTdCUlQuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
