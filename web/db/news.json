@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "193da269c9",
+      "type": "anime",
+      "title": "Anime baru: Love Live! School Idol Festival All Stars",
+      "body": "Love Live! School Idol Festival All Stars sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/love-live-school-idol-festival-all-stars-ona-sub-indo",
+      "ts": 1798402837435,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODJmZWE5M2IxMDNhNGQxODdhMThjM2Qud2VicA&s=xPbeyEmmnHrHb9D8vXQCHPTeHNrLMhSF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dfe67822d0",
       "type": "anime",
       "title": "Anime baru: Love All Play",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/basquash-sub-indo",
       "ts": 1798335336574,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGE0ZjNjZjA1MjdiZThkZjgzODNkZTkud2VicA&s=o771GO5DGSLKq3JU7gqERtfFGZFHRefa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62232ccab7",
-      "type": "anime",
-      "title": "Anime baru: Majokko Megu-chan",
-      "body": "Majokko Megu-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/majokko-megu-chan-sub-indo",
-      "ts": 1798335041403,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjY4ZTNiYjJjYjBlM2E4ODBjODMzZWYud2VicA&s=ltWKEgluukVE70CtHak_R4I_v4Q5duyn",
       "tag": "Anime baru"
     }
   ],
