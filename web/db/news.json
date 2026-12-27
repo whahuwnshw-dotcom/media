@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f719a75c67",
+      "type": "anime",
+      "title": "Anime baru: Saijaku Muhai no Bahamut",
+      "body": "Saijaku Muhai no Bahamut sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saijaku-muhai-no-bahamut-sub-indo",
+      "ts": 1798413037919,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWI1MGUxMTNjZDYyMGFkNzMzOWJkMzUuanBn&s=4gbFA2fNh-eH_BOI6TkJHx84ZmhAq54s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "40d6513231",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5053,17 +5063,6 @@
       "ts": 1798345843921,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzgwNzAzMTIwNmY3MDEwYTBiODA0NWYuanBn&s=Raz8xf8EV8Xc7WcGYAd1Kqamh6i77w6l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "37e4ea4bb8",
-      "type": "donghua",
-      "title": "Donghua baru: Rakshasa Street S2",
-      "body": "Rakshasa Street S2 Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3747",
-      "ts": 1798345543028,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
