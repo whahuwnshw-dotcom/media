@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "21528c168f",
+      "type": "drama",
+      "title": "Drama baru: Pengawal pribadi 3 tahun",
+      "body": "Pengawal pribadi 3 tahun Episode 50 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719291736736093202",
+      "ts": 1798405541550,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/c0f3cff3918640e084ad74d609424129~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=fca6f211&x-expires=1798491600&x-signature=FecgsGNtSiMV6WPbd%2FOqi1tEMJ8%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 50"
+    },
+    {
       "id": "013e339a95",
       "type": "anime",
       "title": "Anime baru: Mushikaburi-hime",
@@ -5052,16 +5063,6 @@
       "href": "/anime-indo/n/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2nd-season-sub-indo",
       "ts": 1798338041066,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTk0MzkwNzI1MzQwNWViZWYwYzc0YzIucG5n&s=aAZbypq1Wvp3XpweziNeI15p_f8BTknK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fecd0856c2",
-      "type": "anime",
-      "title": "Anime baru: Haiyore! Nyaruko-san",
-      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
-      "ts": 1798338039389,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
       "tag": "Anime baru"
     }
   ],
