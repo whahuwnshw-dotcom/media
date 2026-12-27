@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7284e47c08",
+      "type": "anime",
+      "title": "Anime baru: Fate/Zero: Onegai! Einzbern Soudanshitsu",
+      "body": "Fate/Zero: Onegai! Einzbern Soudanshitsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fate-zero-onegai-einzbern-soudanshitsu-special-sub-indo",
+      "ts": 1798332338089,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDlhOTI1MjNmYzBkMzYxNTk1ZDFlOTEud2VicA&s=dfx363JMF32mbtkLMH8Td1hiiTaH61gy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4268e38be8",
       "type": "anime",
       "title": "Anime baru: Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni",
@@ -5110,16 +5120,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 35"
-    },
-    {
-      "id": "be50af0090",
-      "type": "anime",
-      "title": "Anime baru: Sugar Sugar Rune",
-      "body": "Sugar Sugar Rune sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sugar-sugar-rune-sub-indo",
-      "ts": 1798180841829,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTBiMThhNWJmNDZiZWViMDA5MWM0NTcuanBn&s=PnmaVPxr9lA3m-D_M4vjz0J4OpppQDcj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
