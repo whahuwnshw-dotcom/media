@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fd6f52c9c7",
+      "type": "anime",
+      "title": "Anime baru: Keppeki Danshi! Aoyama-kun",
+      "body": "Keppeki Danshi! Aoyama-kun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/keppeki-danshi-aoyama-kun-sub-indo",
+      "ts": 1798398048912,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDcxZThkYmZkZTYwNjI2NmJhYTFiYWUuanBn&s=1nhdqoBiEFV4MX0lea7q1vGV4-vUXUr2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b96655a738",
       "type": "anime",
       "title": "Anime baru: Kaze ga Tsuyoku Fuiteiru",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
       "ts": 1798328738634,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "68c3d77c39",
-      "type": "anime",
-      "title": "Anime baru: Kamisama Dolls Specials",
-      "body": "Kamisama Dolls Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kamisama-dolls-specials-special-sub-indo",
-      "ts": 1798328440950,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWYyODA0MTllYzA5NjE1MmZmZWU3NTIud2VicA&s=l3TG3pSu5zst4Oik-2AAsfpY2qP_Z1kV",
       "tag": "Anime baru"
     }
   ],
