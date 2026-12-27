@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b55f3c7790",
+      "type": "anime",
+      "title": "Anime baru: Ichigo Mashimaro",
+      "body": "Ichigo Mashimaro sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ichigo-mashimaro-sub-indo",
+      "ts": 1798394450820,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTU1ZTM1YjgzOTFlNmFlOWM2NWYzNzAucG5n&s=P0gvsmWT66xZSD5U6B7h8g_ZJr_33IMl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fc51e7e0b4",
       "type": "anime",
       "title": "Anime baru: Gunsmith Cats",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
       "ts": 1798325739013,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e2b0026652",
-      "type": "anime",
-      "title": "Anime baru: Dog Days'': Limone Resort Tenbou Onsen!",
-      "body": "Dog Days'': Limone Resort Tenbou Onsen! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dog-days-limone-resort-tenbou-onsen-ova-sub-indo",
-      "ts": 1798325737279,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzkxZWQzOTdmNjg4Y2FhMWQ4MzdmMDQud2VicA&s=OsnCUHP-k9xJOxhHfL7yW_FbCnYB7DYB",
       "tag": "Anime baru"
     }
   ],
