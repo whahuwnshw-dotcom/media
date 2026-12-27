@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a228ddb4c",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798411241260,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "32cdd6e7ed",
       "type": "anime",
       "title": "Anime baru: ReLIFE",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/kidou-senshi-gundam-seed-destiny-sub-indo",
       "ts": 1798344592363,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOThiNDk0NDlkMTA2ZmMyMTIwMmI5NTAud2VicA&s=Rj4zNf15-FWahDTGkoucfWiVEfq4cUjI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0baabbaa75",
-      "type": "anime",
-      "title": "Anime baru: DIABOLIK LOVERS MORE,BLOOD",
-      "body": "DIABOLIK LOVERS MORE,BLOOD sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/diabolik-lovers-moreblood-sub-indo",
-      "ts": 1798344590755,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMjMxNDYxMGQ4MTFkZmE3NWI2MGY5NzEuanBn&s=fvIxenA1nCOL_nhb-AlBEv4gnUX_FYXa",
       "tag": "Anime baru"
     }
   ],
