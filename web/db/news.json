@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b9e0828d9",
+      "type": "anime",
+      "title": "Anime baru: Business Fish",
+      "body": "Business Fish sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/business-fish-sub-indo",
+      "ts": 1798376451324,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmZkOTY1MTQ5ODlhYTgyMzk4MDM4YTkud2VicA&s=lLAsaW2VMt5roZzykfC1XadI0lZWPKDk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0b6494a939",
       "type": "anime",
       "title": "Anime baru: Tate no Yuusha no Nariagari",
@@ -5060,16 +5070,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 28"
-    },
-    {
-      "id": "1d0b7fd027",
-      "type": "anime",
-      "title": "Anime baru: Yozakura-san Chi no Daisakusen Season 2 Part 2",
-      "body": "Yozakura-san Chi no Daisakusen Season 2 Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yozakura-san-chi-no-daisakusen-season-2-part-2-sub-indo",
-      "ts": 1798289741324,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjljNDVhY2U4OGQzZDY3NTJhYzBkNTgud2VicA&s=aJxkkCkbJ664nyDmmHC6nu2PcPm7qnUj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
