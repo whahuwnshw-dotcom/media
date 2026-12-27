@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9551c1bb78",
+      "type": "anime",
+      "title": "Baru tayang: Wan Jie Du Zun",
+      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6171",
+      "ts": 1798346142805,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "dc782170c0",
       "type": "donghua",
       "title": "Donghua baru: Rakshasa Street S2",
@@ -5099,16 +5109,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Dao-of-the-Bizarre-Immortal-scaled.webp",
       "tag": "Donghua",
       "ep": "Episode 06"
-    },
-    {
-      "id": "bcf86d0ae6",
-      "type": "anime",
-      "title": "Anime baru: Devils' Crest",
-      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime/devils-crest-nycpn4",
-      "ts": 1798200638772,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
