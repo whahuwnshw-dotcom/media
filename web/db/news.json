@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3875468e06",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Ghoul",
+      "body": "Tokyo Ghoul sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
+      "ts": 1798377340577,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a0fc32c904",
       "type": "anime",
       "title": "Anime baru: Gundam vs Hello Kitty",
@@ -5057,16 +5067,6 @@
       "body": "Mahou Shoujo Tokushusen Asuka sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/mahou-shoujo-tokushusen-asuka-sub-indo",
       "ts": 1798292136397,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODI5MjRmYmRmOThjNTIwN2Y2M2JiODMuanBn&s=oFUdUNMN_12AZhVf7dpKh9SwEkKaPtPg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a11a0319b9",
-      "type": "anime",
-      "title": "Anime baru: Mahou Shoujo Tokushusen Asuka",
-      "body": "Mahou Shoujo Tokushusen Asuka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-shoujo-tokushusen-asuka-sub-indo",
-      "ts": 1798291848799,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODI5MjRmYmRmOThjNTIwN2Y2M2JiODMuanBn&s=oFUdUNMN_12AZhVf7dpKh9SwEkKaPtPg",
       "tag": "Anime baru"
     }
