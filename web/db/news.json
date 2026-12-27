@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9734f4e2da",
+      "type": "anime",
+      "title": "Anime baru: Golden Time",
+      "body": "Golden Time sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-time-sub-indo",
+      "ts": 1798388439059,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODczYWViMzVjZTg4NTdjZjc5M2E0M2YuanBn&s=m1ov0sIkDRnizl8VFkm63Rm8yOLjMnOX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bce75db0cd",
       "type": "anime",
       "title": "Anime baru: Dragon Ball Super: Beerus",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/kai-feng-qitan-zhege-baogong-bu-taixing-sub-indo",
       "ts": 1798321240154,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYmM4ZDY0YzNmMTZhYjhiYTQ5MjMwNTMucG5n&s=MkXYFVqR2w1fQPACnKk85rmp0zVq3jPI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "49e702ef4f",
-      "type": "anime",
-      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute!",
-      "body": "Kage no Jitsuryokusha ni Naritakute! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-sub-indo",
-      "ts": 1798320644777,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTAxNzhhYTExNTBlM2VkN2UzNTlhZjEuanBn&s=b6ATM0C8LpRX23ZdaaGvvISHLYIbkjz0",
       "tag": "Anime baru"
     }
   ],
