@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9afbccb069",
+      "type": "anime",
+      "title": "Anime baru: Nande Koko ni Sensei ga!?",
+      "body": "Nande Koko ni Sensei ga!? sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nande-koko-ni-sensei-ga-sub-indo",
+      "ts": 1798405535511,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWI0NDMzZWJiMzlkNjlmNTcxNTUyYTIuanBn&s=aT-vDwEJVJWIR2T1Ufq_kZ4MoSmyEJa8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "008e62fc05",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/chouon-senshi-borgman-sub-indo",
       "ts": 1798337739562,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTFkMzE2MmQ0NDJhYjBhMzMyZDRkZGEud2VicA&s=NWIA8gBNjvDXT6DNAo78iNqSUM24Mgph",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "96a0a2effa",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
-      "body": "Xian Wang De Richang Shenghuo 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
-      "ts": 1798337737428,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
       "tag": "Anime baru"
     }
   ],
