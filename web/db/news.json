@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ae9d24cf5",
+      "type": "anime",
+      "title": "Anime baru: Shokugeki no Souma: Shin no Sara",
+      "body": "Shokugeki no Souma: Shin no Sara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shokugeki-no-souma-shin-no-sara-sub-indo",
+      "ts": 1798374339198,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMWZiZDU5Y2E0YzU5OTZlMTNlNzkyOTAuanBn&s=hnGhwdlCzvqAjAFWJx-2HBzfpsLpHUso",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2906ca4ca0",
       "type": "anime",
       "title": "Anime baru: Shokugeki no Souma: San no Sara",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/jashin-chan-dropkick-season-2-sub-indo",
       "ts": 1798287945252,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTM4N2EzZjAwYTYzY2YxOGQ0ZWRhZGMuanBn&s=wxi1uGPo8bt8nFqdb6uHPAArgQHXmAxL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1c1faf1be3",
-      "type": "anime",
-      "title": "Anime baru: Jashin-chan Dropkick",
-      "body": "Jashin-chan Dropkick sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jashin-chan-dropkick-sub-indo",
-      "ts": 1798287943485,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTM5NmYwNjQzNGYzOTdhZmNlOWM4NWYucG5n&s=465PCDEAVh8wI8dQT4fUqNkgRC1GdJEG",
       "tag": "Anime baru"
     }
   ],
