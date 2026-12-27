@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "021c2c42d5",
+      "type": "drama",
+      "title": "Drama baru: Clean with Passion for Now Episode 8",
+      "body": "Clean with Passion for Now Episode 8 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.clean-with-passion-for-now",
+      "ts": 1798399542411,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797417838-7151-g0NLYq_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "7cfa67ba72",
       "type": "drama",
       "title": "Drama baru: The Guangzhou Age Episode 20",
@@ -5053,16 +5064,6 @@
       "href": "/anime-indo/n/b-project-netsuretsulove-call-sub-indo",
       "ts": 1798331443902,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMDUxOGI5ODlkZGI4YzFiNzU3Yzg5OTguanBn&s=xJ4GEhPh2JF_ixg07y4o1EAJAva6ZwSu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c6743ee29a",
-      "type": "anime",
-      "title": "Anime baru: Baby Steps",
-      "body": "Baby Steps sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baby-steps-sub-indo",
-      "ts": 1798331442270,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGUxZGFjYzk1MmYwNzk5YTFkMWFkYjEuanBn&s=fbcHFZ-7azURX5Tse-l4R2G8HC23vV0o",
       "tag": "Anime baru"
     }
   ],
