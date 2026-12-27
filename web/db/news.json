@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "37e4ea4bb8",
+      "type": "donghua",
+      "title": "Donghua baru: Rakshasa Street S2",
+      "body": "Rakshasa Street S2 Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3747",
+      "ts": 1798345543028,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "a060fb85e5",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5096,16 +5107,6 @@
       "href": "/anime-indo/n/soul-eater-late-show-special-sub-indo",
       "ts": 1798198242828,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTc4M2E3MDc0MmVjNTNmNDFiNDZhMmUud2VicA&s=Q16p99iKthhmLkdUZBgp5qlYHOTh0ehH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9d694e5c89",
-      "type": "anime",
-      "title": "Anime baru: Ranma 1/2 (2024) 2nd Season",
-      "body": "Ranma 1/2 (2024) 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ranma-%25C2%25BD-2024-season-2-sub-indo",
-      "ts": 1798197941870,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjJmMTFlNGIwOTI3NjM5OWVmZWFlZDguanBn&s=SVgmPNrgQrp21i1a375aBpsLsHtP1u3k",
       "tag": "Anime baru"
     }
   ],
