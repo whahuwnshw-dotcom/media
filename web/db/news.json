@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "eadd2ffdce",
+      "type": "anime",
+      "title": "Anime baru: Wu Nao Monü",
+      "body": "Wu Nao Monü sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-nao-monu-ona-sub-indo",
+      "ts": 1798415739943,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGYzNDA1YWE1YTI3NDYxZTM1OWViZWQud2VicA&s=_YJsGWXg6GsgUVGFZKuzFPYFR2I26M_2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "98b39d56db",
       "type": "anime",
       "title": "Anime baru: Senpai ga Uzai Kouhai no Hanashi",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/gin-no-saji-2-sub-indo",
       "ts": 1798350039081,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDAwMDkzODZjOWIyOTQ5N2E5MzNjYmQucG5n&s=xCjzFuH3q_X5P-zmFF-K2J67k_JeOC7L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f36e42e14a",
-      "type": "anime",
-      "title": "Anime baru: BanG Dream! Ave Mujica: prima aurora",
-      "body": "BanG Dream! Ave Mujica: prima aurora sudah tersedia, tonton sekarang!",
-      "href": "/anime/bang-dream-ave-mujica-prima-aurora-2ab5hu",
-      "ts": 1798350037287,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5NzU0My1VaEloaHQ0R2t1OHoucG5n",
       "tag": "Anime baru"
     }
   ],
