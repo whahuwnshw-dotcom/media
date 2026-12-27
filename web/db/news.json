@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa58e453bb",
+      "type": "anime",
+      "title": "Anime baru: Koufuku Graffiti",
+      "body": "Koufuku Graffiti sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koufuku-graffiti-sub-indo",
+      "ts": 1798401045145,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzE0YTE1NzcyMmZiYzcyNzcxMWMyOTYuanBn&s=CyDWinEZtkCR0fxk9jyDmONHPuewLJd0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e12302738a",
       "type": "anime",
       "title": "Anime baru: One Piece: Dai Tannou Kikaku! \"Shi no Gekai\" Trafalgar Law",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798333247057,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e476e7dcff",
-      "type": "anime",
-      "title": "Anime baru: Xiang Chong Nai Xiong",
-      "body": "Xiang Chong Nai Xiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
-      "ts": 1798333245369,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
       "tag": "Anime baru"
     }
   ],
