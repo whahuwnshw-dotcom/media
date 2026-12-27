@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ed83d05730",
+      "type": "drama",
+      "title": "Drama baru: Movie Chelot (2026) WEBDL",
+      "body": "Movie Chelot (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-chelot-2026-webdl",
+      "ts": 1798356345310,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356043-3691-MV5BOGIyZTJiMTctNDhmMi00YTdjLTllN2EtMDIwOTVkYTdjODljXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "ef932f0202",
       "type": "drama",
       "title": "Drama baru: Movie Fatherland (2026) WEBDL",
@@ -5086,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "fb7344a8be",
-      "type": "anime",
-      "title": "Anime baru: Huo Wang",
-      "body": "Huo Wang sudah tersedia, tonton sekarang!",
-      "href": "/anime/huo-wang-amwsun",
-      "ts": 1798216244596,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNTkwNy1rd29JaWI4SFRmMXIuanBn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
