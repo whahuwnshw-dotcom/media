@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3465f9012e",
+      "type": "anime",
+      "title": "Anime baru: Mushishi",
+      "body": "Mushishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mushishi-sub-indo",
+      "ts": 1798367441965,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTNlMTFkOTc3Yzg1MzNiNDE5NjY0ZjMucG5n&s=4zNBgcZhd3inzTPtb6EQiiSwDt6UDpOG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1cbe0b6b1e",
       "type": "anime",
       "title": "Anime baru: Zaixia \"Yingtai\"",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/koori-no-jouheki-season-2-sub-indo",
       "ts": 1798284641242,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNjZWNmODU4MmM5ZDI0ZTJmODhhZmYuanBn&s=ttBAYYAZkHhPuKsC3wGuAA3AcdOsHgZ4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f500ffa936",
-      "type": "anime",
-      "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu Season 2",
-      "body": "Hyouken no Majutsushi ga Sekai wo Suberu Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hyouken-no-majutsushi-ga-sekai-wo-suberu-season-2-sub-indo",
-      "ts": 1798284339342,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIyMWU4YzViNWZlMGM2OWUxZjQ0ODAud2VicA&s=U5Rq7-SBtAn8TI-ZLBKuiLQAwxa_tG7a",
       "tag": "Anime baru"
     }
   ],
