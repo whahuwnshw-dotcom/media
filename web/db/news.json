@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fdaffe30a",
+      "type": "anime",
+      "title": "Anime baru: Qualidea Code",
+      "body": "Qualidea Code sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/qualidea-code-sub-indo",
+      "ts": 1798411841566,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ5ZGNkYzU1OTRkNjhmNGY3NzIyZTIuanBn&s=vZaKql1nxhCw4yWoPY0H5ih08KpsVKHi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "60248cd09a",
       "type": "anime",
       "title": "Anime baru: Shin Tenchi Muyou! Omake Gekijou",
@@ -5054,16 +5064,6 @@
       "ts": 1798345239215,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMmUzNGZmNDUzNGU0N2Y3OTAwMTAxNDQud2VicA&s=3zyHKV9NmA3nCvs0IKIJC418sZ3DhFzm",
       "tag": "Anime baru"
-    },
-    {
-      "id": "24e0d9dead",
-      "type": "anime",
-      "title": "Baru tayang: Soul Land 2: The Peerless Tang Clan",
-      "body": "Soul Land 2: The Peerless Tang Clan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6580",
-      "ts": 1798345237533,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWY2YWNlMjg1M2E4MDZiMWM2ZGZjNGEzM2E1ZGU1NDUuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
