@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4fc7783ed",
+      "type": "anime",
+      "title": "Anime baru: Honobono Log",
+      "body": "Honobono Log sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/honobono-log-sub-indo",
+      "ts": 1798342851130,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjYwNThkYmZlN2FjMGNkOTJjODQ5NDkud2VicA&s=4JqLf3gfMalkzY0qOqC4AK5UXthcrXYh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "23307dd7de",
       "type": "anime",
       "title": "Anime baru: Dr. STONE 3: NEW WORLD",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/18if-sub-indo",
       "ts": 1798193739721,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "99245132a2",
-      "type": "anime",
-      "title": "Anime baru: Three-Body Animated Anthology: Parallel Realms",
-      "body": "Three-Body Animated Anthology: Parallel Realms sudah tersedia, tonton sekarang!",
-      "href": "/anime/three-body-animated-anthology-parallel-realms-us869p",
-      "ts": 1798193737443,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDIxMS1MTUJ5cW4xU1B5Z2IucG5n",
       "tag": "Anime baru"
     }
   ],
