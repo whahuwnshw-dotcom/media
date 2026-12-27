@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "472780eca8",
+      "type": "anime",
+      "title": "Anime baru: 2200-nen Neko no Kuni Nippon",
+      "body": "2200-nen Neko no Kuni Nippon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/2200-nen-neko-no-kuni-nippon-sub-indo",
+      "ts": 1798332935502,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGZkMGFlY2FmODBiZWY1NzFjNDk5MzYud2VicA&s=CvegDWqNtwynbEhL8YUp-sO7L2OoeLhV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c848780565",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5106,16 +5116,6 @@
       "href": "/anime-indo/n/cyborg-009-the-reopening-special-sub-indo",
       "ts": 1798181737819,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTQxZGFhNGFmODk2ZDg0YmI3NDkxYTMud2VicA&s=ABG9uYT_z1U_BruspUq--ixpdiBdtaaa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bf0aea0e35",
-      "type": "anime",
-      "title": "Anime baru: BEYBLADE X",
-      "body": "BEYBLADE X sudah tersedia, tonton sekarang!",
-      "href": "/anime/beyblade-x-x7fzzg",
-      "ts": 1798181736005,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2NTE1OS1hQ0ZDOVNuZzd0NE0ucG5n",
       "tag": "Anime baru"
     }
   ],
