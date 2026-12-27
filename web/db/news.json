@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57a550e318",
+      "type": "anime",
+      "title": "Anime baru: Kuutei Dragons",
+      "body": "Kuutei Dragons sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuutei-dragons-sub-indo",
+      "ts": 1798400738460,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZWE2YjNlNmViNGE5MTY2YjkwMDBmYzkuanBn&s=Dzu2sO-JYs6PDtU9p3k2fN3ub5qtjFAw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "00c0bdbeeb",
       "type": "anime",
       "title": "Anime baru: Urusei Yatsura (2022) 2nd Season",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798332641295,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6f220d36e2",
-      "type": "anime",
-      "title": "Anime baru: Xiang Chong Nai Xiong",
-      "body": "Xiang Chong Nai Xiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
-      "ts": 1798332639644,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
       "tag": "Anime baru"
     }
   ],
