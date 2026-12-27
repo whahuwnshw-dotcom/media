@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fe504f58a7",
+      "type": "anime",
+      "title": "Anime baru: Zettai Karen Children Recap",
+      "body": "Zettai Karen Children Recap sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zettai-karen-children-recap-sub-indo",
+      "ts": 1798394746458,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOGIwODhlMGViZTA3NWIxOWFhZTFkZDAud2VicA&s=6z-ydwMh9rcdrS5fqt5fAnB6I3RP3R-q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce611e51bd",
       "type": "anime",
       "title": "Anime baru: Ichigo Mashimaro",
@@ -5051,16 +5061,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "0dfe8203bc",
-      "type": "anime",
-      "title": "Anime baru: Fengzi Wuyu: Xian Luo Pian",
-      "body": "Fengzi Wuyu: Xian Luo Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fengzi-wuyu-xian-luo-pian-ona-sub-indo",
-      "ts": 1798326049727,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGM3Yzc4OWI3ZWQ5N2RjMTUyNWY0ZDcud2VicA&s=64QHUFHF6sjKEs6CRaE3ZARXDXFLPONw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
