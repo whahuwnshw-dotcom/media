@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "69b9cae39f",
+      "type": "anime",
+      "title": "Anime baru: Chainsaw Man: The Compilation",
+      "body": "Chainsaw Man: The Compilation sudah tersedia, tonton sekarang!",
+      "href": "/anime/chainsaw-man-the-compilation-65myp7",
+      "ts": 1798376142845,
+      "thumb": "/api/img/aHR0cHM6Ly9teWFuaW1lbGlzdC5uZXQvaW1hZ2VzL2FuaW1lLzE5MjkvMTUxNzE3bC5qcGc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6c6ddcaac6",
       "type": "anime",
       "title": "Anime baru: Sugar Apple Fairy Tale",
@@ -5060,16 +5070,6 @@
       "ts": 1798289737772,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b81bb5da77",
-      "type": "anime",
-      "title": "Baru tayang: Detective Conan",
-      "body": "Detective Conan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/1755",
-      "ts": 1798289735976,
-      "thumb": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzZhZmM2NjIxOThkNmM1MGFmMWY2ZTVhNjY5YjI2OGNkLmpwZw",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
