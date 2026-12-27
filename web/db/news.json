@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cfbd6e8c14",
+      "type": "anime",
+      "title": "Anime baru: Girls und Panzer",
+      "body": "Girls und Panzer sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/girls-und-panzer-sub-indo",
+      "ts": 1798389049073,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWM0MTQ0MTNhOTQ2ZGFmOTc0OTFkZjEuanBn&s=LiqqGAebVqUCoOdFopyvBADeEEK2EDao",
+      "tag": "Anime baru"
+    },
+    {
       "id": "12a3554499",
       "type": "anime",
       "title": "Anime baru: Grancrest Senki",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/91-days-recap-sub-indo",
       "ts": 1798321840234,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTFkNWM2MDFjY2NmNjU5YzI3YTE4MWYud2VicA&s=2ALtk_m_IO3qn0ksuSS92Bx4HntQZySK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8e7ccb6831",
-      "type": "anime",
-      "title": "Anime baru: Ao no Exorcist S2: Kyoto Fujouou-hen",
-      "body": "Ao no Exorcist S2: Kyoto Fujouou-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-no-exorcist-s2-kyoto-fujouou-hen-sub-indo",
-      "ts": 1798321541430,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMWJiMTlmODVjMTBlZWZiZjhhMTQxYWIuanBn&s=uTk9M_YSchJHvI9DmgDUueVEHGioQ7Ub",
       "tag": "Anime baru"
     }
   ],
