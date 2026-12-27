@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8c802ddc6c",
+      "type": "tokusatsu",
+      "title": "Baru tayang: Kamen Rider My-Th",
+      "body": "Kamen Rider My-Th Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/tokusatsu/x/2814",
+      "ts": 1798336850564,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1789877789243-gehkqnxc.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 5"
+    },
+    {
       "id": "3ca6e3900a",
       "type": "anime",
       "title": "Anime baru: Zhen Hun Jie 3",
@@ -5096,17 +5107,6 @@
       "ts": 1798185646011,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjIzZDk2YzQ2YzdkNWIwMmM0MDgwMjYud2VicA&s=xI4CfUVlOpi1VivzafPIDJUiMwMOwJg4",
       "tag": "Anime baru"
-    },
-    {
-      "id": "98a6a501ba",
-      "type": "drama",
-      "title": "Drama baru: Teman, paman miliardermu memulainya!",
-      "body": "Teman, paman miliardermu memulainya! Episode 66 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719241074472129544",
-      "ts": 1798185344802,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/2f6eeea338eb4d89ba71621de72f140d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=af1dd650&x-expires=1798268400&x-signature=qi0%2FcRHP3FlV1tAIc0dPmB0tqIM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 66"
     }
   ],
   "seen": {
