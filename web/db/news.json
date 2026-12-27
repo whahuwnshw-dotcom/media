@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "643d3e2253",
+      "type": "anime",
+      "title": "Anime baru: Kuma Kuma Kuma Bear",
+      "body": "Kuma Kuma Kuma Bear sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kuma-kuma-kuma-bear-sub-indo",
+      "ts": 1798362940295,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDg0NDYxYWJiZmQyYTcwYWMwNjZkNzQuanBn&s=DCKnCeEdAY64dJAyYCr3giNxRTcGV2GQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c18ee8b797",
       "type": "anime",
       "title": "Anime baru: Spirit Circle",
@@ -5073,16 +5083,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/3236537f66a94095b46e7b2c1e36fc45~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a0858db8&x-expires=1798347600&x-signature=RBiEmolLwPnB%2Fe7EsFcgU2PFPYQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 50"
-    },
-    {
-      "id": "f08ca2d908",
-      "type": "anime",
-      "title": "Anime baru: Three-Body Animated Anthology: Parallel Realms",
-      "body": "Three-Body Animated Anthology: Parallel Realms sudah tersedia, tonton sekarang!",
-      "href": "/anime/three-body-animated-anthology-parallel-realms-us869p",
-      "ts": 1798261244941,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDIxMS1MTUJ5cW4xU1B5Z2IucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
