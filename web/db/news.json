@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8761a61d5a",
+      "type": "anime",
+      "title": "Anime baru: Kaifuku Jutsushi no Yarinaoshi",
+      "body": "Kaifuku Jutsushi no Yarinaoshi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaifuku-jutsushi-no-yarinaoshi-sub-indo",
+      "ts": 1798397138730,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzZjNTE2NjlkYmQyYWM5YjE0ZjhjYTMuanBn&s=zmhJrScM__aAbWEb9wM3L_RMRm4lEgAM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c99bf6ddc1",
       "type": "anime",
       "title": "Anime baru: One Piece: Innen no Log! Mugiwara no Ichimi to Cipher Pol",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/idol-bouei-tai-hummingbird-ova-sub-indo",
       "ts": 1798327842803,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODFjMThlZDU2OGU0YjViMDk4NmY0YjQud2VicA&s=U7n1cshDoc9DBmtD0MqDN-YFf0gUUKzH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "95db0c3467",
-      "type": "anime",
-      "title": "Anime baru: Xiang Chong Nai Xiong",
-      "body": "Xiang Chong Nai Xiong sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiang-chong-nai-xiong-ona-sub-indo",
-      "ts": 1798327538897,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWYzMDkyYTQyMTViNjExZjlkM2MyZjcud2VicA&s=SsNW8D5NXOSyPKLDrceVOpVppiLoWIbW",
       "tag": "Anime baru"
     }
   ],
