@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b286a50f0",
+      "type": "anime",
+      "title": "Anime baru: Chouon Senshi Borgman",
+      "body": "Chouon Senshi Borgman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chouon-senshi-borgman-sub-indo",
+      "ts": 1798337739562,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTFkMzE2MmQ0NDJhYjBhMzMyZDRkZGEud2VicA&s=NWIA8gBNjvDXT6DNAo78iNqSUM24Mgph",
+      "tag": "Anime baru"
+    },
+    {
       "id": "96a0a2effa",
       "type": "anime",
       "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/vampire-dormitory-sub-indo",
       "ts": 1798187136397,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "95a828d094",
-      "type": "anime",
-      "title": "Anime baru: Hoshi ni Negai wo: Fantastic Cat",
-      "body": "Hoshi ni Negai wo: Fantastic Cat sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hoshi-ni-negai-wo-fantastic-cat-ona-sub-indo",
-      "ts": 1798186841268,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYjA0NjIyYTE3ODAwYzkwOTMxMjk4Njcud2VicA&s=oYMT5-cbAhUX-_RY_IcsYI_y0DYEe6ki",
       "tag": "Anime baru"
     }
   ],
