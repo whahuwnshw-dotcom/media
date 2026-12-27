@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "550f234e83",
+      "type": "anime",
+      "title": "Anime baru: Isuca",
+      "body": "Isuca sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/isuca-sub-indo",
+      "ts": 1798395935671,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTE2MWM0YjhlODA2MGZjMmZhMTQ0MDcuanBn&s=QsNU9DXOcBYdCt0kGKYiMlMjhvezelky",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c9264003ed",
       "type": "anime",
       "title": "Anime baru: Code Geass: Hangyaku no Lelouch R2 Special Edition Zero Requiem",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/haiyoru-nyaruani-ova-sub-indo",
       "ts": 1798326939452,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGQxNGYyNGNiMzVhYjlhN2VmYTA5ODkud2VicA&s=pH9ojErGz0CZADdD2RnAYTArQMfe4882",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8e4b16071e",
-      "type": "anime",
-      "title": "Anime baru: Golden Kamuy 4th Season",
-      "body": "Golden Kamuy 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/golden-kamuy-season-4-sub-indo",
-      "ts": 1798326937862,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTdhN2RmYjYyOGZiN2FiNGEzOTQ4MDkuanBn&s=qFJ45suSk2kxAnsYaHoHYyGIV58BShbA",
       "tag": "Anime baru"
     }
   ],
