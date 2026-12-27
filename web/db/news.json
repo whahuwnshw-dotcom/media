@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb1f1bd765",
+      "type": "anime",
+      "title": "Anime baru: Joshikousei no Mudazukai",
+      "body": "Joshikousei no Mudazukai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/joshikousei-no-mudazukai-sub-indo",
+      "ts": 1798356937317,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjEwNjdmYmE5MDIxNTIzNzE5MmZkMjcuanBn&s=lqMl7mR3PBv1c5qwcSE5yIUlTRKamRNZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0ca10ebfd5",
       "type": "anime",
       "title": "Anime baru: IS: Infinite Stratos",
@@ -5085,17 +5095,6 @@
       "ts": 1798216535903,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmQxMWFmYzQ4NzVmM2MwMGY5NjUyZTcud2VicA&s=NpS00Z_Ha6Al5JgyPQvYFn0a_ZTdL3gj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4bb02046e7",
-      "type": "drama",
-      "title": "Drama baru: On Your Ground Episode 1",
-      "body": "On Your Ground Episode 1 Episode 1 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.on-your-ground",
-      "ts": 1798216248130,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798215958-6146-nKAx0N_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
