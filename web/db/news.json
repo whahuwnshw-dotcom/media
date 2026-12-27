@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0e42eec15f",
+      "type": "anime",
+      "title": "Anime baru: Dark Machine: The Animation",
+      "body": "Dark Machine: The Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dark-machine-the-animation-sub-indo",
+      "ts": 1798335939777,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYzFjOGQyNjU5MmY3Mzk3M2E3NzY4NTAud2VicA&s=Z8xKzzjoS1xlPP_duNlNNS2j8iBuaL1d",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f605e85f6",
       "type": "anime",
       "title": "Anime baru: Haiyore! Nyaruko-san",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/sekai-saikyou-no-majo-hajimemashita-sub-indo",
       "ts": 1798184737351,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b2e1fe07d5",
-      "type": "anime",
-      "title": "Anime baru: MAPS",
-      "body": "MAPS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/maps-ova-sub-indo",
-      "ts": 1798184135165,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MTMxZmJmYjU2NDg4ZTg5ZTNlNTRhNDQud2VicA&s=jIEqIOkXCxBGlW2KPUXBsB9bY3u9NLJo",
       "tag": "Anime baru"
     }
   ],
