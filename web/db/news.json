@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a2853ecf8",
+      "type": "anime",
+      "title": "Anime baru: ∀ Gundam",
+      "body": "∀ Gundam sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-sub-indo",
+      "ts": 1798332638013,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTk2MDU0MmEyYTU4ZjUwZjJjNzFiNDQud2VicA&s=Kq6DcS2ywMq653GQBkfYDob737rYSpFy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "68cd122f1b",
       "type": "anime",
       "title": "Anime baru: BanG Dream! Asonjatta!",
@@ -5108,17 +5118,6 @@
       "ts": 1798181439983,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTM4ZmM2NWExMjNkODk2M2ZhMDY0ZDEud2VicA&s=1sXajrPYe-CKCKEPbKg0ttQE8I2F3Yak",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2ea6c43a7b",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 36 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798181140145,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 36"
     }
   ],
   "seen": {
