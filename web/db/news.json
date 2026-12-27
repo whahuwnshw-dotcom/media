@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb825a81f7",
+      "type": "anime",
+      "title": "Anime baru: Megalo Box",
+      "body": "Megalo Box sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/megalo-box-sub-indo",
+      "ts": 1798403138072,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2Q5NjZmZjIxZjZmMzgzMjMxMTJjOTQuanBn&s=A_cIGRTeHk9pkR2_EN5oYVgfWuPR7I7r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e6785eb757",
       "type": "anime",
       "title": "Anime baru: Spirit Circle",
@@ -5055,17 +5065,6 @@
       "ts": 1798335639804,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjk1Ny1meFpHZ0pUdndYelAuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3c94c90941",
-      "type": "donghua",
-      "title": "Donghua baru: Absolute Resonance Episode 01 Subtitle Indonesia",
-      "body": "Absolute Resonance Episode 01 Subtitle Indonesia Episode 01 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/absolute-resonance-episode-01-subtitle-indonesia",
-      "ts": 1798335638160,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/a_100571633_m_601_m9_0_0.jpg",
-      "tag": "Donghua",
-      "ep": "Episode 01"
     }
   ],
   "seen": {
