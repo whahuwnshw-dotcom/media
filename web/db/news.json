@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fbdd41a78",
+      "type": "anime",
+      "title": "Anime baru: Kill la Kill",
+      "body": "Kill la Kill sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kill-la-kill-sub-indo",
+      "ts": 1798398938459,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "74032f4ae9",
       "type": "anime",
       "title": "Anime baru: Kill la Kill",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/shaman-king-flowers-sub-indo",
       "ts": 1798330242181,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTllMmNhZjc2OWM2YTIzZWZlMzA2NjkuanBn&s=m5p8IJiHFn4Zdb7yVMBPDkG0aX3Uie3h",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8226cc8d9d",
-      "type": "anime",
-      "title": "Anime baru: Shikkakumon no Saikyou Kenja",
-      "body": "Shikkakumon no Saikyou Kenja sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shikkakumon-no-saikyou-kenja-sub-indo",
-      "ts": 1798330239986,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTVjMzRhZDA4NTYyZjUxZGNjMWQyMDcuanBn&s=wh4VryuYZTn6f5pX6f8EPlblyeAU3qiR",
       "tag": "Anime baru"
     }
   ],
