@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a6d8b9e2e",
+      "type": "anime",
+      "title": "Anime baru: Ijiranaide, Nagatoro-san",
+      "body": "Ijiranaide, Nagatoro-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ijiranaide-nagatoro-san-sub-indo",
+      "ts": 1798356338438,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjJhOGJhNjMyODE3M2Y3MDI1MmZiNTQuanBn&s=UuWEEhlf3eiyYcpMGGIVZXjYNMe-OXln",
+      "tag": "Anime baru"
+    },
+    {
       "id": "02ada36e96",
       "type": "anime",
       "title": "Anime baru: Hakumei to Mikochi",
@@ -5087,16 +5097,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1791605795168-9a3a0xon.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 10"
-    },
-    {
-      "id": "52cd144936",
-      "type": "anime",
-      "title": "Anime baru: Akagami no Shirayuki-hime",
-      "body": "Akagami no Shirayuki-hime sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akagami-no-shirayuki-hime-sub-indo",
-      "ts": 1798215045069,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWFhNDkyYmZjNTc5ZGExZTQ0YjVlMjUuanBn&s=AloucPHIBo4CVSFkLwOBP1JD9vtt1IDG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
