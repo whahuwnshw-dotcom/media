@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "72b8afcec3",
+      "type": "anime",
+      "title": "Anime baru: Kowloon Generic Romance",
+      "body": "Kowloon Generic Romance sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kowloon-generic-romance-sub-indo",
+      "ts": 1798400139249,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTgwMjgxODI5YjFjYzhlYjkzNWIzN2UuanBn&s=S-15_11zlobYZHYUqfQVlVQjC-4X9st_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5c406e18af",
       "type": "anime",
       "title": "Anime baru: Koufuku Graffiti",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
       "ts": 1798332339999,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7284e47c08",
-      "type": "anime",
-      "title": "Anime baru: Fate/Zero: Onegai! Einzbern Soudanshitsu",
-      "body": "Fate/Zero: Onegai! Einzbern Soudanshitsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fate-zero-onegai-einzbern-soudanshitsu-special-sub-indo",
-      "ts": 1798332338089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDlhOTI1MjNmYzBkMzYxNTk1ZDFlOTEud2VicA&s=dfx363JMF32mbtkLMH8Td1hiiTaH61gy",
       "tag": "Anime baru"
     }
   ],
