@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc42eb2ba8",
+      "type": "anime",
+      "title": "Anime baru: Onii-chan wa Oshimai!",
+      "body": "Onii-chan wa Oshimai! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onii-chan-wa-oshimai-sub-indo",
+      "ts": 1798407637977,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTAyYzI5ZDA3ZTg0ZmMwNTI4NTYxNGYucG5n&s=FE7oKLcdrre6IxA5ptqR4I0-anvwTOci",
+      "tag": "Anime baru"
+    },
+    {
       "id": "35a67fa753",
       "type": "anime",
       "title": "Anime baru: Kyoushoku Soukou Guyver",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
       "ts": 1798340447168,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "245a0bafae",
-      "type": "anime",
-      "title": "Anime baru: Uchuu Senkan Yamato 2199",
-      "body": "Uchuu Senkan Yamato 2199 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uchuu-senkan-yamato-2199-sub-indo",
-      "ts": 1798340142491,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDk2ODQ4ZmM1ZGJlNzhhNmE1YTM1YjYucG5n&s=JOCgsKGDErP0ceI4UIUthWqKKrvx-9DW",
       "tag": "Anime baru"
     }
   ],
