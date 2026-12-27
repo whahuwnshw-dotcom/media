@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9dac3a49cb",
+      "type": "anime",
+      "title": "Anime baru: Keppeki Danshi! Aoyama-kun",
+      "body": "Keppeki Danshi! Aoyama-kun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/keppeki-danshi-aoyama-kun-sub-indo",
+      "ts": 1798398337226,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDcxZThkYmZkZTYwNjI2NmJhYTFiYWUuanBn&s=1nhdqoBiEFV4MX0lea7q1vGV4-vUXUr2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "08852e0bc8",
       "type": "anime",
       "title": "Anime baru: Detective Conan: Black History",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/black-clover-season-2-sub-indo",
       "ts": 1798329652135,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=HVsyT1RPoJ7OttXG2JJ7uJry1RSSjcnv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b30707ec51",
-      "type": "anime",
-      "title": "Anime baru: #Zombie Sagashitemasu",
-      "body": "#Zombie Sagashitemasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zombie-sagashitemasu-sub-indo",
-      "ts": 1798329650389,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNmYyMTU5YmJlNWM4MTIzOTYyYjgyMzQuanBn&s=P0VRyFrrTtrS2HulCeWV-tJz8SdxJ4ih",
       "tag": "Anime baru"
     }
   ],
