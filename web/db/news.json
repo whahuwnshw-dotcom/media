@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6fca04003b",
+      "type": "anime",
+      "title": "Anime baru: Heike Monogatari",
+      "body": "Heike Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/heike-monogatari-sub-indo",
+      "ts": 1798389938122,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTk3MjMwZDA3YTM5NmU5YjI4NzlkZWQuanBn&s=hCdy2CvF30fKuB9za8rcEG-97Cox4kjO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca5a457f49",
       "type": "anime",
       "title": "Anime baru: Dragon Ball Super: Beerus",
@@ -5050,16 +5060,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791090018822-6yk05r66.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "ab2a0404a8",
-      "type": "anime",
-      "title": "Anime baru: Oshiete! Galko-chan: Natsuyasumitte Hontou Desu ka?",
-      "body": "Oshiete! Galko-chan: Natsuyasumitte Hontou Desu ka? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/oshiete-galko-chan-natsuyasumitte-hontou-desu-ka-sub-indo",
-      "ts": 1798322454039,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MzU1NjViNmI1N2M2ZDgwMTNlYzc0MTMuanBn&s=7pg9Hv4aHIGcEcyL817v7MV-v4Qcsx9x",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
