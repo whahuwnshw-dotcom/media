@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47472215b1",
+      "type": "anime",
+      "title": "Anime baru: Majutsushi Orphen Hagure Tabi",
+      "body": "Majutsushi Orphen Hagure Tabi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/majutsushi-orphen-hagure-tabi-sub-indo",
+      "ts": 1798365938868,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQzMTEyZTk4NmY0ODY2NTk4YmFmOTYuanBn&s=c8de60ZxxVTX5pAEKbDWBI3m-OBPgVow",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d0edc8a380",
       "type": "anime",
       "title": "Anime baru: Majutsushi Orphen Hagure Tabi S2: Kimluck-hen",
@@ -5060,16 +5070,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=cfa234e5&x-expires=1798362000&x-signature=lHIyaQ3UJiTsShLNQVPAdlQOmEE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 57"
-    },
-    {
-      "id": "c781975d11",
-      "type": "anime",
-      "title": "Anime baru: Isekai Meikyuu de Harem wo",
-      "body": "Isekai Meikyuu de Harem wo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-meikyuu-de-harem-wo-sub-indo",
-      "ts": 1798276240236,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2EwZGUxZTI4MjMxMzg1ZGM3MTFjM2UuanBn&s=6pEG4rHGAENaEFutoVGA-ii8mcWx2OvZ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
