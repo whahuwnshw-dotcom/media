@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb4ae90c22",
+      "type": "anime",
+      "title": "Anime baru: Blue Box Season 2",
+      "body": "Blue Box Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime/blue-box-season-2-3m552p",
+      "ts": 1798360542673,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4OTEyMy0wc2VjWEVMSWhrSVcuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a5b17aac3",
       "type": "anime",
       "title": "Anime baru: Karakai Jouzu no Takagi-san",
@@ -5078,16 +5088,6 @@
       "href": "/anime-indo/n/arknights-rise-from-ember-sub-indo",
       "ts": 1798242337196,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lY2MyYjY2N2UxNmU5NGQ5NzE3OTIxM2IuanBn&s=_XEMDCwLLKuMbManTHxKXKd6OeBMCAFu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "921f1d57d9",
-      "type": "anime",
-      "title": "Anime baru: Amanchu!",
-      "body": "Amanchu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/amanchu-sub-indo",
-      "ts": 1798237238102,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjFhNzgwMTc4MTJjMWE1Y2JiNjRmNmUucG5n&s=4ISOZMU9PMTbl5Wqo-bpOGiHTQ09KP5W",
       "tag": "Anime baru"
     }
   ],
