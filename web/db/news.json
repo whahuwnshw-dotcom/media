@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c5fb326833",
+      "type": "anime",
+      "title": "Anime baru: Kaze ga Tsuyoku Fuiteiru",
+      "body": "Kaze ga Tsuyoku Fuiteiru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaze-ga-tsuyoku-fuiteiru-sub-indo",
+      "ts": 1798397738229,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJlMzE2MTUwYjJhNDQ2ODdiM2MyNjQuanBn&s=DkPBncp7EcrT3U3Hm6C78ET_xGC7LSxQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2fd53634b2",
       "type": "anime",
       "title": "Anime baru: Kaichou wa Maid-sama!",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/kemono-to-chat-ova-sub-indo",
       "ts": 1798328439167,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIwY2E3NTU4Yzk2YTBmNTE1YzQ4NDEud2VicA&s=a1uDqlOqSR92z7r5__lEiM09SL6sPbLE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ebc4c0068",
-      "type": "anime",
-      "title": "Anime baru: Golden Kamuy 4th Season",
-      "body": "Golden Kamuy 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/golden-kamuy-season-4-sub-indo",
-      "ts": 1798328437307,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTdhN2RmYjYyOGZiN2FiNGEzOTQ4MDkuanBn&s=qFJ45suSk2kxAnsYaHoHYyGIV58BShbA",
       "tag": "Anime baru"
     }
   ],
