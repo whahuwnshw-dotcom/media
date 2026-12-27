@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c729368f2f",
+      "type": "komik",
+      "title": "Komik baru: Tonari no Seki no Seijo-sama wa Ore ni Kossori Skirt no Naka wo Oshiete Kureru",
+      "body": "Tonari no Seki no Seijo-sama wa Ore ni Kossori Skirt no Naka wo Oshiete Kureru Chapter 4.2 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/tonari-no-seki-no-seijo-sama-wa-ore-ni-kossori-skirt-no-naka-wo-oshiete-kureru?src=komikstation",
+      "ts": 1798410647572,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Tonari-no-Seki-no-Seijo-sama-wa-Ore-ni-Kossori-Skirt-no-Naka-wo-Oshiete-Kureru-210x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 4.2"
+    },
+    {
       "id": "476612a43f",
       "type": "komik",
       "title": "Komik baru: Wagamama Oujo ni Tsukaeta Bannou Shitsuji, Tonari no Teikoku de Saikyou no Gunjin ni Nar",
@@ -5054,17 +5065,6 @@
       "ts": 1798344335518,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzI3NTI4YjM1NDc0ZDk4Yjg2M2ZmYzIud2VicA&s=fG9awoynmRpeI12pJfcXIK3BE5hQCxo3",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f37a6855e8",
-      "type": "donghua",
-      "title": "Baru tayang: Tales Of Herding Gods",
-      "body": "Tales Of Herding Gods Episode 20 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/1685",
-      "ts": 1798344052741,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1774331960596-wofndg26.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
