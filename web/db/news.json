@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b8ee8883a",
+      "type": "anime",
+      "title": "Anime baru: Sabikui Bisco",
+      "body": "Sabikui Bisco sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sabikui-bisco-sub-indo",
+      "ts": 1798413937396,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQxYmQ0NmZiOGZkY2ZlNDRiMjBiNmQuanBn&s=cWg0UGAg0VbsQYtZpK-eVTlJSQEvu0Q3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "849fd263f7",
       "type": "anime",
       "title": "Anime baru: Sakura Trick",
@@ -5049,17 +5059,6 @@
       "ts": 1798347037242,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d3330869d0",
-      "type": "donghua",
-      "title": "Donghua baru: Rakshasa Street S2",
-      "body": "Rakshasa Street S2 Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3747",
-      "ts": 1798346745124,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/public/1798345237380-xrwu25lr.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
