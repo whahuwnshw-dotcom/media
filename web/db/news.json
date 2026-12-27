@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b0f054f93",
+      "type": "anime",
+      "title": "Anime baru: Inari, Konkon, Koi Iroha.",
+      "body": "Inari, Konkon, Koi Iroha. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inari-konkon-koi-iroha-sub-indo",
+      "ts": 1798394447424,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjcxMDZhZmQyMTM4ZTIyM2E3NWVmMDYuanBn&s=R8COws0fUDBpDqxIbP3VfRqenfv5WcKx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "55c4186a4d",
       "type": "anime",
       "title": "Anime baru: Ichiban Ushiro no Daimaou",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/golden-kamuy-season-4-sub-indo",
       "ts": 1798325735582,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTdhN2RmYjYyOGZiN2FiNGEzOTQ4MDkuanBn&s=qFJ45suSk2kxAnsYaHoHYyGIV58BShbA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e3ddadb399",
-      "type": "anime",
-      "title": "Anime baru: Saihate no Paladin",
-      "body": "Saihate no Paladin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saihate-no-paladin-sub-indo",
-      "ts": 1798325441723,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmMxNmMxMjM0NGRhYjNmNDU3Zjg4MzYuanBn&s=q5DMpI-ztcCA_yEtawxF_FWFUShH5gxA",
       "tag": "Anime baru"
     }
   ],
