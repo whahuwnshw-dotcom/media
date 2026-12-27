@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "59395a1729",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798338339049,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb72459b41",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/saint-beast-ikusen-no-hiru-to-yoru-hen-ova-sub-indo",
       "ts": 1798188337373,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YTQzMTAzNDY4M2M0M2U1NmJhOGI3YzIud2VicA&s=PDs1fuHFbSWvfEp-mWOHPiSyDbBcMFjg",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2270039dd2",
-      "type": "anime",
-      "title": "Anime baru: Vampire Dormitory",
-      "body": "Vampire Dormitory sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vampire-dormitory-sub-indo",
-      "ts": 1798188040089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
       "tag": "Anime baru"
     }
   ],
