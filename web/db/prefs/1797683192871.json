@@ -5,10 +5,10 @@
   },
   "NSFW": true,
   "TASTE": {
+    "Action": 4,
+    "Adventure": 4,
+    "Fantasy": 4,
     "Donghua": 3,
-    "Action": 3,
-    "Adventure": 3,
-    "Fantasy": 3,
     "Historical": 3,
     "Martial Arts": 3,
     "Comedy": 1,
