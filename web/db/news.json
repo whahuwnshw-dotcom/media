@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "676b4a429a",
+      "type": "anime",
+      "title": "Anime baru: Ayakashi Triangle",
+      "body": "Ayakashi Triangle sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ayakashi-triangle-sub-indo",
+      "ts": 1798331445802,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzM3NDUxZTIxZTdhNjY2OGUwNjljMTMucG5n&s=PAn3bwaD3ZX8Xbna4YPqF-bnc8XymyuI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "914a37e081",
       "type": "anime",
       "title": "Anime baru: B-PROJECT: Netsuretsu*Love Call",
@@ -5111,16 +5121,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 33"
-    },
-    {
-      "id": "d672667fdd",
-      "type": "anime",
-      "title": "Anime baru: Shimanchu MiRiKa",
-      "body": "Shimanchu MiRiKa sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shimanchu-mirika-special-sub-indo",
-      "ts": 1798180538219,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzcxMjBiMDQ5ZjRjMjBhYWY2ZWZjNTMud2VicA&s=9ojNwQCxBzn2-kmEnyQnpBG36gTpgXzp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
