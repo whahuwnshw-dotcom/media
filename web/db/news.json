@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7146294e2e",
+      "type": "anime",
+      "title": "Anime baru: Custom Robo The Animation",
+      "body": "Custom Robo The Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/custom-robo-the-animation-ova-sub-indo",
+      "ts": 1798353335541,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjM1MzQ0MDE1YjdiMTkwNDc2NzdjOTUud2VicA&s=TWuxoBurg00Thgb5-przYyfFyju7VyWf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2affcec0ab",
       "type": "donghua",
       "title": "Donghua baru: Jade Dynasy 2nd Season",
@@ -5088,16 +5098,6 @@
       "ts": 1798212936518,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTIxZjVhZDZlYWY4NDc1OWU3NjRhYjk5NDI5OTJlYTIuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "7f5a60448b",
-      "type": "anime",
-      "title": "Anime baru: 91Days",
-      "body": "91Days sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/91-days-sub-indo",
-      "ts": 1798212646703,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
