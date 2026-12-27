@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b8f9129397",
+      "type": "anime",
+      "title": "Anime baru: Horangi Deureowayo",
+      "body": "Horangi Deureowayo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/horangi-deureowayo-ona-sub-indo",
+      "ts": 1798343437285,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTE2ZTZjNjNhMTAyODE5YzZkZjQxODYud2VicA&s=saqlja5u441fH0kSo1EskRQ_ZckwWX0I",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe7b03c1aa",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
       "ts": 1798194644356,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "317580195f",
-      "type": "anime",
-      "title": "Anime baru: 18if",
-      "body": "18if sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/18if-sub-indo",
-      "ts": 1798194335549,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjJhMGUwODNmMDUyNTNlN2FhZWFiMmMuanBn&s=3q0SBkuFHj_5BcQ5wQF9UHvWApOu9M9G",
       "tag": "Anime baru"
     }
   ],
