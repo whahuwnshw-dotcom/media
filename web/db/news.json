@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ee1568736a",
+      "type": "anime",
+      "title": "Anime baru: Diamond no Ace: Act II Second Season Part 2",
+      "body": "Diamond no Ace: Act II Second Season Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/diamond-no-ace-act-ii-second-season-part-2-sub-indo",
+      "ts": 1798386342548,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTJlNjgxOGI2NmI3MTE3YTllODYxZTcud2VicA&s=Q9ns2oKv4MLUEXg-nDyri5-nLuE649IC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a62267423",
       "type": "anime",
       "title": "Anime baru: Changsheng Jie",
@@ -5046,17 +5056,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795007879-2839-y6WmJB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "a54674a2eb",
-      "type": "drama",
-      "title": "Drama baru: On Your Ground Episode 2",
-      "body": "On Your Ground Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.on-your-ground",
-      "ts": 1798312240454,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798215958-6146-nKAx0N_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
