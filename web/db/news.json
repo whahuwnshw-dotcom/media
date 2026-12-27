@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "55fece6c54",
+      "type": "donghua",
+      "title": "Baru tayang: Huowang",
+      "body": "Huowang Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3665",
+      "ts": 1798376460152,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 6"
+    },
+    {
       "id": "e794d4bb93",
       "type": "donghua",
       "title": "Baru tayang: Wu Dong Qian Kun 7th Season",
@@ -5059,17 +5070,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797661423-6645-QyBA2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 16"
-    },
-    {
-      "id": "ebf7e6d81b",
-      "type": "drama",
-      "title": "Drama baru: Just Makeup Season 2 Episode 10 END",
-      "body": "Just Makeup Season 2 Episode 10 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.just-makeup-season-2",
-      "ts": 1798290340619,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795871229-1222-MV5BM2IwZmIwY2UtODBmYy00M2QyLTg4OTItMjI5M2ExYWFiZGM5XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
