@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bab383ab62",
+      "type": "anime",
+      "title": "Baru tayang: Diamond no Ace: Act II Second Season Part 2",
+      "body": "Diamond no Ace: Act II Second Season Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6614",
+      "ts": 1798372244659,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWZiZjRkZmNiNjMwMDkwZjQ5MzAxMGJlMjBhZjcwZTkuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "a4c99a58db",
       "type": "anime",
       "title": "Anime baru: Ao no hako season 2",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/sasaki-to-pii-chan-season-2-sub-indo",
       "ts": 1798287038164,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzU2YjQ4ZTMyZWI0ZmRkNzY4Yzg2YjUuanBn&s=mgx-re5fAmLQz8zaoiXd_fEj4Kva_QLa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "978b549d60",
-      "type": "anime",
-      "title": "Anime baru: Psyren",
-      "body": "Psyren sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/psyren-sub-indo",
-      "ts": 1798286739910,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGZkZDgzNTljNThlNTNkYWI0ZDM0ODQuanBn&s=azzoBmTO8X7xqSebO8kyoilJVd76J7dX",
       "tag": "Anime baru"
     }
   ],
