@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd1545c0e9",
+      "type": "anime",
+      "title": "Anime baru: NHK ni Youkoso!",
+      "body": "NHK ni Youkoso! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nhk-ni-youkoso-sub-indo",
+      "ts": 1798406439761,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGU2ZTQ4YmY4ZDJmNGYzMjY3NzI0MjkuanBn&s=EaiV3spWw1O3VmMbFj_xthRVYQlsllCU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd8595eefc",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
       "ts": 1798339238852,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "052d59db37",
-      "type": "anime",
-      "title": "Anime baru: Flying Witch Petit",
-      "body": "Flying Witch Petit sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/flying-witch-petit-ona-sub-indo",
-      "ts": 1798339237186,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTlkNGI5NjQzYmQwMjhjMmFkZjlkMjUud2VicA&s=iphmINXN3rUSW4BI3Hhq8PRow56KuSJ7",
       "tag": "Anime baru"
     }
   ],
