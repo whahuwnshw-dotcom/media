@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7084c890b5",
+      "type": "anime",
+      "title": "Anime baru: Nobunagun",
+      "body": "Nobunagun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nobunagun-sub-indo",
+      "ts": 1798406138410,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzRmNWYwZTc0ZTQ1M2U4OWI4ZTNhODYuanBn&s=472cRPh4c4AQz8AMdI-0xN1GLKinSl2u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d8b23f387a",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5054,16 +5064,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
       "tag": "Donghua",
       "ep": "Episode 721"
-    },
-    {
-      "id": "39efcd720c",
-      "type": "anime",
-      "title": "Anime baru: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
-      "body": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2nd-season-sub-indo",
-      "ts": 1798338340822,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTk0MzkwNzI1MzQwNWViZWYwYzc0YzIucG5n&s=aAZbypq1Wvp3XpweziNeI15p_f8BTknK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
