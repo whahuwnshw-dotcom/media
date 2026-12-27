@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2affcec0ab",
+      "type": "donghua",
+      "title": "Donghua baru: Jade Dynasy 2nd Season",
+      "body": "Jade Dynasy 2nd Season Episode 26 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3220",
+      "ts": 1798352145487,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 26"
+    },
+    {
       "id": "1bc823222e",
       "type": "anime",
       "title": "Anime baru: Abe George Kattobi Seishun Ki: Shibuya Honky Tonk",
@@ -5086,16 +5097,6 @@
       "href": "/anime-indo/n/91-days-sub-indo",
       "ts": 1798212646703,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "588bef91b4",
-      "type": "anime",
-      "title": "Anime baru: Zongmen Li Chule Wo Dou Shi Wodi",
-      "body": "Zongmen Li Chule Wo Dou Shi Wodi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zongmen-li-chule-wo-dou-shi-wodi-ona-sub-indo",
-      "ts": 1798212644955,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTE0MDZmMTc2Y2JkNGYxMmExZTk5YmIud2VicA&s=zL7mrT7PVtCeDGfwLs0QqesNTFyeZ3d9",
       "tag": "Anime baru"
     }
   ],
