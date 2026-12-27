@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2fd2d3913",
+      "type": "anime",
+      "title": "Anime baru: Princess Connect! Re:Dive Season 2",
+      "body": "Princess Connect! Re:Dive Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/princess-connect-redive-season-2-sub-indo",
+      "ts": 1798370445652,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTQ5OTBjNmU1MjIxYzI0MDlkMjFhOGIucG5n&s=D7J3nIfg4ar7RGE9vloIo2VM_Af9qy0M",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97f3823530",
       "type": "donghua",
       "title": "Donghua baru: Renegade Immortal Episode 173 Subtitle Indonesia",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/tank-chair-sub-indo",
       "ts": 1798286138152,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGQ0OWRiOWI2NTdiMWU1MmVkYzI3OWUuanBn&s=EKFsbd2lBnZ193CvU2kINoxsvGWrGyu0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c380e770d1",
-      "type": "anime",
-      "title": "Anime baru: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
-      "ts": 1798286136468,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjIxNDlhMGZjYjNkYjQ1NTU2N2EwYzAuanBn&s=boYsvq9JCLc7Z8Y-grKabMi2YS6hBA5p",
       "tag": "Anime baru"
     }
   ],
