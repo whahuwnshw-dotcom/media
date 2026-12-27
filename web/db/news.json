@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d01eb5316e",
+      "type": "anime",
+      "title": "Anime baru: Renai Boukun",
+      "body": "Renai Boukun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/renai-boukun-sub-indo",
+      "ts": 1798411237926,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzE3Y2YyMDAxODM2YWFkOWFmMmEwYjEuanBn&s=pPqo-O-Hfxz3c80sH5rn6rvhtsQoYwih",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a5450e0ae7",
       "type": "anime",
       "title": "Anime baru: Quanzhi Gaoshou Specials",
@@ -5055,16 +5065,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2024/10/converted-107.webp",
       "tag": "Donghua",
       "ep": "Episode 115"
-    },
-    {
-      "id": "dd0e3d8dc4",
-      "type": "anime",
-      "title": "Anime baru: Kaijuu 8-gou: Narumi no Heijitsu",
-      "body": "Kaijuu 8-gou: Narumi no Heijitsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaijuu-8-gou-narumi-no-heijitsu-ona-sub-indo",
-      "ts": 1798344338993,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZGNkMDBlOWJjNzMyZDMwMDM1OGFkYzUud2VicA&s=F2g7eArrmRQ1l029UH73moT4PducBshy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
