@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e794d4bb93",
+      "type": "donghua",
+      "title": "Baru tayang: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3456",
+      "ts": 1798376458378,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 5"
+    },
+    {
       "id": "ad6d74730e",
       "type": "donghua",
       "title": "Baru tayang: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
@@ -5059,17 +5070,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795871229-1222-MV5BM2IwZmIwY2UtODBmYy00M2QyLTg4OTItMjI5M2ExYWFiZGM5XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "e9e345e7ce",
-      "type": "drama",
-      "title": "Drama baru: Family Register Episode 103",
-      "body": "Family Register Episode 103 Episode 103 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.family-register",
-      "ts": 1798290338942,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 103"
     }
   ],
   "seen": {
