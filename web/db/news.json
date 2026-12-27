@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2413c9b014",
+      "type": "anime",
+      "title": "Anime baru: Onegai☆Teacher",
+      "body": "Onegai☆Teacher sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onegai-teacher-sub-indo",
+      "ts": 1798407639601,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTFhYTU1MjA5ODY2MDBlOGZmMWZmOTkud2VicA&s=lGUo7wvuUWltExfNnpQdawf0O-SLiGQ9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bc42eb2ba8",
       "type": "anime",
       "title": "Anime baru: Onii-chan wa Oshimai!",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/hentai-ouji-to-warawanai-neko-sub-indo",
       "ts": 1798340450182,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTIxYzU0ZTYxMzcxNjNjZjdkMTdkZjkud2VicA&s=ij_6LAgDQgQteAaT7mKvyJe_q67b_JbV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a98c044191",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
-      "body": "Xian Wang De Richang Shenghuo 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
-      "ts": 1798340447168,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
       "tag": "Anime baru"
     }
   ],
