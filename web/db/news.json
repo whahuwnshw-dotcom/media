@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4a398cd818",
+      "type": "anime",
+      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
+      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
+      "ts": 1798330539945,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7701d0991a",
       "type": "anime",
       "title": "Anime baru: #Zombie Sagashitemasu",
@@ -5115,16 +5125,6 @@
       "href": "/anime-indo/n/maps-densetsu-no-samayoeru-seijin-tachi-ova-sub-indo",
       "ts": 1798179342887,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmZmMTg0YTI2MTJkZTJkNDE0YjAwZWUud2VicA&s=iLtgygAbWQu0tzej5WOzEcxV2oT8gAUE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed5c726fe2",
-      "type": "anime",
-      "title": "Anime baru: Pelican Road: Club Caroucha",
-      "body": "Pelican Road: Club Caroucha sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pelican-road-club-caroucha-ova-sub-indo",
-      "ts": 1798179038423,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzBlNjUxZGI4M2M3MjE5M2M4NTljNzcud2VicA&s=NN59D4rmoR2ZgbT-eBmxeVINT3y_XjoW",
       "tag": "Anime baru"
     }
   ],
