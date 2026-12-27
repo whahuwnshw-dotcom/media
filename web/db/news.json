@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "efdeb21649",
+      "type": "anime",
+      "title": "Anime baru: Yakusoku no Neverland 2",
+      "body": "Yakusoku no Neverland 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yakusoku-no-neverland-2-sub-indo",
+      "ts": 1798382444708,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTM4MjhiYTRmY2NiMDg2MjU3YTg2MjQuanBn&s=njcRmlRpVmFpPKGhHWfT1a_luHejijTS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c8216438f6",
       "type": "anime",
       "title": "Anime baru: Hibike! Euphonium Season 2",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/nodame-cantabile-finale-sub-indo",
       "ts": 1798304447252,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjJjNDk0YTUzYzQ1MDhlNGE3M2MyNDguanBn&s=8Q1en1ICdbs4AnKpBoxw2UJAN-N7trxW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c3bc03b181",
-      "type": "anime",
-      "title": "Anime baru: Nodame Cantabile",
-      "body": "Nodame Cantabile sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nodame-cantabile-sub-indo",
-      "ts": 1798304021068,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODM0MmVkOTM1Zjg4ZmQxNTY1MGVmMDMuanBn&s=uxkTWwgOBlPbOUkMvhV1BgqY6RCvN-oF",
       "tag": "Anime baru"
     }
   ],
