@@ -85,5 +85,16 @@
       "dev": "b26308ad6687e06e71676bbf7ddbcf97",
       "cty": "ID"
     }
+  ],
+  "1798369248469": [
+    {
+      "sid": "aSH8VQPhINQK",
+      "name": "vivo 1820 · Android 8 · Chrome",
+      "t": 1798369251179,
+      "ip": "36.83.47.207",
+      "ua": "Mozilla/5.0 (Linux; Android 8.1.0; vivo 1820) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36",
+      "dev": "d7b685550d9585dbecef4014c72e7108",
+      "cty": "ID"
+    }
   ]
 }
