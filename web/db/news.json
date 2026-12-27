@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b33be81cd9",
+      "type": "anime",
+      "title": "Anime baru: My Home Hero",
+      "body": "My Home Hero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/my-home-hero-sub-indo",
+      "ts": 1798405246042,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmUxYTgyNGEwM2FlMDQwZTk0MjgwYWMucG5n&s=JvpJZqUKi4DAccolaQNp5AJiakrtSWh7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8d99eb798e",
       "type": "anime",
       "title": "Anime baru: Silent Witch: Chinmoku no Majo no Kakushigoto SP",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/choujun-choujou-senpai-sub-indo",
       "ts": 1798337445432,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTM2M2M2ODhhODQwZWUyM2ZmMDEyYmUud2VicA&s=xR0ZL-cI08SeMYUg5uhhXGr73ylGxuoh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0b48fd6585",
-      "type": "anime",
-      "title": "Anime baru: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
-      "body": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2nd-season-sub-indo",
-      "ts": 1798337443657,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTk0MzkwNzI1MzQwNWViZWYwYzc0YzIucG5n&s=aAZbypq1Wvp3XpweziNeI15p_f8BTknK",
       "tag": "Anime baru"
     }
   ],
