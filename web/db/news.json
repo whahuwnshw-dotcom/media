@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bee9d13f09",
+      "type": "anime",
+      "title": "Anime baru: Irregular Hunter X: The Day of Sigma",
+      "body": "Irregular Hunter X: The Day of Sigma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/irregular-hunter-x-the-day-of-sigma-ova-sub-indo",
+      "ts": 1798392335741,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGMwYTg3MjkxYzQzYzk4MDA1MmU1Zjcud2VicA&s=IeX_GJCww3TrZt4L0mttONxUGz10XLKa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfbdaddb41",
       "type": "anime",
       "title": "Baru tayang: Pokemon Horizons",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/golden-kamuy-season-4-sub-indo",
       "ts": 1798323937579,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTdhN2RmYjYyOGZiN2FiNGEzOTQ4MDkuanBn&s=qFJ45suSk2kxAnsYaHoHYyGIV58BShbA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "09d5605140",
-      "type": "anime",
-      "title": "Anime baru: Kirepapa.",
-      "body": "Kirepapa. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kirepapa-ova-sub-indo",
-      "ts": 1798323935588,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTI0ZmY0NWMwZGY1ZGQ1ZGUxODcyNGIud2VicA&s=3T2iZydA3U3CDpbywI382IWJIR6xKJcf",
       "tag": "Anime baru"
     }
   ],
