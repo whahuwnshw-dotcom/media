@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7689b04c26",
+      "type": "anime",
+      "title": "Anime baru: Lovely★Complex",
+      "body": "Lovely★Complex sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lovelycomplex-sub-indo",
+      "ts": 1798402237319,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODU2MmM2YzE1YzAzNmZmYjM5ZmRmMTkucG5n&s=TJf4uyt6lIMrhg7P7EJn8Pa_24pSd7l0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8ff2aebcf0",
       "type": "anime",
       "title": "Anime baru: Seihou Tenshi Angel Links: Meifon no Special Kaisetsu Corner",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
       "ts": 1798334140031,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dfce7e706f",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798333846691,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
