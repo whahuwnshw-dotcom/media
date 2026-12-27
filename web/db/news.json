@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3815501ecd",
+      "type": "anime",
+      "title": "Anime baru: Ike! Ina-chuu Takkyuubu",
+      "body": "Ike! Ina-chuu Takkyuubu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ike-ina-chuu-takkyuubu-sub-indo",
+      "ts": 1798362049191,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNWY1OTEwMjdkMjRhZDg4ZjhiNjBmOTgud2VicA&s=8vIP8GF92ktWeCq-cXROSMBpFyZnKXzW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d764768779",
       "type": "anime",
       "title": "Anime baru: Zan Sayonara Zetsubou Sensei Bangaichi",
@@ -5074,17 +5084,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2020/07/A-Record-of-A-Mortals-Journey-to-Immortality-Subtitle-Indonesia-1.webp",
       "tag": "Donghua",
       "ep": "Episode 206"
-    },
-    {
-      "id": "8ab59f85c0",
-      "type": "donghua",
-      "title": "Donghua baru: 100.000 Years of Refining Qi Episode 406 Subtitle Indonesia",
-      "body": "100.000 Years of Refining Qi Episode 406 Subtitle Indonesia Episode 406 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/100-000-years-of-refining-qi-episode-406-subtitle-indonesia",
-      "ts": 1798257647935,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/02/100.000-Years-of-Refining-Qi-1.jpg",
-      "tag": "Donghua",
-      "ep": "Episode 406"
     }
   ],
   "seen": {
