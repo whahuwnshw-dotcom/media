@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7d4ee20daf",
+      "type": "anime",
+      "title": "Anime baru: Inu x Boku SS",
+      "body": "Inu x Boku SS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inu-x-boku-ss-sub-indo",
+      "ts": 1798395038842,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDVmNTliMmE3Zjg2NGEwOTA2OTI2OTIuanBn&s=5-paYVrLnrztxcfRlkKRGSy1n4luO9pt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe504f58a7",
       "type": "anime",
       "title": "Anime baru: Zettai Karen Children Recap",
@@ -5050,17 +5060,6 @@
       "ts": 1798326324291,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjQyYWJiNzY2YzViYjVlZDkwMjBkNTkud2VicA&s=iXzx96zdN9HKNGQu2L_rVGhc8gNqdATz",
       "tag": "Anime baru"
-    },
-    {
-      "id": "76f328eb83",
-      "type": "anime",
-      "title": "Baru tayang: #Zombie Sagashitemasu",
-      "body": "#Zombie Sagashitemasu Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2944",
-      "ts": 1798326051455,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791087998313-nt4d2cz4.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
