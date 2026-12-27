@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "055e6d47ec",
+      "type": "drama",
+      "title": "Drama baru: Gift (KR) Episode 8",
+      "body": "Gift (KR) Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.gift-kr",
+      "ts": 1798387252880,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Gift-2026.webp?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "d5c8394bd2",
       "type": "anime",
       "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5043,16 +5054,6 @@
       "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-2nd-season-sub-indo",
       "ts": 1798315246561,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWExMWM0NzM2OWNiYzViZmQ0MTU3ZTcuanBn&s=OaczLWdv7N0iBWQaqvhpkU0LPRaNmnck",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9a26a15c02",
-      "type": "anime",
-      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute!",
-      "body": "Kage no Jitsuryokusha ni Naritakute! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-sub-indo",
-      "ts": 1798314935759,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTAxNzhhYTExNTBlM2VkN2UzNTlhZjEuanBn&s=b6ATM0C8LpRX23ZdaaGvvISHLYIbkjz0",
       "tag": "Anime baru"
     }
   ],
