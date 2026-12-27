@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c18ee8b797",
+      "type": "anime",
+      "title": "Anime baru: Spirit Circle",
+      "body": "Spirit Circle sudah tersedia, tonton sekarang!",
+      "href": "/anime/spirit-circle-jxhmeh",
+      "ts": 1798362938450,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxOTU0OC1WYVBIaXkxYjdVMlguanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ea9ccd1938",
       "type": "anime",
       "title": "Baru tayang: Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -5072,16 +5082,6 @@
       "href": "/anime/three-body-animated-anthology-parallel-realms-us869p",
       "ts": 1798261244941,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMDIxMS1MTUJ5cW4xU1B5Z2IucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6307fb63aa",
-      "type": "anime",
-      "title": "Anime baru: JAM",
-      "body": "JAM sudah tersedia, tonton sekarang!",
-      "href": "/anime/jam-tx8695",
-      "ts": 1798260935464,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vMTkyMzEuanBn",
       "tag": "Anime baru"
     }
   ],
