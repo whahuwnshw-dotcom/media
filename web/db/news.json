@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b103673775",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798400140945,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "72b8afcec3",
       "type": "anime",
       "title": "Anime baru: Kowloon Generic Romance",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/bang-dream-asonjatta-special-sub-indo",
       "ts": 1798332341630,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83Y2M0M2FmZTY3MWQ3NzlhYTg0YzA4YjIud2VicA&s=WzssMdSaIDUXKs1Ug3JhoeH1PpkaK7AU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed6ba6fa59",
-      "type": "anime",
-      "title": "Anime baru: Haiyore! Nyaruko-san",
-      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
-      "ts": 1798332339999,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
       "tag": "Anime baru"
     }
   ],
