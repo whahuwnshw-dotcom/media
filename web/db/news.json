@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "12ff48ecdf",
+      "type": "anime",
+      "title": "Anime baru: Hibike! Euphonium Season 2",
+      "body": "Hibike! Euphonium Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hibike-euphonium-season-2-sub-indo",
+      "ts": 1798380048455,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjk5NDVhMTg3ZDgyNzUyNTM0NzExOTUucG5n&s=yDXwWCJDSjMot3BWlMwVi2c1hMcN222-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8618fb7ca4",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/detail/6627",
       "ts": 1798299643636,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjBlZDQ0NWI0ZTVhNzEwYzA1YWZjN2YxYzk3OWQwM2IuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "3eaa5c74d1",
-      "type": "anime",
-      "title": "Baru tayang: Black Clover 2nd Season",
-      "body": "Black Clover 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6484",
-      "ts": 1798299641707,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjQ3NDM0YzE0YzczMmRkZTVhZTBmNTExNGM4YzlhNzkuanBn",
       "tag": "Baru tayang"
     }
   ],
