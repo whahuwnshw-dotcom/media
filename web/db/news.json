@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1055fe2235",
+      "type": "anime",
+      "title": "Anime baru: Kitsutsuki Tantei Dokoro",
+      "body": "Kitsutsuki Tantei Dokoro sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kitsutsuki-tantei-dokoro-sub-indo",
+      "ts": 1798399240103,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWY1ZDI4YTRkYjc1ZjQ2NTZlZGIxMDguanBn&s=zSQ9EeZIAO9S_YoSAiZ1KhsX98XAiUTz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f571bcbda",
       "type": "anime",
       "title": "Anime baru: One Piece: Dr. Chopper no Bouken Karte - Shinyuu-tachi no Crossroad",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/onikirimaru-ova-sub-indo",
       "ts": 1798330541587,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MjczZWVhZDE3MDNlYmU1ZTQwMjgyZjcud2VicA&s=c3iOjsDEC0yf3KxkpZPv4VMCts4CHwYl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4a398cd818",
-      "type": "anime",
-      "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
-      "body": "Seitokai ni mo Ana wa Aru! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seitokai-ni-mo-ana-wa-aru-sub-indo",
-      "ts": 1798330539945,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjNjY2MwY2E3NTA1NzYyNTcwYjRiMTEud2VicA&s=oizlg0AOaCQeCKXlIkxlOoEZwHkKtY3p",
       "tag": "Anime baru"
     }
   ],
