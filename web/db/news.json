@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7aa30487c",
+      "type": "anime",
+      "title": "Anime baru: My Home Hero",
+      "body": "My Home Hero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/my-home-hero-sub-indo",
+      "ts": 1798405537252,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmUxYTgyNGEwM2FlMDQwZTk0MjgwYWMucG5n&s=JvpJZqUKi4DAccolaQNp5AJiakrtSWh7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9afbccb069",
       "type": "anime",
       "title": "Anime baru: Nande Koko ni Sensei ga!?",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2nd-season-sub-indo",
       "ts": 1798337741392,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTk0MzkwNzI1MzQwNWViZWYwYzc0YzIucG5n&s=aAZbypq1Wvp3XpweziNeI15p_f8BTknK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9b286a50f0",
-      "type": "anime",
-      "title": "Anime baru: Chouon Senshi Borgman",
-      "body": "Chouon Senshi Borgman sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chouon-senshi-borgman-sub-indo",
-      "ts": 1798337739562,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMTFkMzE2MmQ0NDJhYjBhMzMyZDRkZGEud2VicA&s=NWIA8gBNjvDXT6DNAo78iNqSUM24Mgph",
       "tag": "Anime baru"
     }
   ],
