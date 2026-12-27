@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "60248cd09a",
+      "type": "anime",
+      "title": "Anime baru: Shin Tenchi Muyou! Omake Gekijou",
+      "body": "Shin Tenchi Muyou! Omake Gekijou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shin-tenchi-muyou-omake-gekijou-special-sub-indo",
+      "ts": 1798411839895,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzlkMjczODY1Y2ZmYWFjOGU3MjFhYmIud2VicA&s=5uAac7VR2qrF9aQ7Ky-niAIJXKWOl5V8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0de81ea4a7",
       "type": "anime",
       "title": "Anime baru: Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches",
@@ -5054,16 +5064,6 @@
       "ts": 1798345237533,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOWY2YWNlMjg1M2E4MDZiMWM2ZGZjNGEzM2E1ZGU1NDUuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "85ec304fbe",
-      "type": "anime",
-      "title": "Anime baru: Kizu darake Seijo yori Houfuku wo Komete",
-      "body": "Kizu darake Seijo yori Houfuku wo Komete sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kizu-darake-seijo-yori-houfuku-wo-komete-sub-indo",
-      "ts": 1798344943565,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWQ4NzFjYWE0ODQ5N2I1YzJiMzY0NWEud2VicA&s=TAhf6Rey4wAh98dSaLcsWAgbydVQ7d3k",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
