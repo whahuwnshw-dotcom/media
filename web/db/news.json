@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f45e3bb0e",
+      "type": "anime",
+      "title": "Anime baru: Aquarian Age: Sign for Evolution",
+      "body": "Aquarian Age: Sign for Evolution sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aquarian-age-sign-for-evolution-sub-indo",
+      "ts": 1798333842778,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMGNiYjQ5Zjg5NWQzNjJiZWQ1N2IwZDQud2VicA&s=bWtdRws_hl6z24zLAHqx2FwJt9z-Gx94",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a3d1381ce9",
       "type": "anime",
       "title": "Anime baru: Monster Strike: Deadverse Reloaded",
@@ -5103,17 +5113,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/Scene-2026.webp?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "33d7a44c84",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 39 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798182047629,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 39"
     }
   ],
   "seen": {
