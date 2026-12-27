@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4bc165776",
+      "type": "anime",
+      "title": "Anime baru: Samurai Champloo",
+      "body": "Samurai Champloo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/samurai-champloo-sub-indo",
+      "ts": 1798414837320,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMGZlN2E4ZjM5YTdlZWNjZGVkOTEyOWQucG5n&s=bkAR9g70Q9a6skPIa_G6-82I2SrmIAhV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f77a04ca93",
       "type": "anime",
       "title": "Anime baru: Sakamoto desu ga?",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
       "ts": 1798348837442,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9360b52304",
-      "type": "anime",
-      "title": "Anime baru: Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou",
-      "body": "Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chuunibyou-demo-koi-ga-shitai-depth-of-field-ai-to-nikushimi-gekijou-special-sub-indo",
-      "ts": 1798348548331,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YmZmOTFiNWM5OGFiYzAzNmE2OGMyNzkud2VicA&s=QDiT8fYKHHCRMCRxZ7uPN1SYxRlFf8Em",
       "tag": "Anime baru"
     }
   ],
