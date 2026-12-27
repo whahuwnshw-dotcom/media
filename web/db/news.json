@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b3f7b319b9",
+      "type": "anime",
+      "title": "Anime baru: Soukou Kihei Votoms: Red Shoulder Document - Yabou no Roots",
+      "body": "Soukou Kihei Votoms: Red Shoulder Document - Yabou no Roots sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soukou-kihei-votoms-red-shoulder-document-yabou-no-roots-ova-sub-indo",
+      "ts": 1798331735922,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjdhMGNjNGYxZmUzYThhNTZmOTBkODUud2VicA&s=UaMfhI1Gt0mLkSp6NirNOiRZEntk88qC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "676b4a429a",
       "type": "anime",
       "title": "Anime baru: Ayakashi Triangle",
@@ -5110,17 +5120,6 @@
       "ts": 1798180838457,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2ZlNjY2NTBjMzYzYzY1ZDI3ZDhhODEuanBn&s=p1Dap6sc-sCrINW-i6ixl0rbPZrHDjYl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d5cbf45482",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 33 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798180539978,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 33"
     }
   ],
   "seen": {
