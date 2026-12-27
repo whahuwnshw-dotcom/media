@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dbbbdb7232",
+      "type": "anime",
+      "title": "Anime baru: Ookami to Koushinryou II",
+      "body": "Ookami to Koushinryou II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ookami-to-koushinryou-ii-sub-indo",
+      "ts": 1798368938448,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zM2Y1ODlmNTIwMDhhOGE4ZjQzZWFkOGEuanBn&s=8oBbeqxU-hOcXRvelOOPunJgq0Omx5oj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a444c0086c",
       "type": "anime",
       "title": "Baru tayang: Lian Qi Shi Wan Nian",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/idaten-jump-sub-indo",
       "ts": 1798284940642,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xN2Y1NDY5MjYwNGIzNGVlMmMyZWY3ZjYuanBn&s=QQM16URp0mExeo6e2HaUgl4QcPFwCsAl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dd12d0a5a6",
-      "type": "anime",
-      "title": "Anime baru: Imouto sae Ireba Ii.",
-      "body": "Imouto sae Ireba Ii. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/imouto-sae-ireba-sub-indo",
-      "ts": 1798284938952,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2U1N2ViMDk1N2NlZTE3MmJhMDAzYjQuanBn&s=2I-20rOYKZv8tn2QVdylbt8_WMjIjO95",
       "tag": "Anime baru"
     }
   ],
