@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8fb0540242",
+      "type": "anime",
+      "title": "Anime baru: Meitantei Precure",
+      "body": "Meitantei Precure Episode 29 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2418",
+      "ts": 1798379444324,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 29"
+    },
+    {
       "id": "8b80720f28",
       "type": "anime",
       "title": "Anime baru: Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai Picture Drama",
@@ -5053,17 +5064,6 @@
       "ts": 1798298438750,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2c777f1aa7",
-      "type": "drama",
-      "title": "Drama baru: Movie Ghost Soldier (2026) WEBDL",
-      "body": "Movie Ghost Soldier (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-ghost-soldier-2026-webdl",
-      "ts": 1798298141685,
-      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
