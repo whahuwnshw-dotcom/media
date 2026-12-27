@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d3dc64f71e",
+      "type": "anime",
+      "title": "Anime baru: Mousou Dairinin",
+      "body": "Mousou Dairinin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mousou-dairinin-sub-indo",
+      "ts": 1798404936490,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjNjNGM4NzkzODVlY2EwMDE4NmZkY2MucG5n&s=dYCjECUDQ4SV8N8LOzOmw3PgJjjvoeb6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ec822b2866",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798337139128,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "54acfe8841",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798337137373,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
