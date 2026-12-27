@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "245a0bafae",
+      "type": "anime",
+      "title": "Anime baru: Uchuu Senkan Yamato 2199",
+      "body": "Uchuu Senkan Yamato 2199 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uchuu-senkan-yamato-2199-sub-indo",
+      "ts": 1798340142491,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDk2ODQ4ZmM1ZGJlNzhhNmE1YTM1YjYucG5n&s=JOCgsKGDErP0ceI4UIUthWqKKrvx-9DW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "449bb58908",
       "type": "anime",
       "title": "Anime baru: Hajime no Ippo: New Challenger",
@@ -5099,17 +5109,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797570104-4917-bvvxrL_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 2"
-    },
-    {
-      "id": "90718815df",
-      "type": "drama",
-      "title": "Drama baru: The Guangzhou Age Episode 16",
-      "body": "The Guangzhou Age Episode 16 Episode 16 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-guangzhou-age",
-      "ts": 1798190445574,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797946302-3654-lBBmDx_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 16"
     }
   ],
   "seen": {
