@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9360b52304",
+      "type": "anime",
+      "title": "Anime baru: Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou",
+      "body": "Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chuunibyou-demo-koi-ga-shitai-depth-of-field-ai-to-nikushimi-gekijou-special-sub-indo",
+      "ts": 1798348548331,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YmZmOTFiNWM5OGFiYzAzNmE2OGMyNzkud2VicA&s=QDiT8fYKHHCRMCRxZ7uPN1SYxRlFf8Em",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8e29dbed9b",
       "type": "anime",
       "title": "Anime baru: Shen Mu: Nian Fan",
@@ -5094,17 +5104,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/static/uploads/anime/STEEL_BALL_RUN_Jojo_no_Kimyou_na_Bouken_1773961770296.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "9a06b6953f",
-      "type": "drama",
-      "title": "Drama baru: Movie Mission: Cross 2 (2026) WEBDL",
-      "body": "Movie Mission: Cross 2 (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-mission-cross-2-2026-webdl",
-      "ts": 1798203644751,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798203293-9660-MV5BZTlkYTI0YmUtMDI3OS00NWY0LTkxMDQtMWMzY2Q3NDRhZTE2XkEyXkFqcGc@._V1_QL75_UX280_CR025280280_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
