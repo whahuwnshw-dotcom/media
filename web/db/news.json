@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e7758ff946",
+      "type": "anime",
+      "title": "Anime baru: Seirei Tsukai no Blade Dance",
+      "body": "Seirei Tsukai no Blade Dance sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seirei-tsukai-no-blade-dance-sub-indo",
+      "ts": 1798415437149,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWIwMGMwNTVlNTQyYzhmOWQ1Yjk0MjcuanBn&s=OHyBizwXQy6iLU1NgD5slyK527EwOrVi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1f4ddc367",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/genjitsu-shugi-yuusha-no-oukoku-saikenki-sub-indo",
       "ts": 1798349444426,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNjNkM2FiYTQ5Y2FiZmYwOTk2YWE2MTYuanBn&s=QBGxk9k-bFZUjXVpu2tcTU_cWQKHfwKd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4bf55348b9",
-      "type": "anime",
-      "title": "Anime baru: Genjitsu Shugi Yuusha no Oukoku Saikenki Part 2",
-      "body": "Genjitsu Shugi Yuusha no Oukoku Saikenki Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/genjitsu-shugi-yuusha-no-oukoku-saikenki-part-2-sub-indo",
-      "ts": 1798349442595,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWQ0ZGJlMGRjZjk1MGY0ZWVlMTMzZTkuanBn&s=VloWHYMuIAomC_tNaANJkPiHrI-FYs04",
       "tag": "Anime baru"
     }
   ],
