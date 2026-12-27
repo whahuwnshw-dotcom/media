@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ec822b2866",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798404640912,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d35e8dcc5b",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798337137373,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a106adb310",
-      "type": "anime",
-      "title": "Anime baru: Haiyore! Nyaruko-san",
-      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
-      "ts": 1798337135579,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
       "tag": "Anime baru"
     }
   ],
