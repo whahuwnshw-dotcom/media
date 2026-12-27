@@ -1,6 +1,6 @@
 {
   "TASTE": {
-    "Action": 1,
+    "Action": 2,
     "Fantasy": 1,
     "Game": 1,
     "Girls Love": 1,
@@ -15,7 +15,11 @@
     "Shoujo Ai": 1,
     "Video Game": 1,
     "Mahou Shoujo": 1,
-    "Mystery": 1
+    "Mystery": 1,
+    "Adventure": 1,
+    "Comedy": 1,
+    "Martial Arts": 1,
+    "Super Power": 1
   },
   "SRV_PICK": {
     "n3q": "360p|"
