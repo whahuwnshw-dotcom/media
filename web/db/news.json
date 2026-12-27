@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0d35a282b",
+      "type": "anime",
+      "title": "Anime baru: #I'm Looking For a Zombie",
+      "body": "#I'm Looking For a Zombie sudah tersedia, tonton sekarang!",
+      "href": "/anime/i-m-looking-for-a-zombie-x8c3u5",
+      "ts": 1798376447717,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "69b9cae39f",
       "type": "anime",
       "title": "Anime baru: Chainsaw Man: The Compilation",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/toaru-anbu-no-item-sub-indo",
       "ts": 1798289739506,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNDM1Njc2ZDliMGJhMWZjYzE1NjI1ZTAud2VicA&s=z6XfSWBHVpfAXlHCNqo1byQ5AxpjXgwK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "263e8f639d",
-      "type": "anime",
-      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
-      "ts": 1798289737772,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
       "tag": "Anime baru"
     }
   ],
