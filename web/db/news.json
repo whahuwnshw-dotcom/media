@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c6743ee29a",
+      "type": "anime",
+      "title": "Anime baru: Baby Steps",
+      "body": "Baby Steps sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baby-steps-sub-indo",
+      "ts": 1798331442270,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGUxZGFjYzk1MmYwNzk5YTFkMWFkYjEuanBn&s=fbcHFZ-7azURX5Tse-l4R2G8HC23vV0o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a73205cc21",
       "type": "anime",
       "title": "Anime baru: Seitokai ni mo Ana wa Aru!",
@@ -5111,17 +5121,6 @@
       "ts": 1798180536548,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTU4MjdlNTczNGY5YmFlNWYzMzgyMTUuanBn&s=iY5Kzbpeh01hpQcoBZgXhvEj90cLaBR3",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3ff11b709d",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 32 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798180250098,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 32"
     }
   ],
   "seen": {
