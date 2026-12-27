@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "99fb7f7e78",
+      "type": "anime",
+      "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
+      "body": "Xian Wang De Richang Shenghuo 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
+      "ts": 1798331135577,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
+      "tag": "Anime baru"
+    },
+    {
       "id": "647778ecf1",
       "type": "anime",
       "title": "Anime baru: Haiyore! Nyaruko-san",
@@ -5113,17 +5123,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
       "tag": "Anime baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "9637c45f3c",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 31 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798179938364,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 31"
     }
   ],
   "seen": {
