@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "82e4cf3d85",
+      "type": "anime",
+      "title": "Anime baru: Himouto! Umaru-chan",
+      "body": "Himouto! Umaru-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/himouto-umaru-chan-sub-indo",
+      "ts": 1798355138840,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzUzOTE0ZWM3NjAzZTIwMTdiMDMzNDAuanBn&s=gnZMSe2RqEuRs9IyKcsBEVJOZ8Wd6uPb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0159475932",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5088,16 +5098,6 @@
       "ts": 1798214448023,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWIwYzVkMWVkNWQxMjU2ZWVjYWNiYTZhNTY4ZjQyNzMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "45ee6c2a6c",
-      "type": "anime",
-      "title": "Anime baru: Akagami no Shirayuki-hime",
-      "body": "Akagami no Shirayuki-hime sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akagami-no-shirayuki-hime-sub-indo",
-      "ts": 1798213702927,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWFhNDkyYmZjNTc5ZGExZTQ0YjVlMjUuanBn&s=AloucPHIBo4CVSFkLwOBP1JD9vtt1IDG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
