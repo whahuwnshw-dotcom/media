@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "985723d6b3",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798407943238,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0cedb00203",
       "type": "anime",
       "title": "Anime baru: Dawang Raoming 2",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/wan-jie-shen-zhu-season-2-sub-indo",
       "ts": 1798340787078,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjZkMzEzNGNmMjI2NjY0YWEzODhiYzEucG5n&s=MlRniHiJeUq0S3_DbGSLw_9sRHtuyw4g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1fe72548fb",
-      "type": "anime",
-      "title": "Anime baru: Darling in the Franxx",
-      "body": "Darling in the Franxx sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/darling-in-the-franxx-sub-indo",
-      "ts": 1798340785452,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMGUxZGMwYTFhY2Q1OTQ3YWJmYzAyNzkucG5n&s=0Wc4_F5cVUO7DzrF53isOAeaEE7c5jQo",
       "tag": "Anime baru"
     }
   ],
