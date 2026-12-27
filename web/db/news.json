@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "36a529d91b",
+      "type": "anime",
+      "title": "Anime baru: Odd Taxi",
+      "body": "Odd Taxi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/odd-taxi-sub-indo",
+      "ts": 1798407042877,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjdiZmMyNWQyYWM2N2M5NDI4YjI1NGEuanBn&s=Bx7pw4RHmAexIbo30X2h_eboAd0QD3Qx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f5661b1e9",
       "type": "anime",
       "title": "Anime baru: Nobunagun",
@@ -5053,16 +5063,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/12/a_100571633_m_601_m9_0_0.jpg",
       "tag": "Donghua",
       "ep": "Episode 03"
-    },
-    {
-      "id": "3a4952f531",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang De Richang Shenghuo 4",
-      "body": "Xian Wang De Richang Shenghuo 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-4-ona-sub-indo",
-      "ts": 1798339840713,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmNlOWNkNjI1MTFiZDI1OWVhM2E0YTYud2VicA&s=dreJluL9Due-aW3GpsvO4zBOkt9xbt9L",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
