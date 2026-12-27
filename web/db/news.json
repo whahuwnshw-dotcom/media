@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0a02d8589d",
+      "type": "anime",
+      "title": "Anime baru: THE NEW GATE",
+      "body": "THE NEW GATE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-new-gate-sub-indo",
+      "ts": 1798351535459,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzE1ZTAwZGEzZDlmNWJjYmMyNGFmMjguanBn&s=nsagrIdF8hYZOt7RbqTRqbgOATbPVeTF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "527f3beaec",
       "type": "anime",
       "title": "Anime baru: Kishuku Gakkou no Juliet",
@@ -5090,16 +5100,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798210014-8374-MV5BMWNiNmUyNDgtY2E2MC00ZDc2LTlkZWMtNWI0MjQxMjUxY2QwXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 3"
-    },
-    {
-      "id": "8fb82c56a4",
-      "type": "anime",
-      "title": "Anime baru: 91Days",
-      "body": "91Days sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/91-days-sub-indo",
-      "ts": 1798210539242,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzhlZGQ0OWJiNWQ2NTNjZjY1NDM0MmIucG5n&s=mXhvP5MWj-DEaYfiknuJh6yAbqMkufqn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
