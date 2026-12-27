@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "43a9834ed1",
+      "type": "anime",
+      "title": "Anime baru: Kingdom 3rd Season",
+      "body": "Kingdom 3rd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kingdom-3rd-season-sub-indo",
+      "ts": 1798360842113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjE5ZDUyMmU5M2NmMDQ0NmUxNDM3ODUuanBn&s=TX9pusiG_n2GChSbHxj-YQIybxJ3cfEE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "299ad47316",
       "type": "anime",
       "title": "Baru tayang: Ao no Hako Season 2",
@@ -5078,17 +5088,6 @@
       "ts": 1798243247651,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDcwMy1pWG9hVkg2VWtpWmQucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "89bee2c6bf",
-      "type": "anime",
-      "title": "Anime baru: Hotaru no Yomeiri",
-      "body": "Hotaru no Yomeiri Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2791",
-      "ts": 1798242935581,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624718309-j8wd4yk8.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
