@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fecd0856c2",
+      "type": "anime",
+      "title": "Anime baru: Haiyore! Nyaruko-san",
+      "body": "Haiyore! Nyaruko-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haiyore-nyaruko-san-sub-indo-2",
+      "ts": 1798338039389,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDEyZjdjZGIxMmU5OTM2YjcxMDUyZjUuanBn&s=9RPVNyAPMhDCWVMVuKRYEY8pqGh7qA_Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a5dcdf711",
       "type": "anime",
       "title": "Anime baru: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
@@ -5097,16 +5107,6 @@
       "href": "/anime-indo/n/seikon-no-qwaser-ii-picture-drama-special-sub-indo",
       "ts": 1798187738190,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWIyNGMyYTFjNDIxYmM5MTJlNjExZDgud2VicA&s=dCUvik1uXxKxwip1gNnJuKwUocqpL5Sp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "28ecac649a",
-      "type": "anime",
-      "title": "Anime baru: Yousei Hime Ren",
-      "body": "Yousei Hime Ren sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yousei-hime-ren-ova-sub-indo",
-      "ts": 1798187736502,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NDFhNjAyZTRlZTEyYzQ5NTMyY2M4MTYud2VicA&s=YTCV0aWrhnbefqCo7rBxp4rAf5MvXlvx",
       "tag": "Anime baru"
     }
   ],
