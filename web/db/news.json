@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d060bfa5fc",
+      "type": "anime",
+      "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo! 2",
+      "body": "Kono Subarashii Sekai ni Shukufuku wo! 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-2-sub-indo",
+      "ts": 1798362942066,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTdhYzMzNzU4ZmIyNjgyMjQyNzU3MmEucG5n&s=DL93Kt4v4jiEsZmm6vRpXUT_ErcC7AbO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "643d3e2253",
       "type": "anime",
       "title": "Anime baru: Kuma Kuma Kuma Bear",
@@ -5072,17 +5082,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795847203-6150-L2wlN3_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 5"
-    },
-    {
-      "id": "cd67076956",
-      "type": "drama",
-      "title": "Drama baru: Paman Mantan Adalah Ayah Kembaranku",
-      "body": "Paman Mantan Adalah Ayah Kembaranku Episode 50 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7716456504735585288",
-      "ts": 1798261535423,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/3236537f66a94095b46e7b2c1e36fc45~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a0858db8&x-expires=1798347600&x-signature=RBiEmolLwPnB%2Fe7EsFcgU2PFPYQ%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 50"
     }
   ],
   "seen": {
