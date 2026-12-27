@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c848780565",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798332641295,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6f220d36e2",
       "type": "anime",
       "title": "Anime baru: Xiang Chong Nai Xiong",
@@ -5107,17 +5117,6 @@
       "ts": 1798181736005,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2NTE1OS1hQ0ZDOVNuZzd0NE0ucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6d54166e91",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 37 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798181441778,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 37"
     }
   ],
   "seen": {
