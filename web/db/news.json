@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9e40c7f1bd",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 9 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1798364444618,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 9"
+    },
+    {
       "id": "8066a5418e",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji",
@@ -5064,17 +5075,6 @@
       "href": "/drama/detail/s3.movie-wish-2009-webdl",
       "ts": 1798264846897,
       "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "cccea75362",
-      "type": "drama",
-      "title": "Drama baru: Movie Babylon (2022) BluRay",
-      "body": "Movie Babylon (2022) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-babylon-2022-bluray",
-      "ts": 1798264539215,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798264239-3575-MV5BNGY3M2NkN2QtZTdhOS00YTNjLTgyYmMtMGY3Y2U0OTk2NjA0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
