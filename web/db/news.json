@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1cbe0b6b1e",
+      "type": "anime",
+      "title": "Anime baru: Zaixia \"Yingtai\"",
+      "body": "Zaixia \"Yingtai\" sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zaixia-yingtai-ona-sub-indo",
+      "ts": 1798367140078,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmQ1MDAwNzA1MjFhNjM4ZjgyOGNiMTMud2VicA&s=lg3nrCbH8VTC6bzoLjlf4UnQiIub0O3A",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3b4413949f",
       "type": "anime",
       "title": "Anime baru: Mob Psycho 100 III",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/hyouken-no-majutsushi-ga-sekai-wo-suberu-season-2-sub-indo",
       "ts": 1798284339342,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWIyMWU4YzViNWZlMGM2OWUxZjQ0ODAud2VicA&s=U5Rq7-SBtAn8TI-ZLBKuiLQAwxa_tG7a",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5ad42e485f",
-      "type": "anime",
-      "title": "Anime baru: Koori no Jouheki Season 2",
-      "body": "Koori no Jouheki Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koori-no-jouheki-season-2-sub-indo",
-      "ts": 1798284337534,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNjZWNmODU4MmM5ZDI0ZTJmODhhZmYuanBn&s=ttBAYYAZkHhPuKsC3wGuAA3AcdOsHgZ4",
       "tag": "Anime baru"
     }
   ],
