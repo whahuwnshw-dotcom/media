@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5b28dcb058",
+      "type": "anime",
+      "title": "Anime baru: Kyoukaisenjou no Horizon II",
+      "body": "Kyoukaisenjou no Horizon II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kyoukaisenjou-no-horizon-ii-sub-indo",
+      "ts": 1798364738330,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGUyZTQ1ZDFmZGYyZjNlOGY5ZDk1NjUuanBn&s=ZBsS_Jcv6YFUxsWXleGtNEsE3Ju20oXM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe0b8948ca",
       "type": "anime",
       "title": "Anime baru: Spirit Circle",
@@ -5066,17 +5076,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 8"
-    },
-    {
-      "id": "275628bbde",
-      "type": "komik",
-      "title": "Komik baru: Zero no Shiki: Fukushuu no Keiyakusha",
-      "body": "Zero no Shiki: Fukushuu no Keiyakusha Chapter 15 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zero-no-shiki-fukushuu-no-keiyakusha?src=komikstation",
-      "ts": 1798267838350,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Zero-no-Shiki-Fukushuu-no-Keiyakusha-211x300.jpg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 15"
     }
   ],
   "seen": {
