@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "86626dc1f4",
+      "type": "anime",
+      "title": "Anime baru: Black Clover Season 2",
+      "body": "Black Clover Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-clover-season-2-sub-indo",
+      "ts": 1798329652135,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=HVsyT1RPoJ7OttXG2JJ7uJry1RSSjcnv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b30707ec51",
       "type": "anime",
       "title": "Anime baru: #Zombie Sagashitemasu",
@@ -5117,17 +5127,6 @@
       "ts": 1798177537611,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGNiNmE1MTFlMTRjYzQyNWIwMGExNGYud2VicA&s=CNCuCxw-oZmFWh7UYtI8VRecw7rlb9-H",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9e4908319d",
-      "type": "donghua",
-      "title": "Donghua baru: Cang Yuan Tu 3",
-      "body": "Cang Yuan Tu 3 Episode 24 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3224",
-      "ts": 1798177243409,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793612204346-w3bvd9yz.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 24"
     }
   ],
   "seen": {
