@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0cedb00203",
+      "type": "anime",
+      "title": "Anime baru: Dawang Raoming 2",
+      "body": "Dawang Raoming 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dawang-raoming-2-ona-sub-indo",
+      "ts": 1798407941580,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTM1ZTlmYmQ1NGEwMDdmN2FmOTVhOGIud2VicA&s=_9acJWG0lPb1Rj-lvmXY-EbCUqiXaUZQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfdf92f2fb",
       "type": "anime",
       "title": "Anime baru: Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
@@ -5051,16 +5061,6 @@
       "ts": 1798340785452,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMGUxZGMwYTFhY2Q1OTQ3YWJmYzAyNzkucG5n&s=0Wc4_F5cVUO7DzrF53isOAeaEE7c5jQo",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9c1210f805",
-      "type": "anime",
-      "title": "Baru tayang: Meitantei Precure!",
-      "body": "Meitantei Precure! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6293",
-      "ts": 1798340742642,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMzljMDJkOThiODY2OGVkMDRiYzViM2Y5MTNjOGUyMTIuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
