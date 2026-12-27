@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e05be25161",
+      "type": "anime",
+      "title": "Anime baru: Pokémon Concierge Part 2",
+      "body": "Pokémon Concierge Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-concierge-part-2-ona-sub-indo",
+      "ts": 1798409139092,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjI2NTE1ZGI1YTU4MDQ0NjJkOWMwNzkud2VicA&s=vjTiMcFZOFXcLfHhvzjotKCQdGdHJXXx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0744931772",
       "type": "anime",
       "title": "Anime baru: Photokano",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/honobono-log-sub-indo",
       "ts": 1798342845702,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjYwNThkYmZlN2FjMGNkOTJjODQ5NDkud2VicA&s=4JqLf3gfMalkzY0qOqC4AK5UXthcrXYh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1aeb0ddaa4",
-      "type": "anime",
-      "title": "Anime baru: Da Zhu Zai 2",
-      "body": "Da Zhu Zai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/da-zhu-zai-2-ona-sub-indo",
-      "ts": 1798342845598,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmFlZTFkYzljZTljNTYwOTI4YzBkYzIud2VicA&s=Z-lK32Um59NwdHlcO0wxbFKh4vAgh_9K",
       "tag": "Anime baru"
     }
   ],
