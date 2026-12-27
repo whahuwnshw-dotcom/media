@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d7fbe9ded",
+      "type": "anime",
+      "title": "Anime baru: Sono Bisque Doll wa Koi wo Suru",
+      "body": "Sono Bisque Doll wa Koi wo Suru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sono-bisque-doll-wa-koi-wo-suru-sub-indo",
+      "ts": 1798374645184,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWVjNzI3MzEyNjc4YzliNDhjZjc2YTIuanBn&s=mXdmVbc-kcAhare1OZdHajMhJKw-DRth",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9cbdf49b92",
       "type": "anime",
       "title": "Anime baru: Shokugeki no Souma: Gou no Sara",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/koori-no-jouheki-season-2-sub-indo",
       "ts": 1798288244104,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzNjZWNmODU4MmM5ZDI0ZTJmODhhZmYuanBn&s=ttBAYYAZkHhPuKsC3wGuAA3AcdOsHgZ4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c989c3b08",
-      "type": "anime",
-      "title": "Anime baru: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fx-senshi-kurumi-chan-sub-indo",
-      "ts": 1798288242366,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZmMzNGYwMGFiNTE1NGE0YWY2MzZkM2UuanBn&s=VcjlUFHQI1t4zeucsUAC7UPiSUip4Xgw",
       "tag": "Anime baru"
     }
   ],
