@@ -1,12 +1,13 @@
 {
   "TASTE": {
-    "Action": 1,
-    "Adventure": 1,
-    "Comedy": 1,
+    "Action": 2,
+    "Adventure": 2,
+    "Comedy": 2,
+    "Fantasy": 2,
+    "Shounen": 2,
+    "Super Power": 2,
     "Demons": 1,
-    "Fantasy": 1,
     "Magic": 1,
-    "Shounen": 1,
-    "Super Power": 1
+    "Drama": 1
   }
 }
