@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0dedc33745",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Super: Beerus",
+      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-ball-super-beerus-sub-indo",
+      "ts": 1798392649195,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMTY2NzFjM2U3YTNkMzE5NTZkMGFkZWYud2VicA&s=AzjZ-1VrgaOqHsGHnuPy5bf2ow9bfS85",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2c6d128f5e",
       "type": "anime",
       "title": "Anime baru: Submarine 707R",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/bai-yao-pu-luoyang-pian-ona-sub-indo",
       "ts": 1798324245064,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2RlYTk3YmQ5NDk5YjczYTNkYTUwNGIud2VicA&s=nIu9aF3dt4KOQMVGmww8FxTzUM3PzhmK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f81f04ebf6",
-      "type": "anime",
-      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute! 2nd season",
-      "body": "Kage no Jitsuryokusha ni Naritakute! 2nd season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-2nd-season-sub-indo",
-      "ts": 1798324243410,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWExMWM0NzM2OWNiYzViZmQ0MTU3ZTcuanBn&s=OaczLWdv7N0iBWQaqvhpkU0LPRaNmnck",
       "tag": "Anime baru"
     }
   ],
