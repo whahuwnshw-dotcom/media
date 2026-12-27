@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f6180291ae",
+      "type": "anime",
+      "title": "Anime baru: Plastic Memories",
+      "body": "Plastic Memories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/plastic-memories-sub-indo",
+      "ts": 1798409440791,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmJkMzY2ZDcyM2U0YzM1Zjg4ODNmMzUuanBn&s=xluEGLqTgnq6Z5Yx2JY9GObfFTbhsLid",
+      "tag": "Anime baru"
+    },
+    {
       "id": "649578f368",
       "type": "anime",
       "title": "Anime baru: Yuru Camp△ SEASON 3 OVA",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/honobono-log-sub-indo",
       "ts": 1798342851130,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjYwNThkYmZlN2FjMGNkOTJjODQ5NDkud2VicA&s=4JqLf3gfMalkzY0qOqC4AK5UXthcrXYh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "23307dd7de",
-      "type": "anime",
-      "title": "Anime baru: Dr. STONE 3: NEW WORLD",
-      "body": "Dr. STONE 3: NEW WORLD sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dr-stone-3-new-world-sub-indo",
-      "ts": 1798342847379,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODQ5YmJlZDQ3ZmIwMzYxM2Q3ZTc3ZWMuanBn&s=YI5kkYyL9L2hh6HTMS2J8fglzWlMchYZ",
       "tag": "Anime baru"
     }
   ],
