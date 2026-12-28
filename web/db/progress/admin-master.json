@@ -1,21 +1,6 @@
 [
   {
     "userId": "admin-master",
-    "id": "last|animeindo:6718",
-    "scope": "last",
-    "key": "animeindo:6718",
-    "ep": "323208",
-    "chapter": "",
-    "page": 0,
-    "off": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Episode 1",
-    "href": "/anime-indo/episode/323208",
-    "updatedAt": 1798430614279
-  },
-  {
-    "userId": "admin-master",
     "id": "video|animein:6718|1",
     "scope": "video",
     "key": "animein:6718",
@@ -28,7 +13,22 @@
     "w": 32,
     "label": "",
     "href": "",
-    "updatedAt": 1798430329346
+    "updatedAt": 1798430629068
+  },
+  {
+    "userId": "admin-master",
+    "id": "last|animeindo:6718",
+    "scope": "last",
+    "key": "animeindo:6718",
+    "ep": "323208",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/episode/323208",
+    "updatedAt": 1798430614279
   },
   {
     "userId": "admin-master",
