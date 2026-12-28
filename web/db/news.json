@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "be88f4fc3b",
+      "type": "anime",
+      "title": "Anime baru: PSYREN",
+      "body": "PSYREN Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2790",
+      "ts": 1798472137869,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "06e0bc4278",
       "type": "anime",
       "title": "Anime baru: Kyou no Go no Ni (2008)",
@@ -5043,16 +5054,6 @@
       "href": "/anime-indo/n/mieruko-chan-sub-indo",
       "ts": 1798404037292,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDhkN2NmMWJkMTkzNTU4NTU1M2JjZmQucG5n&s=zuO9B4GymSrEUGwv3Y_kn1C9gEYO3XLm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8e1107462c",
-      "type": "anime",
-      "title": "Anime baru: Meikyuu Black Company",
-      "body": "Meikyuu Black Company sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meikyuu-black-company-sub-indo",
-      "ts": 1798403746659,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MjMwZTQ5M2FhZWQ3MTA0OWRlYzcwNjQuanBn&s=EPxy6eEcSDaH2ytE0OgmMJSi_x7wPUY4",
       "tag": "Anime baru"
     }
   ],
