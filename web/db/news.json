@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "14705c16c4",
+      "type": "anime",
+      "title": "Anime baru: Karneval",
+      "body": "Karneval sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karneval-sub-indo",
+      "ts": 1798477544312,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmRiMjcxOThjNDUyYTA5M2JjM2QzOTIuanBn&s=4Uas5_1aC2w1Ktz2nFiDrxrWTABnaPVp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b775091f05",
       "type": "komik",
       "title": "Komik baru: To Save Seven Villainesses, I Went Full Harem!",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/paripi-koumei-sub-indo",
       "ts": 1798408850337,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDBlMTY3MDhiZWQzZjRlZDM5OTY2ZmQuanBn&s=vQjL251RtWrIoYfYsrDbmSHgYs3Kj2Q2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "986050be4e",
-      "type": "anime",
-      "title": "Anime baru: Pastel Memories",
-      "body": "Pastel Memories sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pastel-memories-sub-indo",
-      "ts": 1798408848550,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzZhMzY2MGQxZjJiODAxOTI5NTA1NmYuanBn&s=Aze4CQttAHq1QVu_otVSgVnW0VEGE95p",
       "tag": "Anime baru"
     }
   ],
