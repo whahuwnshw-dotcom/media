@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a6aa75e488",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798500937485,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6434d74ba1",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798434339450,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b60ce8dc31",
-      "type": "anime",
-      "title": "Anime baru: Tantei wa mou, Shindeiru.",
-      "body": "Tantei wa mou, Shindeiru. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tantei-wa-mou-shindeiru-sub-indo",
-      "ts": 1798434337569,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmU1Y2RlYTU0YTYyMGM1OWUwNGQ1MTkuanBn&s=2q9E_rg5wNcJzIa35SPJHvEX-2hlnEKY",
       "tag": "Anime baru"
     }
   ],
