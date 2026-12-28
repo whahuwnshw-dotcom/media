@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e99616d24b",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798458044165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca8c7c9b26",
       "type": "anime",
       "title": "Anime baru: Hanhua Riji 3",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/hunterhunter-2011-sub-indo",
       "ts": 1798390240361,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTljMDA2MDQwOWU3ODdiMDNhODYxODMucG5n&s=71CuscoTF3y5GjfoB964aFyVigZbIA4u",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1aa41e984d",
-      "type": "anime",
-      "title": "Anime baru: Ace of the Diamond act II -Second Season-",
-      "body": "Ace of the Diamond act II -Second Season- sudah tersedia, tonton sekarang!",
-      "href": "/anime/ace-of-the-diamond-act-ii-second-season-ntbtfp",
-      "ts": 1798390238618,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1OC1EM0JQSmFxYXdMeFMucG5n",
       "tag": "Anime baru"
     }
   ],
