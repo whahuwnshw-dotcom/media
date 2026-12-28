@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fad3810d06",
+      "type": "anime",
+      "title": "Anime baru: RWBY: Hyousetsu Teikoku",
+      "body": "RWBY: Hyousetsu Teikoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rwby-hyousetsu-teikoku-sub-indo",
+      "ts": 1798448446793,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjE3ODI1Yzc2OGQzODc1NjFjM2IyNzMuanBn&s=KpowN7f65lw8j-of6qYALqYy5MNDU48D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "01b6480a09",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji: Sono Shitsuji, Kougyou",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/yakusoku-no-neverland-2-sub-indo",
       "ts": 1798382444708,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTM4MjhiYTRmY2NiMDg2MjU3YTg2MjQuanBn&s=njcRmlRpVmFpPKGhHWfT1a_luHejijTS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c8216438f6",
-      "type": "anime",
-      "title": "Anime baru: Hibike! Euphonium Season 2",
-      "body": "Hibike! Euphonium Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hibike-euphonium-season-2-sub-indo",
-      "ts": 1798382442951,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjk5NDVhMTg3ZDgyNzUyNTM0NzExOTUucG5n&s=yDXwWCJDSjMot3BWlMwVi2c1hMcN222-",
       "tag": "Anime baru"
     }
   ],
