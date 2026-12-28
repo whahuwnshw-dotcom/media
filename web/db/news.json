@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24d4955bc6",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798481139812,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d6b091c108",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/renmei-kuugun-koukuu-mahou-ongakutai-luminous-witches-sub-indo",
       "ts": 1798411838031,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81N2JmNjQ1MTM5ZGM2NjJiMDQ2MDZlYTUuanBn&s=KzOlue9_b9nGRMF_q-zot-7aH59W5DoU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "189b1250e0",
-      "type": "anime",
-      "title": "Anime baru: Fushigiboshi no☆Futagohime Gyu!",
-      "body": "Fushigiboshi no☆Futagohime Gyu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fushigiboshi-no-futagohime-gyu-sub-indo",
-      "ts": 1798411541783,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzRkNTJhZTEzZWI2YmRlZjFjMWE2ZTYud2VicA&s=rnqWj5GkBMyna9zzLR1StXRSvxSOXl5h",
       "tag": "Anime baru"
     }
   ],
