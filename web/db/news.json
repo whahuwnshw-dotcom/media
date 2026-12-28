@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7343e972ba",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798456843419,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8ccbe3a09",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5038,16 +5048,6 @@
       "ts": 1798389045706,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZGVkNTNhNjk2YzJmY2U5NTBlMWU2NmMud2VicA&s=tyUlhGioLga9Pofpve1eKA6BnezV9kJR",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3758aefdc2",
-      "type": "anime",
-      "title": "Baru tayang: Dragon Ball Super: Beerus",
-      "body": "Dragon Ball Super: Beerus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6494",
-      "ts": 1798389043997,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNjEyMTRjOTMxMTEyOTMzZTIzOTQyMWY2NTE4NzIxNDQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
