@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b457698c94",
+      "type": "anime",
+      "title": "Anime baru: Tunshi Xingkong 4",
+      "body": "Tunshi Xingkong 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime/tunshi-xingkong-4-mq7x97",
+      "ts": 1798466135690,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2NjIxOS10UkVJYjVsNWh1VmUucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2605243725",
       "type": "anime",
       "title": "Anime baru: Huo Feng Liao Yuan",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/touhou-niji-sousaku-doujin-anime-musou-kakyou-special-ova-sub-indo",
       "ts": 1798399537340,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmY1ZGE4M2QwZDU4MTgxMWE1NmI5MzMud2VicA&s=qpSrVhgkfQneUW4FE0ZuT4q4KpXh7rxD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5fe16a232b",
-      "type": "anime",
-      "title": "Anime baru: Koi to Uso",
-      "body": "Koi to Uso sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koi-to-uso-sub-indo",
-      "ts": 1798399535582,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYWMyNTMyOWI2NTM5NTYyNmE3ZTEzMTIuanBn&s=Rmm__3DkoOY9TCL-Lz36jD_sWM098K0v",
       "tag": "Anime baru"
     }
   ],
