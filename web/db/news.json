@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dca31a387d",
+      "type": "anime",
+      "title": "Anime baru: NARUTO: THE CROSS ROADS",
+      "body": "NARUTO: THE CROSS ROADS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/naruto-the-cross-roads-special-sub-indo",
+      "ts": 1798498236982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmE1NzM0NGNkMzllMTdkZjcxOTdlMDkud2VicA&s=kbvH2WbJeVUuAqdqCD8FpAqkMlhlJOSn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b21ad76000",
       "type": "anime",
       "title": "Anime baru: Shakugan no Shana S",
@@ -5043,17 +5053,6 @@
       "ts": 1798431338181,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjlhMmRjOTY1ZjAxZDc0MjE4OWM4YzUuanBn&s=MwQROipUu4B_HV4mWUIs7RlKtv8oIIDQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7b80d8ad7c",
-      "type": "drama",
-      "title": "Drama baru: Pengantin tersembunyi Raja Serigala",
-      "body": "Pengantin tersembunyi Raja Serigala Episode 78 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719396039010161684",
-      "ts": 1798431042242,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/a0da71b6b6dc425ab138bb5778ce1413~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=dd89546b&x-expires=1798516800&x-signature=mibg0LfknxBJ%2F%2FihaIx38N423nM%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 78"
     }
   ],
   "seen": {
