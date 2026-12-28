@@ -798,5 +798,30 @@
     "from": "admin-master",
     "text": ".play manusia salju",
     "at": 1798446647915
+  },
+  {
+    "id": "my70pjwsbka6",
+    "from": "bot-komik",
+    "text": "🎵 manusia salju",
+    "at": 1798446664972,
+    "reply": {
+      "id": "my70p6qzlhzy",
+      "from": "admin-master",
+      "text": ".play manusia salju"
+    },
+    "mentions": [
+      "admin-master"
+    ],
+    "audio": {
+      "id": "bd0eb5e964bd",
+      "q": "manusia salju",
+      "title": "Ada Apa Bisa Menjadi Hidung Manusia Salju? | Animasi Anak Indonesia | BabyBus Bahasa Indonesia",
+      "artist": "BabyBus - Cerita & Lagu Anak-anak",
+      "duration": "6:37",
+      "views": "24,539,899 views",
+      "published": "5y ago",
+      "cover": "https://i.ytimg.com/vi/rN_C7RuxooA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAyJplaF3rO21z_nxbBINQgQGRsow",
+      "url": "https://www.youtube.com/watch?v=rN_C7RuxooA"
+    }
   }
 ]
