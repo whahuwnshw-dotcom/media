@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c45f791a51",
+      "type": "anime",
+      "title": "Anime baru: Hybrid Child",
+      "body": "Hybrid Child sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hybrid-child-ova-sub-indo",
+      "ts": 1798445140880,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTNmZjQ2ZDc0ODdjM2UzOWFlNDVjODYud2VicA&s=sUSf9SKm2SXejZjpfBCsOKeORBwhrZ5j",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38b354df62",
       "type": "anime",
       "title": "Anime baru: Bungou Stray Dogs Season 4",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/vinland-saga-season-2-sub-indo",
       "ts": 1798380342796,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNGVlY2UwYzMwNWI2MTM1ZTQzM2UyNDQuanBn&s=UFCPbtRrIXdCVhF_jXqEzRIIvP0xHGV7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ee5689c85f",
-      "type": "anime",
-      "title": "Anime baru: Hibike! Euphonium Season 2",
-      "body": "Hibike! Euphonium Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hibike-euphonium-season-2-sub-indo",
-      "ts": 1798380341115,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjk5NDVhMTg3ZDgyNzUyNTM0NzExOTUucG5n&s=yDXwWCJDSjMot3BWlMwVi2c1hMcN222-",
       "tag": "Anime baru"
     }
   ],
