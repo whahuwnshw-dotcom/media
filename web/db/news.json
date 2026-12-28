@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "033f0a2d42",
+      "type": "anime",
+      "title": "Anime baru: Mewkledreamy",
+      "body": "Mewkledreamy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mewkledreamy-sub-indo",
+      "ts": 1798485045189,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2I5MTIzOWE5MzRlNmRmNmJjNWNhMGYuanBn&s=jrcB3otPEQHxZV8I9nRYQBxvO5nQ1Bg3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11b8076d22",
       "type": "anime",
       "title": "Anime baru: Shadowverse",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/wu-nao-monu-ona-sub-indo",
       "ts": 1798415739943,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGYzNDA1YWE1YTI3NDYxZTM1OWViZWQud2VicA&s=_YJsGWXg6GsgUVGFZKuzFPYFR2I26M_2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "98b39d56db",
-      "type": "anime",
-      "title": "Anime baru: Senpai ga Uzai Kouhai no Hanashi",
-      "body": "Senpai ga Uzai Kouhai no Hanashi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senpai-ga-uzai-kouhai-no-hanashi-sub-indo",
-      "ts": 1798415736603,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmEzMTY3ODc5OGY2NWYxZWM2ZDIwNGIuanBn&s=x_tMFzYPGcBFeEMu7Q_CaKpzAZOiz_aD",
       "tag": "Anime baru"
     }
   ],
