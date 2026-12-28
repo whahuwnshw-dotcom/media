@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f1d9328702",
+      "type": "anime",
+      "title": "Anime baru: First Dragon",
+      "body": "First Dragon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/first-dragon-ona-sub-indo",
+      "ts": 1798491938348,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDJjMGIzZmIwZWEzNDg4MTUzNzA5MTQuanBn&s=Cf4T6kj74P-4ZF5mBkRhcVRxe2XABBON",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e27b6e96b1",
       "type": "anime",
       "title": "Anime baru: Hanyou no Yashahime S2: Ni no Shou",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798425337874,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9f651e5e93",
-      "type": "anime",
-      "title": "Anime baru: Tokyo Magnitude 8.0",
-      "body": "Tokyo Magnitude 8.0 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tokyo-magnitude-80-sub-indo",
-      "ts": 1798425045955,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdhNjhlN2IzYjc4M2RjMGZlNmNjZDUucG5n&s=DwCqzY1vkn1az5H6dnc85U2RScwNZiSk",
       "tag": "Anime baru"
     }
   ],
