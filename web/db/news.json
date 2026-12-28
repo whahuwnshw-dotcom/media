@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8b11e8cf1e",
+      "type": "anime",
+      "title": "Anime baru: Pokemon (2019)",
+      "body": "Pokemon (2019) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-2019-sub-indo",
+      "ts": 1798472738940,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be88f4fc3b",
       "type": "anime",
       "title": "Anime baru: PSYREN",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/meikyuu-black-company-sub-indo",
       "ts": 1798404039164,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MjMwZTQ5M2FhZWQ3MTA0OWRlYzcwNjQuanBn&s=EPxy6eEcSDaH2ytE0OgmMJSi_x7wPUY4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "20919b8f0f",
-      "type": "anime",
-      "title": "Anime baru: Mieruko-chan",
-      "body": "Mieruko-chan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mieruko-chan-sub-indo",
-      "ts": 1798404037292,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDhkN2NmMWJkMTkzNTU4NTU1M2JjZmQucG5n&s=zuO9B4GymSrEUGwv3Y_kn1C9gEYO3XLm",
       "tag": "Anime baru"
     }
   ],
