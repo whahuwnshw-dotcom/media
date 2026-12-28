@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6551d99324",
+      "type": "anime",
+      "title": "Anime baru: Pokemon (2019)",
+      "body": "Pokemon (2019) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-2019-sub-indo",
+      "ts": 1798471242667,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d698cc9f7a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/meikyuu-black-company-sub-indo",
       "ts": 1798403445190,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MjMwZTQ5M2FhZWQ3MTA0OWRlYzcwNjQuanBn&s=EPxy6eEcSDaH2ytE0OgmMJSi_x7wPUY4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "97376df58e",
-      "type": "anime",
-      "title": "Anime baru: Megami-ryou no Ryoubo-kun.",
-      "body": "Megami-ryou no Ryoubo-kun. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/megami-ryou-no-ryoubo-kun-sub-indo",
-      "ts": 1798403443443,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmI4MTYzMTExYzE3MTJiNDUyYmNiNDYuanBn&s=UDWCW7d6JmtoRdj55k2m9OD-jsfMa4ng",
       "tag": "Anime baru"
     }
   ],
