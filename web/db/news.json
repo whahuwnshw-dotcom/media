@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f9f36d026",
+      "type": "anime",
+      "title": "Anime baru: Bungou Stray Dogs Season 5",
+      "body": "Bungou Stray Dogs Season 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bungou-stray-dogs-season-5-sub-indo",
+      "ts": 1798444535791,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTg2YzQxNDMyMzhjMjgzNzQ3NzZmZGUuanBn&s=g721IGc_J1dNcXpfkxnLsp4o8r7Btgf1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75508e6465",
       "type": "anime",
       "title": "Anime baru: Bungou Stray Dogs Season 5",
@@ -5041,17 +5051,6 @@
       "ts": 1798379737426,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjkwODA4MjFlOGI3Nzg4NTJjNjE5NGMuanBn&s=ZXq7C1gy3H5H2WzlvnoruU-s8iml3g-q",
       "tag": "Anime baru"
-    },
-    {
-      "id": "da48c01803",
-      "type": "drama",
-      "title": "Drama baru: I Hear Your Voice Episode 4",
-      "body": "I Hear Your Voice Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.i-hear-your-voice",
-      "ts": 1798379446003,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
