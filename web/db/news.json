@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4848da1384",
+      "type": "anime",
+      "title": "Anime baru: Wonder Egg Priority",
+      "body": "Wonder Egg Priority sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wonder-egg-priority-sub-indo",
+      "ts": 1798431338181,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjlhMmRjOTY1ZjAxZDc0MjE4OWM4YzUuanBn&s=MwQROipUu4B_HV4mWUIs7RlKtv8oIIDQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7b80d8ad7c",
       "type": "drama",
       "title": "Drama baru: Pengantin tersembunyi Raja Serigala",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/zaixia-yingtai-ona-sub-indo",
       "ts": 1798367140078,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmQ1MDAwNzA1MjFhNjM4ZjgyOGNiMTMud2VicA&s=lg3nrCbH8VTC6bzoLjlf4UnQiIub0O3A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3b4413949f",
-      "type": "anime",
-      "title": "Anime baru: Mob Psycho 100 III",
-      "body": "Mob Psycho 100 III sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mob-psycho-100-iii-sub-indo",
-      "ts": 1798367138371,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzdmODg4ZGE5YjJiNTViNTZiNjVmODMuanBn&s=muSDbgxd6gCkSqerSWvm9es_60GLMIei",
       "tag": "Anime baru"
     }
   ],
