@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "99602e54d6",
+      "type": "anime",
+      "title": "Anime baru: Non Non Biyori Movie: Vacation",
+      "body": "Non Non Biyori Movie: Vacation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/non-non-biyori-movie-vacation-sub-indo",
+      "ts": 1798464937357,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGMwMmUxMmU1ODk5N2Q0ZDQxODdlODAuanBn&s=Mh_pKIBhwFpHM9Hynzdil1-fkNjH32hS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a832ee312e",
       "type": "anime",
       "title": "Anime baru: Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spi",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/one-piece-dr-chopper-no-bouken-karte-shinyuu-tachi-no-crossroad-sub-indo",
       "ts": 1798398942166,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTYwMzAzNTY5OWI1ZmI2NWUwYjFhYjMud2VicA&s=cU-CpOkhqDP2M6DSPeMDwsuuGltlFOoI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6dc177120b",
-      "type": "anime",
-      "title": "Anime baru: Kinsou no Vermeil: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai wo Tsuki S",
-      "body": "Kinsou no Vermeil: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai wo Tsuki Susumu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kinsou-no-vermeil-gakeppuchi-majutsushi-wa-saikyou-no-yakusai-to-mahou-sekai-wo-tsuki-susumu-sub-indo",
-      "ts": 1798398940255,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NmY2ZmI5ZWM2M2NhOTY2ZTY0NDE5Y2UuanBn&s=RWXJxsVGx8GhjL3DwZHy5dlhek-ce4Cv",
       "tag": "Anime baru"
     }
   ],
