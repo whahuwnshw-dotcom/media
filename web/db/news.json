@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b27112887",
+      "type": "anime",
+      "title": "Anime baru: Tondemo Senshi Muteking",
+      "body": "Tondemo Senshi Muteking sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tondemo-senshi-muteking-sub-indo",
+      "ts": 1798425341322,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGE3ZjgwMDllNjFhOWIwZjY2OWIyMWUud2VicA&s=se4GuEjwr8p3K0PY0Z3QOCG-g6h02LM4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d5c97a6df2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5041,16 +5051,6 @@
       "ts": 1798360842113,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjE5ZDUyMmU5M2NmMDQ0NmUxNDM3ODUuanBn&s=TX9pusiG_n2GChSbHxj-YQIybxJ3cfEE",
       "tag": "Anime baru"
-    },
-    {
-      "id": "299ad47316",
-      "type": "anime",
-      "title": "Baru tayang: Ao no Hako Season 2",
-      "body": "Ao no Hako Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6486",
-      "ts": 1798360544406,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYzI0NWM3OTU4MGViYmYwYjliNzUyMDRiZWM5MGFlM2EuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
