@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11b8076d22",
+      "type": "anime",
+      "title": "Anime baru: Shadowverse",
+      "body": "Shadowverse sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shadowverse-sub-indo",
+      "ts": 1798484746941,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8713832837",
       "type": "anime",
       "title": "Anime baru: Oshi no Ko",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/senpai-ga-uzai-kouhai-no-hanashi-sub-indo",
       "ts": 1798415736603,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmEzMTY3ODc5OGY2NWYxZWM2ZDIwNGIuanBn&s=x_tMFzYPGcBFeEMu7Q_CaKpzAZOiz_aD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4da8e5cf81",
-      "type": "anime",
-      "title": "Anime baru: Shin Kidou Senki Gundam Wing: Operation Meteor - ODD＆EVEN NUMBERS",
-      "body": "Shin Kidou Senki Gundam Wing: Operation Meteor - ODD＆EVEN NUMBERS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shin-kidou-senki-gundam-wing-operation-meteor-odd-even-numbers-ova-sub-indo",
-      "ts": 1798415440505,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODZhNmZiMjg5MTNhYzkxNjQ2NWQ4ZWEud2VicA&s=MnPPeule_c1qXT2WXjJMlHC986Dr0SKZ",
       "tag": "Anime baru"
     }
   ],
