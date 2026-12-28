@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-shinmai-maou-no-testament-specials-sub-indo-1",
+    "scope": "last",
+    "key": "animeindo:n2-shinmai-maou-no-testament-specials-sub-indo-1",
+    "ep": "6",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 6",
+    "href": "/anime-indo/n/shinmai-maou-no-testament-specials-sub-indo-1/6",
+    "updatedAt": 1798463523772
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|tonari-no-seki-no-seijo-sama-wa-ore-ni-kossori-skirt-no-naka-wo-oshiete-kureru",
     "scope": "comic",
     "key": "tonari-no-seki-no-seijo-sama-wa-ore-ni-kossori-skirt-no-naka-wo-oshiete-kureru",
