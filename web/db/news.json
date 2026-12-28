@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e9e78aa415",
+      "type": "anime",
+      "title": "Anime baru: Shichisei no Subaru",
+      "body": "Shichisei no Subaru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shichisei-no-subaru-sub-indo",
+      "ts": 1798493450807,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGEyMWI4NGViNGVhZWI4NjI2ODI4ODcuanBn&s=Ar6FHz2Z_FfQBg_VK9ctsL6Kc8v3OE5G",
+      "tag": "Anime baru"
+    },
+    {
       "id": "db6bb8ab26",
       "type": "anime",
       "title": "Anime baru: Gundam Build Divers Re:Rise 2nd Season",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/uramichi-oniisan-sub-indo",
       "ts": 1798427745532,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTYyOTU1Zjk2ODg1Y2Y2MTRlNTZiYmYuanBn&s=us48cKDcLbgAGHXf8TSzieQvQOx3ChAf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b8b38eb487",
-      "type": "anime",
-      "title": "Anime baru: Urusei Yatsura (2022)",
-      "body": "Urusei Yatsura (2022) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/urusei-yatsura-2022-sub-indo",
-      "ts": 1798427743695,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTM3NGMyMzkwZDU3MDhlNzVmYjc0MzkuanBn&s=3hJc92XaUvdB8Y9i8LBY1CAM-_8nzknk",
       "tag": "Anime baru"
     }
   ],
