@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68a0038a0c",
+      "type": "anime",
+      "title": "Anime baru: Shinmai Renkinjutsushi no Tenpo Keiei",
+      "body": "Shinmai Renkinjutsushi no Tenpo Keiei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinmai-renkinjutsushi-no-tenpo-keiei-sub-indo",
+      "ts": 1798418741676,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDNhYmYzYzMyMWVjN2VmNzc4MmFkOTAuanBn&s=hR5pHMwvicZT1FdPQfcP0mLBN3bZNHZS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1481dc555",
       "type": "anime",
       "title": "Anime baru: Shinobi no Ittoki",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/high-school-dxd-born-sub-indo",
       "ts": 1798353942914,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjY4ZDBjMWU3Y2QyMWVmNzIxMGZlMjQuanBn&s=BlDxjBapTmz-tGmVeKh9bHOu57nx9Obr",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "19d435bf4d",
-      "type": "anime",
-      "title": "Anime baru: High School DxD HERO",
-      "body": "High School DxD HERO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/high-school-dxd-hero-sub-indo",
-      "ts": 1798353941278,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWE2ZjI2ZmYzNWY4MTYwZDA3YWIzZjguanBn&s=L-OJ_Boovr7Ab0xuXFwLlGT1SiM08Bq-",
       "tag": "Anime baru"
     }
   ],
