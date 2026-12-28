@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|anime:mu-shen-ji-5-zt7gbq",
+    "scope": "last",
+    "key": "anime:mu-shen-ji-5-zt7gbq",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime/mu-shen-ji-5-zt7gbq/1",
+    "updatedAt": 1798431189996
+  },
+  {
+    "userId": "admin-master",
     "id": "video|n3-3621|43034",
     "scope": "video",
     "key": "n3-3621",
