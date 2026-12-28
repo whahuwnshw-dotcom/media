@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "09f7f67810",
+      "type": "anime",
+      "title": "Anime baru: Mars Red",
+      "body": "Mars Red sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mars-red-sub-indo",
+      "ts": 1798455038486,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzk5YWRlMGZhMTc0ZmI3MjVkYTljMTguanBn&s=hFtS-j1aK4pSCkRqDBgwnRD1jLqiNTWn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "39a62bc05f",
       "type": "anime",
       "title": "Anime baru: Evangelion: 3.0+1.0 Thrice Upon a Time Movie",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/wo-wei-dao-zong-ona-sub-indo",
       "ts": 1798387841280,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZDI1NjVkOGQ5OTUwNTI4NmFjMmFjYWUud2VicA&s=KI-mSOZGIiKg45IBujaxtrCdWGHh2xZ7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "90004bfa4d",
-      "type": "anime",
-      "title": "Anime baru: Fuuto Tantei",
-      "body": "Fuuto Tantei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fuuto-tantei-sub-indo",
-      "ts": 1798387839599,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDY0MDRmZTliZDA2ZjQ1MDNkNzNkMjEuanBn&s=4eOhs_C3b_fnDgGfw6Ip1R-0wBI5W_hO",
       "tag": "Anime baru"
     }
   ],
