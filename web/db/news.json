@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "01a14e7414",
+      "type": "anime",
+      "title": "Anime baru: Shadowverse",
+      "body": "Shadowverse sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shadowverse-sub-indo",
+      "ts": 1798483538521,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a2653bb7fa",
       "type": "anime",
       "title": "Anime baru: Shadowverse",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/i-i-a-z-i-am-the-animation-ova-sub-indo",
       "ts": 1798413939284,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmFkMWY1MmQ3MDU1YmMwNmI5YTc1Yzgud2VicA&s=YO7e9hbH41Mn_GYPK17dO9pQcIUh9Rtj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9b8ee8883a",
-      "type": "anime",
-      "title": "Anime baru: Sabikui Bisco",
-      "body": "Sabikui Bisco sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sabikui-bisco-sub-indo",
-      "ts": 1798413937396,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQxYmQ0NmZiOGZkY2ZlNDRiMjBiNmQuanBn&s=cWg0UGAg0VbsQYtZpK-eVTlJSQEvu0Q3",
       "tag": "Anime baru"
     }
   ],
