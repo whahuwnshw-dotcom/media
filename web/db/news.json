@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e0645cc651",
+      "type": "anime",
+      "title": "Anime baru: Tian Guan Ci Fu",
+      "body": "Tian Guan Ci Fu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tian-guan-ci-fu-ona-sub-indo",
+      "ts": 1798479338708,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmU5NDI5OGY2NDE1Yjc5MjI2YjMxZjIuanBn&s=DVBsuT8peWSZkqfDVJhXfDKPz0Ni6puP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a0b2dcfaea",
       "type": "anime",
       "title": "Anime baru: Minami-ke: Omatase",
@@ -5050,16 +5060,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Yome-wo-Dungeon-de-Koroshitai-214x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 4"
-    },
-    {
-      "id": "2ee04b3632",
-      "type": "anime",
-      "title": "Anime baru: Qualidea Code",
-      "body": "Qualidea Code sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/qualidea-code-sub-indo",
-      "ts": 1798410339831,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ5ZGNkYzU1OTRkNjhmNGY3NzIyZTIuanBn&s=vZaKql1nxhCw4yWoPY0H5ih08KpsVKHi",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
