@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "41ff895833",
+      "type": "anime",
+      "title": "Anime baru: Mai-Otome ZWEI",
+      "body": "Mai-Otome ZWEI sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mai-otome-zwei-ova-sub-indo",
+      "ts": 1798479340396,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDBhZGJmOTgwZWI2MDkwODM4MTVhYjgud2VicA&s=R6wUjHreSvmHqbZ2QhoXKJB-JkZyAqys",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e0645cc651",
       "type": "anime",
       "title": "Anime baru: Tian Guan Ci Fu",
@@ -5049,17 +5059,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2022/04/Wagamama-Oujo-ni-Tsukaeta-Bannou-Shitsuji-Tonari-no-Teikoku-de-Saikyou-no-Gunjin-ni-Nariagari-Musou-suru-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 11.1"
-    },
-    {
-      "id": "e6884602de",
-      "type": "komik",
-      "title": "Komik baru: Yome wo Dungeon de Koroshitai",
-      "body": "Yome wo Dungeon de Koroshitai Chapter 4 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/yome-wo-dungeon-de-koroshitai?src=komikstation",
-      "ts": 1798410642448,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Yome-wo-Dungeon-de-Koroshitai-214x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 4"
     }
   ],
   "seen": {
