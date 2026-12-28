@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "976b8eaebe",
+      "type": "anime",
+      "title": "Anime baru: Rail Romanesque",
+      "body": "Rail Romanesque sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rail-romanesque-sub-indo",
+      "ts": 1798462238055,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWVhZDAzYjBhMDI0NDJiY2NhYzZjMjcuanBn&s=3T5TvF4XxncZenZRwsNrjJX7Nl2zAP4d",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe372e4caa",
       "type": "anime",
       "title": "Anime baru: ReLIFE: Kanketsu-hen",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/isuca-sub-indo",
       "ts": 1798395935671,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTE2MWM0YjhlODA2MGZjMmZhMTQ0MDcuanBn&s=QsNU9DXOcBYdCt0kGKYiMlMjhvezelky",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c9264003ed",
-      "type": "anime",
-      "title": "Anime baru: Code Geass: Hangyaku no Lelouch R2 Special Edition Zero Requiem",
-      "body": "Code Geass: Hangyaku no Lelouch R2 Special Edition Zero Requiem sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/code-geass-hangyaku-no-lelouch-r2-special-edition-zero-requiem-ova-sub-indo",
-      "ts": 1798395343540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTFhYTc1Njk1YmYwODY4YzhiYjYyYTAud2VicA&s=U7NMseen67ztVSGN5pdeTu4YJiYqe33b",
       "tag": "Anime baru"
     }
   ],
