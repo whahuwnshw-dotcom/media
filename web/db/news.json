@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ddfc1de982",
+      "type": "anime",
+      "title": "Anime baru: Tetsuwan Birdy",
+      "body": "Tetsuwan Birdy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tetsuwan-birdy-ova-sub-indo",
+      "ts": 1798487440810,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjk1NDE1NTNlNzU5MzMwNTc5OWUyOWMud2VicA&s=Gj2E5lbtEc9N-6l06fcofVsqaxulYs_1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e780ab52a5",
       "type": "anime",
       "title": "Anime baru: Bleach",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/shokei-shoujo-no-virgin-road-sub-indo",
       "ts": 1798419041485,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZGMzMDA4MjlkOGRmNmUwNzQ1YTg5YzIucG5n&s=3Wz0_4xreo38rp7HqOcoGwSD27Xew_Tq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75b65e68b4",
-      "type": "anime",
-      "title": "Anime baru: Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-Sareta Ken",
-      "body": "Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-Sareta Ken sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ore-ga-ojou-sama-gakkou-ni-shomin-sample-toshite-gets-sareta-ken-sub-indo",
-      "ts": 1798419039849,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDc3NzE1MWUwZWY4Yjg2YTdmODY0ODQuanBn&s=TCPxA8fWgBF1vKFlYGl9ff0NXmLzy3ZZ",
       "tag": "Anime baru"
     }
   ],
