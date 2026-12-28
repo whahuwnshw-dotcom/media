@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f473024b06",
+      "type": "anime",
+      "title": "Anime baru: Gensou Suikoden",
+      "body": "Gensou Suikoden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gensou-suikoden-sub-indo",
+      "ts": 1798438539388,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmNlMjE2NDhiZjZkNTZiMGZkN2VkOGMuanBn&s=B8UMi4I6XOFQQnWjzU5O0xm5g_tYkQHc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b249f81b1b",
       "type": "drama",
       "title": "Drama baru: Good Partner Season 2 Episode 12",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/business-fish-sub-indo",
       "ts": 1798376451324,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMmZkOTY1MTQ5ODlhYTgyMzk4MDM4YTkud2VicA&s=lLAsaW2VMt5roZzykfC1XadI0lZWPKDk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0b6494a939",
-      "type": "anime",
-      "title": "Anime baru: Tate no Yuusha no Nariagari",
-      "body": "Tate no Yuusha no Nariagari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tate-no-yuusha-no-nariagari-sub-indo",
-      "ts": 1798376449540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTJlNDE5NDViOTZkNThkZDZkY2Y1ZDcuanBn&s=cdsgGzA4ES-e2j5UWygicUb0ko6tv4WQ",
       "tag": "Anime baru"
     }
   ],
