@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "45c6fad10e",
+      "type": "anime",
+      "title": "Anime baru: Guan Miao Shenmeshi",
+      "body": "Guan Miao Shenmeshi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guan-miao-shenmeshi-ona-sub-indo",
+      "ts": 1798421442642,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWYyMDA2YWRmYzI1NjA1ZTI3YmU2YzAud2VicA&s=KLqczA7BBM363v06_yMuqGo21lqPjquS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "827cd9e4e2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/ijiranaide-nagatoro-san-sub-indo",
       "ts": 1798356338438,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjJhOGJhNjMyODE3M2Y3MDI1MmZiNTQuanBn&s=UuWEEhlf3eiyYcpMGGIVZXjYNMe-OXln",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "02ada36e96",
-      "type": "anime",
-      "title": "Anime baru: Hakumei to Mikochi",
-      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
-      "ts": 1798356336791,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
       "tag": "Anime baru"
     }
   ],
