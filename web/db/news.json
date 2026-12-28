@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b9eda4fa2",
+      "type": "anime",
+      "title": "Anime baru: Onegai AiPri",
+      "body": "Onegai AiPri sudah tersedia, tonton sekarang!",
+      "href": "/anime/onegai-aipri-ppph3e",
+      "ts": 1798462536106,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjUyMy0ySWFKQ2s0UjdpNjMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "26b107bb11",
       "type": "anime",
       "title": "Anime baru: Bermuda Triangle: Colorful Pastrale",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/jinrui-wa-suitai-shimashita-sub-indo",
       "ts": 1798396244131,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWE1MjY3ZDc3NDYyNTc3MGY5MzQ0MzIucG5n&s=plekErVDz0RLof7kY5NV7q-EogBNwhJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f9c8b30173",
-      "type": "anime",
-      "title": "Anime baru: Isekai Yururi Kikou: Kosodate Shinagara Boukensha Shimasu",
-      "body": "Isekai Yururi Kikou: Kosodate Shinagara Boukensha Shimasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-yururi-kikou-kosodate-shinagara-boukensha-shimasu-sub-indo",
-      "ts": 1798395937473,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzgzNDY3NjM1ZGViY2Y5MDgwZjhlZDMuanBn&s=155U2KZayHEhlVX9Y3ksedg_c7n_nfpc",
       "tag": "Anime baru"
     }
   ],
