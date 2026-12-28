@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e83648f9cf",
+      "type": "anime",
+      "title": "Anime baru: Seirei Tsukai no Blade Dance",
+      "body": "Seirei Tsukai no Blade Dance sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seirei-tsukai-no-blade-dance-sub-indo",
+      "ts": 1798492843380,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWIwMGMwNTVlNTQyYzhmOWQ1Yjk0MjcuanBn&s=OHyBizwXQy6iLU1NgD5slyK527EwOrVi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed365679b0",
       "type": "anime",
       "title": "Anime baru: Hanyou no Yashahime S2: Ni no Shou",
@@ -5047,17 +5057,6 @@
       "ts": 1798426536268,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2Q1N2ViZGJkOGQ1ZDI5NWM0MzE3MWEuanBn&s=7rY6oab7E2Zms6p8ScNdSNNKKPeEXNUH",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f7f4b240da",
-      "type": "anime",
-      "title": "Anime baru: Spirit Circle",
-      "body": "Spirit Circle Episode 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3751",
-      "ts": 1798426240488,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798425965163-axnavhtw.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 3"
     }
   ],
   "seen": {
