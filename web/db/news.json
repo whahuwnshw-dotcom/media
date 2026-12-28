@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "acc4e2fc8e",
+      "type": "anime",
+      "title": "Anime baru: Hidamari Sketch x SP",
+      "body": "Hidamari Sketch x SP sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hidamari-sketch-x-sp-special-sub-indo",
+      "ts": 1798457739146,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk0MWFhY2ZjMTRkNjk1NWJhNjIxNjgud2VicA&s=2vnc5XlOxiWWZHMvOT0UDldR77ZPRqAm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3df2c1f4d9",
       "type": "anime",
       "title": "Anime baru: Hanaukyou Maid-tai: La Verite",
@@ -5038,16 +5048,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "c84889b2d3",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798389642209,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
