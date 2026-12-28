@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1de8ba3acb",
+      "type": "anime",
+      "title": "Anime baru: Spirit Circle",
+      "body": "Spirit Circle Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3751",
+      "ts": 1798426004667,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798425965163-axnavhtw.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "da1e9e0bcc",
       "type": "anime",
       "title": "Anime baru: Trinity Seven",
@@ -5040,16 +5051,6 @@
       "href": "/anime/mission-yozakura-family-season-2-part-2-2j6ftb",
       "ts": 1798361138855,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1Ny1PUk5YVkVCQ2pYYXouanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a65723bccd",
-      "type": "anime",
-      "title": "Anime baru: Hakumei to Mikochi",
-      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
-      "ts": 1798360843801,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
       "tag": "Anime baru"
     }
   ],
