@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b10a5c59fe",
+      "type": "anime",
+      "title": "Anime baru: Wan Xiang Zhi Wang",
+      "body": "Wan Xiang Zhi Wang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wan-xiang-zhi-wang-ona-sub-indo",
+      "ts": 1798460737539,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80M2EzOWIwNzBkMDMzMDUwMmE0YzM0ODIud2VicA&s=Le_m-PDkgd5oJJILqPrTAYTanIdycAin",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d1f11d42a2",
       "type": "anime",
       "title": "Anime baru: Hanyou no Yashahime: Sengoku Otogizoushi",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/ichigo-mashimaro-sub-indo",
       "ts": 1798394450820,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTU1ZTM1YjgzOTFlNmFlOWM2NWYzNzAucG5n&s=P0gvsmWT66xZSD5U6B7h8g_ZJr_33IMl",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fc51e7e0b4",
-      "type": "anime",
-      "title": "Anime baru: Gunsmith Cats",
-      "body": "Gunsmith Cats sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gunsmith-cats-ova-sub-indo",
-      "ts": 1798394449111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTI2ZTA5MzEwZDVjNTUzMDYyYjQyMjMud2VicA&s=7FP_NiHgJCLDw2mokStl1J2arrOeCCvi",
       "tag": "Anime baru"
     }
   ],
