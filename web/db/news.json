@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "781f7fdf5d",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798459537065,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f20c2ef775",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5034,17 +5044,6 @@
       "ts": 1798392335741,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OGMwYTg3MjkxYzQzYzk4MDA1MmU1Zjcud2VicA&s=IeX_GJCww3TrZt4L0mttONxUGz10XLKa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bfbdaddb41",
-      "type": "anime",
-      "title": "Baru tayang: Pokemon Horizons",
-      "body": "Pokemon Horizons Episode 156 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2054",
-      "ts": 1798390856308,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1777197678941-1pxodkp9.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 156"
     }
   ],
   "seen": {
