@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ec22a54e2",
+      "type": "anime",
+      "title": "Anime baru: Prima Doll",
+      "body": "Prima Doll sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/prima-doll-sub-indo",
+      "ts": 1798448735601,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGI5MGM2ZjhkZWVhMjM2ZDRjNDIwOWMuanBn&s=J4B3ZsxKCFm5dtniTN5IiEXx5Vags37F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "81e56d9127",
       "type": "anime",
       "title": "Anime baru: One Piece Film: Red",
@@ -5039,17 +5049,6 @@
       "ts": 1798382739866,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNTg5Ni1FbHJWOG9WQXN1YXguanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2241044421",
-      "type": "anime",
-      "title": "Anime baru: Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite ",
-      "body": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2777",
-      "ts": 1798382446401,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789609537906-wa756uuc.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
