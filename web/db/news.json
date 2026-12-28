@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f3b3cf8032",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam SEED C.E.73: Stargazer",
+      "body": "Kidou Senshi Gundam SEED C.E.73: Stargazer sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-seed-c-e-73-stargazer-ona-sub-indo",
+      "ts": 1798423539557,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmFmY2IxMzhiNWFkMjE5ZDQxOGU4ZWMud2VicA&s=hme_MXU0Nct8IG4k_volDcAdR1J_GUwm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cbac0e2525",
       "type": "anime",
       "title": "Anime baru: Tensai Ouji no Akaji Kokka Saisei Jutsu",
@@ -5042,17 +5052,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798358738-3908-MV5BMDAyYmI1NTAtNzc4NC00YzNlLTgyMTgtOTc4YThkMjlmZTI1XkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "c8d1656e1d",
-      "type": "drama",
-      "title": "Drama baru: Dexter: Resurrection Season 2 Episode 9",
-      "body": "Dexter: Resurrection Season 2 Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dexter-resurrection-season-2",
-      "ts": 1798358746990,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793375835-9016-MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
