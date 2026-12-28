@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "305b727d02",
+      "type": "anime",
+      "title": "Anime baru: Kaiba",
+      "body": "Kaiba sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaiba-sub-indo",
+      "ts": 1798462848680,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWJlNGFiNTI4NjBhNzRmMzM5NjYyMDIud2VicA&s=nyTn26s6wvJ2RRkSKEvi9iDwfWcgirDI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8d872239d0",
       "type": "anime",
       "title": "Anime baru: Kuroshitsuji: Book of Circus",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/one-piece-innen-no-log-mugiwara-no-ichimi-to-cipher-pol-sub-indo",
       "ts": 1798396843493,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzQ0NDI5MzI3YWNhNDFhN2JkMjY0ZDIud2VicA&s=ZNHvyza_-7Xlor7K0KeNuMkNav-SJHGx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed57c2d30d",
-      "type": "anime",
-      "title": "Anime baru: Kaichou wa Maid-sama!",
-      "body": "Kaichou wa Maid-sama! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaichou-wa-maid-sama-sub-indo",
-      "ts": 1798396841555,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTE3YTZjMWZiNjhkNDdlOTgzYzFmY2EucG5n&s=NIAyDRfFFRJUfry5I60IWrXC70pIhyt1",
       "tag": "Anime baru"
     }
   ],
