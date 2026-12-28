@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b595477dd9",
+      "type": "drama",
+      "title": "Drama baru: Movie Digger (2026) WEBDL",
+      "body": "Movie Digger (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-digger-2026-webdl",
+      "ts": 1798438242818,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798437997-4808-MV5BOWNiMjI1MzItMDkwNy00YzNjLWIwYjUtZTM5ZGIyYTVkZDhiXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "e6040910b7",
       "type": "anime",
       "title": "Anime baru: Kino no Tabi: the Beautiful World - Tou no Kuni: Free Lance",
@@ -5041,16 +5052,6 @@
       "href": "/anime/i-m-looking-for-a-zombie-x8c3u5",
       "ts": 1798376447717,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTAwNy04UjFIc25mbG5ISkUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "69b9cae39f",
-      "type": "anime",
-      "title": "Anime baru: Chainsaw Man: The Compilation",
-      "body": "Chainsaw Man: The Compilation sudah tersedia, tonton sekarang!",
-      "href": "/anime/chainsaw-man-the-compilation-65myp7",
-      "ts": 1798376142845,
-      "thumb": "/api/img/aHR0cHM6Ly9teWFuaW1lbGlzdC5uZXQvaW1hZ2VzL2FuaW1lLzE5MjkvMTUxNzE3bC5qcGc",
       "tag": "Anime baru"
     }
   ],
