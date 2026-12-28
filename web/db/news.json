@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d8b5125bb4",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 30",
+      "body": "Liao Zhai Episode 30 Episode 30 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1798463440532,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 30"
+    },
+    {
       "id": "09ab1c6822",
       "type": "drama",
       "title": "Drama baru: Running Man Episode 833",
@@ -5040,16 +5051,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798031724-3689-MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "fd6f52c9c7",
-      "type": "anime",
-      "title": "Anime baru: Keppeki Danshi! Aoyama-kun",
-      "body": "Keppeki Danshi! Aoyama-kun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/keppeki-danshi-aoyama-kun-sub-indo",
-      "ts": 1798398048912,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDcxZThkYmZkZTYwNjI2NmJhYTFiYWUuanBn&s=1nhdqoBiEFV4MX0lea7q1vGV4-vUXUr2",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
