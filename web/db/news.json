@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d57e173cc6",
+      "type": "anime",
+      "title": "Anime baru: Mars Red",
+      "body": "Mars Red sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mars-red-sub-indo",
+      "ts": 1798454740745,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzk5YWRlMGZhMTc0ZmI3MjVkYTljMTguanBn&s=hFtS-j1aK4pSCkRqDBgwnRD1jLqiNTWn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bbd514c55f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5039,17 +5049,6 @@
       "ts": 1798387837902,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGYwNDYxOGU2MTIxYjQ2NGNlMWQ3OTUucG5n&s=z3emi7nKkp3O0RtFDf2p9AuEpMGK4JRd",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ff7fe5c58f",
-      "type": "drama",
-      "title": "Drama baru: Mission: Mompossible Episode 59",
-      "body": "Mission: Mompossible Episode 59 Episode 59 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mission-mompossible",
-      "ts": 1798387544447,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 59"
     }
   ],
   "seen": {
