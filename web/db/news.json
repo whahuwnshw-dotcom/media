@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63ffee2cd9",
+      "type": "anime",
+      "title": "Anime baru: Quanzhi Fashi 3nd Season",
+      "body": "Quanzhi Fashi 3nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/quanzhi-fashi-season-3-anime-sub-indo",
+      "ts": 1798501539833,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NzU5YTYwOGRkNThkNDc5OTg5Y2NiODcuanBn&s=lZs-5fPwh-EtyaUHBQcW1DFco6k2zoyo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a07c52cde5",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5041,17 +5051,6 @@
       "ts": 1798434638080,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODQ2NmRlNGU3ZTNjZmEzMmViNzU5MDIucG5n&s=oG58Gi3Hyg7WkVgCEs1fzjET8jTrUYRj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e2be4e7230",
-      "type": "donghua",
-      "title": "Donghua baru: Da Zhuzai: Nian Fan 3",
-      "body": "Da Zhuzai: Nian Fan 3 Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3752",
-      "ts": 1798434341204,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798434094338-zbd7l3yg.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
