@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d6058ac627",
+      "type": "anime",
+      "title": "Anime baru: Tegami Bachi: Hikari to Ao no Gensou Yawa",
+      "body": "Tegami Bachi: Hikari to Ao no Gensou Yawa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tegami-bachi-hikari-to-ao-no-gensou-yawa-special-sub-indo",
+      "ts": 1798435240355,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2U4NjJkYzVmYmRmYmY4Y2JhOTBjMTMud2VicA&s=5AlvZlDohFog--Ev07nXWgORAQuHgzJX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "190deabd24",
       "type": "anime",
       "title": "Anime baru: Tanaka-kun wa Itsumo Kedaruge",
@@ -5042,16 +5052,6 @@
       "ts": 1798373442644,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmEyMDE3MjJiZGQ1ZTJiNTI3MGJmNTcuanBn&s=atWmW6X81gHjl_jLWC0wvqqkCyRZMHIw",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bab383ab62",
-      "type": "anime",
-      "title": "Baru tayang: Diamond no Ace: Act II Second Season Part 2",
-      "body": "Diamond no Ace: Act II Second Season Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6614",
-      "ts": 1798372244659,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWZiZjRkZmNiNjMwMDkwZjQ5MzAxMGJlMjBhZjcwZTkuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
