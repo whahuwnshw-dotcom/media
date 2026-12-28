@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "343148e607",
+      "type": "anime",
+      "title": "Anime baru: Mewkledreamy",
+      "body": "Mewkledreamy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mewkledreamy-sub-indo",
+      "ts": 1798483542476,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2I5MTIzOWE5MzRlNmRmNmJjNWNhMGYuanBn&s=jrcB3otPEQHxZV8I9nRYQBxvO5nQ1Bg3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9e65fe5aef",
       "type": "anime",
       "title": "Anime baru: Maesetsu!",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798414246233,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aaefaacd2f",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798414244460,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
