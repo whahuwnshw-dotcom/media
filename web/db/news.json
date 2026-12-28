@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "155ba01444",
+      "type": "anime",
+      "title": "Anime baru: ONE PIECE: Mezase! Kaizoku Yakyuu Ou",
+      "body": "ONE PIECE: Mezase! Kaizoku Yakyuu Ou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-piece-mezase-kaizoku-yakyuu-ou-special-sub-indo",
+      "ts": 1798492847092,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMWI2MDEzNGM2MDExMWQxZmM5NGRjODEud2VicA&s=W1prjYolfuD5eFCWGr0HcokUsVlKoJ6o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "870e7d47a1",
       "type": "anime",
       "title": "Anime baru: Wu Geng Ji 3",
@@ -5046,17 +5056,6 @@
       "ts": 1798426847464,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTYyOTU1Zjk2ODg1Y2Y2MTRlNTZiYmYuanBn&s=us48cKDcLbgAGHXf8TSzieQvQOx3ChAf",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ec03193971",
-      "type": "anime",
-      "title": "Anime baru: Spirit Circle",
-      "body": "Spirit Circle Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3751",
-      "ts": 1798426538185,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798425965163-axnavhtw.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
