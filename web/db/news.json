@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "36bbfd71d9",
+      "type": "anime",
+      "title": "Anime baru: Dubu Xiaoyao",
+      "body": "Dubu Xiaoyao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
+      "ts": 1798482940031,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7aa768efb3",
       "type": "anime",
       "title": "Anime baru: Gensou Suikoden",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/sakura-trick-sub-indo",
       "ts": 1798413935596,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWEyMzk0ODAyMjc2MDg4MjhkNTk1YzcucG5n&s=z0hPB2Hor33hqh3J37vNchwHyeKq0WSb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e12d3496b7",
-      "type": "anime",
-      "title": "Anime baru: Ta Bu Dang Nüzhu Hen Duonian",
-      "body": "Ta Bu Dang Nüzhu Hen Duonian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ta-bu-dang-nuzhu-hen-duonian-ona-sub-indo",
-      "ts": 1798413341682,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODFlMmY2OTcyMDJmNTA3YmFmZmVhOWEud2VicA&s=z0mLVnoHj_Q04lfKpK4YZIEQbW3rlzXv",
       "tag": "Anime baru"
     }
   ],
