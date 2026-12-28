@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "afffc4b29c",
+      "type": "anime",
+      "title": "Anime baru: Eromanga Sensei OVA",
+      "body": "Eromanga Sensei OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/eromanga-sensei-ova-sub-indo",
+      "ts": 1798494338327,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOGRjZWZlYjE4NTc3YTQ3MDE0YTk4N2Qud2VicA&s=nfUGoMtnpGcRi3AKojvS7VKMZJAiKopx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "85185527b3",
       "type": "anime",
       "title": "Anime baru: Sengoku Otome: Momoiro Paradox",
@@ -5044,16 +5054,6 @@
       "href": "/anime/spirit-circle-jxhmeh",
       "ts": 1798428649079,
       "thumb": "/api/img/aHR0cHM6Ly9pbWFnZS50bWRiLm9yZy90L3Avdzc4MC80eHpyQXRZbzFSSnRRRnVtM2o4Zm5iZmVIdFguanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "382e11552d",
-      "type": "anime",
-      "title": "Anime baru: Tsuritama",
-      "body": "Tsuritama sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsuritama-sub-indo",
-      "ts": 1798428337690,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzNlZWM3ZDhkYWExMTU0M2ExZWU0NDAucG5n&s=p-sX_6kRB5MAop8SFqh6GDgH96ShAIB1",
       "tag": "Anime baru"
     }
   ],
