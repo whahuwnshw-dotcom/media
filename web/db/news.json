@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ceffdb086a",
+      "type": "anime",
+      "title": "Anime baru: GOSICK",
+      "body": "GOSICK sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gosk-sub-indo",
+      "ts": 1798488647222,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTdkZTdiZDMyMTRkYzU1ZDE5YTAyY2UuanBn&s=OAapyP_-WF8poPrftHy29-YN4JlEfAW1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38c45a9ddb",
       "type": "anime",
       "title": "Anime baru: Golden Time",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798421476171,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3216182dcf",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798421474428,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
