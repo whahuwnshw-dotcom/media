@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "94ec6143f3",
+      "type": "anime",
+      "title": "Anime baru: Ningyo no Kizu",
+      "body": "Ningyo no Kizu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ningyo-no-kizu-ova-sub-indo",
+      "ts": 1798497640410,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MTMwMzY0YTAxODgwYTQyMDJiYTM3Y2Iud2VicA&s=BwgDanOqHFJ-ThatGV-iUVH253PZUBZN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "736a849ef9",
       "type": "anime",
       "title": "Anime baru: Hentatsu (TV) Recap",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/jungle-no-ouja-taa-chan-sub-indo",
       "ts": 1798430737109,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDM4MjYwOGQxNjRhNTY3NTI5NmQ1NjAud2VicA&s=njfwkrEEYV3kKFPE_zTxmBSKGMFP4Zls",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f3a8a8848f",
-      "type": "anime",
-      "title": "Anime baru: Kekko Kamen",
-      "body": "Kekko Kamen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kekko-kamen-ova-sub-indo",
-      "ts": 1798430735422,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzE4Y2JlMDJmYzIzMDViNzJjZjI4ODYud2VicA&s=PA81x5cOXEes0fX-4lUDsP4JWK3A6MYM",
       "tag": "Anime baru"
     }
   ],
