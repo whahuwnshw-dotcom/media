@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "6d5163f0b2",
+      "type": "anime",
+      "title": "Anime baru: Tale of the Nine Tailed: The Beginning of Love",
+      "body": "Tale of the Nine Tailed: The Beginning of Love sudah tersedia, tonton sekarang!",
+      "href": "/anime/tale-of-the-nine-tailed-the-beginning-of-love-9dt2zd",
+      "ts": 1798475444792,
+      "tag": "Anime baru"
+    },
+    {
       "id": "ea04c36771",
       "type": "anime",
       "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
@@ -5048,16 +5057,6 @@
       "href": "/anime-indo/n/yi-ren-zhi-xia-xiutie-chongxian-ona-sub-indo",
       "ts": 1798406140187,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDNlMjkyN2JmNzZkMDNjMjI4NDI2NGMud2VicA&s=e5CcIAp5JJdBVO8pGqIBiElLvEQ375AU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7084c890b5",
-      "type": "anime",
-      "title": "Anime baru: Nobunagun",
-      "body": "Nobunagun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nobunagun-sub-indo",
-      "ts": 1798406138410,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzRmNWYwZTc0ZTQ1M2U4OWI4ZTNhODYuanBn&s=472cRPh4c4AQz8AMdI-0xN1GLKinSl2u",
       "tag": "Anime baru"
     }
   ],
