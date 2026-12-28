@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cd0ad490d2",
+      "type": "anime",
+      "title": "Anime baru: Tensei Shitara Ken Deshita",
+      "body": "Tensei Shitara Ken Deshita sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensei-shitara-ken-deshita-sub-indo",
+      "ts": 1798423535597,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDRhZWQ1NjlhMjA2NDA0ZjJmOTliM2IuanBn&s=5SQZ_Py0m9HN7mPg4DEaPWdECLtNIY6_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f5ee5bc92",
       "type": "anime",
       "title": "Anime baru: Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
@@ -5044,16 +5054,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 6"
-    },
-    {
-      "id": "405abd67f3",
-      "type": "anime",
-      "title": "Anime baru: Kakegurui",
-      "body": "Kakegurui sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakegurui-sub-indo",
-      "ts": 1798358742933,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzQwOGFiMzJkMjk3MmY3ZGVmODM2NjcuanBn&s=KWT-Y_0g9kQX3yGVwgen7K4kMMPLpeAK",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
