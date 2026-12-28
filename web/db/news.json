@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a9fb16812",
+      "type": "anime",
+      "title": "Anime baru: Shigatsu wa Kimi no Uso",
+      "body": "Shigatsu wa Kimi no Uso sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shigatsu-wa-kimi-no-uso-sub-indo",
+      "ts": 1798416938268,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYzIxYWUzODkwNDVhNWE1YmVlNmYzYzkucG5n&s=6UdxPK2TWsOada0ZVeaSqVHlAp5lfnV2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f24af15b5",
       "type": "anime",
       "title": "Anime baru: Senpai ga Uzai Kouhai no Hanashi",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798350639129,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3eaac38da5",
-      "type": "anime",
-      "title": "Anime baru: Xing Yu Siwan Nian",
-      "body": "Xing Yu Siwan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-yu-siwan-nian-ona-sub-indo",
-      "ts": 1798350637159,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzZlMzE3MDZmNjFkY2YzNWYwN2QxZTgud2VicA&s=xlk3gcgOP58JcPXIdFbzvNIvdjht-v18",
       "tag": "Anime baru"
     }
   ],
