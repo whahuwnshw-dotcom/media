@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5eda6f0395",
+      "type": "anime",
+      "title": "Anime baru: Kamichu! OVA",
+      "body": "Kamichu! OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamichu-ova-sub-indo",
+      "ts": 1798437644761,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDQyZWVjZTJiZTlhOTJkMGQ3MTZiNTIud2VicA&s=9IpOhYCqKXBUiMH0aYXH-Mcl1lfHXaoK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "014bf083f6",
       "type": "anime",
       "title": "Anime baru: Saint☆Onii-san",
@@ -5040,16 +5050,6 @@
       "href": "/anime-indo/n/shokugeki-no-souma-san-no-sara-sub-indo",
       "ts": 1798374939093,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTg1YWNhZGNjNjEwM2FjOWUzMmMyOGEuanBn&s=u5FsxrcPIIsrUIX1U58gUxbqrvTgLie3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "855750d182",
-      "type": "anime",
-      "title": "Anime baru: Shokugeki no Souma: Shin no Sara",
-      "body": "Shokugeki no Souma: Shin no Sara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shokugeki-no-souma-shin-no-sara-sub-indo",
-      "ts": 1798374937391,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMWZiZDU5Y2E0YzU5OTZlMTNlNzkyOTAuanBn&s=hnGhwdlCzvqAjAFWJx-2HBzfpsLpHUso",
       "tag": "Anime baru"
     }
   ],
