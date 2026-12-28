@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "97895aa140",
+      "type": "anime",
+      "title": "Baru tayang: Honoo no Toukyuujo: Dodge Danko",
+      "body": "Honoo no Toukyuujo: Dodge Danko Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2563",
+      "ts": 1798473656457,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/19/1783568685039-ho4c5vfx.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "304951c668",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 17",
@@ -5048,16 +5059,6 @@
       "href": "/anime-indo/n/my-home-hero-sub-indo",
       "ts": 1798405246042,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmUxYTgyNGEwM2FlMDQwZTk0MjgwYWMucG5n&s=JvpJZqUKi4DAccolaQNp5AJiakrtSWh7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8d99eb798e",
-      "type": "anime",
-      "title": "Anime baru: Silent Witch: Chinmoku no Majo no Kakushigoto SP",
-      "body": "Silent Witch: Chinmoku no Majo no Kakushigoto SP sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/silent-witch-chinmoku-no-majo-no-kakushigoto-sp-special-sub-indo",
-      "ts": 1798405244409,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmI4MGQ2NjJjMWM3MGM3NWJlNTVhMGMud2VicA&s=ML7VGDqE2i9n8DeDb7CKIbLvkD-zSwJ5",
       "tag": "Anime baru"
     }
   ],
