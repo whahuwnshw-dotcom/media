@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef9fb192bd",
+      "type": "anime",
+      "title": "Anime baru: Guangyin Zhi Wai",
+      "body": "Guangyin Zhi Wai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guangyin-zhi-wai-ona-sub-indo",
+      "ts": 1798462541948,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWYyNmQ4NmJmYWZkYmJiZWRkNjk3ZmUud2VicA&s=xn6W6GeefFFP2DGUMHIVt2rblDnPuLcC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "daca0aceb2",
       "type": "anime",
       "title": "Anime baru: Guangyin Zhi Wai 2",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/jinrui-wa-suitai-shimashita-sub-indo",
       "ts": 1798396838521,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWE1MjY3ZDc3NDYyNTc3MGY5MzQ0MzIucG5n&s=plekErVDz0RLof7kY5NV7q-EogBNwhJv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d283a797f",
-      "type": "anime",
-      "title": "Anime baru: Hotel Inhumans 2nd Season",
-      "body": "Hotel Inhumans 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hotel-inhumans-season-2-sub-indo",
-      "ts": 1798396245912,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmMwZWY5MTc0NGMyOGIyMTU3YjIxNGUud2VicA&s=s6X1qNeukZLsakTn9b9-CWqlGYA_ppmH",
       "tag": "Anime baru"
     }
   ],
