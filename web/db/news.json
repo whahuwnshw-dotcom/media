@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "dec0700735",
+      "type": "anime",
+      "title": "Anime baru: 구미호뎐: 연의 시작",
+      "body": "구미호뎐: 연의 시작 sudah tersedia, tonton sekarang!",
+      "href": "/anime/-9dt2zd",
+      "ts": 1798471238858,
+      "tag": "Anime baru"
+    },
+    {
       "id": "1022e600b2",
       "type": "donghua",
       "title": "Donghua baru: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
@@ -5044,16 +5053,6 @@
       "href": "/anime-indo/n/mahou-shoujo-lyrical-nanoha-vivid-special-program-sub-indo",
       "ts": 1798403139780,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmY4ODFmMzlhMmRiMGY0NDhkYjMxZGMud2VicA&s=8Dfmma7c8fDM2a7W40nivGkZf3UbG3I9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bb825a81f7",
-      "type": "anime",
-      "title": "Anime baru: Megalo Box",
-      "body": "Megalo Box sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/megalo-box-sub-indo",
-      "ts": 1798403138072,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2Q5NjZmZjIxZjZmMzgzMjMxMTJjOTQuanBn&s=A_cIGRTeHk9pkR2_EN5oYVgfWuPR7I7r",
       "tag": "Anime baru"
     }
   ],
