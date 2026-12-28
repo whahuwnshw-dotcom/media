@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a2653bb7fa",
+      "type": "anime",
+      "title": "Anime baru: Shadowverse",
+      "body": "Shadowverse sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shadowverse-sub-indo",
+      "ts": 1798483239380,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36bbfd71d9",
       "type": "anime",
       "title": "Anime baru: Dubu Xiaoyao",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/sabikui-bisco-sub-indo",
       "ts": 1798413937396,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQxYmQ0NmZiOGZkY2ZlNDRiMjBiNmQuanBn&s=cWg0UGAg0VbsQYtZpK-eVTlJSQEvu0Q3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "849fd263f7",
-      "type": "anime",
-      "title": "Anime baru: Sakura Trick",
-      "body": "Sakura Trick sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sakura-trick-sub-indo",
-      "ts": 1798413935596,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWEyMzk0ODAyMjc2MDg4MjhkNTk1YzcucG5n&s=z0hPB2Hor33hqh3J37vNchwHyeKq0WSb",
       "tag": "Anime baru"
     }
   ],
