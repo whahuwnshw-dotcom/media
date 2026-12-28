@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4cdc9bc78e",
+      "type": "anime",
+      "title": "Anime baru: Mahou Tsukai Tai!",
+      "body": "Mahou Tsukai Tai! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahou-tsukai-tai-ova-sub-indo",
+      "ts": 1798467938750,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTJlYjVmM2Q4NGY2MzY5ODUyNzRlYjMud2VicA&s=DsoI8kCRLBcpK0I-Lf5BXO97dMPKAzuX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0b91f54f88",
       "type": "anime",
       "title": "Anime baru: Pokemon (2019)",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798400740202,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "57a550e318",
-      "type": "anime",
-      "title": "Anime baru: Kuutei Dragons",
-      "body": "Kuutei Dragons sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuutei-dragons-sub-indo",
-      "ts": 1798400738460,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZWE2YjNlNmViNGE5MTY2YjkwMDBmYzkuanBn&s=Dzu2sO-JYs6PDtU9p3k2fN3ub5qtjFAw",
       "tag": "Anime baru"
     }
   ],
