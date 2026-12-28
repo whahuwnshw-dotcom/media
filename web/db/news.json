@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f2fb56159",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Daima",
+      "body": "Dragon Ball Daima sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-ball-daima-sub-indo",
+      "ts": 1798440339136,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjdmMGNlMjFjMzA4MDNkN2ZiNTJiNWYuanBn&s=kzDCX0LDSEhEEr7gbQjwtjOA9rw_1ql3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "02ab483ae8",
       "type": "anime",
       "title": "Anime baru: Mushoku no Eiyuu",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/tanuki-to-kitsune-ona-sub-indo",
       "ts": 1798377344006,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTUyMjM1YjdiOGFhMmQ5NmU4NjMwNGEud2VicA&s=7yApi1_tMc8Aky39h5x21qRS9-HSjNZ1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "30d5f8160c",
-      "type": "anime",
-      "title": "Anime baru: To LOVE-Ru",
-      "body": "To LOVE-Ru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/to-love-ru-sub-indo",
-      "ts": 1798377342296,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzFlMzUxYmViMWRiY2Y2YmFiYjQzZjgucG5n&s=Zw1EQ2HYWI8LIezLoxL8TEE_wdHr6C1C",
       "tag": "Anime baru"
     }
   ],
