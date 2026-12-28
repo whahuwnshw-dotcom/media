@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "713e0d20c8",
+      "type": "anime",
+      "title": "Anime baru: Shinigami no Ballad.",
+      "body": "Shinigami no Ballad. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinigami-no-ballad-sub-indo",
+      "ts": 1798501589817,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDE2MzY3NTZjM2M4NjVmODA4YmZkZGUud2VicA&s=J90S--fhxITseOejqpBjEOzItIgi7Rli",
+      "tag": "Anime baru"
+    },
+    {
       "id": "90ca6ce158",
       "type": "anime",
       "title": "Anime baru: Quanzhi Fashi 3nd Season",
@@ -5040,16 +5050,6 @@
       "href": "/anime-indo/n/tantei-wa-mou-shindeiru-sub-indo",
       "ts": 1798434641668,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmU1Y2RlYTU0YTYyMGM1OWUwNGQ1MTkuanBn&s=2q9E_rg5wNcJzIa35SPJHvEX-2hlnEKY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dad6f4c479",
-      "type": "anime",
-      "title": "Anime baru: ROBOMASTERS THE ANIMATED SERIES",
-      "body": "ROBOMASTERS THE ANIMATED SERIES sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/robomasters-the-animated-series-sub-indo",
-      "ts": 1798434639718,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjkwOWRiZjMyMDZlNGNlZWU5N2IyZDAud2VicA&s=a-JC9MVnQwh8xhbMKOWdybhsEMgPxeo_",
       "tag": "Anime baru"
     }
   ],
