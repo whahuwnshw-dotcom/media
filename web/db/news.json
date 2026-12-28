@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "190deabd24",
+      "type": "anime",
+      "title": "Anime baru: Tanaka-kun wa Itsumo Kedaruge",
+      "body": "Tanaka-kun wa Itsumo Kedaruge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tanaka-kun-wa-itsumo-kedaruge-sub-indo",
+      "ts": 1798435238731,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODQ2NmRlNGU3ZTNjZmEzMmViNzU5MDIucG5n&s=oG58Gi3Hyg7WkVgCEs1fzjET8jTrUYRj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c2ba9313a2",
       "type": "anime",
       "title": "Anime baru: Feng Ling Yu Xiu",
@@ -5042,17 +5052,6 @@
       "ts": 1798372244659,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWZiZjRkZmNiNjMwMDkwZjQ5MzAxMGJlMjBhZjcwZTkuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "a4c99a58db",
-      "type": "anime",
-      "title": "Anime baru: Ao no hako season 2",
-      "body": "Ao no hako season 2 Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2520",
-      "ts": 1798371945314,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1791109435205-hgl6fq63.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
