@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "29c75c8b5d",
+      "type": "drama",
+      "title": "Drama baru: Zombie Reddy (2021)",
+      "body": "Zombie Reddy (2021) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.zombie-reddy-2021",
+      "ts": 1798470054741,
+      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "9dd6fe7210",
       "type": "drama",
       "title": "Drama baru: Love on the Menu Episode 40",
@@ -5040,16 +5051,6 @@
       "href": "/anime-indo/n/seihou-tenshi-angel-links-meifon-no-special-kaisetsu-corner-sub-indo",
       "ts": 1798401647841,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTAyZjU5Y2QxM2YwNTRkZDI4ZGUwODEud2VicA&s=fp6lFdYKy_qhcthrU-p2AGm0N674qidF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ccc928a205",
-      "type": "anime",
-      "title": "Anime baru: Love All Play",
-      "body": "Love All Play sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/love-all-play-sub-indo",
-      "ts": 1798401646053,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YWUwOWRhNDk2OGVjNDRmMzIzYWM5MjUuanBn&s=P-pHSsfrsErzH8kGko44dPLb48wMks1x",
       "tag": "Anime baru"
     }
   ],
