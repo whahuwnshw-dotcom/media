@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "53385c3db0",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long",
+      "body": "Yuan Long sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
+      "ts": 1798489847048,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=EA9fiivmG6kHU6rF3WhNIn9k2kq4xlI7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce18ab8d62",
       "type": "anime",
       "title": "Anime baru: ONE PIECE FILM: GOLD - episode 0 711ver.",
@@ -5049,16 +5059,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "4ec6fe0288",
-      "type": "anime",
-      "title": "Anime baru: Junjou Romantica (OVA)",
-      "body": "Junjou Romantica (OVA) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/junjou-romantica-ova-sub-indo",
-      "ts": 1798422340201,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGMxZjhkNDljYmVkNzQxOTQ0NTlkN2Mud2VicA&s=xMS_OTQQw25w7GuiEcriJltQn4p5Jk3S",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
