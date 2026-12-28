@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f776db6661",
+      "type": "komik",
+      "title": "Komik baru: Zenmetsu End wo Shi ni Monogurui de Kaihi Shita. Party ga Yanda.",
+      "body": "Zenmetsu End wo Shi ni Monogurui de Kaihi Shita. Party ga Yanda. Chapter 12 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zenmetsu-end-wo-shi-ni-monogurui-de-kaihi-shita-party-ga-yanda?src=komikstation",
+      "ts": 1798450840337,
+      "thumb": "https://komikstation.org/wp-content/uploads/2025/12/Zenmetsu-End-wo-Shi-ni-Monogurui-de-Kaihi-Shita.-Party-ga-Yanda-204x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 12"
+    },
+    {
       "id": "83955fd870",
       "type": "komik",
       "title": "Komik baru: Zombie Prison",
@@ -5041,16 +5052,6 @@
       "href": "/anime-indo/n/yuru-yuri-sub-indo",
       "ts": 1798383652157,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTdiYWNiOTc5NGUwZGRmZDYyYjhiNTcuanBn&s=GugXHIWFtXyAwDsprniu1wKVML0z4NL9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fa500dd8bf",
-      "type": "anime",
-      "title": "Anime baru: Shin Kujakuou",
-      "body": "Shin Kujakuou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shin-kujakuou-ova-sub-indo",
-      "ts": 1798383650426,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDc5ZTM5OWQwMzQ2ZWZlYTE5NTdlOGMud2VicA&s=xn3l9E2NvSDT6d5MZfG9jtDbzZiiFyeo",
       "tag": "Anime baru"
     }
   ],
