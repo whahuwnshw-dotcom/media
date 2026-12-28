@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b9da9254b8",
+      "type": "anime",
+      "title": "Anime baru: Iwamoto-senpai no Suisen",
+      "body": "Iwamoto-senpai no Suisen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/iwamoto-senpai-no-suisen-sub-indo",
+      "ts": 1798437037121,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODliNjBhODNmYzI2NzQzMDMxY2YwNGMucG5n&s=2eWCldK7-NbE8CVxlhkRpvSqbu_ccQHZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "afeb3b0ad4",
       "type": "anime",
       "title": "Anime baru: Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu.",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/shokugeki-no-souma-gou-no-sara-sub-indo",
       "ts": 1798374648759,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjEwNTI5MTRhNDI4MWY1ZDdmMDA2MGQuanBn&s=TZWJqW4UIOziiO3m6aI_7pr1iyW_6JrM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "73d62ff9b3",
-      "type": "anime",
-      "title": "Anime baru: Slime Taoshite 300-nen, Shiranai Uchi ni Level MAX ni Nattemashita",
-      "body": "Slime Taoshite 300-nen, Shiranai Uchi ni Level MAX ni Nattemashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/slime-taoshite-300-nen-shiranai-uchi-ni-level-max-ni-nattemashita-sub-indo",
-      "ts": 1798374646913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmE0MzlmZWNjZTZmYWFmZWEwYTJhNDkucG5n&s=UfAL-whoIjMhs2ONHFXQ6ofoqbmMIRDW",
       "tag": "Anime baru"
     }
   ],
