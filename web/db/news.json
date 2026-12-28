@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8bcd65ca7",
+      "type": "anime",
+      "title": "Anime baru: Urusei Yatsura OVA",
+      "body": "Urusei Yatsura OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/urusei-yatsura-ova-sub-indo",
+      "ts": 1798477546122,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2ZmMWJmNWQwYjA5ZmI5ZTZmYmNkZDQud2VicA&s=0NB5wXGldiuI4kGe4Tq-6IiPp0IXnmhe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "14705c16c4",
       "type": "anime",
       "title": "Anime baru: Karneval",
@@ -5052,16 +5062,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788499069360-5lzvgpeg.jpg",
       "tag": "Anime baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "916a019e77",
-      "type": "anime",
-      "title": "Anime baru: Paripi Koumei",
-      "body": "Paripi Koumei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/paripi-koumei-sub-indo",
-      "ts": 1798408850337,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDBlMTY3MDhiZWQzZjRlZDM5OTY2ZmQuanBn&s=vQjL251RtWrIoYfYsrDbmSHgYs3Kj2Q2",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
