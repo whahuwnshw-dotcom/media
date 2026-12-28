@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a0583a4c55",
+      "type": "anime",
+      "title": "Anime baru: Domestic na Kanojo Special",
+      "body": "Domestic na Kanojo Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/domestic-na-kanojo-special-sub-indo",
+      "ts": 1798487141779,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWNkMmI5MjcxOWE4NTkzMTJlMjBkNzguanBn&s=v-LIJXCC5tgkGOMcpZ-bHpgOyFu369QH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "90c00dd33d",
       "type": "anime",
       "title": "Anime baru: ONE PIECE FILM: Z - GLORIOUS ISLAND",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/shinsekai-yori-sub-indo",
       "ts": 1798418738119,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjU2YmVjNDMyYjBkMDIwMjhlMmMwZDIucG5n&s=fCYKglZFbV7LN6lZzQy1QoNtru8YTI2Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c5ad748204",
-      "type": "anime",
-      "title": "Anime baru: Shinobi no Ittoki",
-      "body": "Shinobi no Ittoki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinobi-no-ittoki-sub-indo",
-      "ts": 1798418444681,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzUwMTU5M2U3YmZkOTFhOTQ1YjU1YzguanBn&s=twdOiA4LCFJJPA-NlgPvyody-s7vWA99",
       "tag": "Anime baru"
     }
   ],
