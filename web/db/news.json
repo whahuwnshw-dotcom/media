@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d436f3c359",
+      "type": "anime",
+      "title": "Anime baru: Miyori no Mori",
+      "body": "Miyori no Mori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/miyori-no-mori-special-sub-indo",
+      "ts": 1798498541812,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZTcyMmRhZGU0OThhNWIyN2YwNmY4OGEud2VicA&s=Z31g4CpBrXSqWhqgURT_2e6WJ0LABPV8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d8b418266",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5042,17 +5052,6 @@
       "ts": 1798431640340,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZjY0ZDg1ZGVhMGQ5OWQ2Njc1MDUyYjgud2VicA&s=RUBUODwweVSQVaJPu53jVCj0VvQiyCd3",
       "tag": "Anime baru"
-    },
-    {
-      "id": "cc7d8f567a",
-      "type": "donghua",
-      "title": "Donghua baru: Against the Sky Supreme Episode 579 Subtitle Indonesia",
-      "body": "Against the Sky Supreme Episode 579 Subtitle Indonesia Episode 579 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/against-the-sky-supreme-episode-579-subtitle-indonesia",
-      "ts": 1798431637936,
-      "thumb": "https://anichin.moe/wp-content/uploads/2021/07/Against.webp",
-      "tag": "Donghua",
-      "ep": "Episode 579"
     }
   ],
   "seen": {
