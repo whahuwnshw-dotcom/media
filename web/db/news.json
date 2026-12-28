@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "509b4bdf95",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798457445174,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "78e0ecfb3a",
       "type": "anime",
       "title": "Anime baru: Mob Psycho 100: Dai Ikkai Rei toka Soudansho Ian Ryokou - Kokoro Mitasu Iyashi no Tabi",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/gyakuten-sekai-no-denchi-shoujo-sub-indo",
       "ts": 1798389335808,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NGFjNDAwNjA2NjkzYmQ3ZGVjMWIwY2IuanBn&s=rUtCvgAuVmx_rQYmXgoqD7a3tu0jPtVS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cfbd6e8c14",
-      "type": "anime",
-      "title": "Anime baru: Girls und Panzer",
-      "body": "Girls und Panzer sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/girls-und-panzer-sub-indo",
-      "ts": 1798389049073,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNWM0MTQ0MTNhOTQ2ZGFmOTc0OTFkZjEuanBn&s=LiqqGAebVqUCoOdFopyvBADeEEK2EDao",
       "tag": "Anime baru"
     }
   ],
