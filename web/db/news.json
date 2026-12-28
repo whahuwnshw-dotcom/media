@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6b4e81a96b",
+      "type": "anime",
+      "title": "Anime baru: Gabriel Dropout",
+      "body": "Gabriel Dropout sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gabriel-dropout-sub-indo",
+      "ts": 1798488346382,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzU2ZGU4NmYwMzhiY2ViM2EwMTE1N2UuanBn&s=q9AgsAHTh6wE2G4sfP4FyslxSsUDDFJm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a22f56f6eb",
       "type": "anime",
       "title": "Anime baru: Futsal Boys!!!!!",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/sukitte-ii-na-yo-sub-indo",
       "ts": 1798421447664,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzVlNTc4MWIyMGQ4ODZlNTQ1MmY0M2IucG5n&s=kqbZ4YTWyu1GYeRSq8bFbq0G_elMjzWQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "53676957d1",
-      "type": "anime",
-      "title": "Anime baru: Tada-kun wa Koi wo Shinai",
-      "body": "Tada-kun wa Koi wo Shinai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tada-kun-wa-koi-wo-shinai-sub-indo",
-      "ts": 1798421445814,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjYxMThmZWYzZGExN2Q5ZmE3MWYzZDAuanBn&s=Tv0BiN_425wCkxLZYVc7fS4NSIggYi_q",
       "tag": "Anime baru"
     }
   ],
