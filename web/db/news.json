@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "057e7bad54",
+      "type": "anime",
+      "title": "Anime baru: Lupin III: Alcatraz Connection",
+      "body": "Lupin III: Alcatraz Connection sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lupin-iii-alcatraz-connection-special-sub-indo",
+      "ts": 1798493452786,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hY2E3MWMyODg4MjllY2EwZTEyYjkyYWIud2VicA&s=xj3iZrTh7cOnrntkOEp87y7BVDMRhWw2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9e78aa415",
       "type": "anime",
       "title": "Anime baru: Shichisei no Subaru",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/demons-crest-ona-sub-indo",
       "ts": 1798427747336,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTQ1ODY4OGEwNmU5OWZjODUyZDQwMzIud2VicA&s=pJlKQMd0U_q-7c1rU0j76QopS_ZWiCOQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e88925ecb4",
-      "type": "anime",
-      "title": "Anime baru: Uramichi Oniisan",
-      "body": "Uramichi Oniisan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uramichi-oniisan-sub-indo",
-      "ts": 1798427745532,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTYyOTU1Zjk2ODg1Y2Y2MTRlNTZiYmYuanBn&s=us48cKDcLbgAGHXf8TSzieQvQOx3ChAf",
       "tag": "Anime baru"
     }
   ],
