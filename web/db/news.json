@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47e19b8526",
+      "type": "anime",
+      "title": "Anime baru: Shinmai Renkinjutsushi no Tenpo Keiei",
+      "body": "Shinmai Renkinjutsushi no Tenpo Keiei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinmai-renkinjutsushi-no-tenpo-keiei-sub-indo",
+      "ts": 1798418138999,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDNhYmYzYzMyMWVjN2VmNzc4MmFkOTAuanBn&s=hR5pHMwvicZT1FdPQfcP0mLBN3bZNHZS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "584efac580",
       "type": "anime",
       "title": "Anime baru: Bocchi the Rock!",
@@ -5049,16 +5059,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 26"
-    },
-    {
-      "id": "1bc823222e",
-      "type": "anime",
-      "title": "Anime baru: Abe George Kattobi Seishun Ki: Shibuya Honky Tonk",
-      "body": "Abe George Kattobi Seishun Ki: Shibuya Honky Tonk sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/abe-george-kattobi-seishun-ki-shibuya-honky-tonk-ova-sub-indo",
-      "ts": 1798351843480,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDM5Y2NjNGUxMjllOTI2MGIxYzQ5YTcud2VicA&s=dWceEUe_G-FzLT1wAqf7sIryy0udfSQT",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
