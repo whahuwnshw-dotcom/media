@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d7a671954",
+      "type": "anime",
+      "title": "Anime baru: Demons' Crest",
+      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/demons-crest-ona-sub-indo",
+      "ts": 1798427747336,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NTQ1ODY4OGEwNmU5OWZjODUyZDQwMzIud2VicA&s=pJlKQMd0U_q-7c1rU0j76QopS_ZWiCOQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e88925ecb4",
       "type": "anime",
       "title": "Anime baru: Uramichi Oniisan",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/kuroshitsuji-ii-sub-indo",
       "ts": 1798363843377,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDIyNDE0NjQxMTgwYjFjNGI4NDM1YWEucG5n&s=v8-wgFWPw06LvfV9i3v8TU8aQ9_JfNpt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d42c5bf312",
-      "type": "anime",
-      "title": "Anime baru: Kobayashi-san Chi no Maidragon S2",
-      "body": "Kobayashi-san Chi no Maidragon S2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kobayashi-san-chi-no-maidragon-s2-sub-indo",
-      "ts": 1798362943726,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTkzNWNlYzM1YjJjOWI3ZTViOGE5MTIuanBn&s=jLP8WxmLkx0eI3QHkSuqk8ggAKuSFeVo",
       "tag": "Anime baru"
     }
   ],
