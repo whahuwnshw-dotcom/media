@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8561197495",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
+      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
+      "ts": 1798476042669,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "491a5811d8",
       "type": "drama",
       "title": "Drama baru: Signal Season 2 Episode 8 END",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/odd-taxi-sub-indo",
       "ts": 1798407042877,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjdiZmMyNWQyYWM2N2M5NDI4YjI1NGEuanBn&s=Bx7pw4RHmAexIbo30X2h_eboAd0QD3Qx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5f5661b1e9",
-      "type": "anime",
-      "title": "Anime baru: Nobunagun",
-      "body": "Nobunagun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nobunagun-sub-indo",
-      "ts": 1798406741077,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzRmNWYwZTc0ZTQ1M2U4OWI4ZTNhODYuanBn&s=472cRPh4c4AQz8AMdI-0xN1GLKinSl2u",
       "tag": "Anime baru"
     }
   ],
