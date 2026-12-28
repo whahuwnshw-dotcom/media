@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f3a8a8848f",
+      "type": "anime",
+      "title": "Anime baru: Kekko Kamen",
+      "body": "Kekko Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kekko-kamen-ova-sub-indo",
+      "ts": 1798430735422,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzE4Y2JlMDJmYzIzMDViNzJjZjI4ODYud2VicA&s=PA81x5cOXEes0fX-4lUDsP4JWK3A6MYM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3272fd7f9b",
       "type": "anime",
       "title": "Anime baru: Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui!",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/mahoutsukai-ni-taisetsu-na-koto-natsu-no-sora-sub-indo",
       "ts": 1798365940685,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NzE4YzI4ZjAyZGY4OWQ1Y2UyYTRmNTAud2VicA&s=kmrwPhT6JL6zxTw31ab6pxnyzy-KcypP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "47472215b1",
-      "type": "anime",
-      "title": "Anime baru: Majutsushi Orphen Hagure Tabi",
-      "body": "Majutsushi Orphen Hagure Tabi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/majutsushi-orphen-hagure-tabi-sub-indo",
-      "ts": 1798365938868,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQzMTEyZTk4NmY0ODY2NTk4YmFmOTYuanBn&s=c8de60ZxxVTX5pAEKbDWBI3m-OBPgVow",
       "tag": "Anime baru"
     }
   ],
