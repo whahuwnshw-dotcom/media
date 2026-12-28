@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e531aa603c",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798439746376,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0ad36fc375",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: Yuli Canghai",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
       "ts": 1798377340577,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a0fc32c904",
-      "type": "anime",
-      "title": "Anime baru: Gundam vs Hello Kitty",
-      "body": "Gundam vs Hello Kitty sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gundam-vs-hello-kitty-ona-sub-indo",
-      "ts": 1798377041039,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTBlNzc5YjgzZTBkMjIwMWU0NjkyMjMud2VicA&s=bCi3OMfMJuXkfDEHM2zWtoyPjoWmqXVa",
       "tag": "Anime baru"
     }
   ],
