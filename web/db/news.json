@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8eac65c5e5",
+      "type": "anime",
+      "title": "Anime baru: Levius",
+      "body": "Levius sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/levius-ona-sub-indo",
+      "ts": 1798479644106,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OWEwYmU2YzEzMTQ2NTY1OTc4NzE1OTAud2VicA&s=JJhdVPCgrZ__-dy9FZrBiwSR89OW0RGO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f24c45e13",
       "type": "anime",
       "title": "Anime baru: NARUTO: Shippuuden - Sunny Side Battle!!!",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/quanzhi-gaoshou-specials-sub-indo",
       "ts": 1798410935442,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTE1N2QwM2EzNGI1ZWE1NjY5NTUwODcucG5n&s=6NcFUn8bcANwKxqVe2yL2nYtQwkAzzaT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e8eb844d3",
-      "type": "anime",
-      "title": "Anime baru: Rakudai Kishi no Cavalry",
-      "body": "Rakudai Kishi no Cavalry sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rakudai-kishi-no-cavalry-sub-indo",
-      "ts": 1798410649278,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGE2NjA5ZmEwZmZjMWM4ZWE5ZWQ4YzQuanBn&s=RmanVAr4VQFh2OFiQw3Svz15qmDuLPlM",
       "tag": "Anime baru"
     }
   ],
