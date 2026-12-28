@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "27f9352b66",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798448136125,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "691f9154b3",
       "type": "drama",
       "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
@@ -5041,16 +5051,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
       "tag": "Anime baru",
       "ep": "Episode 38"
-    },
-    {
-      "id": "88a4bf7c92",
-      "type": "anime",
-      "title": "Anime baru: Kujakuou",
-      "body": "Kujakuou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kujakuou-ova-sub-indo",
-      "ts": 1798382143530,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTM0MTE2ZDY4ZDgzOTExZjg1MDIxYzUud2VicA&s=xRcWLoAzJxV9Vx_it2RpE-usYvSQLeNy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
