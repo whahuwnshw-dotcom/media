@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17a2677cff",
+      "type": "anime",
+      "title": "Anime baru: Tsukiuta. The Animation 2",
+      "body": "Tsukiuta. The Animation 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsukiuta-the-animation-2-sub-indo",
+      "ts": 1798487740673,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTZkNmQ2YmRlMTZmNzcxZGY2NWViMjguanBn&s=bP3j59u3eLh6OIFLdsQeU97ssroILukj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "43dfe570ef",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/soredemo-ayumu-wa-yosetekuru-sub-indo",
       "ts": 1798419647222,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYWVhOGRkNjRmNjM2NjEzMjI2YTY4OGMuanBn&s=yBFndPdo5hMIbUKlToe7zngoSyue4bF8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3c7c68ea66",
-      "type": "anime",
-      "title": "Anime baru: Sonny Boy",
-      "body": "Sonny Boy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sonny-boy-sub-indo",
-      "ts": 1798419335616,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGVmYmFjODZmZjQzZTJkMzA5YmJlNjAucG5n&s=iU2ad648h7dvmvdYZqfsE6c7B2wP-QZ0",
       "tag": "Anime baru"
     }
   ],
