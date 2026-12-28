@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ede35130ca",
+      "type": "anime",
+      "title": "Anime baru: Tensai Ouji no Akaji Kokka Saisei Jutsu",
+      "body": "Tensai Ouji no Akaji Kokka Saisei Jutsu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensai-ouji-no-akaji-kokka-saisei-jutsu-sub-indo",
+      "ts": 1798422939555,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjNjZmY2Y2EzMWJmNmI5OTM1ZmViMDQuanBn&s=BrnvTNpFYZItx8i2TzHVqxtIKFlNQtyy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0e05ffdef1",
       "type": "anime",
       "title": "Anime baru: Lian Qi Shiwan Nian",
@@ -5045,16 +5055,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610180287-5q00q1c1.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "762147c552",
-      "type": "anime",
-      "title": "Anime baru: Joshikousei no Mudazukai",
-      "body": "Joshikousei no Mudazukai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/joshikousei-no-mudazukai-sub-indo",
-      "ts": 1798357841942,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjEwNjdmYmE5MDIxNTIzNzE5MmZkMjcuanBn&s=lqMl7mR3PBv1c5qwcSE5yIUlTRKamRNZ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
