@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b8ba565f3e",
+      "type": "anime",
+      "title": "Anime baru: Kage no Jitsuryokusha ni Naritakute! Season 2",
+      "body": "Kage no Jitsuryokusha ni Naritakute! Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kage-no-jitsuryokusha-ni-naritakute-season-2-sub-indo",
+      "ts": 1798443043509,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjFkYTIyNjcwZWIzMTA2ZTU3MjA0OGUuanBn&s=BKlcnwahfzDQJQmvGY_CcQVyF078A5-l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "571974f5a4",
       "type": "anime",
       "title": "Anime baru: KonoSuba Season 3",
@@ -5044,17 +5054,6 @@
       "ts": 1798379139785,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNGVlY2UwYzMwNWI2MTM1ZTQzM2UyNDQuanBn&s=UFCPbtRrIXdCVhF_jXqEzRIIvP0xHGV7",
       "tag": "Anime baru"
-    },
-    {
-      "id": "32cf302faa",
-      "type": "drama",
-      "title": "Drama baru: I Hear Your Voice",
-      "body": "I Hear Your Voice Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.i-hear-your-voice",
-      "ts": 1798378844079,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
