@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "136a962f9e",
+      "type": "anime",
+      "title": "Anime baru: Haikyuu!!: Lev Kenzan!",
+      "body": "Haikyuu!!: Lev Kenzan! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haikyuu-lev-kenzan-ova-sub-indo",
+      "ts": 1798452335803,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTZmOWJjNThjZGUzYTZjNjc2YmU5MWQud2VicA&s=V7qIAkXEy9IrK56PqnZXN59ZzNC9ntM7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61e12f3fab",
       "type": "anime",
       "title": "Anime baru: Shadowverse",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/devils-line-sub-indo",
       "ts": 1798385448092,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTgxOWVhZTMwODk0ZWY3MDQzOThiZmEucG5n&s=8j4Wvm_yNBiAcErBlBLtcQ-Z91UbMbHk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ae86017527",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798385446437,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
