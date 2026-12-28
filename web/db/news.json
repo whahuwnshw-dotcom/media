@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dfcd93d684",
+      "type": "anime",
+      "title": "Anime baru: Paripi Koumei",
+      "body": "Paripi Koumei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/paripi-koumei-sub-indo",
+      "ts": 1798490741655,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDBlMTY3MDhiZWQzZjRlZDM5OTY2ZmQuanBn&s=vQjL251RtWrIoYfYsrDbmSHgYs3Kj2Q2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "431e4ab64a",
       "type": "anime",
       "title": "Anime baru: THE GOD OF HIGH SCHOOL",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/kidou-senshi-gundam-seed-c-e-73-stargazer-ona-sub-indo",
       "ts": 1798423539557,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmFmY2IxMzhiNWFkMjE5ZDQxOGU4ZWMud2VicA&s=hme_MXU0Nct8IG4k_volDcAdR1J_GUwm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cbac0e2525",
-      "type": "anime",
-      "title": "Anime baru: Tensai Ouji no Akaji Kokka Saisei Jutsu",
-      "body": "Tensai Ouji no Akaji Kokka Saisei Jutsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensai-ouji-no-akaji-kokka-saisei-jutsu-sub-indo",
-      "ts": 1798423537306,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjNjZmY2Y2EzMWJmNmI5OTM1ZmViMDQuanBn&s=BrnvTNpFYZItx8i2TzHVqxtIKFlNQtyy",
       "tag": "Anime baru"
     }
   ],
