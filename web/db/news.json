@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cffd8ff6b3",
+      "type": "anime",
+      "title": "Anime baru: To LOVE-Ru",
+      "body": "To LOVE-Ru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/to-love-ru-sub-indo",
+      "ts": 1798485942942,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzFlMzUxYmViMWRiY2Y2YmFiYjQzZjgucG5n&s=Zw1EQ2HYWI8LIezLoxL8TEE_wdHr6C1C",
+      "tag": "Anime baru"
+    },
+    {
       "id": "70b4eba69b",
       "type": "anime",
       "title": "Anime baru: Dubu Xiaoyao",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/shichisei-no-subaru-sub-indo",
       "ts": 1798416941913,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGEyMWI4NGViNGVhZWI4NjI2ODI4ODcuanBn&s=Ar6FHz2Z_FfQBg_VK9ctsL6Kc8v3OE5G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62d5ef4dbe",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798416939963,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
