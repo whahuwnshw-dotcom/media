@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2e6176574b",
+      "type": "anime",
+      "title": "Anime baru: Toshokan Sensou: Koi no Shougai",
+      "body": "Toshokan Sensou: Koi no Shougai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/toshokan-sensou-koi-no-shougai-special-sub-indo",
+      "ts": 1798474241236,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjVlODFkNThhNjliZGE0OTYwZGQ0ZmIud2VicA&s=e6K3N2wv_so3jFylmTsiXMFJtYNZw9ex",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff83a5a115",
       "type": "anime",
       "title": "Anime baru: Cardfight!! Vanguard Gaiden: If",
@@ -5050,16 +5060,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/c0f3cff3918640e084ad74d609424129~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=fca6f211&x-expires=1798491600&x-signature=FecgsGNtSiMV6WPbd%2FOqi1tEMJ8%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 50"
-    },
-    {
-      "id": "013e339a95",
-      "type": "anime",
-      "title": "Anime baru: Mushikaburi-hime",
-      "body": "Mushikaburi-hime sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mushikaburi-hime-sub-indo",
-      "ts": 1798405539264,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOWRkYzhmZDkzZjFjZTllYzU0OWUwZGQuanBn&s=1LwRHElX3P2X1496d5jkLmOf4ggLD6Hn",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
