@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3216182dcf",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798421474428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "743fbc8ae9",
       "type": "anime",
       "title": "Anime baru: Tada-kun wa Koi wo Shinai",
@@ -5042,17 +5052,6 @@
       "href": "/drama/detail/s3.movie-chelot-2026-webdl",
       "ts": 1798356345310,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356043-3691-MV5BOGIyZTJiMTctNDhmMi00YTdjLTllN2EtMDIwOTVkYTdjODljXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "ef932f0202",
-      "type": "drama",
-      "title": "Drama baru: Movie Fatherland (2026) WEBDL",
-      "body": "Movie Fatherland (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-fatherland-2026-webdl",
-      "ts": 1798356343604,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356144-6346-MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
