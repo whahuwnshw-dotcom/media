@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "99f5dc3537",
+      "type": "drama",
+      "title": "Drama baru: Pasangan miliarder penyamar",
+      "body": "Pasangan miliarder penyamar Episode 45 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7721870180641182728",
+      "ts": 1798488056976,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/19832da2db804bbcbad475cf020b6a23~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1894b40a&x-expires=1798574400&x-signature=zd0RAimPN1Rg7GY%2FKFgBVH47Ago%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 45"
+    },
+    {
       "id": "969adf0111",
       "type": "anime",
       "title": "Anime baru: Ushio to Tora 2 (TV)",
@@ -5048,16 +5059,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798420544183,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "249851d2c4",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798420542407,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
