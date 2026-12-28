@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:n2-bungou-stray-dogs-season-4-sub-indo",
+    "scope": "last",
+    "key": "animeindo:n2-bungou-stray-dogs-season-4-sub-indo",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/n/bungou-stray-dogs-season-4-sub-indo/1",
+    "updatedAt": 1798445878407
+  },
+  {
+    "userId": "admin-master",
     "id": "last|anime:mu-shen-ji-5-zt7gbq",
     "scope": "last",
     "key": "anime:mu-shen-ji-5-zt7gbq",
