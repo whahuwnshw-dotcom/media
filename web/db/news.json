@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "53676957d1",
+      "type": "anime",
+      "title": "Anime baru: Tada-kun wa Koi wo Shinai",
+      "body": "Tada-kun wa Koi wo Shinai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tada-kun-wa-koi-wo-shinai-sub-indo",
+      "ts": 1798421445814,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjYxMThmZWYzZGExN2Q5ZmE3MWYzZDAuanBn&s=Tv0BiN_425wCkxLZYVc7fS4NSIggYi_q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "45c6fad10e",
       "type": "anime",
       "title": "Anime baru: Guan Miao Shenmeshi",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/is-infinite-stratos-sub-indo",
       "ts": 1798356340162,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjQyNWVmYTQwNGI0Nzk5YjE4NjExYmEuanBn&s=7dEZY59RSVaexRR15nBMT0bxLtXgPi5G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1a6d8b9e2e",
-      "type": "anime",
-      "title": "Anime baru: Ijiranaide, Nagatoro-san",
-      "body": "Ijiranaide, Nagatoro-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ijiranaide-nagatoro-san-sub-indo",
-      "ts": 1798356338438,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjJhOGJhNjMyODE3M2Y3MDI1MmZiNTQuanBn&s=UuWEEhlf3eiyYcpMGGIVZXjYNMe-OXln",
       "tag": "Anime baru"
     }
   ],
