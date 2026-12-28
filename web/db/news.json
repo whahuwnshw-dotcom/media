@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d613ab645",
+      "type": "anime",
+      "title": "Anime baru: Yowamushi Pedal",
+      "body": "Yowamushi Pedal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
+      "ts": 1798466451100,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "97c3e6cf92",
       "type": "anime",
       "title": "Anime baru: Kaibutsu Oujo (OVA)",
@@ -5037,17 +5047,6 @@
       "ts": 1798399845712,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81M2Q1ZDJlYmQwN2MxYTNiYmFmNzFmNDkucG5n&s=4WRAeZ1RDuKhabKFj2YJzG5eVekSzIvA",
       "tag": "Anime baru"
-    },
-    {
-      "id": "38495ef3ff",
-      "type": "drama",
-      "title": "Drama baru: Tantara Episode 22 END",
-      "body": "Tantara Episode 22 END Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.tantara",
-      "ts": 1798399544106,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797011835-6943-y66ynN_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
