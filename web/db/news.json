@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "15e4043f93",
+      "type": "anime",
+      "title": "Anime baru: Ranma 1/2 SUPER",
+      "body": "Ranma 1/2 SUPER sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ranma-1-2-super-ova-sub-indo",
+      "ts": 1798452337752,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzE1MjU1OGM4MmIxZWNkMTdmZjg1NjMud2VicA&s=TASF1p9Zxn-Y6f6Y-sgJVveyAQyBmSU_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "136a962f9e",
       "type": "anime",
       "title": "Anime baru: Haikyuu!!: Lev Kenzan!",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798385449986,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "28b350607e",
-      "type": "anime",
-      "title": "Anime baru: Devils' Line",
-      "body": "Devils' Line sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/devils-line-sub-indo",
-      "ts": 1798385448092,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTgxOWVhZTMwODk0ZWY3MDQzOThiZmEucG5n&s=8j4Wvm_yNBiAcErBlBLtcQ-Z91UbMbHk",
       "tag": "Anime baru"
     }
   ],
