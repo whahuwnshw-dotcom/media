@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1798462126284,
+      "ip": "160.22.187.102",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "video",
+        "ref": "https://komik2-ten.vercel.app/donghua/x/3203/43024",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
+        "lang": "id",
+        "cty": "ID",
+        "city": "Cikarang",
+        "xff": "160.22.187.102"
+      }
+    },
+    {
       "t": 1798462161041,
       "ip": "160.22.187.102",
       "dev": "0f1f794230475f121d6d06fa8c4577e8",
