@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5f0eb43730",
+      "type": "anime",
+      "title": "Anime baru: K-ON!!: Keikaku!",
+      "body": "K-ON!!: Keikaku! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/k-on-keikaku-ova-sub-indo",
+      "ts": 1798454441609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWI3NDM1ODA2YTQ2MTAxOTFiNGFiMjUud2VicA&s=Q3PwXf_CMDsn3htwdJqLbh7fi0YkWPNR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d58517d73e",
       "type": "anime",
       "title": "Anime baru: Fate/EXTRA Last Encore",
@@ -5042,17 +5052,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791328346831-roirbbiu.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "99d97eaa1a",
-      "type": "drama",
-      "title": "Drama baru: Family Register Episode 104",
-      "body": "Family Register Episode 104 Episode 104 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.family-register",
-      "ts": 1798387254572,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 104"
     }
   ],
   "seen": {
