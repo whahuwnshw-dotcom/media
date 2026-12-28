@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "81e56d9127",
+      "type": "anime",
+      "title": "Anime baru: One Piece Film: Red",
+      "body": "One Piece Film: Red sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-piece-film-red-movie-sub-indo",
+      "ts": 1798448450033,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDI4NDBmMTE2ZGMyZjI4ZDZiN2ZlN2EuanBn&s=j0o5NoVZ1m0zyco2QEXCmXYCQmOa7TAi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fad3810d06",
       "type": "anime",
       "title": "Anime baru: RWBY: Hyousetsu Teikoku",
@@ -5040,16 +5050,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789609537906-wa756uuc.jpg",
       "tag": "Anime baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "efdeb21649",
-      "type": "anime",
-      "title": "Anime baru: Yakusoku no Neverland 2",
-      "body": "Yakusoku no Neverland 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yakusoku-no-neverland-2-sub-indo",
-      "ts": 1798382444708,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTM4MjhiYTRmY2NiMDg2MjU3YTg2MjQuanBn&s=njcRmlRpVmFpPKGhHWfT1a_luHejijTS",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
