@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "92f68207b5",
+      "type": "anime",
+      "title": "Anime baru: Seikoku no Dragonar",
+      "body": "Seikoku no Dragonar sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikoku-no-dragonar-sub-indo",
+      "ts": 1798492547745,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDM0YjBkOTBmOWVjMDkyNjIzOTA2Y2UuanBn&s=2-5rIvl774M8n2Lxu_bv3R4Xz5EJvRtK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7d55bb6788",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/tsukimonogatari-sub-indo",
       "ts": 1798426238796,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmY1Y2U3MGMxMDM1ZjBkNzgwMmE0N2QuanBn&s=1n9K7vKdfeezFniaU9veTMYopWdfn2UO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "091b521f8a",
-      "type": "anime",
-      "title": "Anime baru: Tsuritama",
-      "body": "Tsuritama sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsuritama-sub-indo",
-      "ts": 1798426236811,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzNlZWM3ZDhkYWExMTU0M2ExZWU0NDAucG5n&s=p-sX_6kRB5MAop8SFqh6GDgH96ShAIB1",
       "tag": "Anime baru"
     }
   ],
