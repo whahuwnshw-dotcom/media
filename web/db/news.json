@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75508e6465",
+      "type": "anime",
+      "title": "Anime baru: Bungou Stray Dogs Season 5",
+      "body": "Bungou Stray Dogs Season 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bungou-stray-dogs-season-5-sub-indo",
+      "ts": 1798444242037,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTg2YzQxNDMyMzhjMjgzNzQ3NzZmZGUuanBn&s=g721IGc_J1dNcXpfkxnLsp4o8r7Btgf1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf0d4033f8",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5042,17 +5052,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "8fb0540242",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Precure",
-      "body": "Meitantei Precure Episode 29 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2418",
-      "ts": 1798379444324,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 29"
     }
   ],
   "seen": {
