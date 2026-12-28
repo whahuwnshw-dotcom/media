@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e44ff4a3c5",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
+      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
+      "ts": 1798458940811,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b4a081ebc4",
       "type": "anime",
       "title": "Anime baru: Wan Xiang Zhi Wang",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/gakuen-mokushiroku-highschool-of-the-dead-sub-indo",
       "ts": 1798390850996,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTBmOGUyY2ZjN2YxYzJlZjM5ZmI4MzMucG5n&s=a7fR246mxvbqYWnIIwcPLbVOIakmz5Yn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bdccaeb4b6",
-      "type": "anime",
-      "title": "Anime baru: High School Fleet",
-      "body": "High School Fleet sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/high-school-fleet-sub-indo",
-      "ts": 1798390849191,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWM3Yzk1ZjAwY2I1ODk1ZjI0OTBmM2UuanBn&s=WuTXCdXV85uiLjy56RE7NSx36JyqZ78q",
       "tag": "Anime baru"
     }
   ],
