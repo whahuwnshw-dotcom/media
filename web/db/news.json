@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d970781dfc",
+      "type": "anime",
+      "title": "Anime baru: Mushibugyou OVA",
+      "body": "Mushibugyou OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mushibugyou-ova-sub-indo",
+      "ts": 1798466739152,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDkwZWExYjUyODUxYmY5NmFiYTRkNWEud2VicA&s=YMVM79KYAhdlSHvZtfHKYzcg2TGLYdi1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c377a04261",
       "type": "donghua",
       "title": "Baru tayang: Renegade Immortal",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/kitsutsuki-tantei-dokoro-sub-indo",
       "ts": 1798399849247,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWY1ZDI4YTRkYjc1ZjQ2NTZlZGIxMDguanBn&s=zSQ9EeZIAO9S_YoSAiZ1KhsX98XAiUTz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "82172afef2",
-      "type": "anime",
-      "title": "Anime baru: Koi wa Ameagari no You ni",
-      "body": "Koi wa Ameagari no You ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koi-wa-ameagari-no-you-ni-sub-indo",
-      "ts": 1798399847517,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOWQyODBlMTcyZTAxODFkM2Y0MTg4YTIuanBn&s=9MXqmZPxb-WBAVgK_nATzGpqK1o1p7Wh",
       "tag": "Anime baru"
     }
   ],
