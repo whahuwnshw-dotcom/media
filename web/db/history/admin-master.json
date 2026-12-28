@@ -1,5 +1,15 @@
 [
   {
+    "type": "animeindo",
+    "key": "1280",
+    "sub": "Episode 1",
+    "title": "Black Clover",
+    "cover": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvYXNzZXRzL2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZmNhNGRkYWQyMjVjZDgyNWM2MDgyNDVjMWYzNGY1N2IuanBn",
+    "related": "",
+    "href": "/anime-indo/episode/21296",
+    "updatedAt": 1798421528745
+  },
+  {
     "type": "drama",
     "key": "s4.7715592769976357895",
     "sub": "Episode 1",
