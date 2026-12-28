@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dad6f4c479",
+      "type": "anime",
+      "title": "Anime baru: ROBOMASTERS THE ANIMATED SERIES",
+      "body": "ROBOMASTERS THE ANIMATED SERIES sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/robomasters-the-animated-series-sub-indo",
+      "ts": 1798434639718,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjkwOWRiZjMyMDZlNGNlZWU5N2IyZDAud2VicA&s=a-JC9MVnQwh8xhbMKOWdybhsEMgPxeo_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a330492306",
       "type": "anime",
       "title": "Anime baru: Tanaka-kun wa Itsumo Kedaruge",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/radiant-sub-indo",
       "ts": 1798371046111,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDBjY2U1MTc3Njk4NGE2OTAzZmNlODEuanBn&s=Znm2nIXmpwncrUTssGsNoe-e5i9D-8rc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c0e11fe798",
-      "type": "anime",
-      "title": "Anime baru: AOTU Shijie Reborn",
-      "body": "AOTU Shijie Reborn sudah tersedia, tonton sekarang!",
-      "href": "/anime/aotu-shijie-reborn-tpwkbt",
-      "ts": 1798371044346,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4ODAzNi1ZOFhOMVA2Y2c5S3UucG5n",
       "tag": "Anime baru"
     }
   ],
