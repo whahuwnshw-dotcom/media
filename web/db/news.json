@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e368af20ff",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798438837165,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c8faeecadf",
       "type": "drama",
       "title": "Drama baru: Extraordinary Attorney Minami Episode 10",
@@ -5045,17 +5055,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 5"
-    },
-    {
-      "id": "ad6d74730e",
-      "type": "donghua",
-      "title": "Baru tayang: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
-      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 27 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2393",
-      "ts": 1798376456563,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 27"
     }
   ],
   "seen": {
