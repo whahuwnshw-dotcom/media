@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2760169b8e",
+      "type": "anime",
+      "title": "Anime baru: Minami-ke: Natsuyasumi",
+      "body": "Minami-ke: Natsuyasumi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/minami-ke-natsuyasumi-ova-sub-indo",
+      "ts": 1798480849193,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjNhMTEzZDdkMTk5YWEzZTI2MGM0YWUud2VicA&s=F87qWQxegzVEUfiS3G0MYCEPHXcM503n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "828b6f692d",
       "type": "anime",
       "title": "Anime baru: Gochuumon wa Usagi Desu ka? Bloom",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/rakudai-kishi-no-cavalry-sub-indo",
       "ts": 1798411537980,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGE2NjA5ZmEwZmZjMWM4ZWE5ZWQ4YzQuanBn&s=RmanVAr4VQFh2OFiQw3Svz15qmDuLPlM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a228ddb4c",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798411241260,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
