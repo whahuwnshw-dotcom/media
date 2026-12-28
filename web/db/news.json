@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c716c764ca",
+      "type": "anime",
+      "title": "Anime baru: Noragami OVA",
+      "body": "Noragami OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/noragami-ova-sub-indo",
+      "ts": 1798450847590,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzczOWJhOGQ5NTg1NjYxZDJmNzI3NmIud2VicA&s=NSyUqd6K5ETEPK1Ut2gvz2xIa-0M-Yxv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e60c65f91b",
       "type": "anime",
       "title": "Anime baru: Genjitsu Shugi Yuusha no Oukoku Saikenki Season 2",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/detail/6103",
       "ts": 1798383937386,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvODMzZDc1MTEwZmI5NTNjZjg0ZWFkNWEyYzdmNDM5MGUuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "2cf2952dfc",
-      "type": "anime",
-      "title": "Baru tayang: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6610",
-      "ts": 1798383935731,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNzJmZWJjNzNmMDc0OWJmMzYyNzVmODU2ZTdjMDdlYTAuanBn",
       "tag": "Baru tayang"
     }
   ],
