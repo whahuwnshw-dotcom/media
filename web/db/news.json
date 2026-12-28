@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed946027e8",
+      "type": "anime",
+      "title": "Anime baru: Hataraku Maou-sama!!",
+      "body": "Hataraku Maou-sama!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hataraku-maou-sama-season-2-sub-indo",
+      "ts": 1798492241200,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzQ1ZWFkNDM2YWZkNjlkNThiOWE1NDQuanBn&s=7vWCNLnBhReiqCiYA6J1PQ0fCoU3Dzy5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f1c300053c",
       "type": "anime",
       "title": "Anime baru: Hataraku Saibou BLACK",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/tondemo-senshi-muteking-sub-indo",
       "ts": 1798425341322,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGE3ZjgwMDllNjFhOWIwZjY2OWIyMWUud2VicA&s=se4GuEjwr8p3K0PY0Z3QOCG-g6h02LM4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d5c97a6df2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798425339676,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
