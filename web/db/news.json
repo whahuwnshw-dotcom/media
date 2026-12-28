@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6e15a39fdd",
+      "type": "anime",
+      "title": "Anime baru: Ranma 1/2 Special",
+      "body": "Ranma 1/2 Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ranma-1-2-special-ova-sub-indo",
+      "ts": 1798442439115,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTk1MjU2ZWU0MGFmMDA0YzczNmU2MWUud2VicA&s=pA7umXxljAMJh4YOS4sRcCe8jVPD5_Nu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0c593f6ae5",
       "type": "anime",
       "title": "Anime baru: Boku no Kokoro no Yabai Yatsu Season 2",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/tokyo-ghoul-sub-indo",
       "ts": 1798378539458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTZlMDQ3ZjM5NDU5MGM0ZTNmM2Q3MWYuanBn&s=GspZpYQQJw5wOpOHGleHkVrptCc3wR0n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0270d6b9fe",
-      "type": "anime",
-      "title": "Anime baru: VINLAND SAGA",
-      "body": "VINLAND SAGA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/vinland-saga-sub-indo",
-      "ts": 1798378536310,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjkwODA4MjFlOGI3Nzg4NTJjNjE5NGMuanBn&s=ZXq7C1gy3H5H2WzlvnoruU-s8iml3g-q",
       "tag": "Anime baru"
     }
   ],
