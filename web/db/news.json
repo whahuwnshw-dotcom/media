@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "81078a89ea",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798431036526,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "354a81ae20",
       "type": "anime",
       "title": "Anime baru: Jungle no Ouja Taa-chan",
@@ -5042,16 +5052,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610180287-5q00q1c1.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "bc1ad2d4d4",
-      "type": "anime",
-      "title": "Baru tayang: Guangyin Zhi Wai 2",
-      "body": "Guangyin Zhi Wai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6574",
-      "ts": 1798366545385,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMmMxYzFkMjZjNTRlZWZiZDFmMjdkODI3MmUyODQzODguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
