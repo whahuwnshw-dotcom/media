@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a187734b91",
+      "type": "anime",
+      "title": "Anime baru: Rio: Rainbow Gate!",
+      "body": "Rio: Rainbow Gate! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rio-rainbow-gate-sub-indo",
+      "ts": 1798418442863,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmQ5MDJlNzhmMDUyYzUyMTllMTc4MGMuanBn&s=tzt8A0R6-d5iiiC-AHbehIAt2KDEETQJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "47e19b8526",
       "type": "anime",
       "title": "Anime baru: Shinmai Renkinjutsushi no Tenpo Keiei",
@@ -5048,17 +5058,6 @@
       "ts": 1798353335541,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjM1MzQ0MDE1YjdiMTkwNDc2NzdjOTUud2VicA&s=TWuxoBurg00Thgb5-przYyfFyju7VyWf",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2affcec0ab",
-      "type": "donghua",
-      "title": "Donghua baru: Jade Dynasy 2nd Season",
-      "body": "Jade Dynasy 2nd Season Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3220",
-      "ts": 1798352145487,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793611720451-qzqvux2d.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
