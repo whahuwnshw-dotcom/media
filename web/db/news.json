@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf37cecee1",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798454137436,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "822b4084e6",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5044,16 +5054,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Gift-2026.webp?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "d5c8394bd2",
-      "type": "anime",
-      "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "body": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
-      "ts": 1798386939298,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
