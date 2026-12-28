@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f2c49da6f8",
+      "type": "donghua",
+      "title": "Donghua baru: Yi Zhan Cangqiong",
+      "body": "Yi Zhan Cangqiong Episode 23 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3203",
+      "ts": 1798462852470,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 23"
+    },
+    {
       "id": "18df2db97d",
       "type": "anime",
       "title": "Anime baru: ONE PIECE: Episode of Nami - Koukaishi no Namida to Nakama no Kizuna",
@@ -5034,16 +5045,6 @@
       "href": "/anime-indo/n/touhou-niji-sousaku-doujin-anime-musou-kakyou-ova-sub-indo",
       "ts": 1798397140442,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjJkZTQyYzhiMWMxYmYxZjkxZTE1ZGEud2VicA&s=7ZS9tJCC-xrDUREZEnltylnd9tSoFbrU",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8761a61d5a",
-      "type": "anime",
-      "title": "Anime baru: Kaifuku Jutsushi no Yarinaoshi",
-      "body": "Kaifuku Jutsushi no Yarinaoshi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaifuku-jutsushi-no-yarinaoshi-sub-indo",
-      "ts": 1798397138730,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzZjNTE2NjlkYmQyYWM5YjE0ZjhjYTMuanBn&s=zmhJrScM__aAbWEb9wM3L_RMRm4lEgAM",
       "tag": "Anime baru"
     }
   ],
