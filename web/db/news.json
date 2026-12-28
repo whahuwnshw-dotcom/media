@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4508a3abd6",
+      "type": "anime",
+      "title": "Anime baru: Pale Cocoon",
+      "body": "Pale Cocoon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pale-cocoon-ova-sub-indo",
+      "ts": 1798473937856,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGNlN2IxMzdjMzY3YzYxMDE5ODczNTIud2VicA&s=EtqbHRTnm7L2ajRLLdAG6DgwLXoHG_TB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4238f44a17",
       "type": "anime",
       "title": "Anime baru: Sword Art Online: Alicization – War of Underworld 2nd Season",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/nande-koko-ni-sensei-ga-sub-indo",
       "ts": 1798405535511,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWI0NDMzZWJiMzlkNjlmNTcxNTUyYTIuanBn&s=aT-vDwEJVJWIR2T1Ufq_kZ4MoSmyEJa8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "008e62fc05",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798405247704,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
