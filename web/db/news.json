@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac539d8e14",
+      "type": "anime",
+      "title": "Anime baru: Violet Evergarden",
+      "body": "Violet Evergarden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/violet-evergarden-sub-indo",
+      "ts": 1798429240044,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmExMTVmNmFmZmM4Njc4NGEzMGY5YjIucG5n&s=O6BGpzJvtPBaDr1pS52NgaWp3brZQjYA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4febd4f0ef",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/carnival-phantasm-ex-season-ova-sub-indo",
       "ts": 1798364741849,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYmVmNzY5MGFmN2I3ZjJjOWU5NmQ3Nzcud2VicA&s=Wkr8qckbt1wnOs4FMLJR7pdyhpNrE2v9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3249688216",
-      "type": "anime",
-      "title": "Anime baru: Log Horizon: Entaku Houkai",
-      "body": "Log Horizon: Entaku Houkai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/log-horizon-entaku-houkai-sub-indo",
-      "ts": 1798364740131,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMWZiODEyYjZkZWExMDBlM2FiYzU4NTEuanBn&s=7S379MdD6yMx1EtWTQmHZzcDRhVG_U55",
       "tag": "Anime baru"
     }
   ],
