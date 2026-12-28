@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0e05ffdef1",
+      "type": "anime",
+      "title": "Anime baru: Lian Qi Shiwan Nian",
+      "body": "Lian Qi Shiwan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime/lian-qi-shiwan-nian-x5ut6b",
+      "ts": 1798422936176,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE2NTUyNC1YTVhYbTM1SWdHQUIuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e8169b2e1e",
       "type": "anime",
       "title": "Anime baru: Tasogare Otome x Amnesia",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/joshikousei-no-mudazukai-sub-indo",
       "ts": 1798357841942,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjEwNjdmYmE5MDIxNTIzNzE5MmZkMjcuanBn&s=lqMl7mR3PBv1c5qwcSE5yIUlTRKamRNZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "543c0bfdba",
-      "type": "anime",
-      "title": "Anime baru: Musashino! Bonus",
-      "body": "Musashino! Bonus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/musashino-bonus-ona-sub-indo",
-      "ts": 1798357840169,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MjAwNDFlZGI1NTVmZGNiZTAxMzdjYmIud2VicA&s=EqPL6Fv1rrABRSr6POREwiLEMT2uTORS",
       "tag": "Anime baru"
     }
   ],
