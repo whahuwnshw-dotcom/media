@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "57d634a3d2",
+      "type": "donghua",
+      "title": "Baru tayang: Lingjing Xingzhe",
+      "body": "Lingjing Xingzhe Episode 3 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3202",
+      "ts": 1798462854345,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605506061-hlpai0kx.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 3"
+    },
+    {
       "id": "f2c49da6f8",
       "type": "donghua",
       "title": "Donghua baru: Yi Zhan Cangqiong",
@@ -5035,16 +5046,6 @@
       "href": "/anime-indo/n/nijiiro-days-houkago-special-sub-indo",
       "ts": 1798397142132,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTJhNmNiZjY0NDJlOGU0MTM2MTIwZjYud2VicA&s=4tqq_1ox9YC0JpIxw5CACHjpQLOSNWNN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8cb5c96123",
-      "type": "anime",
-      "title": "Anime baru: Touhou Niji Sousaku Doujin Anime: Musou Kakyou",
-      "body": "Touhou Niji Sousaku Doujin Anime: Musou Kakyou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/touhou-niji-sousaku-doujin-anime-musou-kakyou-ova-sub-indo",
-      "ts": 1798397140442,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjJkZTQyYzhiMWMxYmYxZjkxZTE1ZGEud2VicA&s=7ZS9tJCC-xrDUREZEnltylnd9tSoFbrU",
       "tag": "Anime baru"
     }
   ],
