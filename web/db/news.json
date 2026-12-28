@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7f80cdc1d",
+      "type": "anime",
+      "title": "Anime baru: Dubu Xiaoyao",
+      "body": "Dubu Xiaoyao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
+      "ts": 1798482338471,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "88045ca343",
       "type": "anime",
       "title": "Anime baru: One Punch Man 2 OVA",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/saijaku-muhai-no-bahamut-sub-indo",
       "ts": 1798413037919,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWI1MGUxMTNjZDYyMGFkNzMzOWJkMzUuanBn&s=4gbFA2fNh-eH_BOI6TkJHx84ZmhAq54s",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "40d6513231",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798412449436,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
