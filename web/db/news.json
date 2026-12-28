@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "819d9cdcd0",
+      "type": "anime",
+      "title": "Anime baru: Hyakujitsu no Bara",
+      "body": "Hyakujitsu no Bara sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hyakujitsu-no-bara-ova-sub-indo",
+      "ts": 1798466137680,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDcxY2NjOTUwNDIzNTRhNGIyZGFlMDQud2VicA&s=y0EcFXdcsoiVfwLZ5jIXZ4rL8O2nBVCl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b457698c94",
       "type": "anime",
       "title": "Anime baru: Tunshi Xingkong 4",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798399539061,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6570a57bd8",
-      "type": "anime",
-      "title": "Anime baru: Touhou Niji Sousaku Doujin Anime: Musou Kakyou Special",
-      "body": "Touhou Niji Sousaku Doujin Anime: Musou Kakyou Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/touhou-niji-sousaku-doujin-anime-musou-kakyou-special-ova-sub-indo",
-      "ts": 1798399537340,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmY1ZGE4M2QwZDU4MTgxMWE1NmI5MzMud2VicA&s=qpSrVhgkfQneUW4FE0ZuT4q4KpXh7rxD",
       "tag": "Anime baru"
     }
   ],
