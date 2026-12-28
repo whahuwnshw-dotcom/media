@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "887c0a7f23",
+      "type": "anime",
+      "title": "Anime baru: Hamatora THE ANIMATION",
+      "body": "Hamatora THE ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hamatora-the-animation-sub-indo",
+      "ts": 1798492245664,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmY1ZmVlYzIyMzVmMjM3N2E3ZmVmYjMuanBn&s=SApYDBYO9W1fui7_VRT-H3I3JydPRB9E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "420f9b586a",
       "type": "anime",
       "title": "Anime baru: Made in Abyss Movie 3: Fukaki Tamashii no Reimei",
@@ -5049,16 +5059,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798425965163-axnavhtw.jpg",
       "tag": "Anime baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "da1e9e0bcc",
-      "type": "anime",
-      "title": "Anime baru: Trinity Seven",
-      "body": "Trinity Seven sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/trinity-seven-sub-indo",
-      "ts": 1798425938609,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjhhNDU5OGU5ZTg1NDE3NzU3ZWIwMjcucG5n&s=L4f09VlrXoEnU89A8HNXxbovgpQc2YMj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
