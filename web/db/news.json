@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7d59346f47",
+      "type": "anime",
+      "title": "Anime baru: Hamatora THE ANIMATION",
+      "body": "Hamatora THE ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hamatora-the-animation-sub-indo",
+      "ts": 1798493147159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmY1ZmVlYzIyMzVmMjM3N2E3ZmVmYjMuanBn&s=SApYDBYO9W1fui7_VRT-H3I3JydPRB9E",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d954cb09a4",
       "type": "anime",
       "title": "Anime baru: Gochuumon wa Usagi desu ka?? S2",
@@ -5046,16 +5056,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 670"
-    },
-    {
-      "id": "c4a4e7c8e0",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798427436942,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
