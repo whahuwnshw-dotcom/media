@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8f08fbbeb5",
+      "type": "anime",
+      "title": "Anime baru: Wolf's Rain OVA",
+      "body": "Wolf's Rain OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wolf-s-rain-ova-sub-indo",
+      "ts": 1798460439069,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGQ5YzQxMWQyMjg0YWE2NmY4Y2MzYjIud2VicA&s=eOTdoT6gYQJBB3rnz7XOe8HYn5A7zq9u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3f04f6352c",
       "type": "anime",
       "title": "Anime baru: Noragami ARAGOTO OVA",
@@ -5034,16 +5044,6 @@
       "ts": 1798394136138,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvNGU0MmEyZTQwMDhjZDlhY2YyZTU4NDExNmI1NGZiMzcuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "b5004a3863",
-      "type": "anime",
-      "title": "Anime baru: HUNTER×HUNTER (2011)",
-      "body": "HUNTER×HUNTER (2011) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hunterhunter-2011-sub-indo",
-      "ts": 1798393840641,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTljMDA2MDQwOWU3ODdiMDNhODYxODMucG5n&s=71CuscoTF3y5GjfoB964aFyVigZbIA4u",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
