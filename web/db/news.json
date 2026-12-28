@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d58517d73e",
+      "type": "anime",
+      "title": "Anime baru: Fate/EXTRA Last Encore",
+      "body": "Fate/EXTRA Last Encore sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fate-extra-last-encore-sub-indo",
+      "ts": 1798454438192,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODI1MDViYzVhYjhjOWRjM2QyNjFlNDcud2VicA&s=3OBf5v5Akva7tA4IjaMOhqJ_2XRRLk53",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf37cecee1",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5043,17 +5053,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 104"
-    },
-    {
-      "id": "055e6d47ec",
-      "type": "drama",
-      "title": "Drama baru: Gift (KR) Episode 8",
-      "body": "Gift (KR) Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.gift-kr",
-      "ts": 1798387252880,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/Gift-2026.webp?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
