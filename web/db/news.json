@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a7a5921fd",
+      "type": "anime",
+      "title": "Anime baru: Yama no Susume: Next Summit",
+      "body": "Yama no Susume: Next Summit sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yama-no-susume-next-summit-sub-indo",
+      "ts": 1798431341609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZWYyYTJkM2FjM2Y0Y2ZlYzdkOGQzNGQuanBn&s=5UYT8lvgqIcCcbDaauFegALWsV-ZE7yt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9d8d356fa",
       "type": "anime",
       "title": "Anime baru: Fanren Xiu Xian Zhuan: Xinghai Feichi Prologue",
@@ -5042,16 +5052,6 @@
       "ts": 1798368044764,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "3465f9012e",
-      "type": "anime",
-      "title": "Anime baru: Mushishi",
-      "body": "Mushishi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mushishi-sub-indo",
-      "ts": 1798367441965,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTNlMTFkOTc3Yzg1MzNiNDE5NjY0ZjMucG5n&s=4zNBgcZhd3inzTPtb6EQiiSwDt6UDpOG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
