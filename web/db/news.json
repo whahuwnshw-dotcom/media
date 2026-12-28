@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "822b4084e6",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798454135635,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11f7c09679",
       "type": "anime",
       "title": "Anime baru: Bishounen Tanteidan",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-sub-indo",
       "ts": 1798386939298,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNTk4NWFhMGRlOTMyZjE3NWI2MzRmNzYud2VicA&s=4Zqh7vpPl7uJW5HQUwLTgfrrQvv0HfgQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "38d1f438e0",
-      "type": "anime",
-      "title": "Anime baru: Mahou Sensou",
-      "body": "Mahou Sensou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-sensou-sub-indo",
-      "ts": 1798386937506,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTYyMGEwNGRjOTBjMTE2NTI5MWQyYmMuanBn&s=kOcb3aXn8L02BqhJKlr-O9lblF5aP1lG",
       "tag": "Anime baru"
     }
   ],
