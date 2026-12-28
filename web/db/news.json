@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "793a89f943",
+      "type": "anime",
+      "title": "Anime baru: Kure-nai OVA",
+      "body": "Kure-nai OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kure-nai-ova-sub-indo",
+      "ts": 1798497940569,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWJmMmM4OTRkZjI0ZWZiOWVkYWRkMGIud2VicA&s=t-h0AUPggCwHZL-GJFfzY0AJt8w2Ejn4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "085467e32b",
       "type": "anime",
       "title": "Anime baru: LOVELESS",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/fanren-xiu-xian-zhuan-ona-sub-indo",
       "ts": 1798431038559,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85N2RlMmM2ODE4MzViYTYxMjkwMjQxNzMud2VicA&s=SxzZA4vXYsxgYTG6yp2DQjJGJvkzWUNR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "81078a89ea",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798431036526,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
