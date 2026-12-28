@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "12512c78e5",
+      "type": "anime",
+      "title": "Anime baru: World Trigger Season 2",
+      "body": "World Trigger Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/world-trigger-season-2-sub-indo",
+      "ts": 1798457735684,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDA3YjNiOWM5NTg5MGRiYzRiNWUxOWMuanBn&s=OBAm_rSgsY3U07vhw26iumqIG4vCkFaP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "08ec21ae5c",
       "type": "anime",
       "title": "Anime baru: Gokushufudou",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/gleipnir-sub-indo",
       "ts": 1798389640329,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOGViYjcyMGM1MDljZGIwY2FhZGFkMGIuanBn&s=8thioNGpvztzpaI6xhySUinR7l3Hx7dH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "066cc8eb4f",
-      "type": "anime",
-      "title": "Anime baru: Golden Time",
-      "body": "Golden Time sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/golden-time-sub-indo",
-      "ts": 1798389638718,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODczYWViMzVjZTg4NTdjZjc5M2E0M2YuanBn&s=m1ov0sIkDRnizl8VFkm63Rm8yOLjMnOX",
       "tag": "Anime baru"
     }
   ],
