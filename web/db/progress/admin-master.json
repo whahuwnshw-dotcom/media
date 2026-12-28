@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|yome-wo-dungeon-de-koroshitai",
+    "scope": "comic",
+    "key": "yome-wo-dungeon-de-koroshitai",
+    "ep": "",
+    "chapter": "yome-wo-dungeon-de-koroshitai-chapter-4",
+    "page": 1,
+    "off": 0.66,
+    "time": 0,
+    "duration": 0,
+    "label": "Yome wo Dungeon de Koroshitai Chapter 4",
+    "href": "/chapter/yome-wo-dungeon-de-koroshitai-chapter-4?src=ks&comic=yome-wo-dungeon-de-koroshitai",
+    "chs": "{\"yome-wo-dungeon-de-koroshitai-chapter-4\":[1,22,1798430657870]}",
+    "updatedAt": 1798430667336
+  },
+  {
+    "userId": "admin-master",
     "id": "video|animein:6718|1",
     "scope": "video",
     "key": "animein:6718",
