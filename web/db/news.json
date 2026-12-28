@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f02cdbaad0",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798483840914,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "313eaa06a1",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/sakura-trick-sub-indo",
       "ts": 1798414537109,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWEyMzk0ODAyMjc2MDg4MjhkNTk1YzcucG5n&s=z0hPB2Hor33hqh3J37vNchwHyeKq0WSb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e1621ea865",
-      "type": "anime",
-      "title": "Anime baru: Sakamoto desu ga?",
-      "body": "Sakamoto desu ga? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sakamoto-desu-ga-sub-indo",
-      "ts": 1798414247967,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzBiNzM3YmNkY2NmNWFkNDBkMDJlYzYuanBn&s=eSz1rLhKaPAv7pBGyQxQrv-06Ogoxgcx",
       "tag": "Anime baru"
     }
   ],
