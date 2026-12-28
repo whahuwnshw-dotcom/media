@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9e65fe5aef",
+      "type": "anime",
+      "title": "Anime baru: Maesetsu!",
+      "body": "Maesetsu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maesetsu-sub-indo",
+      "ts": 1798483540664,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODViZmJkNzdlZjRmN2FiOTNhODdkMGMuanBn&s=BYcF_egQBGcE3DTy14QuoKaWQQIAQKoU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "01a14e7414",
       "type": "anime",
       "title": "Anime baru: Shadowverse",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798414244460,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18d841023a",
-      "type": "anime",
-      "title": "Anime baru: I Я I A ZЁIЯAM THE ANIMATION",
-      "body": "I Я I A ZЁIЯAM THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/i-i-a-z-i-am-the-animation-ova-sub-indo",
-      "ts": 1798413939284,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmFkMWY1MmQ3MDU1YmMwNmI5YTc1Yzgud2VicA&s=YO7e9hbH41Mn_GYPK17dO9pQcIUh9Rtj",
       "tag": "Anime baru"
     }
   ],
