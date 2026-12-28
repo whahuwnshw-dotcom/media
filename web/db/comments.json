@@ -306,21 +306,5 @@
     "likes": [],
     "dislikes": [],
     "createdAt": 1796713944118
-  },
-  {
-    "id": "1798445882315",
-    "mediaId": "n3-3751-44811",
-    "userId": "admin-master",
-    "username": "branpediaid.com",
-    "userRole": "owner",
-    "userAvatar": "",
-    "text": "",
-    "imageUrl": "/media/stickers/miku/hmph.png",
-    "sticker": true,
-    "replyTo": null,
-    "isPinned": false,
-    "likes": [],
-    "dislikes": [],
-    "createdAt": 1798445882315
   }
 ]
