@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0593cd56b",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798458040396,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "acc4e2fc8e",
       "type": "anime",
       "title": "Anime baru: Hidamari Sketch x SP",
@@ -5037,17 +5047,6 @@
       "ts": 1798389938122,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTk3MjMwZDA3YTM5NmU5YjI4NzlkZWQuanBn&s=hCdy2CvF30fKuB9za8rcEG-97Cox4kjO",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ca5a457f49",
-      "type": "anime",
-      "title": "Anime baru: Dragon Ball Super: Beerus",
-      "body": "Dragon Ball Super: Beerus Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2783",
-      "ts": 1798389643959,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789612133584-cznyyixo.webp",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
