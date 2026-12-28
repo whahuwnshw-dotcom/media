@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c033413def",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798478442657,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8df96cd3c4",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/xian-ni-movie-shenlin-zhi-zhan-ona-sub-indo",
       "ts": 1798409442556,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTdiZDVjMTVjMTNhOGI5Yjg5ZjQ3OTgud2VicA&s=CXV8_B8tYDXDEC98awSUUEEZ2gXEH-MK",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f6180291ae",
-      "type": "anime",
-      "title": "Anime baru: Plastic Memories",
-      "body": "Plastic Memories sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/plastic-memories-sub-indo",
-      "ts": 1798409440791,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmJkMzY2ZDcyM2U0YzM1Zjg4ODNmMzUuanBn&s=xluEGLqTgnq6Z5Yx2JY9GObfFTbhsLid",
       "tag": "Anime baru"
     }
   ],
