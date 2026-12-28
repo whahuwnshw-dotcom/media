@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fc90f7e02c",
+      "type": "drama",
+      "title": "Drama baru: Pasangan miliarder penyamar",
+      "body": "Pasangan miliarder penyamar Episode 45 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7719441204986827784",
+      "ts": 1798445439828,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/19832da2db804bbcbad475cf020b6a23~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=e34d54c1&x-expires=1798531200&x-signature=CBexEoXB%2Bw%2F8NM27sfRE3uy3e9M%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 45"
+    },
+    {
       "id": "ca71aa8ca2",
       "type": "anime",
       "title": "Anime baru: Inuyasha: Kuroi Tessaiga",
@@ -5038,16 +5049,6 @@
       "href": "/anime-indo/n/legends-of-dawn-the-sacred-stone-sub-indo",
       "ts": 1798380640745,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjYxYzE2NTQ3MmIyOGNhYmZlZGQxMjMud2VicA&s=a19O5iqxJqr1bHVPQu_lXAEdBBwd3SQL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5fd17bc990",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798380638941,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
