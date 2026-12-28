@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "839aa513f6",
+      "type": "anime",
+      "title": "Anime baru: Saiyuuki Gaiden",
+      "body": "Saiyuuki Gaiden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saiyuuki-gaiden-ova-sub-indo",
+      "ts": 1798455937462,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTg1ZmZiYmQ5NGUyNDA4MzBkYWQ5YmIud2VicA&s=Nx_Dsm7L8xSHZizAakWgB4sTcKQ-8Pd3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "637cf24004",
       "type": "anime",
       "title": "Anime baru: Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai Picture Drama",
@@ -5037,17 +5047,6 @@
       "ts": 1798388395490,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMTM4Y2EyMDBkYjg5NjkzZTg2NGEzZjguanBn&s=laCQjBGwx4eBib8Dz58OYw-dv3Yab9cE",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1d2f180e99",
-      "type": "drama",
-      "title": "Drama baru: I Hear Your Voice Episode 8",
-      "body": "I Hear Your Voice Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.i-hear-your-voice",
-      "ts": 1798388146317,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
