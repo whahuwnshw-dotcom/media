@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d2c7318911",
+      "type": "drama",
+      "title": "Drama baru: Movie The Crossing 2 (2015) BluRay",
+      "body": "Movie The Crossing 2 (2015) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-the-crossing-2-2015-bluray",
+      "ts": 1798438841524,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438618-9638-MV5BMTk2ZmNlMTktODY2MS00OTI0LWI2YTctYTVmZjU5MDdiNGY3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "d4052d546f",
       "type": "drama",
       "title": "Drama baru: The Hunger Games: Sunrise on the Reaping (2026)",
@@ -5044,17 +5055,6 @@
       "ts": 1798376740920,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzQzMDY3ZTFlYzY1M2EzMmVkOWVmYzIucG5n&s=OjXKsodvDP6fN5XcCZ6FzZo9y3GuPiH2",
       "tag": "Anime baru"
-    },
-    {
-      "id": "55fece6c54",
-      "type": "donghua",
-      "title": "Baru tayang: Huowang",
-      "body": "Huowang Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3665",
-      "ts": 1798376460152,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1797590726516-qlrnx7dg.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
