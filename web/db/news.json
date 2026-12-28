@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b8b38eb487",
+      "type": "anime",
+      "title": "Anime baru: Urusei Yatsura (2022)",
+      "body": "Urusei Yatsura (2022) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/urusei-yatsura-2022-sub-indo",
+      "ts": 1798427743695,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTM3NGMyMzkwZDU3MDhlNzVmYjc0MzkuanBn&s=3hJc92XaUvdB8Y9i8LBY1CAM-_8nzknk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "31e94d9f17",
       "type": "donghua",
       "title": "Donghua baru: Supreme God Emperor Episode 670 Subtitle Indonesia",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-2-sub-indo",
       "ts": 1798362942066,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTdhYzMzNzU4ZmIyNjgyMjQyNzU3MmEucG5n&s=DL93Kt4v4jiEsZmm6vRpXUT_ErcC7AbO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "643d3e2253",
-      "type": "anime",
-      "title": "Anime baru: Kuma Kuma Kuma Bear",
-      "body": "Kuma Kuma Kuma Bear sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuma-kuma-kuma-bear-sub-indo",
-      "ts": 1798362940295,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDg0NDYxYWJiZmQyYTcwYWMwNjZkNzQuanBn&s=DCKnCeEdAY64dJAyYCr3giNxRTcGV2GQ",
       "tag": "Anime baru"
     }
   ],
