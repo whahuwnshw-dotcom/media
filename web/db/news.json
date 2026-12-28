@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c97931354e",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798434335787,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3b0e89ca3",
       "type": "anime",
       "title": "Anime baru: Zero kara Hajimeru Mahou no Sho",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/zaixia-yingtai-ona-sub-indo",
       "ts": 1798370141974,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmQ1MDAwNzA1MjFhNjM4ZjgyOGNiMTMud2VicA&s=lg3nrCbH8VTC6bzoLjlf4UnQiIub0O3A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f05bf171db",
-      "type": "anime",
-      "title": "Anime baru: Hibike! Euphonium Season 2",
-      "body": "Hibike! Euphonium Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hibike-euphonium-season-2-sub-indo",
-      "ts": 1798370140200,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYjk5NDVhMTg3ZDgyNzUyNTM0NzExOTUucG5n&s=yDXwWCJDSjMot3BWlMwVi2c1hMcN222-",
       "tag": "Anime baru"
     }
   ],
