@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ffd81897e",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798428243489,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d7a671954",
       "type": "anime",
       "title": "Anime baru: Demons' Crest",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
       "ts": 1798363845025,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1f5344e62c",
-      "type": "anime",
-      "title": "Anime baru: Kuroshitsuji II",
-      "body": "Kuroshitsuji II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroshitsuji-ii-sub-indo",
-      "ts": 1798363843377,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDIyNDE0NjQxMTgwYjFjNGI4NDM1YWEucG5n&s=v8-wgFWPw06LvfV9i3v8TU8aQ9_JfNpt",
       "tag": "Anime baru"
     }
   ],
