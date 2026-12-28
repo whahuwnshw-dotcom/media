@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ca8c7c9b26",
+      "type": "anime",
+      "title": "Anime baru: Hanhua Riji 3",
+      "body": "Hanhua Riji 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanhua-riji-3-ona-sub-indo",
+      "ts": 1798458042132,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMmRlYmZmODJhNGMxZWFlN2Q2ZDhlODkud2VicA&s=oci0mB6z43ksaMGVpC5otY5dXJ1ZzcTp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0593cd56b",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5036,16 +5046,6 @@
       "href": "/anime/ace-of-the-diamond-act-ii-second-season-ntbtfp",
       "ts": 1798390238618,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1OC1EM0JQSmFxYXdMeFMucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6fca04003b",
-      "type": "anime",
-      "title": "Anime baru: Heike Monogatari",
-      "body": "Heike Monogatari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/heike-monogatari-sub-indo",
-      "ts": 1798389938122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTk3MjMwZDA3YTM5NmU5YjI4NzlkZWQuanBn&s=hCdy2CvF30fKuB9za8rcEG-97Cox4kjO",
       "tag": "Anime baru"
     }
   ],
