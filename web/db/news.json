@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "339d9816a0",
+      "type": "anime",
+      "title": "Anime baru: Gokushufudou",
+      "body": "Gokushufudou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gokushufudou-sub-indo",
+      "ts": 1798477249190,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDI2ZTMwZWQxYTUyNDQxY2MwOWRlMjkuanBn&s=-4OMqjWBVtgkKCfHRmnBcd0rnHBeRQnb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "46794b0326",
       "type": "anime",
       "title": "Anime baru: Xie Wang Zhui Qi Zhi Yishi Qingcheng",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/otonari-no-tenshi-sama-ni-itsunomanika-dame-ningen-ni-sareteita-ken-sub-indo",
       "ts": 1798408238128,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOWZlNmVjMzkyYWVjNTc0NzY5MzI5MjYucG5n&s=qwEq-eo-mzp3z1GTv6RcgNQB5K7wd7v1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "985723d6b3",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798407943238,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
