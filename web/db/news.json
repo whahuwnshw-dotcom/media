@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ea8bd071d4",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798434339450,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b60ce8dc31",
       "type": "anime",
       "title": "Anime baru: Tantei wa mou, Shindeiru.",
@@ -5042,17 +5052,6 @@
       "ts": 1798370445652,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOTQ5OTBjNmU1MjIxYzI0MDlkMjFhOGIucG5n&s=D7J3nIfg4ar7RGE9vloIo2VM_Af9qy0M",
       "tag": "Anime baru"
-    },
-    {
-      "id": "97f3823530",
-      "type": "donghua",
-      "title": "Donghua baru: Renegade Immortal Episode 173 Subtitle Indonesia",
-      "body": "Renegade Immortal Episode 173 Subtitle Indonesia Episode 173 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/renegade-immortal-episode-173-subtitle-indonesia",
-      "ts": 1798370443771,
-      "thumb": "https://anichin.moe/wp-content/uploads/2023/09/RENEGADE-IMMORTAL-SUBTITLE-INDONESIA-3.webp",
-      "tag": "Donghua",
-      "ep": "Episode 173"
     }
   ],
   "seen": {
