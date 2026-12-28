@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8b8e0d7b27",
+      "type": "donghua",
+      "title": "Baru tayang: Yi Zhan Cangqiong",
+      "body": "Yi Zhan Cangqiong Episode 23 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3203",
+      "ts": 1798462856188,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 23"
+    },
+    {
       "id": "57d634a3d2",
       "type": "donghua",
       "title": "Baru tayang: Lingjing Xingzhe",
@@ -5036,16 +5047,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798397437311,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "56a209a75a",
-      "type": "anime",
-      "title": "Anime baru: Nijiiro Days: Houkago Special",
-      "body": "Nijiiro Days: Houkago Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nijiiro-days-houkago-special-sub-indo",
-      "ts": 1798397142132,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTJhNmNiZjY0NDJlOGU0MTM2MTIwZjYud2VicA&s=4tqq_1ox9YC0JpIxw5CACHjpQLOSNWNN",
       "tag": "Anime baru"
     }
   ],
