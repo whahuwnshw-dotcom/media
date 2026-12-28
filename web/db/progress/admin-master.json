@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "video|animein:6718|1",
+    "scope": "video",
+    "key": "animein:6718",
+    "ep": "1",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 247,
+    "duration": 4940,
+    "w": 24,
+    "label": "",
+    "href": "",
+    "updatedAt": 1798430185656
+  },
+  {
+    "userId": "admin-master",
     "id": "last|animeindo:6718",
     "scope": "last",
     "key": "animeindo:6718",
