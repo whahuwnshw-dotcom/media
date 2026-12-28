@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "35766c8c6d",
+      "type": "anime",
+      "title": "Anime baru: Wu Shan Wu Xing: Zhuo Yuan Shen Huo",
+      "body": "Wu Shan Wu Xing: Zhuo Yuan Shen Huo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-shan-wu-xing-zhuo-yuan-shen-huo-ona-sub-indo",
+      "ts": 1798459249063,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2U1YTQ5YzZkM2M3NjUwYWY2MjNlNTEud2VicA&s=ZPqUc0s2SrIW3ytpPjOHZQsm3sGkXrqy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ce47ef561",
       "type": "anime",
       "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
@@ -5036,17 +5046,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797605305-8430-MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 3"
-    },
-    {
-      "id": "2fc7cc472d",
-      "type": "drama",
-      "title": "Drama baru: Sacred Jewel Episode 8",
-      "body": "Sacred Jewel Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.sacred-jewel",
-      "ts": 1798390852814,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796490489-7996-nKxdK4_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
