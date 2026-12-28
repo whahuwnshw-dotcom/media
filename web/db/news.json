@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "69362e227a",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798428245157,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9ffd81897e",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/kuroko-no-basket-sub-indo",
       "ts": 1798363846697,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNGJjMmRhN2VhZDRlYjUxMzk4ZWNkODEuanBn&s=934ZlHiTIRVh-kFBj1kuDx9j0MU7l8Sm",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "006d1d86bf",
-      "type": "anime",
-      "title": "Anime baru: Hakumei to Mikochi",
-      "body": "Hakumei to Mikochi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakumei-to-l-mikochi-sub-indo",
-      "ts": 1798363845025,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTE4MmZiOTgwOTZmMTc5YzdkOGFlMDEuanBn&s=TlPBBx_NWfJeWhpk6Mcq9-E_7rwXacg9",
       "tag": "Anime baru"
     }
   ],
