@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4036fa276b",
+      "type": "anime",
+      "title": "Anime baru: Shachiku-san wa Youjo Yuurei ni Iyasaretai.",
+      "body": "Shachiku-san wa Youjo Yuurei ni Iyasaretai. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shachiku-san-wa-youjo-yuurei-ni-iyasaretai-sub-indo",
+      "ts": 1798495254047,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTMyZDU4ZjQyYzFjMmFkZWZmN2YyMDcuanBn&s=hJ6NovoOf9BlsM7B4h2PJHLMxHU0CZcV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ed205a589a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/warau-arsnotoria-sun-sub-indo",
       "ts": 1798429840124,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NmMxNjFlN2YyMzQyNDYzY2NhMTUzOTUuanBn&s=fRdE3IFg4lLOobdJGovRhdnJO6iSqZqz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b9791f5a79",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798429542725,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
