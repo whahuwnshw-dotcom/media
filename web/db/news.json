@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9dbbb15098",
+      "type": "anime",
+      "title": "Anime baru: RWBY: Hyousetsu Teikoku",
+      "body": "RWBY: Hyousetsu Teikoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rwby-hyousetsu-teikoku-sub-indo",
+      "ts": 1798448137805,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjE3ODI1Yzc2OGQzODc1NjFjM2IyNzMuanBn&s=KpowN7f65lw8j-of6qYALqYy5MNDU48D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27f9352b66",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5040,17 +5050,6 @@
       "ts": 1798382441243,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjM5YzcwMTk4YWI3YzZmYzFiZmNlOGEuanBn&s=8L9DDb0E9s1qwTZerh-olOSp0qw3Rh8O",
       "tag": "Anime baru"
-    },
-    {
-      "id": "57a2ee973c",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Precure",
-      "body": "Meitantei Precure Episode 38 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2418",
-      "ts": 1798382145288,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1782286529146-v0rg0zxp.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 38"
     }
   ],
   "seen": {
