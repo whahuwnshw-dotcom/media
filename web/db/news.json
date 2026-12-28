@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c4c723a592",
+      "type": "anime",
+      "title": "Anime baru: Chii Fuyo",
+      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chii-fuyo-sub-indo",
+      "ts": 1798488948129,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f36e002f8",
       "type": "anime",
       "title": "Anime baru: Dekiru Neko wa Kyou mo Yuuutsu",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/taishou-otome-otogibanashi-sub-indo",
       "ts": 1798422041792,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMzNlNTBhMzlmNGU3N2NiZGNmMDBkYTcuanBn&s=6zE_h4h9kSCqaOfRKoAG5splQnwNJFkz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8d0ee3352b",
-      "type": "anime",
-      "title": "Anime baru: takt op.Destiny",
-      "body": "takt op.Destiny sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/takt-opdestiny-sub-indo",
-      "ts": 1798422040089,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YjRhY2JlNjY2OTE5MDc5YzYzM2U5NDIuanBn&s=3B3Zp3e1JzZWTOVvq6QYUNo1owVjnsXP",
       "tag": "Anime baru"
     }
   ],
