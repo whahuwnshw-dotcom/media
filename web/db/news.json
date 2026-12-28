@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3f750291cf",
+      "type": "anime",
+      "title": "Anime baru: Nodame Cantabile",
+      "body": "Nodame Cantabile sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nodame-cantabile-sub-indo",
+      "ts": 1798484450176,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODM0MmVkOTM1Zjg4ZmQxNTY1MGVmMDMuanBn&s=uxkTWwgOBlPbOUkMvhV1BgqY6RCvN-oF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "71e63c70c2",
       "type": "anime",
       "title": "Anime baru: Shadowverse",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/scarlet-nexus-sub-indo",
       "ts": 1798415141632,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDEwY2IzYjI4M2NmN2YwYmEwN2YxYWIucG5n&s=DfR6gypMLUCCVss-gMZ4l0nwOemm55we",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9fe6094b9d",
-      "type": "anime",
-      "title": "Anime baru: Senjou no Valkyria: SenVal Gekijou",
-      "body": "Senjou no Valkyria: SenVal Gekijou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senjou-no-valkyria-senval-gekijou-special-sub-indo",
-      "ts": 1798415139724,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2NiZDQzZGE5ODhjMWE4YzU4MDc0ODYud2VicA&s=K-iEI3nA9L3gJizCGv-tNeTjwp8WMveV",
       "tag": "Anime baru"
     }
   ],
