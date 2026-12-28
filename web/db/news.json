@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6f55eca1c3",
+      "type": "anime",
+      "title": "Anime baru: Kimi no Iru Machi: Tasogare Kousaten",
+      "body": "Kimi no Iru Machi: Tasogare Kousaten sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-no-iru-machi-tasogare-kousaten-ova-sub-indo",
+      "ts": 1798473337595,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGRhYjdmM2I3N2NhNTFlMzBkN2YzMzgud2VicA&s=lyo1QWh12eyoSYYef_MOnsshb_jDycQg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b285811d38",
       "type": "drama",
       "title": "Drama baru: Extraordinary Attorney Minami Episode 11 END",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/monster-musume-no-oisha-san-sub-indo",
       "ts": 1798404637179,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZGZiMWExMmY3NTdkZjlmYTI0NzYzODcucG5n&s=tKa2wR9qoMmCu3EHJRv2xsTl_om8bSBj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2cead63af4",
-      "type": "anime",
-      "title": "Anime baru: Mikakunin de Shinkoukei",
-      "body": "Mikakunin de Shinkoukei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mikakunin-de-shinkoukei-sub-indo",
-      "ts": 1798404340115,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Njc0NGYxNDk1NDcwMTVhZDAxNWFkMzkuanBn&s=CUVzJw2SQ3XOw00M4THD8dm3GkePSSS8",
       "tag": "Anime baru"
     }
   ],
