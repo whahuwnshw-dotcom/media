@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb7569bd1f",
+      "type": "anime",
+      "title": "Anime baru: Murim Ilgeomui Sasaenghwal",
+      "body": "Murim Ilgeomui Sasaenghwal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/murim-ilgeomui-sasaenghwal-special-sub-indo",
+      "ts": 1798417539919,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNWU3ODU5NjE0MjlhNGJiZjY2MTg5Yjgud2VicA&s=AvWr6638KmMgbGDCFloFbJfxy91TtwEJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f0e06d642",
       "type": "anime",
       "title": "Anime baru: Gekkan Shoujo Nozaki-kun Mini OVAs",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/the-new-gate-sub-indo",
       "ts": 1798351535459,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzE1ZTAwZGEzZDlmNWJjYmMyNGFmMjguanBn&s=nsagrIdF8hYZOt7RbqTRqbgOATbPVeTF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "527f3beaec",
-      "type": "anime",
-      "title": "Anime baru: Kishuku Gakkou no Juliet",
-      "body": "Kishuku Gakkou no Juliet sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kishuku-gakkou-no-juliet-sub-indo",
-      "ts": 1798350939499,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZTA4NWE4MzMxZjRiMTlkZDY3NmE3N2EuanBn&s=xO3xDAq2I9K7moETKCY54cMK568ATefw",
       "tag": "Anime baru"
     }
   ],
