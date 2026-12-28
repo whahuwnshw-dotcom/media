@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3dffc89e59",
+      "type": "anime",
+      "title": "Anime baru: Juuou Mujin Dandivine",
+      "body": "Juuou Mujin Dandivine Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2785",
+      "ts": 1798422341982,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789622394604-qgnltxp5.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "4ec6fe0288",
       "type": "anime",
       "title": "Anime baru: Junjou Romantica (OVA)",
@@ -5043,16 +5054,6 @@
       "href": "/anime-indo/n/karasu-wa-aruji-wo-erabanai-sub-indo",
       "ts": 1798357541758,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmI4Y2UwMjE2ZTc3Y2FmYzAzYjg3N2YuanBn&s=TDh0pY0Y_O4qqMmtlelNAit3MzrVkOM3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d66c89bfcc",
-      "type": "anime",
-      "title": "Anime baru: Hal",
-      "body": "Hal sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hal-movie-subtitle-indonesia",
-      "ts": 1798357540056,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzk4Yzg4YmY1MzY1NTFiMzdhMmUxMDguanBn&s=TDR67QMlHRR5mPNZTsAS73EWXGU8O5rU",
       "tag": "Anime baru"
     }
   ],
