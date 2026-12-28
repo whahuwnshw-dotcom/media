@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b24f0560ce",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798490447901,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4a583ca813",
       "type": "anime",
       "title": "Anime baru: Monster Musume no Oisha-san",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/tensei-shitara-ken-deshita-sub-indo",
       "ts": 1798423535597,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDRhZWQ1NjlhMjA2NDA0ZjJmOTliM2IuanBn&s=5SQZ_Py0m9HN7mPg4DEaPWdECLtNIY6_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9f5ee5bc92",
-      "type": "anime",
-      "title": "Anime baru: Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
-      "body": "Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tensei-kenja-no-isekai-life-daini-no-shokugyou-wo-ete-sekai-saikyou-ni-narimashita-sub-indo",
-      "ts": 1798423246159,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTJkNWM1ZGQ1NmNmMTIzYzY4MzYxYjEuanBn&s=5JRkHKbRp5R-XHqU3turNddNzny8pFEU",
       "tag": "Anime baru"
     }
   ],
