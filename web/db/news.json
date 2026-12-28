@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8d3257f27a",
+      "type": "drama",
+      "title": "Drama baru: Movie Zombie Reddy (2021) WEBDL",
+      "body": "Movie Zombie Reddy (2021) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-zombie-reddy-2021-webdl",
+      "ts": 1798470336520,
+      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "e1eb204a24",
       "type": "anime",
       "title": "Baru tayang: PSYREN",
@@ -5042,16 +5053,6 @@
       "href": "/anime-indo/n/love-lab-sub-indo",
       "ts": 1798402239262,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDI3NDgwYzU1M2Q0ZGYwMGVmYWMwYjcucG5n&s=xxAv6k5ljXHwbZGGDGOrWZDeM7709V_h",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7689b04c26",
-      "type": "anime",
-      "title": "Anime baru: Lovely★Complex",
-      "body": "Lovely★Complex sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lovelycomplex-sub-indo",
-      "ts": 1798402237319,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODU2MmM2YzE1YzAzNmZmYjM5ZmRmMTkucG5n&s=TJf4uyt6lIMrhg7P7EJn8Pa_24pSd7l0",
       "tag": "Anime baru"
     }
   ],
