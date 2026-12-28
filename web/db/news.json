@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b4a4f75e6",
+      "type": "anime",
+      "title": "Anime baru: Idol Memories",
+      "body": "Idol Memories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/idol-memories-sub-indo",
+      "ts": 1798467940445,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDg5ZTc0MTdjNDE1NjQ2MmMyOTEzZTcud2VicA&s=MR8XZBIIIgnDyIINY2FqJ8eG8UfR1av4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4cdc9bc78e",
       "type": "anime",
       "title": "Anime baru: Mahou Tsukai Tai!",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/dark-summoner-to-dekiteiru-ona-sub-indo",
       "ts": 1798400742309,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDg4Y2JhZmM4ZTkxNWY5YTI5ZGU4NTMud2VicA&s=5d4RpuBehhocCM9o6YiVc_7_rGHnTC6E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dfcf07e9e0",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798400740202,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
