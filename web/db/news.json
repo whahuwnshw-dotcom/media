@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a40b5be182",
+      "type": "anime",
+      "title": "Anime baru: Zuoshou Shanglan",
+      "body": "Zuoshou Shanglan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zuoshou-shanglan-ona-sub-indo",
+      "ts": 1798424438113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDY4NGY0ZWVlZTM0NDY0ZjgzNzFmZmQud2VicA&s=PGageSdfa515WA9sYRYeNuwGmlB29CFh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5f0dc2b572",
       "type": "anime",
       "title": "Anime baru: Manga Nihon Keizai Nyuumon",
@@ -5040,16 +5050,6 @@
       "href": "/anime-indo/n/karakai-jouzu-no-takagi-san-3-sub-indo",
       "ts": 1798359641885,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODNiYjUwYzk0MjhiODU4OTNlYjkyNmYucG5n&s=nK3sZfueFuZz3dTo8wiLkkgfLo_cM1SZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8c81f6ad25",
-      "type": "anime",
-      "title": "Anime baru: Kingdom",
-      "body": "Kingdom sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kingdom-sub-indo",
-      "ts": 1798359640183,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTRiZTVjMThjNTVhNmVmNDdiYzZlNDcucG5n&s=HL2V-0MLKvDROxh4_tdnfcRQxDZksqdB",
       "tag": "Anime baru"
     }
   ],
