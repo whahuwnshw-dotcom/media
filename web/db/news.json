@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "091b521f8a",
+      "type": "anime",
+      "title": "Anime baru: Tsuritama",
+      "body": "Tsuritama sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsuritama-sub-indo",
+      "ts": 1798426236811,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMzNlZWM3ZDhkYWExMTU0M2ExZWU0NDAucG5n&s=p-sX_6kRB5MAop8SFqh6GDgH96ShAIB1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1de8ba3acb",
       "type": "anime",
       "title": "Anime baru: Spirit Circle",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798361140620,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d3f9682054",
-      "type": "anime",
-      "title": "Anime baru: Mission: Yozakura Family Season 2 Part 2",
-      "body": "Mission: Yozakura Family Season 2 Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime/mission-yozakura-family-season-2-part-2-2j6ftb",
-      "ts": 1798361138855,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzY1Ny1PUk5YVkVCQ2pYYXouanBn",
       "tag": "Anime baru"
     }
   ],
