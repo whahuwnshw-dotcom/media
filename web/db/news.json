@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38c45a9ddb",
+      "type": "anime",
+      "title": "Anime baru: Golden Time",
+      "body": "Golden Time sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/golden-time-sub-indo",
+      "ts": 1798488645511,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODczYWViMzVjZTg4NTdjZjc5M2E0M2YuanBn&s=m1ov0sIkDRnizl8VFkm63Rm8yOLjMnOX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "61baedf40e",
       "type": "anime",
       "title": "Anime baru: Hanebado!",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798421474428,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "743fbc8ae9",
-      "type": "anime",
-      "title": "Anime baru: Tada-kun wa Koi wo Shinai",
-      "body": "Tada-kun wa Koi wo Shinai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tada-kun-wa-koi-wo-shinai-sub-indo",
-      "ts": 1798421472539,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjYxMThmZWYzZGExN2Q5ZmE3MWYzZDAuanBn&s=Tv0BiN_425wCkxLZYVc7fS4NSIggYi_q",
       "tag": "Anime baru"
     }
   ],
