@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d2a8c65d7",
+      "type": "anime",
+      "title": "Anime baru: Koi to Senkyo to Chocolate",
+      "body": "Koi to Senkyo to Chocolate sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koi-to-senkyo-to-chocolate-sub-indo",
+      "ts": 1798490142739,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzZjODkxZTNhNGUxOTY3NmVlMzk5ODgucG5n&s=xx6qd2tjUM87GsWEfRmFP3tjlM26lbt6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "de859d0a13",
       "type": "anime",
       "title": "Anime baru: Kamisama ni Natta Hi",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/tensai-ouji-no-akaji-kokka-saisei-jutsu-sub-indo",
       "ts": 1798422939555,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjNjZmY2Y2EzMWJmNmI5OTM1ZmViMDQuanBn&s=BrnvTNpFYZItx8i2TzHVqxtIKFlNQtyy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0e05ffdef1",
-      "type": "anime",
-      "title": "Anime baru: Lian Qi Shiwan Nian",
-      "body": "Lian Qi Shiwan Nian sudah tersedia, tonton sekarang!",
-      "href": "/anime/lian-qi-shiwan-nian-x5ut6b",
-      "ts": 1798422936176,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE2NTUyNC1YTVhYbTM1SWdHQUIuanBn",
       "tag": "Anime baru"
     }
   ],
