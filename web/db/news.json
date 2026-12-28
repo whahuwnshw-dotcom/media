@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a3b4c3730e",
+      "type": "anime",
+      "title": "Anime baru: One Punch Man OVA",
+      "body": "One Punch Man OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-punch-man-ova-sub-indo",
+      "ts": 1798452638459,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjgzOTI5NTQxYWQyNDEwOWM1OGM1YTgud2VicA&s=tuS3glCRj36EtpMfgVLCh3uj-b7WA6HV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15e4043f93",
       "type": "anime",
       "title": "Anime baru: Ranma 1/2 SUPER",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/engage-kiss-sub-indo",
       "ts": 1798385736364,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDRiNDFiMTNiOThhODQ1YWEzOWM5ZTcuanBn&s=2EPX6_ymq9e4GGGE8rk_3JFTEmsFnM4v",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2899e01a3d",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798385449986,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
