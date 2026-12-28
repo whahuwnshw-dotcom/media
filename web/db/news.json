@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "743fbc8ae9",
+      "type": "anime",
+      "title": "Anime baru: Tada-kun wa Koi wo Shinai",
+      "body": "Tada-kun wa Koi wo Shinai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tada-kun-wa-koi-wo-shinai-sub-indo",
+      "ts": 1798421472539,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjYxMThmZWYzZGExN2Q5ZmE3MWYzZDAuanBn&s=Tv0BiN_425wCkxLZYVc7fS4NSIggYi_q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7519d8434c",
       "type": "anime",
       "title": "Anime baru: Sukitte Ii na yo.",
@@ -5043,17 +5053,6 @@
       "href": "/drama/detail/s3.movie-fatherland-2026-webdl",
       "ts": 1798356343604,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356144-6346-MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "348cf3d160",
-      "type": "drama",
-      "title": "Drama baru: Movie Hard Rain (1998) BluRay",
-      "body": "Movie Hard Rain (1998) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-hard-rain-1998-bluray",
-      "ts": 1798356341975,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356263-7207-MV5BNmYzOGJiZGYtMzI2Zi00MzVmLWFiYmItNDA0ZDg4NDYzY2E0XkEyXkFqcGc@._V1_QL75_UY562_CR10380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
