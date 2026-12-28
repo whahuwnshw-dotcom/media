@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b60ce8dc31",
+      "type": "anime",
+      "title": "Anime baru: Tantei wa mou, Shindeiru.",
+      "body": "Tantei wa mou, Shindeiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tantei-wa-mou-shindeiru-sub-indo",
+      "ts": 1798434337569,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmU1Y2RlYTU0YTYyMGM1OWUwNGQ1MTkuanBn&s=2q9E_rg5wNcJzIa35SPJHvEX-2hlnEKY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c97931354e",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5043,16 +5053,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/09/RENEGADE-IMMORTAL-SUBTITLE-INDONESIA-3.webp",
       "tag": "Donghua",
       "ep": "Episode 173"
-    },
-    {
-      "id": "edc1e6212a",
-      "type": "anime",
-      "title": "Anime baru: Zaixia \"Yingtai\"",
-      "body": "Zaixia \"Yingtai\" sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zaixia-yingtai-ona-sub-indo",
-      "ts": 1798370141974,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZmQ1MDAwNzA1MjFhNjM4ZjgyOGNiMTMud2VicA&s=lg3nrCbH8VTC6bzoLjlf4UnQiIub0O3A",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
