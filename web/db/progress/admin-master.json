@@ -1,6 +1,21 @@
 [
   {
     "userId": "admin-master",
+    "id": "last|animeindo:1280",
+    "scope": "last",
+    "key": "animeindo:1280",
+    "ep": "21296",
+    "chapter": "",
+    "page": 0,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Episode 1",
+    "href": "/anime-indo/episode/21296",
+    "updatedAt": 1798421558724
+  },
+  {
+    "userId": "admin-master",
     "id": "video|animein:1280|1",
     "scope": "video",
     "key": "animein:1280",
