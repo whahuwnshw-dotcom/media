@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8c5130d66a",
+      "type": "anime",
+      "title": "Anime baru: Dubu Xiaoyao",
+      "body": "Dubu Xiaoyao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
+      "ts": 1798480243027,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ab57179592",
       "type": "anime",
       "title": "Anime baru: Hori-san to Miyamura-kun",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/relife-sub-indo",
       "ts": 1798411239599,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGMzM2U4NzNiMmFiZGU2MDg0MDE0OGMucG5n&s=U4Dpc-2dXZY2dqmeLbTM8ltYYJK6WDU1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d01eb5316e",
-      "type": "anime",
-      "title": "Anime baru: Renai Boukun",
-      "body": "Renai Boukun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/renai-boukun-sub-indo",
-      "ts": 1798411237926,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzE3Y2YyMDAxODM2YWFkOWFmMmEwYjEuanBn&s=pPqo-O-Hfxz3c80sH5rn6rvhtsQoYwih",
       "tag": "Anime baru"
     }
   ],
