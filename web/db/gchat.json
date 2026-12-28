@@ -774,20 +774,6 @@
     }
   },
   {
-    "id": "my70ojgubmr0",
-    "from": "bot-komik",
-    "text": "🎵 Layanan lagu sedang lambat atau gagal, coba lagi",
-    "at": 1798446617742,
-    "reply": {
-      "id": "my70o3a3g4m5",
-      "from": "admin-master",
-      "text": ".play snow man"
-    },
-    "mentions": [
-      "admin-master"
-    ]
-  },
-  {
     "id": "my70p6qzlhzy",
     "from": "admin-master",
     "text": ".play manusia salju",
