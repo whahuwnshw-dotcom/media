@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "89ddb8daeb",
+      "type": "anime",
+      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
+      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
+      "ts": 1798475446760,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6d5163f0b2",
       "type": "anime",
       "title": "Anime baru: Tale of the Nine Tailed: The Beginning of Love",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798406438174,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9ab8c7b2bf",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia: Xiutie Chongxian",
-      "body": "Yi Ren Zhi Xia: Xiutie Chongxian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-xiutie-chongxian-ona-sub-indo",
-      "ts": 1798406140187,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDNlMjkyN2JmNzZkMDNjMjI4NDI2NGMud2VicA&s=e5CcIAp5JJdBVO8pGqIBiElLvEQ375AU",
       "tag": "Anime baru"
     }
   ],
