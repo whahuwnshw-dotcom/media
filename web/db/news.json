@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1022e600b2",
+      "type": "donghua",
+      "title": "Donghua baru: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
+      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 28 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/2393",
+      "ts": 1798470941935,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 28"
+    },
+    {
       "id": "96ab385a69",
       "type": "anime",
       "title": "Anime baru: Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -5043,16 +5054,6 @@
       "href": "/anime-indo/n/megalo-box-sub-indo",
       "ts": 1798403138072,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2Q5NjZmZjIxZjZmMzgzMjMxMTJjOTQuanBn&s=A_cIGRTeHk9pkR2_EN5oYVgfWuPR7I7r",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e6785eb757",
-      "type": "anime",
-      "title": "Anime baru: Spirit Circle",
-      "body": "Spirit Circle sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/spirit-circle-sub-indo",
-      "ts": 1798403136381,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjc1NDExMzJlNWNhY2YzZWZiODc5ZmMud2VicA&s=lFsvSGqxJWDBdATFLYZObXQJx61RMDx9",
       "tag": "Anime baru"
     }
   ],
