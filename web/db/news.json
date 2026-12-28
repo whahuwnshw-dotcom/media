@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "51d8630e3e",
+      "type": "anime",
+      "title": "Anime baru: Terra Formars",
+      "body": "Terra Formars sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/terra-formars-sub-indo",
+      "ts": 1798485945059,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOGNlNTMxM2EyMTcwMmM3ODA3OWExNjAucG5n&s=y1uQxuqayc9iqNViND4YrlKEN-9ocpFB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cffd8ff6b3",
       "type": "anime",
       "title": "Anime baru: To LOVE-Ru",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/sensei-no-ojikan-doki-doki-school-hours-sub-indo",
       "ts": 1798417242558,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTc2OGMyNTM4OWQzYWMyMDkxMDRhNmYud2VicA&s=s4wR78uw6D4s9YZgRsugZf9-eXQXFjPD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c4b7aa0726",
-      "type": "anime",
-      "title": "Anime baru: Shichisei no Subaru",
-      "body": "Shichisei no Subaru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shichisei-no-subaru-sub-indo",
-      "ts": 1798416941913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGEyMWI4NGViNGVhZWI4NjI2ODI4ODcuanBn&s=Ar6FHz2Z_FfQBg_VK9ctsL6Kc8v3OE5G",
       "tag": "Anime baru"
     }
   ],
