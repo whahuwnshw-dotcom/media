@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5d101c76f",
+      "type": "anime",
+      "title": "Anime baru: Tantei wa mou, Shindeiru.",
+      "body": "Tantei wa mou, Shindeiru. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tantei-wa-mou-shindeiru-sub-indo",
+      "ts": 1798434641668,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNmU1Y2RlYTU0YTYyMGM1OWUwNGQ1MTkuanBn&s=2q9E_rg5wNcJzIa35SPJHvEX-2hlnEKY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dad6f4c479",
       "type": "anime",
       "title": "Anime baru: ROBOMASTERS THE ANIMATED SERIES",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/psycho-pass-3-sub-indo",
       "ts": 1798371047847,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZGUwYjQwMGRhZjc1ZGY5NmNkYzFhNDkuanBn&s=QmVT9U_IimQ9o55OJkaOVv3BaoHDV6-A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a7b55a072a",
-      "type": "anime",
-      "title": "Anime baru: Radiant",
-      "body": "Radiant sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/radiant-sub-indo",
-      "ts": 1798371046111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDBjY2U1MTc3Njk4NGE2OTAzZmNlODEuanBn&s=Znm2nIXmpwncrUTssGsNoe-e5i9D-8rc",
       "tag": "Anime baru"
     }
   ],
