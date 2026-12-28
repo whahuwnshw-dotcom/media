@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "26b107bb11",
+      "type": "anime",
+      "title": "Anime baru: Bermuda Triangle: Colorful Pastrale",
+      "body": "Bermuda Triangle: Colorful Pastrale sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bermuda-triangle-colorful-pastrale-sub-indo",
+      "ts": 1798462241522,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmI3YzMyZDk5Yzc5YTM4NDJjMWUxMzcuanBn&s=dJUnSNiLrVruPh4oce9Od2BnD0Iu61dw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "976b8eaebe",
       "type": "anime",
       "title": "Anime baru: Rail Romanesque",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/isekai-yururi-kikou-kosodate-shinagara-boukensha-shimasu-sub-indo",
       "ts": 1798395937473,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMzgzNDY3NjM1ZGViY2Y5MDgwZjhlZDMuanBn&s=155U2KZayHEhlVX9Y3ksedg_c7n_nfpc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "550f234e83",
-      "type": "anime",
-      "title": "Anime baru: Isuca",
-      "body": "Isuca sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isuca-sub-indo",
-      "ts": 1798395935671,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZTE2MWM0YjhlODA2MGZjMmZhMTQ0MDcuanBn&s=QsNU9DXOcBYdCt0kGKYiMlMjhvezelky",
       "tag": "Anime baru"
     }
   ],
