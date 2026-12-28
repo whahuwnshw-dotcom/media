@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f0f50c9f7",
+      "type": "anime",
+      "title": "Anime baru: One Punch Man: Road to Hero",
+      "body": "One Punch Man: Road to Hero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-punch-man-road-to-hero-ova-sub-indo",
+      "ts": 1798452642159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDhhNjRkZTRkYTQ5YjJiOTA4YTYwZGQud2VicA&s=UCDDHUy6qsan594n6L_fj5vNzfs5sx50",
+      "tag": "Anime baru"
+    },
+    {
       "id": "605715d483",
       "type": "anime",
       "title": "Anime baru: Gokushufudou Season 2",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/bocchi-the-rock-sub-indo",
       "ts": 1798385739867,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDE2NTIxYzhmYTk4M2QwYTZkZjYxMzAucG5n&s=M7dEjYo3PWbWB2GpoIlxITqRAyOoxseR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "da8495615f",
-      "type": "anime",
-      "title": "Anime baru: Dororo",
-      "body": "Dororo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dororo-sub-indo",
-      "ts": 1798385738111,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOWE5YTdiZDQyMDVjODNhMmRmZmYxZDUuanBn&s=63DxF4M6E1jLXclVp0I4ANehMHW9O2He",
       "tag": "Anime baru"
     }
   ],
