@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c99ce38ff2",
+      "type": "anime",
+      "title": "Anime baru: Hui Ming: Fenghuo Sanyue",
+      "body": "Hui Ming: Fenghuo Sanyue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hui-ming-fenghuo-sanyue-ona-sub-indo",
+      "ts": 1798464643600,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMWMyMjEyZTQ5MGM4NmM4NDA3ODM5ZjAud2VicA&s=Nf7OCWZvhtsMQ0wduPBTwc-ARbP4Rv1f",
+      "tag": "Anime baru"
+    },
+    {
       "id": "df01ee045b",
       "type": "anime",
       "title": "Anime baru: Koukaku Kidoutai: Stand Alone Complex - The Laughing Man",
@@ -5038,16 +5048,6 @@
       "body": "Kill la Kill sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/kill-la-kill-sub-indo",
       "ts": 1798398938459,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "74032f4ae9",
-      "type": "anime",
-      "title": "Anime baru: Kill la Kill",
-      "body": "Kill la Kill sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kill-la-kill-sub-indo",
-      "ts": 1798398645118,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
       "tag": "Anime baru"
     }
