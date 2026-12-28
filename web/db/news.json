@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f089e8144f",
+      "type": "anime",
+      "title": "Anime baru: Pokemon (2019)",
+      "body": "Pokemon (2019) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-2019-sub-indo",
+      "ts": 1798474538775,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2e6176574b",
       "type": "anime",
       "title": "Anime baru: Toshokan Sensou: Koi no Shougai",
@@ -5049,17 +5059,6 @@
       "ts": 1798405837824,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMzk2ZDgzOTZlMGQyMTNhMWIzZWJhZmMucG5n&s=QbDB9kOlxvUpP9sY6CyqeoQFms6lGQE7",
       "tag": "Anime baru"
-    },
-    {
-      "id": "21528c168f",
-      "type": "drama",
-      "title": "Drama baru: Pengawal pribadi 3 tahun",
-      "body": "Pengawal pribadi 3 tahun Episode 50 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719291736736093202",
-      "ts": 1798405541550,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/c0f3cff3918640e084ad74d609424129~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=fca6f211&x-expires=1798491600&x-signature=FecgsGNtSiMV6WPbd%2FOqi1tEMJ8%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 50"
     }
   ],
   "seen": {
