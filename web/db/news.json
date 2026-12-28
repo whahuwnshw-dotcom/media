@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c5ad748204",
+      "type": "anime",
+      "title": "Anime baru: Shinobi no Ittoki",
+      "body": "Shinobi no Ittoki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinobi-no-ittoki-sub-indo",
+      "ts": 1798418444681,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzUwMTU5M2U3YmZkOTFhOTQ1YjU1YzguanBn&s=twdOiA4LCFJJPA-NlgPvyody-s7vWA99",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a187734b91",
       "type": "anime",
       "title": "Anime baru: Rio: Rainbow Gate!",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/makeruna-makendo-ova-sub-indo",
       "ts": 1798353337270,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWVjYmJhMjhhNThhYmI5YWUxMzY5M2Mud2VicA&s=uL-_4E4zjQGn0NPTznOdTU3bv_f3qkvy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7146294e2e",
-      "type": "anime",
-      "title": "Anime baru: Custom Robo The Animation",
-      "body": "Custom Robo The Animation sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/custom-robo-the-animation-ova-sub-indo",
-      "ts": 1798353335541,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjM1MzQ0MDE1YjdiMTkwNDc2NzdjOTUud2VicA&s=TWuxoBurg00Thgb5-przYyfFyju7VyWf",
       "tag": "Anime baru"
     }
   ],
