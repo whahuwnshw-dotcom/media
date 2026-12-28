@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c5bc28225e",
+      "type": "drama",
+      "title": "Drama baru: Political Lupin Episode 9",
+      "body": "Political Lupin Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.political-lupin",
+      "ts": 1798463743778,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/10/images.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 9"
+    },
+    {
       "id": "1a1c893a37",
       "type": "drama",
       "title": "Drama baru: Movie All of a Sudden (2026) BluRay",
@@ -5038,16 +5049,6 @@
       "href": "/anime-indo/n/keppeki-danshi-aoyama-kun-sub-indo",
       "ts": 1798398337226,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MDcxZThkYmZkZTYwNjI2NmJhYTFiYWUuanBn&s=1nhdqoBiEFV4MX0lea7q1vGV4-vUXUr2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "08852e0bc8",
-      "type": "anime",
-      "title": "Anime baru: Detective Conan: Black History",
-      "body": "Detective Conan: Black History sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/detective-conan-black-history-sub-indo",
-      "ts": 1798398335520,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZmZlNzhiMTkzYmZmNGY3Zjg3MDg1MzYud2VicA&s=9Qvq-0tMoIAYYzWvObw03W1ZtaygnzJZ",
       "tag": "Anime baru"
     }
   ],
