@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8d0ee3352b",
+      "type": "anime",
+      "title": "Anime baru: takt op.Destiny",
+      "body": "takt op.Destiny sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/takt-opdestiny-sub-indo",
+      "ts": 1798422040089,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YjRhY2JlNjY2OTE5MDc5YzYzM2U5NDIuanBn&s=3B3Zp3e1JzZWTOVvq6QYUNo1owVjnsXP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ae58bdd9d",
       "type": "anime",
       "title": "Anime baru: Nogizaka Haruka no Himitsu: Finale♪",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/dekoboko-majo-no-oyako-jijou-sub-indo",
       "ts": 1798356939030,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTU2ZmUzMjgzYjFlZjI4ZDg1OGYzNzguanBn&s=t8gSoEYKCAiLHY1gQqKlbqcy-4BDAtXI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bb1f1bd765",
-      "type": "anime",
-      "title": "Anime baru: Joshikousei no Mudazukai",
-      "body": "Joshikousei no Mudazukai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/joshikousei-no-mudazukai-sub-indo",
-      "ts": 1798356937317,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjEwNjdmYmE5MDIxNTIzNzE5MmZkMjcuanBn&s=lqMl7mR3PBv1c5qwcSE5yIUlTRKamRNZ",
       "tag": "Anime baru"
     }
   ],
