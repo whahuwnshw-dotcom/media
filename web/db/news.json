@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e88925ecb4",
+      "type": "anime",
+      "title": "Anime baru: Uramichi Oniisan",
+      "body": "Uramichi Oniisan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uramichi-oniisan-sub-indo",
+      "ts": 1798427745532,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTYyOTU1Zjk2ODg1Y2Y2MTRlNTZiYmYuanBn&s=us48cKDcLbgAGHXf8TSzieQvQOx3ChAf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b8b38eb487",
       "type": "anime",
       "title": "Anime baru: Urusei Yatsura (2022)",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/kobayashi-san-chi-no-maidragon-s2-sub-indo",
       "ts": 1798362943726,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTkzNWNlYzM1YjJjOWI3ZTViOGE5MTIuanBn&s=jLP8WxmLkx0eI3QHkSuqk8ggAKuSFeVo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d060bfa5fc",
-      "type": "anime",
-      "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo! 2",
-      "body": "Kono Subarashii Sekai ni Shukufuku wo! 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kono-subarashii-sekai-ni-shukufuku-wo-2-sub-indo",
-      "ts": 1798362942066,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTdhYzMzNzU4ZmIyNjgyMjQyNzU3MmEucG5n&s=DL93Kt4v4jiEsZmm6vRpXUT_ErcC7AbO",
       "tag": "Anime baru"
     }
   ],
