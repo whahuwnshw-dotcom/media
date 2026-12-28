@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ad5ed0b1f1",
+      "type": "anime",
+      "title": "Anime baru: Kenja no Deshi wo Nanoru Kenja",
+      "body": "Kenja no Deshi wo Nanoru Kenja sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kenja-no-deshi-wo-nanoru-kenja-sub-indo",
+      "ts": 1798476044464,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTQyZjIwZDhjZjU3ZDA0OGVkMjVmYmQuanBn&s=WE42OpKp8Bt6l6HJzNklRVzCaPbCWT_t",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8561197495",
       "type": "anime",
       "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/ore-monogatari-sub-indo",
       "ts": 1798407337966,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTRkNDMyNDhiMGNlNTlmZjdjZmEyOTUucG5n&s=nN1F7krfleHlS8TcJy_k5n61WojQN5_z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36a529d91b",
-      "type": "anime",
-      "title": "Anime baru: Odd Taxi",
-      "body": "Odd Taxi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/odd-taxi-sub-indo",
-      "ts": 1798407042877,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjdiZmMyNWQyYWM2N2M5NDI4YjI1NGEuanBn&s=Bx7pw4RHmAexIbo30X2h_eboAd0QD3Qx",
       "tag": "Anime baru"
     }
   ],
