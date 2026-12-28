@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63891c2ee3",
+      "type": "anime",
+      "title": "Anime baru: Sentouin, Hakenshimasu!",
+      "body": "Sentouin, Hakenshimasu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sentouin-hakenshimasu-sub-indo",
+      "ts": 1798416048749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80M2U4ZjBiM2Q4ZTc1NzdjMmI1ZTNiZGEuanBn&s=8kMUlaa11inEnBCXTw4-Goxqi52pQ8bs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d527d30337",
       "type": "drama",
       "title": "Drama baru: Pengantin pengganti miliarder kursi roda",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/granblue-fantasy-the-animation-sub-indo",
       "ts": 1798350338870,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDVlOWYyZjUzMzUyMzhjZTUyYjU4NmYuanBn&s=hnYbWN2N8kZyALzuOMFg-4UW6KisCgLJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b69a9f9df3",
-      "type": "anime",
-      "title": "Anime baru: Gochuumon wa Usagi desu ka?",
-      "body": "Gochuumon wa Usagi desu ka? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gochuumon-wa-usagi-desu-ka-sub-indo",
-      "ts": 1798350042414,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNWZiYjQxMjAwYzVkZjcyODY2ZjVjYWQuanBn&s=Wlk6Y8nnW-pqU0-j0QXMARm25XvwYcOt",
       "tag": "Anime baru"
     }
   ],
