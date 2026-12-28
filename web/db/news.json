@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30835e486e",
+      "type": "anime",
+      "title": "Anime baru: Yowamushi Pedal",
+      "body": "Yowamushi Pedal sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
+      "ts": 1798478138958,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "44150d7a10",
       "type": "anime",
       "title": "Anime baru: Sword Art Online Movie 1: Progressive Movie - Hoshi Naki Yoru no Aria",
@@ -5050,17 +5060,6 @@
       "ts": 1798409137424,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmQ3NzNkZjVlYTE3OWY5NGRhMzdmMjEuanBn&s=Byx0AjnDl8NQfiRNcNtJ_-F3VKfaKaTf",
       "tag": "Anime baru"
-    },
-    {
-      "id": "00533589c7",
-      "type": "anime",
-      "title": "Baru tayang: HOTEL INHUMANS 2nd Season",
-      "body": "HOTEL INHUMANS 2nd Season Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2730",
-      "ts": 1798408853942,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788499069360-5lzvgpeg.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
