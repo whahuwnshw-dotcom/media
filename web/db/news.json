@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "277fe29bb4",
+      "type": "komik",
+      "title": "Komik baru: Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake",
+      "body": "Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake Chapter 10 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/yoimiya-nagi-ga-mane-ni-yashoku-wo-tsukuru-wake?src=komikstation",
+      "ts": 1798450842112,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/Yoimiya-Nagi-ga-Mane-ni-Yashoku-wo-Tsukuru-Wake-212x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 10"
+    },
+    {
       "id": "f776db6661",
       "type": "komik",
       "title": "Komik baru: Zenmetsu End wo Shi ni Monogurui de Kaihi Shita. Party ga Yanda.",
@@ -5043,16 +5054,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791819710217-8rv25us6.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "c15b8d28be",
-      "type": "anime",
-      "title": "Anime baru: Yuru Yuri",
-      "body": "Yuru Yuri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yuru-yuri-sub-indo",
-      "ts": 1798383652157,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTdiYWNiOTc5NGUwZGRmZDYyYjhiNTcuanBn&s=GugXHIWFtXyAwDsprniu1wKVML0z4NL9",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
