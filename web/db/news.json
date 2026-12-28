@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "de859d0a13",
+      "type": "anime",
+      "title": "Anime baru: Kamisama ni Natta Hi",
+      "body": "Kamisama ni Natta Hi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamisama-ni-natta-hi-sub-indo",
+      "ts": 1798490140982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OThlMDZkZWY2N2IxZDcxODE3MTIyMDIucG5n&s=sODRm4ThjP4MjGcAWsa9B0w1W5q9paFn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d5bda460a2",
       "type": "anime",
       "title": "Anime baru: Kill la Kill",
@@ -5047,16 +5057,6 @@
       "href": "/anime/lian-qi-shiwan-nian-x5ut6b",
       "ts": 1798422936176,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE2NTUyNC1YTVhYbTM1SWdHQUIuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8169b2e1e",
-      "type": "anime",
-      "title": "Anime baru: Tasogare Otome x Amnesia",
-      "body": "Tasogare Otome x Amnesia sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tasogare-otome-x-amnesia-sub-indo",
-      "ts": 1798422641171,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2QxMzQ5YjcxNjc3YzEwY2VlYmYzOWIuanBn&s=Sc6Y3zCroX9bGt8qO-wQuBBz22nYmxwT",
       "tag": "Anime baru"
     }
   ],
