@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d760a7445",
+      "type": "anime",
+      "title": "Anime baru: Kakegurui S2××",
+      "body": "Kakegurui S2×× sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kakegurui-s2-sub-indo",
+      "ts": 1798491342764,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2Y2MTc4YzYzMDYxZjJjYjA1NDE0NjAucG5n&s=mPt8PMCB7poUjYhbbDCnEtD_dt_4AiLL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9738c48820",
       "type": "anime",
       "title": "Anime baru: Mahouka Koukou no Yuutousei",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/zuoshou-shanglan-ona-sub-indo",
       "ts": 1798424438113,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDY4NGY0ZWVlZTM0NDY0ZjgzNzFmZmQud2VicA&s=PGageSdfa515WA9sYRYeNuwGmlB29CFh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5f0dc2b572",
-      "type": "anime",
-      "title": "Anime baru: Manga Nihon Keizai Nyuumon",
-      "body": "Manga Nihon Keizai Nyuumon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/manga-nihon-keizai-nyuumon-sub-indo",
-      "ts": 1798424143423,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTlhNDQ1YWZmNmI4ZmRlMDQ2YTIxNDIud2VicA&s=igDnU-Xbnn6Nam4XA7txSMAhhvVfnln8",
       "tag": "Anime baru"
     }
   ],
