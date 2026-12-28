@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "afba1af88b",
+      "type": "anime",
+      "title": "Anime baru: Yuusha, Yamemasu",
+      "body": "Yuusha, Yamemasu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuusha-yamemasu-sub-indo",
+      "ts": 1798432537324,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMjU0NWIzODBlYWI3OTAyMzQ1ZGM5Y2MuanBn&s=Bfg4UGY-zTwPoCpqwt2ZP6xQqamN4ycP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ee211fc54",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/noragami-sub-indo",
       "ts": 1798368942474,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODM5NzQyMzkwOTM5MTNmZTc0NGE2ZGYuanBn&s=dK_XuPa5o9gP-hGNk-0D5MsuWvBMR5y5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a668642030",
-      "type": "anime",
-      "title": "Anime baru: One Punch Man 2",
-      "body": "One Punch Man 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/one-punch-man-2-sub-indo",
-      "ts": 1798368940732,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODk5OWZiODcwNjFiNTIxYjUyMTEzMjIucG5n&s=JLYY3O9Q5Grh6sppNve0oLnDaYzXciJR",
       "tag": "Anime baru"
     }
   ],
