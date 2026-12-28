@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "875fd49549",
+      "type": "anime",
+      "title": "Anime baru: Dubu Xiaoyao",
+      "body": "Dubu Xiaoyao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
+      "ts": 1798482647423,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b447a5c9bd",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/ore-no-sora-keiji-hen-ova-sub-indo",
       "ts": 1798413338022,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODA4OTA3NzYzMGM1MTE4ZWE2MGZhY2Eud2VicA&s=ErnnkgV7EkBak-G5MqPs_OjA4R7CaCRZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e11d242901",
-      "type": "anime",
-      "title": "Anime baru: Sabikui Bisco",
-      "body": "Sabikui Bisco sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sabikui-bisco-sub-indo",
-      "ts": 1798413041415,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWQxYmQ0NmZiOGZkY2ZlNDRiMjBiNmQuanBn&s=cWg0UGAg0VbsQYtZpK-eVTlJSQEvu0Q3",
       "tag": "Anime baru"
     }
   ],
