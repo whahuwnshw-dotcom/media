@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24cf7c3706",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798545648421,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be39a3f5a3",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/pokemon-2019-sub-indo",
       "ts": 1798467936824,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aa3530a6e4",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: Yuli Canghai",
-      "body": "Xingchen Bian: Yuli Canghai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-yuli-canghai-ona-sub-indo",
-      "ts": 1798467637661,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjE3YTc4ZWJmNjkyYzYxZWQxODgwNWEud2VicA&s=g1bKCQstHKupqDdetvNijDveaPWCKc-W",
       "tag": "Anime baru"
     }
   ],
