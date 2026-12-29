@@ -24,6 +24,31 @@
       "createdAt": "2026-12-29T04:50:17.890Z",
       "expiresAt": 1801111817890,
       "ownerId": null
+    },
+    "smy88d2t8jft3": {
+      "id": "smy88d2t8jft3",
+      "url": "https://waifu2-eta.vercel.app/api/image-proxy?filename=foxgirl/66aec2599f2d99c60d0c58a9.jpg",
+      "server": "server1",
+      "tags": [
+        "foxgirl",
+        "fox-ears",
+        "animal-ears",
+        "vtuber",
+        "tail"
+      ],
+      "size": "3.45 MB",
+      "artist": "Syu",
+      "source": "https://www.pixiv.net/en/artworks/93387095",
+      "uploaded": "2026-12-29T04:53:06.044Z",
+      "isNsfw": false,
+      "views": 0,
+      "likes": 0,
+      "downloads": 0,
+      "likedBy": [],
+      "uploadedByName": "anonymous",
+      "createdAt": "2026-12-29T04:53:06.044Z",
+      "expiresAt": 1801111986044,
+      "ownerId": null
     }
   }
 }
