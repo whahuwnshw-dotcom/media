@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "6d5c2fa775",
+      "type": "anime",
+      "title": "Anime baru: Special A",
+      "body": "Special A sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/special-a-sub-indo",
+      "ts": 1798575640761,
+      "tag": "Anime baru"
+    },
+    {
       "id": "e57577ff4e",
       "type": "anime",
       "title": "Anime baru: Wuliao Jiu Wanjie",
@@ -5042,16 +5051,6 @@
       "href": "/anime-indo/n/kill-la-kill-sub-indo",
       "ts": 1798490139168,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMGYxYzk1MTU5YjhiMTk5N2I0OGViM2QucG5n&s=adq74XW_98rJyUkZ9t7QgDrVpoTnOxm9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a30d26c2f9",
-      "type": "anime",
-      "title": "Anime baru: Kakushigoto",
-      "body": "Kakushigoto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakushigoto-sub-indo",
-      "ts": 1798489848865,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YTEwZTNlMjVkM2RhNzVlODY1OTdmOTQuanBn&s=92CYhnKPjYMHdovnAxrqnTgs6jUcbBwu",
       "tag": "Anime baru"
     }
   ],
