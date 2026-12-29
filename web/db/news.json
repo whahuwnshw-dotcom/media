@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b3847b150",
+      "type": "anime",
+      "title": "Anime baru: Miss Monochrome: The Animation 3",
+      "body": "Miss Monochrome: The Animation 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/miss-monochrome-the-animation-3-sub-indo",
+      "ts": 1798539038550,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YjViOGE3OTU2M2I3MmM1YzBkZTZiMWEuanBn&s=gqERg2P0s3AGrpXupPks6cgqlmlguEjC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9aa131cc2b",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/bermuda-triangle-colorful-pastrale-sub-indo",
       "ts": 1798462241522,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmI3YzMyZDk5Yzc5YTM4NDJjMWUxMzcuanBn&s=dJUnSNiLrVruPh4oce9Od2BnD0Iu61dw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "976b8eaebe",
-      "type": "anime",
-      "title": "Anime baru: Rail Romanesque",
-      "body": "Rail Romanesque sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rail-romanesque-sub-indo",
-      "ts": 1798462238055,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWVhZDAzYjBhMDI0NDJiY2NhYzZjMjcuanBn&s=3T5TvF4XxncZenZRwsNrjJX7Nl2zAP4d",
       "tag": "Anime baru"
     }
   ],
