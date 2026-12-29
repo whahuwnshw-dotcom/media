@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ad9ffc7831",
+      "type": "komik",
+      "title": "Komik baru: Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi n",
+      "body": "Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi ni Suka rete Shimau Chapter ? sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/yaraare-yaku-no-akutoku-kojin-inchou-ni-tensei-shita-ore-main-heroine-no-musume-tachi-ni-suka-rete-shimau?src=komikstation",
+      "ts": 1798565738142,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Yaraare-yaku-no-Akutoku-Kojin-inchou-ni-Tensei-Shita-Ore-Main-Heroine-no-Musume-tachi-ni-Suka-rete-Shimau-225x300.jpeg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter ?"
+    },
+    {
       "id": "7cf90f895a",
       "type": "komik",
       "title": "Komik baru: Zenbu Kowashite Jigoku de Aishite",
@@ -5040,16 +5051,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798483840914,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "313eaa06a1",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798483838990,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
