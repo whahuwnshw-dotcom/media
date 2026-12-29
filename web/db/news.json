@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "84a5d892de",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798551046712,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3d0b92af68",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5032,16 +5042,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841013-2436-bv34p6_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 13"
-    },
-    {
-      "id": "6f55eca1c3",
-      "type": "anime",
-      "title": "Anime baru: Kimi no Iru Machi: Tasogare Kousaten",
-      "body": "Kimi no Iru Machi: Tasogare Kousaten sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-no-iru-machi-tasogare-kousaten-ova-sub-indo",
-      "ts": 1798473337595,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGRhYjdmM2I3N2NhNTFlMzBkN2YzMzgud2VicA&s=lyo1QWh12eyoSYYef_MOnsshb_jDycQg",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
