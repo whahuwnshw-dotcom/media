@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "928c9a5026",
+      "type": "anime",
+      "title": "Anime baru: Xiling Jiyuan",
+      "body": "Xiling Jiyuan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiling-jiyuan-ona-sub-indo",
+      "ts": 1798587340704,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTA5NWUyODU0YTc0MmMzYjRjMzgyYTgud2VicA&s=LeQf9Jw6jM2xRrfynWwH5-t6bv0IHNgq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0f83c75f54",
       "type": "anime",
       "title": "Anime baru: Xin Jue",
@@ -5040,16 +5050,6 @@
       "href": "/anime-indo/n/loveless-sub-indo",
       "ts": 1798497642103,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTliNzhiZWZmOTlkODk3NWIyYmUwZjIud2VicA&s=GSlGDhGPTLN4hFvaQ2EE_jwVxh9LOv9g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "94ec6143f3",
-      "type": "anime",
-      "title": "Anime baru: Ningyo no Kizu",
-      "body": "Ningyo no Kizu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ningyo-no-kizu-ova-sub-indo",
-      "ts": 1798497640410,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MTMwMzY0YTAxODgwYTQyMDJiYTM3Y2Iud2VicA&s=BwgDanOqHFJ-ThatGV-iUVH253PZUBZN",
       "tag": "Anime baru"
     }
   ],
