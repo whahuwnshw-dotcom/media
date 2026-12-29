@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70514cd632",
+      "type": "anime",
+      "title": "Anime baru: Ghost Meets Gal!",
+      "body": "Ghost Meets Gal! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ghost-meets-gal-sub-indo",
+      "ts": 1798583139378,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODJmYjJiZjQ2ZDk1ODVlNzFjMmVlZDIud2VicA&s=67XROJfwzcpAGo18ix7GPJ1542cvwGx9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1f8ec645a7",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798494038919,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d526f5f26e",
-      "type": "anime",
-      "title": "Anime baru: NARUTO: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo! Special: Konoha Annual Sport",
-      "body": "NARUTO: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo! Special: Konoha Annual Sports Festival sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/naruto-dai-katsugeki-yuki-hime-shinobu-houjou-dattebayo-special-konoha-annual-sports-festival-sub-indo",
-      "ts": 1798493746294,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NTQwNjY5MmNhN2QyMDYyNzNhOTNlMzEud2VicA&s=OXwypoqsJmq2f6mKcwyW7cRQUVQlLPSU",
       "tag": "Anime baru"
     }
   ],
