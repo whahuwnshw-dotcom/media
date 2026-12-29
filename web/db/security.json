@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1798532216840,
+      "ip": "182.8.42.105",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "video",
+        "ref": "https://komik2-ten.vercel.app/film/x/3691/43553",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+        "cty": "ID",
+        "city": "Bekasi",
+        "xff": "182.8.42.105"
+      }
+    },
+    {
       "t": 1798532136162,
       "ip": "3.86.105.184",
       "dev": "",
@@ -10087,31 +10117,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "13.218.199.175"
-      }
-    },
-    {
-      "t": 1798510349298,
-      "ip": "98.92.18.237",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "98.92.18.237"
       }
     }
   ],
