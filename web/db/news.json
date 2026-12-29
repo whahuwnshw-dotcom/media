@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0a26afe8f7",
+      "type": "anime",
+      "title": "Anime baru: Xin Jue",
+      "body": "Xin Jue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-jue-ona-sub-indo",
+      "ts": 1798560341311,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3fc03550ec",
       "type": "anime",
       "title": "Anime baru: Yi Kong Zhan Ge",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
       "ts": 1798478142836,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e5132dd0f",
-      "type": "anime",
-      "title": "Anime baru: Omoi Omoware Furi Furare Movie",
-      "body": "Omoi Omoware Furi Furare Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/omoi-omoware-furi-furare-movie-sub-indo",
-      "ts": 1798478141064,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTVmM2ZjMjdiZGZjZTNmZmU1YTQ4OWQuanBn&s=ZGvqsnwzEa_YKXmeEJ-Xv1MshOsEAEoS",
       "tag": "Anime baru"
     }
   ],
