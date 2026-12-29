@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3366a2cdfe",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798511737416,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5def51286d",
       "type": "anime",
       "title": "Anime baru: Space☆Dandy",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/konosuba-season-3-sub-indo",
       "ts": 1798442745557,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmFjOThlOTJmMWJmYTFiY2NlM2RhNWMuanBn&s=XM860CkZgXdVBMH-mocgkHu7I8GI2oWP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0e38d1500d",
-      "type": "anime",
-      "title": "Anime baru: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e Season 3",
-      "body": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-season-3-sub-indo",
-      "ts": 1798442743809,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjQ0MDg0NDFkNGQ4OTUxYTY4OGMzNzEuanBn&s=XcuVQYZD1WGPhpmiDX3WVIYhGlAuezRq",
       "tag": "Anime baru"
     }
   ],
