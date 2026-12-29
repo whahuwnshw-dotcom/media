@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fee7633cc8",
+      "type": "anime",
+      "title": "Anime baru: Wind: a breath of heart",
+      "body": "Wind: a breath of heart sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wind-a-breath-of-heart-ova-sub-indo",
+      "ts": 1798546248555,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNGJlNmZkMTFiZTlkOWNjZmE3MWI5YzAud2VicA&s=_Ihx7D8bLAD6NmhsYTxodDB6CrSq8uY6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6389652f00",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798468537789,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e17721106b",
-      "type": "anime",
-      "title": "Anime baru: Tunshi Xingkong 4th Season",
-      "body": "Tunshi Xingkong 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tunshi-xingkong-season-4-ona-sub-indo",
-      "ts": 1798468536040,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGEzMjUwOWUxYjVjMTJiNzI3N2IxNGIud2VicA&s=Hi_vvxQQ4pnx6nOF00k-eeMc0NRe6OZ1",
       "tag": "Anime baru"
     }
   ],
