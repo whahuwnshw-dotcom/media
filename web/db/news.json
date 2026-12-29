@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c3ac24a9e",
+      "type": "anime",
+      "title": "Anime baru: Cardfight!! Vanguard (2018)",
+      "body": "Cardfight!! Vanguard (2018) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cardfight-vanguard-2018-sub-indo",
+      "ts": 1798530037655,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmZhZDJmOTg4NjhiYjY2NzQ5MGJjNDcuanBn&s=GFerS6JnbrmKcI_FMbAABc--X3_HgMln",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd3adec0fa",
       "type": "anime",
       "title": "Anime baru: Stratos 4: Logbook",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/magi-sinbad-no-bouken-ova-sub-indo",
       "ts": 1798455939147,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmYwNDI3MTNjYTIyYTA0YTVkZjBiZjMud2VicA&s=4fEtQk-Sdh03aCfaMgeTYsJkI3t6_8DT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "839aa513f6",
-      "type": "anime",
-      "title": "Anime baru: Saiyuuki Gaiden",
-      "body": "Saiyuuki Gaiden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saiyuuki-gaiden-ova-sub-indo",
-      "ts": 1798455937462,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTg1ZmZiYmQ5NGUyNDA4MzBkYWQ5YmIud2VicA&s=Nx_Dsm7L8xSHZizAakWgB4sTcKQ-8Pd3",
       "tag": "Anime baru"
     }
   ],
