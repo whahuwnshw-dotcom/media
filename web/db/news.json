@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "7d0568ff9b",
+      "type": "anime",
+      "title": "Anime baru: RahXephon",
+      "body": "RahXephon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rahxephon-sub-indo",
+      "ts": 1798535140490,
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfc486526d",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5028,16 +5037,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798460139292,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2f9c507a67",
-      "type": "anime",
-      "title": "Anime baru: Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru",
-      "body": "Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bleach-movie-2-the-diamonddust-rebellion-mou-hitotsu-no-hyourinmaru-sub-indo",
-      "ts": 1798459841956,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDJiODZjMGNjMWEzNTZjMzMwY2ZlOTAuanBn&s=xH8Pc5DEoe_bmGygc7ZTpJ4AOb3TZRWX",
       "tag": "Anime baru"
     }
   ],
