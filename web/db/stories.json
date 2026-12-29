@@ -45,5 +45,29 @@
     "at": 1798526722549,
     "views": [],
     "pub": 1
+  },
+  {
+    "layers": [
+      {
+        "t": "quiz",
+        "x": 0.4025507977619263,
+        "y": 0.3452249278192935,
+        "q": "Apa yah",
+        "opts": [
+          "Ha",
+          "Hihuy"
+        ],
+        "ok": 0
+      }
+    ],
+    "id": "1a3a5ec1b07b33b5",
+    "uid": "admin-master",
+    "type": "text",
+    "text": "Tes aja",
+    "url": "",
+    "bg": 0,
+    "at": 1798527458580,
+    "views": [],
+    "pub": 1
   }
 ]
