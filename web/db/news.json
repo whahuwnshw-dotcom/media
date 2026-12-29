@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "8f3c18c026",
+      "type": "anime",
+      "title": "Anime baru: ef: A Tale of Memories",
+      "body": "ef: A Tale of Memories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ef-a-tale-of-memories-sub-indo",
+      "ts": 1798526651921,
+      "tag": "Anime baru"
+    },
+    {
       "id": "08ceefc59f",
       "type": "anime",
       "title": "Anime baru: Cinderella Girls Gekijou: Climax Season",
@@ -5028,16 +5037,6 @@
       "href": "/anime-indo/n/gokushufudou-season-2-sub-indo",
       "ts": 1798452640311,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGMwOGJhMDU4YTU3MmExZTA3MTE0YWIuanBn&s=qNYeWaREf7E-AKXO7L3OCa6EVyLm8ZS0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a3b4c3730e",
-      "type": "anime",
-      "title": "Anime baru: One Punch Man OVA",
-      "body": "One Punch Man OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/one-punch-man-ova-sub-indo",
-      "ts": 1798452638459,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjgzOTI5NTQxYWQyNDEwOWM1OGM1YTgud2VicA&s=tuS3glCRj36EtpMfgVLCh3uj-b7WA6HV",
       "tag": "Anime baru"
     }
   ],
