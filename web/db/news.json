@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b21dbc9908",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798549537946,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "92fcaed4ff",
       "type": "anime",
       "title": "Anime baru: Douluo Dalu 2nd Season",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/tunshi-xingkong-season-4-ona-sub-indo",
       "ts": 1798470938225,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NGEzMjUwOWUxYjVjMTJiNzI3N2IxNGIud2VicA&s=Hi_vvxQQ4pnx6nOF00k-eeMc0NRe6OZ1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36c184b805",
-      "type": "anime",
-      "title": "Anime baru: Kyou no Go no Ni: Takarabako",
-      "body": "Kyou no Go no Ni: Takarabako sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyou-no-go-no-ni-takarabako-ova-sub-indo",
-      "ts": 1798470644594,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNTk2OTdmMzNjNGFhM2MzOGE2ODdjZDkud2VicA&s=iJ890Ors_fHta0pFRj4Frj-TRonS5-VO",
       "tag": "Anime baru"
     }
   ],
