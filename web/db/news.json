@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "27835d607c",
+      "type": "drama",
+      "title": "Drama baru: I Hear Your Voice Episode 13",
+      "body": "I Hear Your Voice Episode 13 Episode 13 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.i-hear-your-voice",
+      "ts": 1798521936174,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 13"
+    },
+    {
       "id": "3dce994820",
       "type": "drama",
       "title": "Drama baru: I Hear Your Voice Episode 9",
@@ -5031,17 +5042,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/12/Zenmetsu-End-wo-Shi-ni-Monogurui-de-Kaihi-Shita.-Party-ga-Yanda-204x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 12"
-    },
-    {
-      "id": "83955fd870",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 10 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798450838604,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 10"
     }
   ],
   "seen": {
