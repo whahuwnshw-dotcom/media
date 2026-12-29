@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "028c460e47",
+      "type": "anime",
+      "title": "Anime baru: Tiger & Bunny",
+      "body": "Tiger & Bunny sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tiger-bunny-sub-indo",
+      "ts": 1798515943759,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzk4YzM5NjhiNDAxOGUzZDZjMDU3MmMuanBn&s=1gtMB1AdZbqtRr5YcUp1AqIba7Ka5VMs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6dd985cbea",
       "type": "anime",
       "title": "Anime baru: Nurse Witch Komugi-chan Magikarte Z",
@@ -5031,16 +5041,6 @@
       "body": "Bungou Stray Dogs Season 4 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/bungou-stray-dogs-season-4-sub-indo",
       "ts": 1798445742423,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lY2U3MzQ4YTNjY2MyYWJhMzE0NTgzYTMuanBn&s=tuU4TRiu4mB4O5DEzVjIHK7hc1iZ--oV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8273948875",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs Season 4",
-      "body": "Bungou Stray Dogs Season 4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-season-4-sub-indo",
-      "ts": 1798445691684,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lY2U3MzQ4YTNjY2MyYWJhMzE0NTgzYTMuanBn&s=tuU4TRiu4mB4O5DEzVjIHK7hc1iZ--oV",
       "tag": "Anime baru"
     }
