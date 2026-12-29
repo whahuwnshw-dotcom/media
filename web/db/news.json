@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "abf413719d",
+      "type": "anime",
+      "title": "Anime baru: Nyan Koi!",
+      "body": "Nyan Koi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nyan-koi-sub-indo",
+      "ts": 1798536041062,
+      "tag": "Anime baru"
+    },
+    {
       "id": "25a73ea0e0",
       "type": "anime",
       "title": "Anime baru: Regalia: The Three Sacred Stars",
@@ -5027,16 +5036,6 @@
       "href": "/anime-indo/n/noragami-aragoto-ova-sub-indo",
       "ts": 1798460144265,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MTA3MjlmNjNmZTE5MDNhNzdhM2UwZTEud2VicA&s=WI7G-nsr43neapUh_W6fMfwUl7EIQP2N",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e8143c7a01",
-      "type": "anime",
-      "title": "Anime baru: Hanyou no Yashahime: Sengoku Otogizoushi",
-      "body": "Hanyou no Yashahime: Sengoku Otogizoushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hanyou-no-yashahime-sengoku-otogizoushi-sub-indo",
-      "ts": 1798460142556,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjViNjcxOGYxMTlmODdlMmZlM2Q1NmEuanBn&s=6i-rbjf23Ti1yrEUTFo6i5THdrUNyJin",
       "tag": "Anime baru"
     }
   ],
