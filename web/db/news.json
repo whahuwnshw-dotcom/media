@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ef808a406",
+      "type": "anime",
+      "title": "Anime baru: Itsuka Tenma no Kuro Usagi",
+      "body": "Itsuka Tenma no Kuro Usagi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/itsuka-tenma-no-kuro-usagi-sub-indo",
+      "ts": 1798523738956,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmE0ZTcwZTY0NWQyNzMyOWU3YjEwZmYud2VicA&s=ymIlR8vAewmv0HAByZpQDzO-nk5zpJrE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bb23b35dca",
       "type": "anime",
       "title": "Anime baru: Winter Garden",
@@ -5029,17 +5039,6 @@
       "ts": 1798450975962,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTcwZTNkMjhiYjMxYWQzOTlkMDg1YTYud2VicA&s=R-3Xi4IMWduWGFqTQxQtkNCbnYMqoMo5",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2469d2848f",
-      "type": "drama",
-      "title": "Drama baru: A Good Girl’s Guide to Murder Season 1 Episode 1",
-      "body": "A Good Girl’s Guide to Murder Season 1 Episode 1 Episode 1 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.a-good-girls-guide-to-murder-season-1",
-      "ts": 1798450849741,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798450320-1549-MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
