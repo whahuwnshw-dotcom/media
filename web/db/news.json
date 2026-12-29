@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ab37a3533b",
+      "type": "anime",
+      "title": "Anime baru: Mayoiga",
+      "body": "Mayoiga sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mayoiga-sub-indo",
+      "ts": 1798541142269,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGY4YzY2YWVkYTQyMmQ2NTc4NGJkNTguanBn&s=6iPmN6Kj-R1IJOdM8sGkuiVHyMLrEbxc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "908e6e898e",
       "type": "anime",
       "title": "Anime baru: Meng Qi Shi Shen",
@@ -5025,16 +5035,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796654911-2037-MV5BN2VlOTY1NzYtM2NlZi00OWZiLWE4ZGItNTViZTVmZmRlOTI3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 833"
-    },
-    {
-      "id": "7eff1d5b9f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798463137260,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
