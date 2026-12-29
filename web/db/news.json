@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d780cd9a28",
+      "type": "anime",
+      "title": "Anime baru: Rebirth",
+      "body": "Rebirth sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rebirth-sub-indo",
+      "ts": 1798528539865,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzkxNTM1ZjZhYTYwMzhlYmI3MGM4ODAuanBn&s=h_z2221DUQ_8w24Y1zTruJjJUedgkpzr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "50856d3a44",
       "type": "anime",
       "title": "Anime baru: Cardfight!! Vanguard (2018)",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/mars-red-sub-indo",
       "ts": 1798455038486,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzk5YWRlMGZhMTc0ZmI3MjVkYTljMTguanBn&s=hFtS-j1aK4pSCkRqDBgwnRD1jLqiNTWn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "39a62bc05f",
-      "type": "anime",
-      "title": "Anime baru: Evangelion: 3.0+1.0 Thrice Upon a Time Movie",
-      "body": "Evangelion: 3.0+1.0 Thrice Upon a Time Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/evangelion-3-0-1-0-thrice-upon-a-time-movie-sub-indo",
-      "ts": 1798454742502,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ODI0MGI0ZTZhOGEzMjU0NTllZDUxOTEuanBn&s=LCm6LC73yrVFmm7VZaJzMaK10meBapKj",
       "tag": "Anime baru"
     }
   ],
