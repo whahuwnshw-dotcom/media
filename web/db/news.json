@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "1f2ed64e76",
+      "type": "film",
+      "title": "Film baru: Home School",
+      "body": "Home School Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3776",
+      "ts": 1798542943438,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 13"
+    },
+    {
       "id": "d1600d9f4e",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5029,16 +5040,6 @@
       "href": "/anime-indo/n/huo-feng-liao-yuan-ona-sub-indo",
       "ts": 1798465841479,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZGQ3ZjllNjdiYjJhN2M0MTQ5YjA1NDIud2VicA&s=43Vj5fgSmY0sjp6bn3Icegzytk3JCsLe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e676c43aef",
-      "type": "anime",
-      "title": "Anime baru: Yowamushi Pedal",
-      "body": "Yowamushi Pedal sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
-      "ts": 1798465239422,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
       "tag": "Anime baru"
     }
   ],
