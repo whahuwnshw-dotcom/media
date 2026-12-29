@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bf81af6d65",
+      "type": "anime",
+      "title": "Anime baru: Revisions",
+      "body": "Revisions sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/revisions-ona-sub-indo",
+      "ts": 1798534537152,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGRhNmNiYWQwYjgxNGQ3Yjk3NWUxZDYuanBn&s=Zdo0GWsXVqER2L5AClQMn9-eQGNPgbCg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c72939eeaa",
       "type": "anime",
       "title": "Anime baru: Ro-Kyu-Bu!",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798459535367,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "35766c8c6d",
-      "type": "anime",
-      "title": "Anime baru: Wu Shan Wu Xing: Zhuo Yuan Shen Huo",
-      "body": "Wu Shan Wu Xing: Zhuo Yuan Shen Huo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-shan-wu-xing-zhuo-yuan-shen-huo-ona-sub-indo",
-      "ts": 1798459249063,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2U1YTQ5YzZkM2M3NjUwYWY2MjNlNTEud2VicA&s=ZPqUc0s2SrIW3ytpPjOHZQsm3sGkXrqy",
       "tag": "Anime baru"
     }
   ],
