@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c4ac807c8",
+      "type": "anime",
+      "title": "Anime baru: ef: a tale of melodies.",
+      "body": "ef: a tale of melodies. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ef-a-tale-of-melodies-sub-indo",
+      "ts": 1798526647137,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDA5MmZlY2E5NmJjMGJjNjdkYzcxZGMud2VicA&s=7BD0FjkPKVbmK03XS69Iu5GBpO5zKuXa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "68c0dc6c87",
       "type": "anime",
       "title": "Anime baru: Naisho no Tsubomi",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/ranma-1-2-super-ova-sub-indo",
       "ts": 1798452337752,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzE1MjU1OGM4MmIxZWNkMTdmZjg1NjMud2VicA&s=TASF1p9Zxn-Y6f6Y-sgJVveyAQyBmSU_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "136a962f9e",
-      "type": "anime",
-      "title": "Anime baru: Haikyuu!!: Lev Kenzan!",
-      "body": "Haikyuu!!: Lev Kenzan! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/haikyuu-lev-kenzan-ova-sub-indo",
-      "ts": 1798452335803,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTZmOWJjNThjZGUzYTZjNjc2YmU5MWQud2VicA&s=V7qIAkXEy9IrK56PqnZXN59ZzNC9ntM7",
       "tag": "Anime baru"
     }
   ],
