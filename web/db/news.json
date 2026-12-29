@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57d5ce740e",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798527648273,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0477daa3e9",
       "type": "anime",
       "title": "Anime baru: ef: A Tale of Memories",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798454135635,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "11f7c09679",
-      "type": "anime",
-      "title": "Anime baru: Bishounen Tanteidan",
-      "body": "Bishounen Tanteidan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bishounen-tanteidan-sub-indo",
-      "ts": 1798453842673,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NmU0MTlkOGRlMzUwMTcyN2FmOWZmODkuanBn&s=GfFGknI7ng1lmDdT7ZqgDHvTwVzslN7q",
       "tag": "Anime baru"
     }
   ],
