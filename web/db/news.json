@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d456433ed0",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798561240868,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bfcbaaa5d8",
       "type": "donghua",
       "title": "Donghua baru: Wan Xiang Zhi Wang",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/minami-ke-omatase-ova-sub-indo",
       "ts": 1798479049915,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNmQxZjBjYWEzMTE0ZDc3OWE5Y2VhNWEud2VicA&s=vj5bynVACRMSlsxLhj3u_ioiYYPJNOof",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "117604db2f",
-      "type": "anime",
-      "title": "Anime baru: Mob Psycho 100 REIGEN: Shirarezaru Kiseki Reinouryokusha",
-      "body": "Mob Psycho 100 REIGEN: Shirarezaru Kiseki Reinouryokusha sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mob-psycho-100-reigen-shirarezaru-kiseki-reinouryokusha-ova-sub-indo",
-      "ts": 1798479048120,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWUyNGRkOTUwZDE4ZGM2OTBiMzgzMjMud2VicA&s=iA8l5_Sy7tD9-ec7AGPI5s8f5gkWl3rv",
       "tag": "Anime baru"
     }
   ],
