@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cba58e0c9d",
+      "type": "anime",
+      "title": "Anime baru: Wo Zai Xianjie Zheng Jifen",
+      "body": "Wo Zai Xianjie Zheng Jifen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wo-zai-xianjie-zheng-jifen-ona-sub-indo",
+      "ts": 1798558538024,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmFhMzg5M2JmMmUzMWE1Y2RiMzZkNTAud2VicA&s=kQeohAxEhoLfgyj_17yq1pctLPFsm1EG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c1a924467f",
       "type": "anime",
       "title": "Anime baru: Douluo Dalu 2nd Season",
@@ -5032,16 +5042,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/06/Warrior-Grandpa-and-Supreme-Granddaughter-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 132"
-    },
-    {
-      "id": "34294e3fb9",
-      "type": "anime",
-      "title": "Anime baru: Fate/EXTRA Last Encore",
-      "body": "Fate/EXTRA Last Encore sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fate-extra-last-encore-sub-indo",
-      "ts": 1798477251192,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODI1MDViYzVhYjhjOWRjM2QyNjFlNDcud2VicA&s=3OBf5v5Akva7tA4IjaMOhqJ_2XRRLk53",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
