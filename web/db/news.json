@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "888ccd8cc0",
+      "type": "anime",
+      "title": "Anime baru: Pokemon Sun & Moon",
+      "body": "Pokemon Sun & Moon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
+      "ts": 1798584638116,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=kRYXbe6ymlfW_mRcMbg5ll0ZcMhye3Kx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e7a8b2c47a",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/sekirei-special-sub-indo",
       "ts": 1798494937578,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIzMWE1NWM0Y2EwM2NmNjdkYjNlOGIud2VicA&s=ciR69MJItmKrm2yrYHgdqtrxPz9s8i9W",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e0f4bf571d",
-      "type": "anime",
-      "title": "Anime baru: Wu Geng Ji Season 2",
-      "body": "Wu Geng Ji Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-geng-ji-season-2-ona-sub-indo",
-      "ts": 1798494935594,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMGQ4YzQzOGQwMjc0MTI4YjNkMGYyZTIuanBn&s=Z_X9O9i8Ai2YwpyYaGE4nGoA3ypWBI6k",
       "tag": "Anime baru"
     }
   ],
