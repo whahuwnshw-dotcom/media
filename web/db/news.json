@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc1ea93f94",
+      "type": "anime",
+      "title": "Anime baru: Douluo Dalu 2nd Season",
+      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
+      "ts": 1798547140305,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "725e8cc186",
       "type": "anime",
       "title": "Anime baru: Dagashi Kashi Season 2",
@@ -5034,17 +5044,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 7"
-    },
-    {
-      "id": "40ca435cf7",
-      "type": "drama",
-      "title": "Drama baru: The Wonder Coach Season 2 Episode 12 END",
-      "body": "The Wonder Coach Season 2 Episode 12 END Episode 12 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-wonder-coach-season-2",
-      "ts": 1798469743057,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791803232-6976-m0BxAQ_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
