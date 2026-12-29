@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f7c1d929f1",
+      "type": "anime",
+      "title": "Anime baru: Douluo Dalu 2nd Season",
+      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
+      "ts": 1798563040789,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24e93ff5b0",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
       "ts": 1798481135969,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2760169b8e",
-      "type": "anime",
-      "title": "Anime baru: Minami-ke: Natsuyasumi",
-      "body": "Minami-ke: Natsuyasumi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/minami-ke-natsuyasumi-ova-sub-indo",
-      "ts": 1798480849193,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZjNhMTEzZDdkMTk5YWEzZTI2MGM0YWUud2VicA&s=F87qWQxegzVEUfiS3G0MYCEPHXcM503n",
       "tag": "Anime baru"
     }
   ],
