@@ -74,6 +74,31 @@
       "createdAt": "2026-12-29T04:53:42.551Z",
       "expiresAt": 1801112022551,
       "ownerId": null
+    },
+    "smy88e9vac313": {
+      "id": "smy88e9vac313",
+      "url": "https://waifu2-eta.vercel.app/api/image-proxy?filename=tail-with-ribbon/6726e88393a4c1fe75d0c7bc.png",
+      "server": "server1",
+      "tags": [
+        "tail-with-ribbon",
+        "catgirl",
+        "cat-ears",
+        "animal-ears",
+        "tail"
+      ],
+      "size": "2.05 MB",
+      "artist": "悠tacC",
+      "source": "https://www.pixiv.net/en/artworks/122943285",
+      "uploaded": "2026-12-29T04:54:01.846Z",
+      "isNsfw": false,
+      "views": 0,
+      "likes": 0,
+      "downloads": 0,
+      "likedBy": [],
+      "uploadedByName": "anonymous",
+      "createdAt": "2026-12-29T04:54:01.846Z",
+      "expiresAt": 1801112041846,
+      "ownerId": null
     }
   }
 }
