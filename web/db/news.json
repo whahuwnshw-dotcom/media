@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6533ab5619",
+      "type": "anime",
+      "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
+      "body": "Chitose-kun wa Ramune Bin no Naka 2nd Cour Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2732",
+      "ts": 1798563656954,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1788527537543-i53y0bha.webp",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "b0fafdc22e",
       "type": "anime",
       "title": "Baru tayang: Tantei wa Mou, Shindeiru. Season 2",
@@ -5038,16 +5049,6 @@
       "href": "/anime-indo/n/sengoku-basara-two-ryuko-itadaki-no-chikai-atsuki-mirai-e-kakeru-tamashii-special-sub-indo",
       "ts": 1798482041397,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzE3ZDU4YjRhYTBkYjBjYTRjMDUyZDYud2VicA&s=sYp-t950fmoyNYzPs9dZ_F2gsEJzN0uZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "610838bd2b",
-      "type": "anime",
-      "title": "Anime baru: Sankarea (OVA)",
-      "body": "Sankarea (OVA) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sankarea-ova-sub-indo",
-      "ts": 1798482039515,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTA5OWViZGJlNzhiZjFhZDBhY2I2Y2Eud2VicA&s=BPpEkybEIICj6UiYjkmuUEc4DMCiGA4x",
       "tag": "Anime baru"
     }
   ],
