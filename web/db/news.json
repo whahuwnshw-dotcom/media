@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "11fa576054",
+      "type": "anime",
+      "title": "Anime baru: Space☆Dandy",
+      "body": "Space☆Dandy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/space-dandy-sub-indo",
+      "ts": 1798509646596,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDRhZmZjMjMwNDNkOTY4MDZiYzZiNjIuanBn&s=KZtJbltN91ldxs6RVoHtdimNvMxSG10Q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7889832025",
       "type": "anime",
       "title": "Anime baru: Piyoko ni Omakase pyo!",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/mushoku-no-eiyuu-sub-indo",
       "ts": 1798440037320,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2Y2OGU3YTFkZmZjMmZhMWYxYmNlODAuanBn&s=Ufx_dqnD4Sml3zWWKWkRqNUPWQREiJDJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e531aa603c",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798439746376,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
