@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "94dc05355b",
+      "type": "anime",
+      "title": "Anime baru: Wan Xiang Zhi Wang",
+      "body": "Wan Xiang Zhi Wang Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3782",
+      "ts": 1798560644338,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798560314333-x40574xp.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "71241e8066",
       "type": "anime",
       "title": "Anime baru: Wangu Jian Shen",
@@ -5030,16 +5041,6 @@
       "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
       "ts": 1798478738003,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "626f84f1d0",
-      "type": "anime",
-      "title": "Anime baru: Pokemon (2019)",
-      "body": "Pokemon (2019) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pokemon-2019-sub-indo",
-      "ts": 1798478736223,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
       "tag": "Anime baru"
     }
   ],
