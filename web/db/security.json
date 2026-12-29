@@ -3,6 +3,36 @@
   "devices": [],
   "log": [
     {
+      "t": 1798529243832,
+      "ip": "114.79.5.90",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo2",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "no-cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/history",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id,en-US;q=0.9,en;q=0.8,de;q=0.7,ja;q=0.",
+        "cty": "ID",
+        "city": "Jakarta",
+        "xff": "114.79.5.90"
+      }
+    },
+    {
       "t": 1798529180691,
       "ip": "114.79.5.90",
       "dev": "96097ebbc30eede01893a82028751a85",
@@ -10047,41 +10077,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "32.197.219.214"
-      }
-    },
-    {
-      "t": 1798497636454,
-      "ip": "103.247.22.169",
-      "dev": "2454e68dc27d3005a7e9aa524726d568",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo3",
-      "ua": "Mozilla/5.0 (Linux; Android 9; Infinix X626B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile S",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "valid",
-        "sfs": "same-origin",
-        "sfm": "cors",
-        "sfd": "empty",
-        "ref": "https://komik2-ten.vercel.app/",
-        "ver": "3",
-        "ses": "my7w0y4i.41d…(58)",
-        "sesExp": 1798499264706,
-        "dv": "2454e68d…(32)",
-        "model": "Infinix X626B · Android 9",
-        "ua": "Mozilla/5.0 (Linux; Android 9; Infinix X626B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36",
-        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
-        "cty": "ID",
-        "city": "Cikarang",
-        "xff": "103.247.22.169"
       }
     }
   ],
