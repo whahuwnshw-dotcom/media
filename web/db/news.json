@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c922422742",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798509041083,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c6a298273f",
       "type": "anime",
       "title": "Anime baru: Da Wang Bu Gaoxing",
@@ -5030,17 +5040,6 @@
       "href": "/drama/detail/s3.movie-the-hunger-games-sunrise-on-the-reaping-2026-webdl",
       "ts": 1798439137004,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438771-5300-MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "d2c7318911",
-      "type": "drama",
-      "title": "Drama baru: Movie The Crossing 2 (2015) BluRay",
-      "body": "Movie The Crossing 2 (2015) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-crossing-2-2015-bluray",
-      "ts": 1798438841524,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438618-9638-MV5BMTk2ZmNlMTktODY2MS00OTI0LWI2YTctYTVmZjU5MDdiNGY3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
