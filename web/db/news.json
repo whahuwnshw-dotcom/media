@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "092b22108e",
+      "type": "drama",
+      "title": "Drama baru: Lego Star Wars: The Mandalorian (2026)",
+      "body": "Lego Star Wars: The Mandalorian (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.lego-star-wars-the-mandalorian-2026",
+      "ts": 1798533337774,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798533325-3658-MV5BYjA2NGZiN2QtMDcyMi00MmE3LTlmYzEtODc3OTA1Yjc3OWE2XkEyXkFqcGc@._V1_QL75_UY562_CR340380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "3e213ec470",
       "type": "anime",
       "title": "Anime baru: Rokuhoudou Yotsuiro Biyori",
@@ -5027,16 +5038,6 @@
       "href": "/anime-indo/n/tensei-shitara-slime-datta-ken-season-2-sub-indo",
       "ts": 1798458642131,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMWVmMzQ5OTA1MjZkMzhlNTNmNTY3Y2EuanBn&s=-rJPgQmBj5SH5TpxBT9fnQ3p2ac_sw1p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "637ce876cd",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798458639826,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
