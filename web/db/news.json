@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ac1bc6031",
+      "type": "anime",
+      "title": "Anime baru: Ookamikakushi",
+      "body": "Ookamikakushi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ookamikakushi-sub-indo",
+      "ts": 1798520137223,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjMyNmM1ZGZhNGNmOTI1MzM1MDUyNDYuanBn&s=_UC0sZchs5G6A3da8NEeVQ7o2dQ-aarG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a676dea2e4",
       "type": "anime",
       "title": "Anime baru: Pastel Life",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/kakegurui-twin-ona-sub-indo",
       "ts": 1798449037639,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWE1NGUwY2Q1MjRlN2M0YmQ1YzhlMGIuanBn&s=kHgwjOoWYnybq2pF0p1IiV9uuQMIIDRo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ec22a54e2",
-      "type": "anime",
-      "title": "Anime baru: Prima Doll",
-      "body": "Prima Doll sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/prima-doll-sub-indo",
-      "ts": 1798448735601,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGI5MGM2ZjhkZWVhMjM2ZDRjNDIwOWMuanBn&s=J4B3ZsxKCFm5dtniTN5IiEXx5Vags37F",
       "tag": "Anime baru"
     }
   ],
