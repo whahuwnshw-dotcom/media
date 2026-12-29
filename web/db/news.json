@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ec334428a",
+      "type": "anime",
+      "title": "Anime baru: Onegai☆Twins",
+      "body": "Onegai☆Twins sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onegai-twins-sub-indo",
+      "ts": 1798520239168,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jY2Q2MjM2ZmRiYjBjMWQzOWNjYzAxYjYuanBn&s=arVY9HEVlh833FNDNxCKuAmMsMyNPDKk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2fbd628d96",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/one-piece-episode-of-luffy-hand-island-no-bouken-special-sub-indo",
       "ts": 1798449342733,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2RlYTEyZmNkOGY4NTNmZTE3MzNmMTYud2VicA&s=b8reV5HiDMC95PHn99aThSVu2D8r0FMF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b06d331093",
-      "type": "anime",
-      "title": "Anime baru: Komi-san wa Comyushou desu. Season 2",
-      "body": "Komi-san wa Comyushou desu. Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/komi-san-wa-comyushou-desu-season-2-sub-indo",
-      "ts": 1798449339425,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YWY1NmEzNWJhYzRhYWVmOTQ4NDI0Y2QuanBn&s=9reKDjBTqmIgBKddbEw-LU8WOpIZUz8O",
       "tag": "Anime baru"
     }
   ],
