@@ -16,14 +16,19 @@
     "2026-12-27": 26,
     "2026-12-28": 325
   },
-  "friends": [],
+  "friends": [
+    "admin-master"
+  ],
   "incoming": [],
   "outgoing": [],
   "likedBy": [],
-  "followers": [],
+  "followers": [
+    "admin-master"
+  ],
   "following": [
     "admin-master"
   ],
+  "blocked": [],
   "checkins": {},
   "dmRead": {},
   "watchSecs": 351
