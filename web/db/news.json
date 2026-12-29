@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a1bf500a4",
+      "type": "anime",
+      "title": "Anime baru: Xiang Huo Er Sheng",
+      "body": "Xiang Huo Er Sheng sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
+      "ts": 1798580438630,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b53e3e8ceb",
       "type": "anime",
       "title": "Anime baru: Altered Carbon: Resleeved",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798492545773,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "887c0a7f23",
-      "type": "anime",
-      "title": "Anime baru: Hamatora THE ANIMATION",
-      "body": "Hamatora THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hamatora-the-animation-sub-indo",
-      "ts": 1798492245664,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmY1ZmVlYzIyMzVmMjM3N2E3ZmVmYjMuanBn&s=SApYDBYO9W1fui7_VRT-H3I3JydPRB9E",
       "tag": "Anime baru"
     }
   ],
