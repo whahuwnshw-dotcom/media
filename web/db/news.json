@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f91297a47e",
+      "type": "anime",
+      "title": "Anime baru: Tales of Zestiria the X",
+      "body": "Tales of Zestiria the X sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tales-of-zestiria-the-x-sub-indo",
+      "ts": 1798517440860,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OGQ3MmY5M2RhZDVjMzMwZDZmODI3YzUuanBn&s=DwQ_hyeNTpHPi6ozTjRcSg-5R0oYzQiM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5a1554c101",
       "type": "anime",
       "title": "Anime baru: Tamako Market",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/spy-x-family-part-2-sub-indo",
       "ts": 1798447537813,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTFiYzY4YzAwYTg1ODRiZTMwMTIxNTUuanBn&s=rUrJWcc4S6Unk2Fu0D55bE0p6sT4V6q4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2c6bc07f6d",
-      "type": "anime",
-      "title": "Anime baru: Girls und Panzer: Kore ga Hontou no Anzio-sen Desu!",
-      "body": "Girls und Panzer: Kore ga Hontou no Anzio-sen Desu! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/girls-und-panzer-kore-ga-hontou-no-anzio-sen-desu-ova-sub-indo",
-      "ts": 1798446935827,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZDA5MzVlNjI5ZTkzNDA5YjA5NWJiMDUud2VicA&s=BUdaqveX1cWCmklhkW2uRqJzBZAUKHK9",
       "tag": "Anime baru"
     }
   ],
