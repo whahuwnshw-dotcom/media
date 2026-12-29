@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc87be1846",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798533043734,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "46ea7094bb",
       "type": "anime",
       "title": "Anime baru: Sol Bianca: Taiyou no Fune",
@@ -5027,16 +5037,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798458040396,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "acc4e2fc8e",
-      "type": "anime",
-      "title": "Anime baru: Hidamari Sketch x SP",
-      "body": "Hidamari Sketch x SP sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hidamari-sketch-x-sp-special-sub-indo",
-      "ts": 1798457739146,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk0MWFhY2ZjMTRkNjk1NWJhNjIxNjgud2VicA&s=2vnc5XlOxiWWZHMvOT0UDldR77ZPRqAm",
       "tag": "Anime baru"
     }
   ],
