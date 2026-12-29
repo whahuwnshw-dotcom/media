@@ -124,6 +124,31 @@
       "createdAt": "2026-12-29T04:54:20.889Z",
       "expiresAt": 1801112060889,
       "ownerId": "admin"
+    },
+    "smy88p3quxs4v": {
+      "id": "smy88p3quxs4v",
+      "url": "https://waifu2-eta.vercel.app/api/image-proxy?filename=photo-editing/66b814cdee6198d1a6b7f32c.jpg",
+      "server": "server1",
+      "tags": [
+        "photo-editing",
+        "rabbit-ears",
+        "animal-ears",
+        "cute",
+        "young-girl"
+      ],
+      "size": "179.87 KB",
+      "artist": "かなめなか",
+      "source": "https://www.pixiv.net/en/artworks/118589566",
+      "uploaded": "2026-12-29T05:02:27.126Z",
+      "isNsfw": false,
+      "views": 0,
+      "likes": 0,
+      "downloads": 0,
+      "likedBy": [],
+      "uploadedByName": "anonymous",
+      "createdAt": "2026-12-29T05:02:27.126Z",
+      "expiresAt": 1801112547126,
+      "ownerId": null
     }
   }
 }
