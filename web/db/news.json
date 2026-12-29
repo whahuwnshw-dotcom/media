@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9550d86bf7",
+      "type": "anime",
+      "title": "Anime baru: Shibai Taroka",
+      "body": "Shibai Taroka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shibai-taroka-ova-sub-indo",
+      "ts": 1798539937837,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MmMwZmQxZDNlNTJhMzdiN2YzYmQ4YTEud2VicA&s=BHjpUT1DmbmO6ofBaBIWv9svTql059j9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e21aad6809",
       "type": "anime",
       "title": "Anime baru: Shiratori Reiko de Gozaimasu!",
@@ -5028,17 +5038,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605506061-hlpai0kx.jpg",
       "tag": "Baru tayang",
       "ep": "Episode 3"
-    },
-    {
-      "id": "f2c49da6f8",
-      "type": "donghua",
-      "title": "Donghua baru: Yi Zhan Cangqiong",
-      "body": "Yi Zhan Cangqiong Episode 23 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3203",
-      "ts": 1798462852470,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1793605709122-g22lze43.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 23"
     }
   ],
   "seen": {
