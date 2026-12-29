@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0dd10cf702",
+      "type": "anime",
+      "title": "Anime baru: Gundam: Iron-Blooded Orphans",
+      "body": "Gundam: Iron-Blooded Orphans sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-iron-blooded-orphans-sub-indo",
+      "ts": 1798539042148,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjIzMDQzYjIzYjQ4NzViNzkyODA2NzIuanBn&s=ZrBeiDREDHLicWc96gSUrYt5LgllFtlF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d6a0872fbe",
       "type": "anime",
       "title": "Anime baru: Soukihei MD Geist",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/guangyin-zhi-wai-2-ona-sub-indo",
       "ts": 1798462539772,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTVmM2Q3MTkxYTdjYjc2MTJlMDE5OTIud2VicA&s=rvnmq1l-RiCCPf4iQA8yrYb0ivp5rC9k",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b9eda4fa2",
-      "type": "anime",
-      "title": "Anime baru: Onegai AiPri",
-      "body": "Onegai AiPri sudah tersedia, tonton sekarang!",
-      "href": "/anime/onegai-aipri-ppph3e",
-      "ts": 1798462536106,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjUyMy0ySWFKQ2s0UjdpNjMuanBn",
       "tag": "Anime baru"
     }
   ],
