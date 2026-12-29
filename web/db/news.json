@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1af28845cd",
+      "type": "anime",
+      "title": "Anime baru: Ishuzoku Reviewers",
+      "body": "Ishuzoku Reviewers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ishuzoku-reviewers-sub-indo",
+      "ts": 1798509335534,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzc3ZjNlMzY3MTU1NGQ2ZjVjNDdjYTcuanBn&s=IhOdkbi6tID0fDor8SExAR4SYJjI6Sph",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4dc8afebe6",
       "type": "anime",
       "title": "Anime baru: Fate/stay night Movie: Heaven's Feel - I. Presage Flower",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/xingchen-bian-yuli-canghai-ona-sub-indo",
       "ts": 1798439744544,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjE3YTc4ZWJmNjkyYzYxZWQxODgwNWEud2VicA&s=g1bKCQstHKupqDdetvNijDveaPWCKc-W",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8318acdce1",
-      "type": "anime",
-      "title": "Anime baru: Mikata ga Yowasugite Hojo Mahou",
-      "body": "Mikata ga Yowasugite Hojo Mahou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mikata-ga-yowasugite-hojo-mahou-sub-indo",
-      "ts": 1798439742847,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDZjMTBmOTllZGY0ZDc4ZGJiOTQ4N2YuanBn&s=eUp96dJRUu391fBhKFmvhQDmPbaBezA4",
       "tag": "Anime baru"
     }
   ],
