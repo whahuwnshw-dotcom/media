@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b0f1b60950",
+      "type": "anime",
+      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
+      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
+      "ts": 1798566038661,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
+      "tag": "Anime baru"
+    },
+    {
       "id": "22aac5d2d0",
       "type": "komik",
       "title": "Komik baru: This Dungeon Is Full of Mushrooms!",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/kenja-no-deshi-wo-nanoru-kenja-sub-indo",
       "ts": 1798484135814,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTQyZjIwZDhjZjU3ZDA0OGVkMjVmYmQuanBn&s=WE42OpKp8Bt6l6HJzNklRVzCaPbCWT_t",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c45bb66b90",
-      "type": "anime",
-      "title": "Anime baru: Juan Siliang: Feng Yan Dieqi",
-      "body": "Juan Siliang: Feng Yan Dieqi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/juan-siliang-feng-yan-dieqi-ona-sub-indo",
-      "ts": 1798483842691,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83Nzc2NDE1NTFlYzNmNGRmZGU0YWEzMTEud2VicA&s=JlOEmkGh_8qFlB_wubGla3pDnEKCW1d1",
       "tag": "Anime baru"
     }
   ],
