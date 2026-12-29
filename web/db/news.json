@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bb23b35dca",
+      "type": "anime",
+      "title": "Anime baru: Winter Garden",
+      "body": "Winter Garden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/winter-garden-special-sub-indo",
+      "ts": 1798523437786,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODRiY2E4OGIzNWUwZjM4OWRjMzM5MjUud2VicA&s=Q2z5JRiQKzxZWj6Mky3knFk8_xlUSG8Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59c84f69b7",
       "type": "anime",
       "title": "Anime baru: Jibaku-kun",
@@ -5030,16 +5040,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798450320-1549-MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 1"
-    },
-    {
-      "id": "c716c764ca",
-      "type": "anime",
-      "title": "Anime baru: Noragami OVA",
-      "body": "Noragami OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/noragami-ova-sub-indo",
-      "ts": 1798450847590,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzczOWJhOGQ5NTg1NjYxZDJmNzI3NmIud2VicA&s=NSyUqd6K5ETEPK1Ut2gvz2xIa-0M-Yxv",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
