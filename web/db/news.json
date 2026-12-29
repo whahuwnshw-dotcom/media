@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9c4d40fa99",
+      "type": "anime",
+      "title": "Anime baru: Higurashi no Naku Koro ni Kaku: Outbreak",
+      "body": "Higurashi no Naku Koro ni Kaku: Outbreak sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/higurashi-no-naku-koro-ni-kaku-outbreak-ova-anime-sub-indo",
+      "ts": 1798566044846,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTIxZjBhMmJiNTA2YWZjMWRmMDFhY2UuanBn&s=XKpUA50A49c-PXBTMUJ7j6qvfwPAMznF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c80febc99c",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/shadowverse-sub-indo",
       "ts": 1798484139581,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ad5154fe94",
-      "type": "anime",
-      "title": "Anime baru: Pokemon (2019)",
-      "body": "Pokemon (2019) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pokemon-2019-sub-indo",
-      "ts": 1798484137833,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ODk0MzEzZDU2ODA4MmFmZmU4ZTEwMDIuanBn&s=NvSfyxxb75bnvcFS2Q_Y2Lg1U525WTlM",
       "tag": "Anime baru"
     }
   ],
