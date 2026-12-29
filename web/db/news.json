@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0e9904d8a7",
+      "type": "anime",
+      "title": "Anime baru: Space☆Dandy 2",
+      "body": "Space☆Dandy 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/space-dandy-season-2-sub-indo",
+      "ts": 1798510839011,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjM5YTg5MzUyNTI3NGQ0NjJmYTZmZjkuanBn&s=ePUnUB5ijWLQeSENn2abMcCAWtz3syt0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6887cbc33d",
       "type": "anime",
       "title": "Anime baru: Space☆Dandy",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/ranma-1-2-special-ova-sub-indo",
       "ts": 1798442439115,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTk1MjU2ZWU0MGFmMDA0YzczNmU2MWUud2VicA&s=pA7umXxljAMJh4YOS4sRcCe8jVPD5_Nu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0c593f6ae5",
-      "type": "anime",
-      "title": "Anime baru: Boku no Kokoro no Yabai Yatsu Season 2",
-      "body": "Boku no Kokoro no Yabai Yatsu Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/boku-no-kokoro-no-yabai-yatsu-season-2-sub-indo",
-      "ts": 1798442437435,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOTc4ZWY2MGMxMDIxOTRlYzNiNDk3MjQuanBn&s=Emky3RW-BFG_qc-u3wjkzMaIXlUGGJAX",
       "tag": "Anime baru"
     }
   ],
