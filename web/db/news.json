@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aaae7f3c41",
+      "type": "anime",
+      "title": "Anime baru: Gundam: Iron-Blooded Orphans",
+      "body": "Gundam: Iron-Blooded Orphans sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-iron-blooded-orphans-sub-indo",
+      "ts": 1798539342112,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjIzMDQzYjIzYjQ4NzViNzkyODA2NzIuanBn&s=ZrBeiDREDHLicWc96gSUrYt5LgllFtlF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "475cb22892",
       "type": "anime",
       "title": "Anime baru: Toushinden",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/kaiba-sub-indo",
       "ts": 1798462848680,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWJlNGFiNTI4NjBhNzRmMzM5NjYyMDIud2VicA&s=nyTn26s6wvJ2RRkSKEvi9iDwfWcgirDI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8d872239d0",
-      "type": "anime",
-      "title": "Anime baru: Kuroshitsuji: Book of Circus",
-      "body": "Kuroshitsuji: Book of Circus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroshitsuji-book-of-circus-sub-indo",
-      "ts": 1798462543975,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NjMxMmQ3YTJiMjc4NDM2MTVlOTMxNDkud2VicA&s=b8hoHfWxv4m66NTnovqa3N03E1EtlLJs",
       "tag": "Anime baru"
     }
   ],
