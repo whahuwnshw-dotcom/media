@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9855f1bb07",
+      "type": "anime",
+      "title": "Anime baru: Hero Mask",
+      "body": "Hero Mask sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hero-mask-ona-sub-indo",
+      "ts": 1798567839185,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2E0YmFhMzY2NWJkYTUyZWIwMDNlNmMuanBn&s=r2U5nHOUSmhd0d7YTYUPynTvPp5MSNw_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7136d3aa5f",
       "type": "anime",
       "title": "Anime baru: Douluo Dalu 2nd Season",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/spy-kyoushitsu-sub-indo",
       "ts": 1798485640927,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZTgzNWU0ZjFhN2UzNTRhMmNjZjIyMjcucG5n&s=9upDpZCYHcSrUoMrO5LKTBmd6bHUpfP0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7811280177",
-      "type": "anime",
-      "title": "Anime baru: Rosario to Vampire Capu2",
-      "body": "Rosario to Vampire Capu2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rosario-to-vampire-capu2-sub-indo",
-      "ts": 1798485349724,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNThkYmFiMjEwZDVmNzZmNWRlNTYzZTguanBn&s=9t4YY22vDjDG6Y1bGJKfktJZIC07B-qT",
       "tag": "Anime baru"
     }
   ],
