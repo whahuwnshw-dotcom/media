@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a2ef64731d",
+      "type": "anime",
+      "title": "Anime baru: Area no Kishi",
+      "body": "Area no Kishi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/area-no-kishi-sub-indo",
+      "ts": 1798580135985,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNTYyMzVkMzYwM2I4YTU0MTMxZDQwMzQuanBn&s=IWKKZa2v4TknRvRUuCmkBD0r3B2rCcNW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f54bf3505c",
       "type": "anime",
       "title": "Anime baru: Jebal Joyonghi Jom Hae!",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/hataraku-maou-sama-season-2-sub-indo",
       "ts": 1798492241200,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzQ1ZWFkNDM2YWZkNjlkNThiOWE1NDQuanBn&s=7vWCNLnBhReiqCiYA6J1PQ0fCoU3Dzy5",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f1c300053c",
-      "type": "anime",
-      "title": "Anime baru: Hataraku Saibou BLACK",
-      "body": "Hataraku Saibou BLACK sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hataraku-saibou-black-sub-indo",
-      "ts": 1798491940150,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTMyOTYwNWViZGE1MjQ0MDNhOGIxYzkuanBn&s=aj1Nm19iuFTJc0CEBpUACfIbJwSnLofA",
       "tag": "Anime baru"
     }
   ],
