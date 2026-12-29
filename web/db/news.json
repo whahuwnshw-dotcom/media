@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2863f23450",
+      "type": "anime",
+      "title": "Anime baru: Obake Zukan!",
+      "body": "Obake Zukan! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/obake-zukan-sub-indo",
+      "ts": 1798527935405,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzFiNDY0NTlhNzhkYTA0NzU4ZGNhYzkud2VicA&s=dsUz1tOwZNceU2oJOno6MD109GSAoWLy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27af6a31e8",
       "type": "anime",
       "title": "Anime baru: ef: a tale of melodies.",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/k-on-keikaku-ova-sub-indo",
       "ts": 1798454441609,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWI3NDM1ODA2YTQ2MTAxOTFiNGFiMjUud2VicA&s=Q3PwXf_CMDsn3htwdJqLbh7fi0YkWPNR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d58517d73e",
-      "type": "anime",
-      "title": "Anime baru: Fate/EXTRA Last Encore",
-      "body": "Fate/EXTRA Last Encore sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fate-extra-last-encore-sub-indo",
-      "ts": 1798454438192,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODI1MDViYzVhYjhjOWRjM2QyNjFlNDcud2VicA&s=3OBf5v5Akva7tA4IjaMOhqJ_2XRRLk53",
       "tag": "Anime baru"
     }
   ],
