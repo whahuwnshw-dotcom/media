@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "96996c8529",
+      "type": "anime",
+      "title": "Anime baru: Xin Jue",
+      "body": "Xin Jue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-jue-ona-sub-indo",
+      "ts": 1798554340952,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6f23348d03",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/yama-no-susume-omoide-present-ova-sub-indo",
       "ts": 1798475448594,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjgzYmUxOGNhNTM1OTcwYWU2MGExZjkud2VicA&s=eDshm6xkyj-U2CL-G-o5r4RQJNDbRsOe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "89ddb8daeb",
-      "type": "anime",
-      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
-      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
-      "ts": 1798475446760,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
       "tag": "Anime baru"
     }
   ],
