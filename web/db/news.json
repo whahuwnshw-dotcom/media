@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cc448c8fed",
+      "type": "anime",
+      "title": "Anime baru: Sousei Kishi Gaiarth",
+      "body": "Sousei Kishi Gaiarth sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousei-kishi-gaiarth-ova-sub-indo",
+      "ts": 1798567247258,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGQ1YjRhMWVjYzM1MzM2MWNiODVjMmMud2VicA&s=yN96wzKA_rQO3bfPs0_LzkUKWNuTXdjr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1efac58e3e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/mewkledreamy-sub-indo",
       "ts": 1798485045189,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2I5MTIzOWE5MzRlNmRmNmJjNWNhMGYuanBn&s=jrcB3otPEQHxZV8I9nRYQBxvO5nQ1Bg3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "11b8076d22",
-      "type": "anime",
-      "title": "Anime baru: Shadowverse",
-      "body": "Shadowverse sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shadowverse-sub-indo",
-      "ts": 1798484746941,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
       "tag": "Anime baru"
     }
   ],
