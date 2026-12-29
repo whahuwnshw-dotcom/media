@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "785c0ef539",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798534540249,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bf81af6d65",
       "type": "anime",
       "title": "Anime baru: Revisions",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798459537065,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f20c2ef775",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798459535367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
