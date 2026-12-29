@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4ce18ae50a",
+      "type": "anime",
+      "title": "Anime baru: Pan de Peace!",
+      "body": "Pan de Peace! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pan-de-peace-sub-indo",
+      "ts": 1798518936418,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTQ5YTMzMDYwODFhMTBkY2NhOWUzMDEuanBn&s=1kH3syOspSRj7OiQljtkghp_vtopS00x",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57a1b17744",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/rwby-hyousetsu-teikoku-sub-indo",
       "ts": 1798447838489,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjE3ODI1Yzc2OGQzODc1NjFjM2IyNzMuanBn&s=KpowN7f65lw8j-of6qYALqYy5MNDU48D",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0a314a97a2",
-      "type": "anime",
-      "title": "Anime baru: Fanren Xiu Xian Zhuan: Mulan Zhi Zhan",
-      "body": "Fanren Xiu Xian Zhuan: Mulan Zhi Zhan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fanren-xiu-xian-zhuan-mulan-zhi-zhan-ona-sub-indo",
-      "ts": 1798447539563,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZDhiNjU2OWE0MjY1ZDkyZDRjYzVmYjYud2VicA&s=RKZwDiaHjnlnLvjrEhrc2SO-6VDsfb3B",
       "tag": "Anime baru"
     }
   ],
