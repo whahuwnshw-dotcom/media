@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3f5e6ddf73",
+      "type": "anime",
+      "title": "Anime baru: Z/X: Ignition",
+      "body": "Z/X: Ignition sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/z-x-ignition-sub-indo",
+      "ts": 1798508440081,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGU1MTg0NGU4MDhiNjY3N2Y5N2VkZmIuanBn&s=LdFo2sfmnpf-xIX7GMXijoBqdl14RwbQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b7b6adf39",
       "type": "anime",
       "title": "Anime baru: Sukitte Ii na yo. Specials",
@@ -5034,16 +5044,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438771-5300-MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "e368af20ff",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798438837165,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
