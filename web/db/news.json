@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b70523fd88",
+      "type": "drama",
+      "title": "Drama baru: Jalan jujur yang terbukti",
+      "body": "Jalan jujur yang terbukti Episode 159 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7723136792518185991",
+      "ts": 1798536347804,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/bf2a76b6f8ba4a569692fd785461eaa7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d22c9d9d&x-expires=1798621200&x-signature=0xScknLu5ktcBokXmVuIMwykETs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 159"
+    },
+    {
       "id": "0281ff40bd",
       "type": "anime",
       "title": "Anime baru: Pants no Ana",
@@ -5026,16 +5037,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798460739295,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b10a5c59fe",
-      "type": "anime",
-      "title": "Anime baru: Wan Xiang Zhi Wang",
-      "body": "Wan Xiang Zhi Wang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wan-xiang-zhi-wang-ona-sub-indo",
-      "ts": 1798460737539,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80M2EzOWIwNzBkMDMzMDUwMmE0YzM0ODIud2VicA&s=Le_m-PDkgd5oJJILqPrTAYTanIdycAin",
       "tag": "Anime baru"
     }
   ],
