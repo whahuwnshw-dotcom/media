@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf4620d998",
+      "type": "anime",
+      "title": "Anime baru: Switch",
+      "body": "Switch sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/switch-ova-sub-indo",
+      "ts": 1798504537084,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ODI4MmIwZTRmNjU4MDFjYzg2Y2QyNDgud2VicA&s=5O7Cd2AQkxkCQgcvy6pYxvTvqX4mSR8q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "84014b2cde",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/iwamoto-senpai-no-suisen-sub-indo",
       "ts": 1798437037121,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODliNjBhODNmYzI2NzQzMDMxY2YwNGMucG5n&s=2eWCldK7-NbE8CVxlhkRpvSqbu_ccQHZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "afeb3b0ad4",
-      "type": "anime",
-      "title": "Anime baru: Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu.",
-      "body": "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/higeki-no-genkyou-to-naru-saikyou-gedou-last-boss-joou-wa-tami-no-tame-ni-tsukushimasu-sub-indo",
-      "ts": 1798436740968,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ODI0ZmFlOTU4OWVjYmE2MjYxOTc0OGQucG5n&s=XJU-z4wCbDb7flLKFMb5S7AD6hlsVqmU",
       "tag": "Anime baru"
     }
   ],
