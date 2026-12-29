@@ -1,6 +1,11 @@
 {
-  "balance": 15300,
+  "balance": 15000,
   "log": [
+    {
+      "at": 1798526805193,
+      "delta": -300,
+      "why": "Beli Neon"
+    },
     {
       "at": 1798326569893,
       "delta": -400,
@@ -47,6 +52,7 @@
     "nm-pelangi",
     "sb-sultan",
     "bd-emas",
-    "an-sakura"
+    "an-sakura",
+    "bd-neon"
   ]
 }
