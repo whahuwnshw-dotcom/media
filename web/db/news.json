@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "27d5193d9c",
+      "type": "anime",
+      "title": "Anime baru: Yami no Shihosha Judge",
+      "body": "Yami no Shihosha Judge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-no-shihosha-judge-ova-sub-indo",
+      "ts": 1798536643645,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzgzN2M0MDc1MzIzNTMzMTMxM2FjNGYud2VicA&s=Npa4Bap8vTEVdXRNYAz_DKPuoM1bdjqU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9d1eb12a84",
       "type": "drama",
       "title": "Drama baru: Direktur adalah ibu putriku",
@@ -5029,17 +5039,6 @@
       "ts": 1798461335882,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e6995ea372",
-      "type": "anime",
-      "title": "Baru tayang: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "body": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2780",
-      "ts": 1798461044002,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
