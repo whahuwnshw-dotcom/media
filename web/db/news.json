@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "94e8c83c25",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798526438314,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "baa08878fe",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/shin-no-nakama-ja-nai-to-yuusha-no-party-wo-oidasareta-node-sub-indo",
       "ts": 1798451739458,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NzA5NmJjYWIwMWUxNTFhOTRjOWIyZmQuanBn&s=PK5I6tUjYEnTiHet8rpLNVoHy1KtiSBi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "45f0c4f8ff",
-      "type": "anime",
-      "title": "Anime baru: Mahouka Koukou no Rettousei: Tsuioku-hen",
-      "body": "Mahouka Koukou no Rettousei: Tsuioku-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahouka-koukou-no-rettousei-tsuioku-hen-special-sub-indo",
-      "ts": 1798451737560,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDU4ZTM0MjhiODczMDljYzkxMjA3ZDIuanBn&s=1heEJ5aIUV9gZ0q3E_sHigJS7vWxq2qe",
       "tag": "Anime baru"
     }
   ],
