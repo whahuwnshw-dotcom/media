@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4a238c3cdb",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits [Re] ZEKKAI NO KU",
+      "body": "Battle Spirits [Re] ZEKKAI NO KU Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2975",
+      "ts": 1798563042629,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791306085442-bqhbj0ci.webp",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "f7c1d929f1",
       "type": "anime",
       "title": "Anime baru: Douluo Dalu 2nd Season",
@@ -5036,16 +5047,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798481137693,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fb213b9d13",
-      "type": "anime",
-      "title": "Anime baru: Dubu Xiaoyao",
-      "body": "Dubu Xiaoyao sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
-      "ts": 1798481135969,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
       "tag": "Anime baru"
     }
   ],
