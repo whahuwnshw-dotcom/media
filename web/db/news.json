@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f54bf3505c",
+      "type": "anime",
+      "title": "Anime baru: Jebal Joyonghi Jom Hae!",
+      "body": "Jebal Joyonghi Jom Hae! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jebal-joyonghi-jom-hae-ona-sub-indo",
+      "ts": 1798579846842,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81Nzg5ODFkODc5ZmE3OTM1MDU0ZDUzZmQud2VicA&s=8ODtvm_e8u64Mx3FxAiFw1GiIZ9trqB9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f2239feee",
       "type": "anime",
       "title": "Anime baru: Area no Kishi",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/hataraku-saibou-black-sub-indo",
       "ts": 1798491940150,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTMyOTYwNWViZGE1MjQ0MDNhOGIxYzkuanBn&s=aj1Nm19iuFTJc0CEBpUACfIbJwSnLofA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f1d9328702",
-      "type": "anime",
-      "title": "Anime baru: First Dragon",
-      "body": "First Dragon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/first-dragon-ona-sub-indo",
-      "ts": 1798491938348,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDJjMGIzZmIwZWEzNDg4MTUzNzA5MTQuanBn&s=Cf4T6kj74P-4ZF5mBkRhcVRxe2XABBON",
       "tag": "Anime baru"
     }
   ],
