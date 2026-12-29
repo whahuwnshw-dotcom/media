@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7d0bc4727",
+      "type": "anime",
+      "title": "Anime baru: Yami Shibai 3",
+      "body": "Yami Shibai 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-shibai-3-sub-indo",
+      "ts": 1798529135428,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzRkNmJmOTk3YTc4YjRjMDM4ZDRlZGMud2VicA&s=idCT6wESjYEOFkQ7RXGtsjEcMExs1i7W",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d780cd9a28",
       "type": "anime",
       "title": "Anime baru: Rebirth",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/gintama-the-final-movie-sub-indo",
       "ts": 1798455335598,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTQyZjNjZWExOTU2OTRmNjQwM2UxNzkuanBn&s=_SoKqcpst--c1qroN7rop5nOYD4CIMTi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "09f7f67810",
-      "type": "anime",
-      "title": "Anime baru: Mars Red",
-      "body": "Mars Red sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mars-red-sub-indo",
-      "ts": 1798455038486,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMzk5YWRlMGZhMTc0ZmI3MjVkYTljMTguanBn&s=hFtS-j1aK4pSCkRqDBgwnRD1jLqiNTWn",
       "tag": "Anime baru"
     }
   ],
