@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef539d935a",
+      "type": "anime",
+      "title": "Anime baru: Xiang Huo Er Sheng",
+      "body": "Xiang Huo Er Sheng sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
+      "ts": 1798579243042,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "82a3df2b88",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/kakegurui-s2-sub-indo",
       "ts": 1798491342764,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2Y2MTc4YzYzMDYxZjJjYjA1NDE0NjAucG5n&s=mPt8PMCB7poUjYhbbDCnEtD_dt_4AiLL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9738c48820",
-      "type": "anime",
-      "title": "Anime baru: Mahouka Koukou no Yuutousei",
-      "body": "Mahouka Koukou no Yuutousei sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahouka-koukou-no-yuutousei-sub-indo",
-      "ts": 1798491042267,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTBiZDhjM2QyZGE3YzllYTRiZDgxZWEuanBn&s=Hk10-HR_qckcLlKpnBPR02wGuLliFDyN",
       "tag": "Anime baru"
     }
   ],
