@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "77699421ea",
+      "type": "anime",
+      "title": "Anime baru: Seikon no Qwaser II",
+      "body": "Seikon no Qwaser II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikon-no-qwaser-ii-sub-indo",
+      "ts": 1798527649895,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTVkMjgyMGQ2MjIyMTVjZjAyYmU5MTQud2VicA&s=v1ztK0UVKvGXO4cpLS-o2r8kwBrbE0kR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57d5ce740e",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798454137436,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "822b4084e6",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798454135635,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
