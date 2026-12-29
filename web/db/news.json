@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "303629e23b",
+      "type": "anime",
+      "title": "Anime baru: Itsudatte Bokura no Koi wa 10 cm Datta.",
+      "body": "Itsudatte Bokura no Koi wa 10 cm Datta. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/itsudatte-bokura-no-koi-wa-10-cm-datta-sub-indo",
+      "ts": 1798524341267,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNjExYjY1MmEwOWExMjY2ZTM2NDIzN2EuanBn&s=H8GNnBFgYqqJsEnLvK5ctw4BS-6L9Ord",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65a6e0eb6b",
       "type": "komik",
       "title": "Komik baru: World Extinction War",
@@ -5030,17 +5040,6 @@
       "ts": 1798451438625,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "730ddc3536",
-      "type": "drama",
-      "title": "Drama baru: A Good Girl’s Guide to Murder Season 1 Episode 6 END",
-      "body": "A Good Girl’s Guide to Murder Season 1 Episode 6 END Episode 6 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.a-good-girls-guide-to-murder-season-1",
-      "ts": 1798451143230,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798450320-1549-MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
