@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0281ff40bd",
+      "type": "anime",
+      "title": "Anime baru: Pants no Ana",
+      "body": "Pants no Ana sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pants-no-ana-ova-sub-indo",
+      "ts": 1798536346034,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZWFkNjVmNGUxMjdjZTBlNWEyNDU2YmQud2VicA&s=47i3wAk0I1iTUFDSPAu2hCQBYRQvJ1p9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2bb77e78d",
       "type": "anime",
       "title": "Anime baru: Ryokunohara Labyrinth: Sparkling Phantom",
@@ -5026,16 +5036,6 @@
       "href": "/anime-indo/n/wan-xiang-zhi-wang-ona-sub-indo",
       "ts": 1798460737539,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80M2EzOWIwNzBkMDMzMDUwMmE0YzM0ODIud2VicA&s=Le_m-PDkgd5oJJILqPrTAYTanIdycAin",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d1f11d42a2",
-      "type": "anime",
-      "title": "Anime baru: Hanyou no Yashahime: Sengoku Otogizoushi",
-      "body": "Hanyou no Yashahime: Sengoku Otogizoushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hanyou-no-yashahime-sengoku-otogizoushi-sub-indo",
-      "ts": 1798460735748,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjViNjcxOGYxMTlmODdlMmZlM2Q1NmEuanBn&s=6i-rbjf23Ti1yrEUTFo6i5THdrUNyJin",
       "tag": "Anime baru"
     }
   ],
