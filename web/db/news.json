@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9d1eb12a84",
+      "type": "drama",
+      "title": "Drama baru: Direktur adalah ibu putriku",
+      "body": "Direktur adalah ibu putriku Episode 118 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7722238743985492998",
+      "ts": 1798536351501,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/d9135db4d19747f3a9b8a20392c0666d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=986bba1c&x-expires=1798621200&x-signature=0se3v3bRX7C%2BJJz02dUBtkw%2FJEI%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 118"
+    },
+    {
       "id": "44d307f993",
       "type": "drama",
       "title": "Drama baru: Bayi lucu membawa pupil emas ajaib",
@@ -5029,16 +5040,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789610773821-oqmbirjn.webp",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "72a13b8f2b",
-      "type": "anime",
-      "title": "Anime baru: AOTU Shijie Reborn",
-      "body": "AOTU Shijie Reborn sudah tersedia, tonton sekarang!",
-      "href": "/anime/aotu-shijie-reborn-tpwkbt",
-      "ts": 1798461042237,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4ODAzNi1ZOFhOMVA2Y2c5S3UucG5n",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
