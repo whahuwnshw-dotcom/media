@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "20703948d8",
+      "type": "anime",
+      "title": "Anime baru: Mu Shen Ji",
+      "body": "Mu Shen Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mu-shen-ji-ona-sub-indo",
+      "ts": 1798521637464,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTBkZDEwMmFmMDc5MmUyZDU0YTQ5MTIud2VicA&s=p00lI8QiSyayenP_fXb0ymOSs3CajGtD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7f26d990b2",
       "type": "drama",
       "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
@@ -5033,16 +5043,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/4/1798449972500-h5j2gyqp.jpg",
       "tag": "Anime baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "9ed34f97f4",
-      "type": "anime",
-      "title": "Anime baru: Kuroko no Basket: Mou Ikkai Yarimasen ka",
-      "body": "Kuroko no Basket: Mou Ikkai Yarimasen ka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroko-no-basket-mou-ikkai-yarimasen-ka-ova-sub-indo",
-      "ts": 1798450537465,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZTdhYTFjZjk3ZDRjMGY1ZDBjYjVkMWEud2VicA&s=Z2juz5cDh2zJ-cH2DpX3uQFGszkISCvX",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
