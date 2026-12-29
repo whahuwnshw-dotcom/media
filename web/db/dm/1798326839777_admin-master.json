@@ -4,5 +4,16 @@
     "from": "admin-master",
     "text": "Tes",
     "at": 1798527066400
+  },
+  {
+    "id": "my8cls4rnnxy",
+    "from": "1798326839777",
+    "text": "",
+    "at": 1798527110571,
+    "enc": {
+      "iv": "5DbpHizpXn6UGmB9",
+      "c": "Ri5R6+12YHLPkID1E9PS1TurorH0r5sbWUA=",
+      "ek": "wvKq1fywm1QU DibA++y7HiVm"
+    }
   }
 ]
