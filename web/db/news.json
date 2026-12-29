@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a60e111ee",
+      "type": "anime",
+      "title": "Anime baru: Hero Mask",
+      "body": "Hero Mask sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hero-mask-ona-sub-indo",
+      "ts": 1798567249072,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2E0YmFhMzY2NWJkYTUyZWIwMDNlNmMuanBn&s=r2U5nHOUSmhd0d7YTYUPynTvPp5MSNw_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cc448c8fed",
       "type": "anime",
       "title": "Anime baru: Sousei Kishi Gaiarth",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798485046870,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "033f0a2d42",
-      "type": "anime",
-      "title": "Anime baru: Mewkledreamy",
-      "body": "Mewkledreamy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mewkledreamy-sub-indo",
-      "ts": 1798485045189,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2I5MTIzOWE5MzRlNmRmNmJjNWNhMGYuanBn&s=jrcB3otPEQHxZV8I9nRYQBxvO5nQ1Bg3",
       "tag": "Anime baru"
     }
   ],
