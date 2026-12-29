@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c432adb18f",
+      "type": "anime",
+      "title": "Anime baru: Ryuu no Haisha",
+      "body": "Ryuu no Haisha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ryuu-no-haisha-special-sub-indo",
+      "ts": 1798532438749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80N2IzNmRiMzBiNDIyNzc2NjQ1M2ViNzkuanBn&s=8KL2oCvoxq6x4OjGdI5De13PdIlK0_Eb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "28a6ab6d91",
       "type": "drama",
       "title": "Drama baru: 1 Night 2 Days Season 4 Episode 355",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/kobayashi-san-chi-no-maidragon-valentine-soshite-onsen-amari-kitai-shinaide-kudasai-ova-sub-indo",
       "ts": 1798457446932,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDkxNmUxOTVjOTM3ZmVjYWM0M2EwNDYud2VicA&s=yIiWonGy4OIstbGXWfpqunOQ4muUUWJZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "509b4bdf95",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798457445174,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
