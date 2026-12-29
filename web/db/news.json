@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1744249822",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798548340710,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "21966f025e",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5030,17 +5040,6 @@
       "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "e1eb204a24",
-      "type": "anime",
-      "title": "Baru tayang: PSYREN",
-      "body": "PSYREN Episode 9 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2790",
-      "ts": 1798470057139,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 9"
     }
   ],
   "seen": {
