@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8bdd176d1",
+      "type": "anime",
+      "title": "Anime baru: Zeri Feisheng",
+      "body": "Zeri Feisheng sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zeri-feisheng-ona-sub-indo",
+      "ts": 1798564843002,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZmJjZjMwYjdiOGI3NTdmMTlhNTUyN2Eud2VicA&s=DcaeOrP0Xz0p4s8UaS-Up1M18jGnO2s_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce2b5dde73",
       "type": "anime",
       "title": "Anime baru: Yi Ren Zhi Xia 5",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/dubu-xiaoyao-ona-sub-indo",
       "ts": 1798482940031,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTM2YTgzNmVhN2E5MTVmYTg4ZThhMjgud2VicA&s=-BZZrfqP6RRtAbBIh7sNFdPyIQLk-OCE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7aa768efb3",
-      "type": "anime",
-      "title": "Anime baru: Gensou Suikoden",
-      "body": "Gensou Suikoden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gensou-suikoden-sub-indo",
-      "ts": 1798482938051,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmNlMjE2NDhiZjZkNTZiMGZkN2VkOGMuanBn&s=B8UMi4I6XOFQQnWjzU5O0xm5g_tYkQHc",
       "tag": "Anime baru"
     }
   ],
