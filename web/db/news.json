@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ed144d5057",
+      "type": "anime",
+      "title": "Anime baru: Pokemon Sun & Moon",
+      "body": "Pokemon Sun & Moon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
+      "ts": 1798584038208,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=kRYXbe6ymlfW_mRcMbg5ll0ZcMhye3Kx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f66df5be5d",
       "type": "anime",
       "title": "Anime baru: Tales of Zestiria: Doushi no Yoake",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/hakumei-no-tsubasa-ona-sub-indo",
       "ts": 1798494640798,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Nzk5MmU4MDExMGY1ZTVkMmQzYzVhZGIud2VicA&s=eMoJXWHOCd9t6ruYwimgEGoXULBhrZDj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8eef92b9a4",
-      "type": "anime",
-      "title": "Anime baru: Ze Tian Ji Season 3",
-      "body": "Ze Tian Ji Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ze-tian-ji-season-3-ona-sub-indo",
-      "ts": 1798494341888,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2UzNjVhYzZiNmNkM2Y3NGM4MDBlYWYuanBn&s=8Arak8P3hIKCqXBEC5ZOizdOxulcOOUA",
       "tag": "Anime baru"
     }
   ],
