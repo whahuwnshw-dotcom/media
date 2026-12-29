@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "10faf83136",
+      "type": "film",
+      "title": "Film baru: Home School",
+      "body": "Home School Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3776",
+      "ts": 1798542644215,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "70c49d20cc",
       "type": "komik",
       "title": "Komik baru: Watashi, Kumo na Monster wo Tame Shitanode, Spider Silk de Saiho wo Ganbarimasu!",
@@ -5027,16 +5038,6 @@
       "href": "/anime-indo/n/non-non-biyori-movie-vacation-sub-indo",
       "ts": 1798464937357,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZGMwMmUxMmU1ODk5N2Q0ZDQxODdlODAuanBn&s=Mh_pKIBhwFpHM9Hynzdil1-fkNjH32hS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a832ee312e",
-      "type": "anime",
-      "title": "Anime baru: Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spi",
-      "body": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekiteiru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yahari-ore-no-seishun-love-come-wa-machigatteiru-zoku-kitto-onnanoko-wa-osatou-to-spice-to-suteki-na-nanika-de-dekiteiru-ova-sub-indo",
-      "ts": 1798464645454,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzVlZGM1N2IyZDVmMDI1NDhkMmNjMGIud2VicA&s=IXFxexZNm_koJYWwbABT-0l5AWLQ7377",
       "tag": "Anime baru"
     }
   ],
