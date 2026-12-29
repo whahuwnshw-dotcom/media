@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "a7e7ab674e",
+      "type": "anime",
+      "title": "Anime baru: Koe no Katachi",
+      "body": "Koe no Katachi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koe-no-katachi-movie-2017-sub-indo",
+      "ts": 1798503338411,
+      "tag": "Anime baru"
+    },
+    {
       "id": "5830c15192",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5040,16 +5049,6 @@
       "href": "/anime-indo/n/sword-art-online-alternative-gun-gale-online-sub-indo",
       "ts": 1798436139032,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wODI3ZjA5ZWYzMmRmZDE0YTZjNTFiZjQuanBn&s=FuwWv4utw26OZgn71hpE2iJYZ0ScUnDx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fb32b924f1",
-      "type": "anime",
-      "title": "Anime baru: Sword Art Online: Alicization",
-      "body": "Sword Art Online: Alicization sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sword-art-online-alicization-sub-indo",
-      "ts": 1798436137355,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZTg5YWQ5M2YwODdkZjZjMWFkMWE0NGEuanBn&s=Ysw3HkOyCCHgvk_JtLwP1NdX3YgcK47n",
       "tag": "Anime baru"
     }
   ],
