@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3fd417afab",
+      "type": "drama",
+      "title": "Drama baru: By Design (2026)",
+      "body": "By Design (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.by-design-2026",
+      "ts": 1798532139927,
+      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "76744e164b",
       "type": "anime",
       "title": "Anime baru: Stand My Heroes: Piece of Truth",
@@ -5023,16 +5034,6 @@
       "href": "/anime-indo/n/mob-psycho-100-dai-ikkai-rei-toka-soudansho-ian-ryokou-kokoro-mitasu-iyashi-no-tabi-ova-sub-indo",
       "ts": 1798457137208,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Njg3ZWM2M2NhZDc3NDczZmUzOWMwNTYuanBn&s=kcLowzIOjLWAAt_l6CN0wqDLJ4cQMf-H",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5bfa5606de",
-      "type": "anime",
-      "title": "Anime baru: Mini Yuri",
-      "body": "Mini Yuri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mini-yuri-ona-sub-indo",
-      "ts": 1798457135450,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTY3ZmQ2YWJlMjdiMTE3N2E4ZmZhM2EuanBn&s=8CGmwe5flgrlqwL8LJsR7NhNkVGJgdxb",
       "tag": "Anime baru"
     }
   ],
