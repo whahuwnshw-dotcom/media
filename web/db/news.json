@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3dce994820",
+      "type": "drama",
+      "title": "Drama baru: I Hear Your Voice Episode 9",
+      "body": "I Hear Your Voice Episode 9 Episode 9 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.i-hear-your-voice",
+      "ts": 1798521640932,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 9"
+    },
+    {
       "id": "3856fb6a5e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5031,17 +5042,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
       "tag": "Komik · Server 2",
       "ep": "Chapter 10"
-    },
-    {
-      "id": "466d9d34de",
-      "type": "drama",
-      "title": "Drama baru: A Good Girl’s Guide to Murder Season 1",
-      "body": "A Good Girl’s Guide to Murder Season 1 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.a-good-girls-guide-to-murder-season-1",
-      "ts": 1798450541011,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798450320-1549-MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
