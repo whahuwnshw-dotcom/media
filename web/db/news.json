@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24c15035a3",
+      "type": "anime",
+      "title": "Anime baru: Gin no Saji 2nd Season",
+      "body": "Gin no Saji 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gin-no-saji-season-2-sub-indo",
+      "ts": 1798561244649,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYWUzODc4YTFhZDg2OTA3ZGZlZjY1ZTIuanBn&s=k_NuKzPzLHHNFNLS3XVuD9DEcaqTd-HM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bffc09c0aa",
       "type": "anime",
       "title": "Anime baru: Shijian Qiutu 2",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/mai-otome-zwei-ova-sub-indo",
       "ts": 1798479340396,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDBhZGJmOTgwZWI2MDkwODM4MTVhYjgud2VicA&s=R6wUjHreSvmHqbZ2QhoXKJB-JkZyAqys",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e0645cc651",
-      "type": "anime",
-      "title": "Anime baru: Tian Guan Ci Fu",
-      "body": "Tian Guan Ci Fu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tian-guan-ci-fu-ona-sub-indo",
-      "ts": 1798479338708,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmU5NDI5OGY2NDE1Yjc5MjI2YjMxZjIuanBn&s=DVBsuT8peWSZkqfDVJhXfDKPz0Ni6puP",
       "tag": "Anime baru"
     }
   ],
