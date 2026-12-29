@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4439f7a59c",
+      "type": "film",
+      "title": "Film baru: A Street Cat Named Bob",
+      "body": "A Street Cat Named Bob Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3781",
+      "ts": 1798558539786,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798557115962-jkxgvkf5.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "cba58e0c9d",
       "type": "anime",
       "title": "Anime baru: Wo Zai Xianjie Zheng Jifen",
@@ -5031,17 +5042,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2024/03/Tsuihousareta-Renkinjutsushi-wa-Mujikaku-ni-Densetsu-to-Naru-Yandere-Imouto-Oukoku-no-Shugoryuu-to-Issho-ni-Henkyou-de-Shiawase-ni-Kurashimasu-223x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 7.1"
-    },
-    {
-      "id": "93957f2794",
-      "type": "komik",
-      "title": "Komik baru: Warrior Grandpa and Supreme Granddaughter",
-      "body": "Warrior Grandpa and Supreme Granddaughter Chapter 132 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/warrior-grandpa-and-supreme-granddaughter?src=komikstation",
-      "ts": 1798477537614,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/06/Warrior-Grandpa-and-Supreme-Granddaughter-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 132"
     }
   ],
   "seen": {
