@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "a6ab5b03e6",
+      "type": "anime",
+      "title": "Anime baru: Shinryaku! Ika Musume Season 1",
+      "body": "Shinryaku! Ika Musume Season 1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinryaku-ika-musume-season-1-sub-indo",
+      "ts": 1798580137946,
+      "tag": "Anime baru"
+    },
+    {
       "id": "a2ef64731d",
       "type": "anime",
       "title": "Anime baru: Area no Kishi",
@@ -5039,16 +5048,6 @@
       "href": "/anime-indo/n/made-in-abyss-movie-3-fukaki-tamashii-no-reimei-sub-indo",
       "ts": 1798492243813,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2NkOWEwZGY5MDQ3MDYyN2Q4NjJmZmIuanBn&s=vit44vigfcVWKBHFI75ihRlHSOq7f1EO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed946027e8",
-      "type": "anime",
-      "title": "Anime baru: Hataraku Maou-sama!!",
-      "body": "Hataraku Maou-sama!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hataraku-maou-sama-season-2-sub-indo",
-      "ts": 1798492241200,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NzQ1ZWFkNDM2YWZkNjlkNThiOWE1NDQuanBn&s=7vWCNLnBhReiqCiYA6J1PQ0fCoU3Dzy5",
       "tag": "Anime baru"
     }
   ],
