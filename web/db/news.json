@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aca539a016",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798508135864,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a2705567d",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5035,17 +5045,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792427244-5648-ONgm0y_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "6f1535aa73",
-      "type": "drama",
-      "title": "Drama baru: The Village Barber Season 2 Episode 5",
-      "body": "The Village Barber Season 2 Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-village-barber-season-2",
-      "ts": 1798438544560,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/11/1796035372-9701-ArBKNv_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
