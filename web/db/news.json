@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d8260ffc7d",
+      "type": "anime",
+      "title": "Baru tayang: Ni Tian Zhizun",
+      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6584",
+      "ts": 1798563900928,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "6533ab5619",
       "type": "anime",
       "title": "Baru tayang: Chitose-kun wa Ramune Bin no Naka 2nd Cour",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798482043230,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "947d64ac0d",
-      "type": "anime",
-      "title": "Anime baru: Sengoku BASARA Two: Ryuko, Itadaki no Chikai! Atsuki Mirai e Kakeru Tamashii!!",
-      "body": "Sengoku BASARA Two: Ryuko, Itadaki no Chikai! Atsuki Mirai e Kakeru Tamashii!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sengoku-basara-two-ryuko-itadaki-no-chikai-atsuki-mirai-e-kakeru-tamashii-special-sub-indo",
-      "ts": 1798482041397,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzE3ZDU4YjRhYTBkYjBjYTRjMDUyZDYud2VicA&s=sYp-t950fmoyNYzPs9dZ_F2gsEJzN0uZ",
       "tag": "Anime baru"
     }
   ],
