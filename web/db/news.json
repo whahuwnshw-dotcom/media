@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6830d4afef",
+      "type": "anime",
+      "title": "Anime baru: Space☆Dandy",
+      "body": "Space☆Dandy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/space-dandy-sub-indo",
+      "ts": 1798513247154,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDRhZmZjMjMwNDNkOTY4MDZiYzZiNjIuanBn&s=KZtJbltN91ldxs6RVoHtdimNvMxSG10Q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "28948d4bb4",
       "type": "anime",
       "title": "Anime baru: Mao Zhi Ming",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/shigatsu-wa-kimi-no-uso-moments-ova-sub-indo",
       "ts": 1798444848560,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWM4ODQzMjQyZGE0ZDYwZDZhYjA5MmUud2VicA&s=GZ-0c-pJgUFIr9uvFcurAV8asdkp7QMb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d28aa17e82",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: Yuli Canghai",
-      "body": "Xingchen Bian: Yuli Canghai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-yuli-canghai-ona-sub-indo",
-      "ts": 1798444846833,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjE3YTc4ZWJmNjkyYzYxZWQxODgwNWEud2VicA&s=g1bKCQstHKupqDdetvNijDveaPWCKc-W",
       "tag": "Anime baru"
     }
   ],
