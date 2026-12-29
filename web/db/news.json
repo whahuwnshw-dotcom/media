@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7889832025",
+      "type": "anime",
+      "title": "Anime baru: Piyoko ni Omakase pyo!",
+      "body": "Piyoko ni Omakase pyo! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/piyoko-ni-omakase-pyo-ova-sub-indo",
+      "ts": 1798509337362,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTZlN2E4YjkwN2E4N2U4ZGQyZDU5YTgud2VicA&s=IIkGY9f5ZBX7yvcKl5UfdxHrjcME-Jvx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1af28845cd",
       "type": "anime",
       "title": "Anime baru: Ishuzoku Reviewers",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798439746376,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0ad36fc375",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: Yuli Canghai",
-      "body": "Xingchen Bian: Yuli Canghai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-yuli-canghai-ona-sub-indo",
-      "ts": 1798439744544,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjE3YTc4ZWJmNjkyYzYxZWQxODgwNWEud2VicA&s=g1bKCQstHKupqDdetvNijDveaPWCKc-W",
       "tag": "Anime baru"
     }
   ],
