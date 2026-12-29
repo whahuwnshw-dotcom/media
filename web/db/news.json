@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2d5857a090",
+      "type": "anime",
+      "title": "Anime baru: Xin Jue",
+      "body": "Xin Jue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xin-jue-ona-sub-indo",
+      "ts": 1798554935996,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "96996c8529",
       "type": "anime",
       "title": "Anime baru: Xin Jue",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/tokyo-revengers-santen-sensou-hen-sub-indo",
       "ts": 1798475450671,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWRmMTVkMjViNDgzMmFkYTM2N2ExYzcud2VicA&s=OK1pjfXYqco2gy5AyXfj_-sGYcjr16Jc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "46a5363d1f",
-      "type": "anime",
-      "title": "Anime baru: Yama no Susume: Omoide Present",
-      "body": "Yama no Susume: Omoide Present sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yama-no-susume-omoide-present-ova-sub-indo",
-      "ts": 1798475448594,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjgzYmUxOGNhNTM1OTcwYWU2MGExZjkud2VicA&s=eDshm6xkyj-U2CL-G-o5r4RQJNDbRsOe",
       "tag": "Anime baru"
     }
   ],
