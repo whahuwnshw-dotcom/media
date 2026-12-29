@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e3c556fd7f",
+      "type": "film",
+      "title": "Film baru: Home School",
+      "body": "Home School Episode 15 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3776",
+      "ts": 1798543242838,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 15"
+    },
+    {
       "id": "d810ceda37",
       "type": "anime",
       "title": "Anime baru: Sugata Sanshiro",
@@ -5031,16 +5042,6 @@
       "href": "/anime-indo/n/mushishi-hihamukage-special-sub-indo",
       "ts": 1798466139757,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTBhNTZlMmVkNzA4YTE3YWY5NzVkZGUud2VicA&s=ouLuQKJr8KF2syPST0sAT9kxGRdW3Ee1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "819d9cdcd0",
-      "type": "anime",
-      "title": "Anime baru: Hyakujitsu no Bara",
-      "body": "Hyakujitsu no Bara sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hyakujitsu-no-bara-ova-sub-indo",
-      "ts": 1798466137680,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDcxY2NjOTUwNDIzNTRhNGIyZGFlMDQud2VicA&s=y0EcFXdcsoiVfwLZ5jIXZ4rL8O2nBVCl",
       "tag": "Anime baru"
     }
   ],
