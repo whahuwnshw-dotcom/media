@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac6d73e485",
+      "type": "anime",
+      "title": "Anime baru: Double Decker! Doug & Kirill: Extra",
+      "body": "Double Decker! Doug & Kirill: Extra sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/double-decker-doug-kirill-extra-special-sub-indo",
+      "ts": 1798515638969,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTFmNjg3M2I2ZmE4YWI4YTVmYjRhMjIuanBn&s=nWO4t20GRzvqXiV56swKO42_00K2aFTo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a3c8c2a95",
       "type": "anime",
       "title": "Anime baru: Mao Zhi Ming Specials",
@@ -5034,16 +5044,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/19832da2db804bbcbad475cf020b6a23~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=e34d54c1&x-expires=1798531200&x-signature=CBexEoXB%2Bw%2F8NM27sfRE3uy3e9M%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 45"
-    },
-    {
-      "id": "ca71aa8ca2",
-      "type": "anime",
-      "title": "Anime baru: Inuyasha: Kuroi Tessaiga",
-      "body": "Inuyasha: Kuroi Tessaiga sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/inuyasha-kuroi-tessaiga-special-sub-indo",
-      "ts": 1798445437900,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDBlNGFmY2NlYTJiZDZmODdhY2Y4NzQud2VicA&s=zDhAbbsE3NsMFwf6Yp2tABSpNsnT5IXj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
