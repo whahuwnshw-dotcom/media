@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57a1b17744",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798518338754,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f91297a47e",
       "type": "anime",
       "title": "Anime baru: Tales of Zestiria the X",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/fanren-xiu-xian-zhuan-mulan-zhi-zhan-ona-sub-indo",
       "ts": 1798447539563,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZDhiNjU2OWE0MjY1ZDkyZDRjYzVmYjYud2VicA&s=RKZwDiaHjnlnLvjrEhrc2SO-6VDsfb3B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6fda58c5bb",
-      "type": "anime",
-      "title": "Anime baru: Spy x Family Part 2",
-      "body": "Spy x Family Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/spy-x-family-part-2-sub-indo",
-      "ts": 1798447537813,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTFiYzY4YzAwYTg1ODRiZTMwMTIxNTUuanBn&s=rUrJWcc4S6Unk2Fu0D55bE0p6sT4V6q4",
       "tag": "Anime baru"
     }
   ],
