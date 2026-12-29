@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cbb10cbbb5",
+      "type": "anime",
+      "title": "Anime baru: Punirunes Puni 4",
+      "body": "Punirunes Puni 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime/punirunes-puni-4-agc5k3",
+      "ts": 1798512936073,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjg2MC1naGZTb3BIYlBWTmEucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2e3b137b9",
       "type": "anime",
       "title": "Anime baru: Tenchi Muyou! Bangaihen: Uchuu Keiji Mihoshi Ginga Daibouken",
@@ -5032,16 +5042,6 @@
       "body": "Bungou Stray Dogs Season 5 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/bungou-stray-dogs-season-5-sub-indo",
       "ts": 1798444535791,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTg2YzQxNDMyMzhjMjgzNzQ3NzZmZGUuanBn&s=g721IGc_J1dNcXpfkxnLsp4o8r7Btgf1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "75508e6465",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs Season 5",
-      "body": "Bungou Stray Dogs Season 5 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-season-5-sub-indo",
-      "ts": 1798444242037,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTg2YzQxNDMyMzhjMjgzNzQ3NzZmZGUuanBn&s=g721IGc_J1dNcXpfkxnLsp4o8r7Btgf1",
       "tag": "Anime baru"
     }
