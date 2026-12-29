@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3046c385be",
+      "type": "donghua",
+      "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season Episode 7 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3456",
+      "ts": 1798586735691,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
+      "tag": "Donghua baru",
+      "ep": "Episode 7"
+    },
+    {
       "id": "bd46c404f4",
       "type": "donghua",
       "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
@@ -5039,16 +5050,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798497337581,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "995ee56f14",
-      "type": "anime",
-      "title": "Anime baru: Renkin San-kyuu Magical? Pokaan Specials",
-      "body": "Renkin San-kyuu Magical? Pokaan Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/renkin-san-kyuu-magical-pokaan-specials-special-sub-indo",
-      "ts": 1798497335667,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjdlNDAzZjA0MjVhNmQ1YzNkOTQxZWMud2VicA&s=7KZGz7sU977yCrGQ6Sp4bxU0VHaMUi1G",
       "tag": "Anime baru"
     }
   ],
