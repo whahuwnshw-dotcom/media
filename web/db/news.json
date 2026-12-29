@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e12bec123f",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798523742370,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4abb27ca25",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5028,17 +5038,6 @@
       "ts": 1798451137794,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZTZiZGVlODc5ZGRhYWExZTlmMGViZTcud2VicA&s=GWWV_Snsdks-mih8oqNMHbMYL1__5hOD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "63ecc9e2a8",
-      "type": "drama",
-      "title": "Drama baru: A Good Girl’s Guide to Murder Season 1 Episode 4",
-      "body": "A Good Girl’s Guide to Murder Season 1 Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.a-good-girls-guide-to-murder-season-1",
-      "ts": 1798450977777,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798450320-1549-MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
