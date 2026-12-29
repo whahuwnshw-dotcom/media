@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e626aea100",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798531535079,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ffa30a403d",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5025,16 +5035,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2020/11/Swallowed-Star-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 256"
-    },
-    {
-      "id": "1cfe1f466b",
-      "type": "anime",
-      "title": "Anime baru: Nodame Cantabile Finale Special",
-      "body": "Nodame Cantabile Finale Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nodame-cantabile-finale-special-sub-indo",
-      "ts": 1798456245400,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYWRlNjhmN2RhNTcwY2ZkMWFhNTg5OTIud2VicA&s=Rz5SdJ7tv6ek6cX-or6Wq0Qs3cw_YfD0",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
