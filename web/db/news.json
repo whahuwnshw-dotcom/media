@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63c57b1c42",
+      "type": "anime",
+      "title": "Anime baru: Xi Xing Ji 4",
+      "body": "Xi Xing Ji 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xi-xing-ji-4-ona-sub-indo",
+      "ts": 1798571742671,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNGM3NmViMjBkNjNmYzIyMzY3ODQxMmUud2VicA&s=WbyOnFxV7cIvAOTPgmDYtw6jYweZsvMN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "916aef5015",
       "type": "anime",
       "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/tu-bian-yingxiong-leaf-ona-sub-indo",
       "ts": 1798487443069,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjA3OTEwNWIyY2U1NzdjYzBkZWU1NWQud2VicA&s=jyYhQNV3loLrHjIKs1Ef-_wKRkeH_yqS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ddfc1de982",
-      "type": "anime",
-      "title": "Anime baru: Tetsuwan Birdy",
-      "body": "Tetsuwan Birdy sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tetsuwan-birdy-ova-sub-indo",
-      "ts": 1798487440810,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjk1NDE1NTNlNzU5MzMwNTc5OWUyOWMud2VicA&s=Gj2E5lbtEc9N-6l06fcofVsqaxulYs_1",
       "tag": "Anime baru"
     }
   ],
