@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b729544533",
+      "type": "anime",
+      "title": "Anime baru: Kakegurui Live Action",
+      "body": "Kakegurui Live Action sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kakegurui-live-action-sub-indo",
+      "ts": 1798582840546,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDVjMzRkMWI3ZjYyZGI3ZjY1Nzg2NmQuanBn&s=RWK3GPJF2Vzv2bE0xCIn9PWxlpBgxDQV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a48fd5caa",
       "type": "anime",
       "title": "Anime baru: Tayutama: Kiss on my Deity",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/urusei-yatsura-the-shougaibutsu-suieitaikai-special-sub-indo",
       "ts": 1798493742733,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWYzMDJhYzY4ZDMxMTdlMGM5M2Y3OTYud2VicA&s=hsouiXqvwotX0q5NGhQQuS9hgoJ06OXR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "057e7bad54",
-      "type": "anime",
-      "title": "Anime baru: Lupin III: Alcatraz Connection",
-      "body": "Lupin III: Alcatraz Connection sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lupin-iii-alcatraz-connection-special-sub-indo",
-      "ts": 1798493452786,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hY2E3MWMyODg4MjllY2EwZTEyYjkyYWIud2VicA&s=xj3iZrTh7cOnrntkOEp87y7BVDMRhWw2",
       "tag": "Anime baru"
     }
   ],
