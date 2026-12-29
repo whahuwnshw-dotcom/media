@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bedbe14890",
+      "type": "anime",
+      "title": "Anime baru: Sacred Seven",
+      "body": "Sacred Seven sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sacred-seven-sub-indo",
+      "ts": 1798509650297,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzI5OGRkMTk5OWJmYzZkMjZjZDkwMTQud2VicA&s=D0LwGz2LYFwtzxciog56zYcDnVWbsJCP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ca3184c5ad",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798440342327,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2f2fb56159",
-      "type": "anime",
-      "title": "Anime baru: Dragon Ball Daima",
-      "body": "Dragon Ball Daima sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dragon-ball-daima-sub-indo",
-      "ts": 1798440339136,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMjdmMGNlMjFjMzA4MDNkN2ZiNTJiNWYuanBn&s=kzDCX0LDSEhEEr7gbQjwtjOA9rw_1ql3",
       "tag": "Anime baru"
     }
   ],
