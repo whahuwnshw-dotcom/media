@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1a924467f",
+      "type": "anime",
+      "title": "Anime baru: Douluo Dalu 2nd Season",
+      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
+      "ts": 1798558536214,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "67f97415cc",
       "type": "anime",
       "title": "Baru tayang: Battle Spirits [Re] ZEKKAI NO KU",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/fate-extra-last-encore-sub-indo",
       "ts": 1798477251192,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODI1MDViYzVhYjhjOWRjM2QyNjFlNDcud2VicA&s=3OBf5v5Akva7tA4IjaMOhqJ_2XRRLk53",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "339d9816a0",
-      "type": "anime",
-      "title": "Anime baru: Gokushufudou",
-      "body": "Gokushufudou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gokushufudou-sub-indo",
-      "ts": 1798477249190,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDI2ZTMwZWQxYTUyNDQxY2MwOWRlMjkuanBn&s=-4OMqjWBVtgkKCfHRmnBcd0rnHBeRQnb",
       "tag": "Anime baru"
     }
   ],
