@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68c0dc6c87",
+      "type": "anime",
+      "title": "Anime baru: Naisho no Tsubomi",
+      "body": "Naisho no Tsubomi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/naisho-no-tsubomi-ova-sub-indo",
+      "ts": 1798526441816,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTU5N2I5NjdjODdmMjI0NDkxOTRlMWEud2VicA&s=kg-2L7Tn0QnTH-YGzeZfmi9J0q1y2ZCo",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e5b293900",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/haikyuu-lev-kenzan-ova-sub-indo",
       "ts": 1798452335803,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTZmOWJjNThjZGUzYTZjNjc2YmU5MWQud2VicA&s=V7qIAkXEy9IrK56PqnZXN59ZzNC9ntM7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "61e12f3fab",
-      "type": "anime",
-      "title": "Anime baru: Shadowverse",
-      "body": "Shadowverse sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shadowverse-sub-indo",
-      "ts": 1798452045634,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTI4Mjc0Yjk4YTI2NWE0ZTQyYjNlNWQuanBn&s=9xUqrBTMJ97_p1MPhUvSxYt_9ZFVuiwZ",
       "tag": "Anime baru"
     }
   ],
