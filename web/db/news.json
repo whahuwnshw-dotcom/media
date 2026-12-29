@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a21c92f316",
+      "type": "anime",
+      "title": "Baru tayang: Battle Spirits [Re]: Zekkai no Kuu",
+      "body": "Battle Spirits [Re]: Zekkai no Kuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6641",
+      "ts": 1798560337823,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMDU0MGQwYTQzOGRjMzdjNTliZTBhNjhiNjhhZjk0ZjcuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "a12ae25f41",
       "type": "anime",
       "title": "Anime baru: Hotaru no Yomeiri: Choitashi",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/yowamushi-pedal-sub-indo",
       "ts": 1798478138958,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NjJlZjQ3YzhmNTY5MmYwNjM4MDJiYTQud2VicA&s=jtXRqb3mRg79v0ygezM2VXJ1pVPK8ES9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44150d7a10",
-      "type": "anime",
-      "title": "Anime baru: Sword Art Online Movie 1: Progressive Movie - Hoshi Naki Yoru no Aria",
-      "body": "Sword Art Online Movie 1: Progressive Movie - Hoshi Naki Yoru no Aria sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sword-art-online-movie-1-progressive-movie-hoshi-naki-yoru-no-aria-sub-indo",
-      "ts": 1798477547885,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Njk0NWY2MzBhNWFmN2YwNGQwZWJkYjcuanBn&s=o1RzaTIP_l7Oo0Cb_TfjyI91n3D1rjFi",
       "tag": "Anime baru"
     }
   ],
