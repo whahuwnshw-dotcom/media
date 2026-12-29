@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "af509232db",
+      "type": "film",
+      "title": "Film baru: Inglorius Basterds",
+      "body": "Inglorius Basterds Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3780",
+      "ts": 1798556450145,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798552038549-91feh2b3.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "4b363d5d3d",
       "type": "anime",
       "title": "Anime baru: Douluo Dalu 2nd Season",
@@ -5029,16 +5040,6 @@
       "href": "/anime-indo/n/kenja-no-deshi-wo-nanoru-kenja-sub-indo",
       "ts": 1798476044464,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTQyZjIwZDhjZjU3ZDA0OGVkMjVmYmQuanBn&s=WE42OpKp8Bt6l6HJzNklRVzCaPbCWT_t",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8561197495",
-      "type": "anime",
-      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
-      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
-      "ts": 1798476042669,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
       "tag": "Anime baru"
     }
   ],
