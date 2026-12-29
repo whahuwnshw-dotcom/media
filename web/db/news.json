@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c53dcf1e10",
+      "type": "anime",
+      "title": "Anime baru: Karin",
+      "body": "Karin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karin-sub-indo",
+      "ts": 1798527937288,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWU3NTg0MzMwNDJkZTE4MjM1MWY1ZmIuanBn&s=XUqJ8Luzh47Wsp6_o4C178SG-mDALQky",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2863f23450",
       "type": "anime",
       "title": "Anime baru: Obake Zukan!",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/naruto-sub-indo",
       "ts": 1798454443623,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGI0MmEwOWM4OWE1YjkwNDNmZDEzOTgud2VicA&s=iBIiMMUa5tPyd57H0eNk8dMAYGc7FJnb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5f0eb43730",
-      "type": "anime",
-      "title": "Anime baru: K-ON!!: Keikaku!",
-      "body": "K-ON!!: Keikaku! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/k-on-keikaku-ova-sub-indo",
-      "ts": 1798454441609,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZWI3NDM1ODA2YTQ2MTAxOTFiNGFiMjUud2VicA&s=Q3PwXf_CMDsn3htwdJqLbh7fi0YkWPNR",
       "tag": "Anime baru"
     }
   ],
