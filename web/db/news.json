@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ab74bea5da",
+      "type": "anime",
+      "title": "Anime baru: Karas",
+      "body": "Karas sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karas-ova-anime-sub-indo",
+      "ts": 1798573537990,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGQ5OTQ5NDhjMzA4MDdlN2JlZWRkYTYuanBn&s=AujBs6ABRiN5AtA0JM-Fo3AL35vWJmp2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eff6688b70",
       "type": "anime",
       "title": "Anime baru: Keijo!!!!!!!!",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/golden-time-sub-indo",
       "ts": 1798488645511,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jODczYWViMzVjZTg4NTdjZjc5M2E0M2YuanBn&s=m1ov0sIkDRnizl8VFkm63Rm8yOLjMnOX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "61baedf40e",
-      "type": "anime",
-      "title": "Anime baru: Hanebado!",
-      "body": "Hanebado! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hanbedo-sub-indo-7",
-      "ts": 1798488643684,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTlkZTFiNzk3MmQ0NzhmMDVkYzE1YzcuanBn&s=hbIgh2J5sAdpYXyPqYSUVRrMvDIK2G6E",
       "tag": "Anime baru"
     }
   ],
