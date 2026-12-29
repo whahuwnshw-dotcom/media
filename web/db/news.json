@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "82f2d99c87",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798585844585,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7e350fe2ed",
       "type": "anime",
       "title": "Anime baru: Xiling Jiyuan",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/re-stage-dream-days-sub-indo",
       "ts": 1798495535973,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjUwNWM4YmM4YTMyOWE0NDYyM2FjYzQuanBn&s=GM8mDDK_XF4YHIKon3XhIjXteEDA2H0b",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4036fa276b",
-      "type": "anime",
-      "title": "Anime baru: Shachiku-san wa Youjo Yuurei ni Iyasaretai.",
-      "body": "Shachiku-san wa Youjo Yuurei ni Iyasaretai. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shachiku-san-wa-youjo-yuurei-ni-iyasaretai-sub-indo",
-      "ts": 1798495254047,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTMyZDU4ZjQyYzFjMmFkZWZmN2YyMDcuanBn&s=hJ6NovoOf9BlsM7B4h2PJHLMxHU0CZcV",
       "tag": "Anime baru"
     }
   ],
