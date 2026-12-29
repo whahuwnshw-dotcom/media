@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "dd8f4865ea",
+      "type": "anime",
+      "title": "Baru tayang: Kyouran Reijou Nia Liston",
+      "body": "Kyouran Reijou Nia Liston Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/1096",
+      "ts": 1798560051074,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "9a6c89ae92",
       "type": "anime",
       "title": "Anime baru: Glamorous Heroes",
@@ -5029,16 +5040,6 @@
       "href": "/anime-indo/n/urusei-yatsura-ova-sub-indo",
       "ts": 1798477546122,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2ZmMWJmNWQwYjA5ZmI5ZTZmYmNkZDQud2VicA&s=0NB5wXGldiuI4kGe4Tq-6IiPp0IXnmhe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "14705c16c4",
-      "type": "anime",
-      "title": "Anime baru: Karneval",
-      "body": "Karneval sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/karneval-sub-indo",
-      "ts": 1798477544312,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZmRiMjcxOThjNDUyYTA5M2JjM2QzOTIuanBn&s=4Uas5_1aC2w1Ktz2nFiDrxrWTABnaPVp",
       "tag": "Anime baru"
     }
   ],
