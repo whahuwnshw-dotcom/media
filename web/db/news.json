@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5f9858de55",
+      "type": "drama",
+      "title": "Drama baru: Secret Service Season 1 Episode 1",
+      "body": "Secret Service Season 1 Episode 1 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.secret-service-season-1",
+      "ts": 1798574447844,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798451122-3407-MV5BYTE4MjE4M2ItNTY2Mi00NWRiLTg3NWMtOGQyNGNiNjI5MmZiXkEyXkFqcGc@._V1_QL75_UY562_CR340380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "301710fd88",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5039,16 +5050,6 @@
       "href": "/anime-indo/n/zoids-wild-zero-sub-indo",
       "ts": 1798489241400,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWM3YjZmMjEzYWQ1NzNiYTEwODJlMmMuanBn&s=Dei3au2n-ht2wZFX6uq6Tir1TPeNPjhy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c4c723a592",
-      "type": "anime",
-      "title": "Anime baru: Chii Fuyo",
-      "body": "Chii Fuyo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chii-fuyo-sub-indo",
-      "ts": 1798488948129,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODk5NmVjY2ZmYmE4NmVjYjdiOThkYWMuanBn&s=N8k3a5PB3NlHFoZZqubI8nhcSRBZf4LQ",
       "tag": "Anime baru"
     }
   ],
