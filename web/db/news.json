@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a12ae25f41",
+      "type": "anime",
+      "title": "Anime baru: Hotaru no Yomeiri: Choitashi",
+      "body": "Hotaru no Yomeiri: Choitashi sudah tersedia, tonton sekarang!",
+      "href": "/anime/hotaru-no-yomeiri-choitashi-he75sm",
+      "ts": 1798560336083,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxODkzOC1pMjlROTBnYlFjWlEucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd8f4865ea",
       "type": "anime",
       "title": "Baru tayang: Kyouran Reijou Nia Liston",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/sword-art-online-movie-1-progressive-movie-hoshi-naki-yoru-no-aria-sub-indo",
       "ts": 1798477547885,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Njk0NWY2MzBhNWFmN2YwNGQwZWJkYjcuanBn&s=o1RzaTIP_l7Oo0Cb_TfjyI91n3D1rjFi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d8bcd65ca7",
-      "type": "anime",
-      "title": "Anime baru: Urusei Yatsura OVA",
-      "body": "Urusei Yatsura OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/urusei-yatsura-ova-sub-indo",
-      "ts": 1798477546122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2ZmMWJmNWQwYjA5ZmI5ZTZmYmNkZDQud2VicA&s=0NB5wXGldiuI4kGe4Tq-6IiPp0IXnmhe",
       "tag": "Anime baru"
     }
   ],
