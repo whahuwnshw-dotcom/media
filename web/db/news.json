@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c8d6ab7a1",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798512939163,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cbb10cbbb5",
       "type": "anime",
       "title": "Anime baru: Punirunes Puni 4",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/rurouni-kenshin-meiji-kenkaku-romantan-2023-sub-indo",
       "ts": 1798444537552,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmE0OGI3NDgzYzE0MTQ1NTI1MzAwMTIuanBn&s=YQ42Wh3YPRxUu4UDpIC7Ue-e0DqYbR8t",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4f9f36d026",
-      "type": "anime",
-      "title": "Anime baru: Bungou Stray Dogs Season 5",
-      "body": "Bungou Stray Dogs Season 5 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bungou-stray-dogs-season-5-sub-indo",
-      "ts": 1798444535791,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTg2YzQxNDMyMzhjMjgzNzQ3NzZmZGUuanBn&s=g721IGc_J1dNcXpfkxnLsp4o8r7Btgf1",
       "tag": "Anime baru"
     }
   ],
