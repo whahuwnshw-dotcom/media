@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "295c88f4aa",
+      "type": "anime",
+      "title": "Baru tayang: Lian Qi Shi Wan Nian",
+      "body": "Lian Qi Shi Wan Nian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6128",
+      "ts": 1798563652927,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvMWU2ZjA4YzlmNmU1ZDkyZWYxMjA2NmUxMzM5Y2EzN2QuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "aa3b5e3bfe",
       "type": "anime",
       "title": "Baru tayang: Wan Jie Du Zun",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/wei-kanjian-erduo-la-ona-sub-indo",
       "ts": 1798481740510,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGFlNzkyNTA3YzlkNmIwMDIyNTEwZjAud2VicA&s=N3zkXaH28L_Rf2ljVgmuvtr4ul4GF2_8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5bbc936812",
-      "type": "anime",
-      "title": "Anime baru: Tenchi Muyou! Ryououki Dai 3-ki Plus 1",
-      "body": "Tenchi Muyou! Ryououki Dai 3-ki Plus 1 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenchi-muyou-ryououki-dai-3-ki-plus-1-ova-sub-indo",
-      "ts": 1798481738556,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk1NWNjNzdmNDY5ZjI0ZDAzZWZjNDMud2VicA&s=JUeqIri8s7kPLdTzz1ByoZ42-Fejix4G",
       "tag": "Anime baru"
     }
   ],
