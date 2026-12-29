@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "22aac5d2d0",
+      "type": "komik",
+      "title": "Komik baru: This Dungeon Is Full of Mushrooms!",
+      "body": "This Dungeon Is Full of Mushrooms! Chapter ? sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/this-dungeon-is-full-of-mushrooms?src=komikstation",
+      "ts": 1798565739911,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/This-Dungeon-Is-Full-of-Mushrooms-212x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter ?"
+    },
+    {
       "id": "ad9ffc7831",
       "type": "komik",
       "title": "Komik baru: Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi n",
@@ -5041,16 +5052,6 @@
       "href": "/anime-indo/n/juan-siliang-feng-yan-dieqi-ona-sub-indo",
       "ts": 1798483842691,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83Nzc2NDE1NTFlYzNmNGRmZGU0YWEzMTEud2VicA&s=JlOEmkGh_8qFlB_wubGla3pDnEKCW1d1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f02cdbaad0",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798483840914,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
