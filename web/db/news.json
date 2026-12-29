@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9aa131cc2b",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798538737443,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6ae85776cc",
       "type": "anime",
       "title": "Anime baru: I My Me! Strawberry Eggs",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/rail-romanesque-sub-indo",
       "ts": 1798462238055,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWVhZDAzYjBhMDI0NDJiY2NhYzZjMjcuanBn&s=3T5TvF4XxncZenZRwsNrjJX7Nl2zAP4d",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fe372e4caa",
-      "type": "anime",
-      "title": "Anime baru: ReLIFE: Kanketsu-hen",
-      "body": "ReLIFE: Kanketsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/relife-kanketsu-hen-ova-sub-indo",
-      "ts": 1798461823496,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMGFlMTlmZDliZGI1ZTY5MzdlNWMwYzIud2VicA&s=DrQs7E58rW5lR3zDFz6Aw33nSHPvl13S",
       "tag": "Anime baru"
     }
   ],
