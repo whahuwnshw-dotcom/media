@@ -59,6 +59,7 @@
   "following": [
     "1795309692359"
   ],
+  "blocked": [],
   "checkins": {
     "2026-12-07": 1,
     "2026-12-08": 1,
@@ -70,5 +71,20 @@
   "dmRead": {
     "1795309692359": 1796026368325
   },
-  "watchSecs": 29534
+  "watchSecs": 29534,
+  "e2e": {
+    "kid": "DibA++y7HiVm",
+    "pub": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "O7691cIES4QFYmFKQZCUIzOx6wsmYxxV1D6JdIlUWgQ",
+      "y": "6JcmeWrzFFypQF6yvEBgGcuc1_AWrB1LUoYPoxp7eoA"
+    },
+    "box": {
+      "s": "KkBrEoJLsT0p2FAsBFIkgg==",
+      "iv": "Dp7IXM+C4PAxh75c",
+      "c": "zuO6dJQLBo9zkARdJ7gqoMhgDyjt0lc40wcwYi/8k7RWQP62G2s6SPVqPdvRVehtGJfyXwPPwurD6VedCbFDEJ9AjBRuxleRl6RGHje/ACScHi7nsApDoUnFcoLCRWx+lJ6f1YCac5rwkR7CWGUcGuDIbjq3UALAW/lLqLcY5XPajfj08CDOnbNrwWSXI2Og45rZK1RJ6ziH5J3QansAbcXPMQ250A3PavZvFfhLFweVYR8oUl4Okjh6CoVvbLH7KgLx4n4ZnaMdYVEpTJWYZtjxiiz4Bf4acw1wAhNqQ6GIExc="
+    },
+    "at": 1798527032313
+  }
 }
