@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ac428bff27",
+      "type": "film",
+      "title": "Film baru: Home School",
+      "body": "Home School Episode 6 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3776",
+      "ts": 1798542050141,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 6"
+    },
+    {
       "id": "feccc2d9a4",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5023,17 +5034,6 @@
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/10/images.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 9"
-    },
-    {
-      "id": "1a1c893a37",
-      "type": "drama",
-      "title": "Drama baru: Movie All of a Sudden (2026) BluRay",
-      "body": "Movie All of a Sudden (2026) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-all-of-a-sudden-2026-bluray",
-      "ts": 1798463741900,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798463497-4846-MV5BZGQ2NWE0MGYtNGMyOC00MjRmLTg2MDctMjY2OTlmNjI3OTI0XkEyXkFqcGc@._V1_QL75_UY562_CR90380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
