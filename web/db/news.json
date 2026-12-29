@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e6e51870b7",
+      "type": "anime",
+      "title": "Anime baru: Terror Man",
+      "body": "Terror Man sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/terror-man-ona-sub-indo",
+      "ts": 1798585535530,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWQ3NGJjODUwNjRjYmViYjQxNmE1ZTgud2VicA&s=7wcGu1cf2XmL7kCUBhQA4Y_COVrnTv7P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "888ccd8cc0",
       "type": "anime",
       "title": "Anime baru: Pokemon Sun & Moon",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/rocket-girls-sub-indo",
       "ts": 1798495249524,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MTYwYTM5ZTEyY2NkYTQ3ZTI4N2MxNzMud2VicA&s=BulpR0ri1YFl8ieqq9d46BwoTnSHs9kk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2c0907a92b",
-      "type": "anime",
-      "title": "Anime baru: Sekirei Special",
-      "body": "Sekirei Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sekirei-special-sub-indo",
-      "ts": 1798494937578,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZmIzMWE1NWM0Y2EwM2NmNjdkYjNlOGIud2VicA&s=ciR69MJItmKrm2yrYHgdqtrxPz9s8i9W",
       "tag": "Anime baru"
     }
   ],
