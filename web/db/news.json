@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a547221f8",
+      "type": "anime",
+      "title": "Anime baru: Nyanpire The Animation",
+      "body": "Nyanpire The Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nyanpire-the-animation-sub-indo",
+      "ts": 1798505440384,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2ViYWEwZTMzMGYyYmIyYjkxMWY5NDcud2VicA&s=HVglArhSwAkxyKI7pleR9vdFnqQ0DpHm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "06af4cfeba",
       "type": "anime",
       "title": "Anime baru: Teekyuu 7",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798437648578,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c710992d71",
-      "type": "anime",
-      "title": "Anime baru: Sword Art Online: Alicization - War of Underworld",
-      "body": "Sword Art Online: Alicization - War of Underworld sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sword-art-online-alicization-war-of-underworld-sub-indo",
-      "ts": 1798437646852,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MzkzZGY4MmE5ZjhlMzI5Njk2MTgyYTMuanBn&s=ZQOj6Xqacpc4JL9rm9uKw1RR1jLz4nuY",
       "tag": "Anime baru"
     }
   ],
