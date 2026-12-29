@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6ae85776cc",
+      "type": "anime",
+      "title": "Anime baru: I My Me! Strawberry Eggs",
+      "body": "I My Me! Strawberry Eggs sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/i-my-me-strawberry-eggs-sub-indo",
+      "ts": 1798538735665,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDdlNmM2MmE4MWM3MjE2NjRmMmZkYjEud2VicA&s=dWl5Sj4OiNRA05_nhSX5gfEREm405Q4p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3dcf785f5c",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/relife-kanketsu-hen-ova-sub-indo",
       "ts": 1798461823496,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMGFlMTlmZDliZGI1ZTY5MzdlNWMwYzIud2VicA&s=DrQs7E58rW5lR3zDFz6Aw33nSHPvl13S",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a99298d8a7",
-      "type": "anime",
-      "title": "Anime baru: Tsurune: Kazemai Koukou Kyuudoubu",
-      "body": "Tsurune: Kazemai Koukou Kyuudoubu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tsurune-kazemai-koukou-kyuudoubu-sub-indo",
-      "ts": 1798461640551,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDA4ZGVjNzU0ZDM0YjNiNmNhYWNmN2YuanBn&s=zbunLWweYUzoRhFzGpmSzNYMt8muLwqE",
       "tag": "Anime baru"
     }
   ],
