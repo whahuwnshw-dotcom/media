@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa3b5e3bfe",
+      "type": "anime",
+      "title": "Baru tayang: Wan Jie Du Zun",
+      "body": "Wan Jie Du Zun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6171",
+      "ts": 1798563651044,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "9dd680317a",
       "type": "anime",
       "title": "Baru tayang: Zhe Tian",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/tenchi-muyou-ryououki-dai-3-ki-plus-1-ova-sub-indo",
       "ts": 1798481738556,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk1NWNjNzdmNDY5ZjI0ZDAzZWZjNDMud2VicA&s=JUeqIri8s7kPLdTzz1ByoZ42-Fejix4G",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "88ef5b6d70",
-      "type": "anime",
-      "title": "Anime baru: Jiu Tian Xuan Di Jue 2",
-      "body": "Jiu Tian Xuan Di Jue 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/jiu-tian-xuan-di-jue-2-ona-sub-indo",
-      "ts": 1798481438923,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDRmNjM3MjBiYjM2YzI0MTFmNWZmMTUud2VicA&s=D57nq0oUdiD65aWsAHaB46LJcEbA4_Xx",
       "tag": "Anime baru"
     }
   ],
