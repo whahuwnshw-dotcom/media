@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6bada49f1c",
+      "type": "anime",
+      "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
+      "body": "Yi Nian Yong Heng: Wanjie Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6532",
+      "ts": 1798546244874,
+      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMyMjNmNWFiOTM1MzZkYmU0NTM0ZjU4NzZiOGQ3NDguanBn",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "018d639c9e",
       "type": "donghua",
       "title": "Donghua baru: Yi Nian Yong Heng Season 4 Episode 26 Subtitle Indonesia",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/idol-memories-sub-indo",
       "ts": 1798467940445,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDg5ZTc0MTdjNDE1NjQ2MmMyOTEzZTcud2VicA&s=MR8XZBIIIgnDyIINY2FqJ8eG8UfR1av4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4cdc9bc78e",
-      "type": "anime",
-      "title": "Anime baru: Mahou Tsukai Tai!",
-      "body": "Mahou Tsukai Tai! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-tsukai-tai-ova-sub-indo",
-      "ts": 1798467938750,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTJlYjVmM2Q4NGY2MzY5ODUyNzRlYjMud2VicA&s=DsoI8kCRLBcpK0I-Lf5BXO97dMPKAzuX",
       "tag": "Anime baru"
     }
   ],
