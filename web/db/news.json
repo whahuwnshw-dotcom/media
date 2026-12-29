@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "c72939eeaa",
+      "type": "anime",
+      "title": "Anime baru: Ro-Kyu-Bu!",
+      "body": "Ro-Kyu-Bu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ro-kyu-bu-sub-indo",
+      "ts": 1798533939799,
+      "tag": "Anime baru"
+    },
+    {
       "id": "b3acf7200c",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5029,16 +5038,6 @@
       "href": "/anime-indo/n/wu-shan-wu-xing-zhuo-yuan-shen-huo-ona-sub-indo",
       "ts": 1798459249063,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jN2U1YTQ5YzZkM2M3NjUwYWY2MjNlNTEud2VicA&s=ZPqUc0s2SrIW3ytpPjOHZQsm3sGkXrqy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ce47ef561",
-      "type": "anime",
-      "title": "Anime baru: Yu☆Gi☆Oh!: Sevens",
-      "body": "Yu☆Gi☆Oh!: Sevens sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yu-gi-oh-sevens-sub-indo",
-      "ts": 1798459247395,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNWI0YjE5MzM1N2IwNjNkNTY4NDE4MGIuanBn&s=WP6qEICZTiz-RGqs2gbmwnIckPxlw4e7",
       "tag": "Anime baru"
     }
   ],
