@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0f14f0c7a",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798568739326,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1e684ba747",
       "type": "anime",
       "title": "Anime baru: Xian Wang De Richang Shenghuo 2",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/terra-formars-sub-indo",
       "ts": 1798485945059,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOGNlNTMxM2EyMTcwMmM3ODA3OWExNjAucG5n&s=y1uQxuqayc9iqNViND4YrlKEN-9ocpFB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cffd8ff6b3",
-      "type": "anime",
-      "title": "Anime baru: To LOVE-Ru",
-      "body": "To LOVE-Ru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/to-love-ru-sub-indo",
-      "ts": 1798485942942,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMzFlMzUxYmViMWRiY2Y2YmFiYjQzZjgucG5n&s=Zw1EQ2HYWI8LIezLoxL8TEE_wdHr6C1C",
       "tag": "Anime baru"
     }
   ],
