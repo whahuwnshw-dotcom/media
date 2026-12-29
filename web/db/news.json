@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d8cee33c0d",
+      "type": "drama",
+      "title": "Drama baru: Perawat pendengar bisikan bayi",
+      "body": "Perawat pendengar bisikan bayi Episode 51 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7720291958689698823",
+      "ts": 1798509652213,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/a3c4ef1b29054cefb95bb4c170741879~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=35847ec6&x-expires=1798596000&x-signature=ENgfBhQI21HDXpo1%2Bs0CJ15xEb0%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 51"
+    },
+    {
       "id": "bedbe14890",
       "type": "anime",
       "title": "Anime baru: Sacred Seven",
@@ -5030,16 +5041,6 @@
       "href": "/anime-indo/n/rezero-kara-hajimeru-isekai-seikatsu-memory-snow-sub-indo",
       "ts": 1798440937202,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2ZhYzdlYWFkMWRhMTQwNDZjOWJjZTIuanBn&s=YBbFbyij7ER192F9sHGJQTTVuVCrj7ig",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "45b9b56d89",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798440342327,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
