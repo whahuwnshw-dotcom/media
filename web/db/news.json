@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ba8cd8ba70",
+      "type": "anime",
+      "title": "Anime baru: Wizardry",
+      "body": "Wizardry sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wizardry-ova-sub-indo",
+      "ts": 1798575940053,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2MwMzQ4NmU5YjFjYzhiMmRlZmQyMzgud2VicA&s=O77wzNPtA532gC3gF_FBes93gLXDuFrR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a11ff9b12a",
       "type": "anime",
       "title": "Anime baru: Wo De Shixiong Tai Qiang Le",
@@ -5042,16 +5052,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=f2b2b7b1&x-expires=1798574400&x-signature=M6fam0LexuVNlGARRbx6q26%2BUQk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "5d2a8c65d7",
-      "type": "anime",
-      "title": "Anime baru: Koi to Senkyo to Chocolate",
-      "body": "Koi to Senkyo to Chocolate sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koi-to-senkyo-to-chocolate-sub-indo",
-      "ts": 1798490142739,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYzZjODkxZTNhNGUxOTY3NmVlMzk5ODgucG5n&s=xx6qd2tjUM87GsWEfRmFP3tjlM26lbt6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
