@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd712a5c7e",
+      "type": "anime",
+      "title": "Anime baru: Yi Nian Yongheng 4",
+      "body": "Yi Nian Yongheng 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime/yi-nian-yongheng-4-shcmmk",
+      "ts": 1798560640420,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE5OTQwOS10Wm5WVEFROVA2ZlkucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0d7a1a29df",
       "type": "anime",
       "title": "Baru tayang: Wan Xiang Zhi Wang",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/san-ti-duanpian-ji-pingxing-zhi-jing-ona-sub-indo",
       "ts": 1798478444517,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk3YjQ3ZTMwNGEyMjg4Mzc0NzRkNzkud2VicA&s=_QrVyWeH-Fjn9TSuCZIen3POSngFILps",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c033413def",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798478442657,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
