@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b0fafdc22e",
+      "type": "anime",
+      "title": "Baru tayang: Tantei wa Mou, Shindeiru. Season 2",
+      "body": "Tantei wa Mou, Shindeiru. Season 2 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2438",
+      "ts": 1798563654956,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "295c88f4aa",
       "type": "anime",
       "title": "Baru tayang: Lian Qi Shi Wan Nian",
@@ -5037,16 +5048,6 @@
       "href": "/anime-indo/n/sankarea-ova-sub-indo",
       "ts": 1798482039515,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YTA5OWViZGJlNzhiZjFhZDBhY2I2Y2Eud2VicA&s=BPpEkybEIICj6UiYjkmuUEc4DMCiGA4x",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "19cce3593b",
-      "type": "anime",
-      "title": "Anime baru: Wei, Kanjian Erduo La!",
-      "body": "Wei, Kanjian Erduo La! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wei-kanjian-erduo-la-ona-sub-indo",
-      "ts": 1798481740510,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGFlNzkyNTA3YzlkNmIwMDIyNTEwZjAud2VicA&s=N3zkXaH28L_Rf2ljVgmuvtr4ul4GF2_8",
       "tag": "Anime baru"
     }
   ],
