@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6119f6de1d",
+      "type": "anime",
+      "title": "Anime baru: Douluo Dalu 2nd Season",
+      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
+      "ts": 1798549841105,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "356227d0d8",
       "type": "anime",
       "title": "Baru tayang: Mahou Shoujo Ikusei Keikaku: Restart",
@@ -5028,17 +5038,6 @@
       "href": "/anime/-9dt2zd",
       "ts": 1798471238858,
       "tag": "Anime baru"
-    },
-    {
-      "id": "1022e600b2",
-      "type": "donghua",
-      "title": "Donghua baru: Beyond Time's Gaze 2 (Guangyin Zhi Wai 2)",
-      "body": "Beyond Time's Gaze 2 (Guangyin Zhi Wai 2) Episode 28 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/2393",
-      "ts": 1798470941935,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1782047722891-b6ztd9wf.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 28"
     }
   ],
   "seen": {
