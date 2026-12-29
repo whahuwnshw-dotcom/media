@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d6a0872fbe",
+      "type": "anime",
+      "title": "Anime baru: Soukihei MD Geist",
+      "body": "Soukihei MD Geist sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soukihei-md-geist-ova-sub-indo",
+      "ts": 1798539040209,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kODQxZWE3ZTVlNDRjYzgzOGZiNGZjNjcud2VicA&s=JVtXKjnoF1IAMZLV5hyDiJ_0Qb6kdPd7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4b3847b150",
       "type": "anime",
       "title": "Anime baru: Miss Monochrome: The Animation 3",
@@ -5028,16 +5038,6 @@
       "href": "/anime/onegai-aipri-ppph3e",
       "ts": 1798462536106,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjUyMy0ySWFKQ2s0UjdpNjMuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "26b107bb11",
-      "type": "anime",
-      "title": "Anime baru: Bermuda Triangle: Colorful Pastrale",
-      "body": "Bermuda Triangle: Colorful Pastrale sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bermuda-triangle-colorful-pastrale-sub-indo",
-      "ts": 1798462241522,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNmI3YzMyZDk5Yzc5YTM4NDJjMWUxMzcuanBn&s=dJUnSNiLrVruPh4oce9Od2BnD0Iu61dw",
       "tag": "Anime baru"
     }
   ],
