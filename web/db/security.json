@@ -3,6 +3,31 @@
   "devices": [],
   "log": [
     {
+      "t": 1798506477358,
+      "ip": "98.86.241.33",
+      "dev": "",
+      "site": "(tanpa asal)",
+      "path": "/api/preferences",
+      "ua": "vercel-cron/1.0",
+      "blocked": true,
+      "why": "eksternal",
+      "det": {
+        "m": "GET",
+        "own": false,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "ua": "vercel-cron/1.0",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "98.86.241.33"
+      }
+    },
+    {
       "t": 1798506333863,
       "ip": "100.54.37.85",
       "dev": "",
@@ -9992,36 +10017,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "3.94.204.13"
-      }
-    },
-    {
-      "t": 1798462126284,
-      "ip": "160.22.187.102",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo2",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (rute)",
-        "sfs": "same-origin",
-        "sfm": "no-cors",
-        "sfd": "video",
-        "ref": "https://komik2-ten.vercel.app/donghua/x/3203/43024",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
-        "lang": "id",
-        "cty": "ID",
-        "city": "Cikarang",
-        "xff": "160.22.187.102"
       }
     }
   ],
