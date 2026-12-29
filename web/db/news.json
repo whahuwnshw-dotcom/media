@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5dbcbbbb76",
+      "type": "anime",
+      "title": "Anime baru: Asatte no Houkou",
+      "body": "Asatte no Houkou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/asatte-no-houkou-sub-indo",
+      "ts": 1798530638434,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTdmZTI4MzllN2ViYjE1ZWY4ODJmOTUud2VicA&s=To29q1iv5hb9R4E1UlMAvJ6hEBeY8ZKT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b6c9289ccb",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798456243603,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f491ebc988",
-      "type": "anime",
-      "title": "Anime baru: K-ON!: Live House!",
-      "body": "K-ON!: Live House! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/k-on-live-house-ova-sub-indo",
-      "ts": 1798456241919,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OTc3NzYyODQzNGYxNTVhZjZmM2YyMGQud2VicA&s=DfsY9JnWP9nVyWD31DJPxgMRp7sDopZ-",
       "tag": "Anime baru"
     }
   ],
