@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "155b0ec44e",
+      "type": "drama",
+      "title": "Drama baru: Purple Dahlia Episode 8",
+      "body": "Purple Dahlia Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.purple-dahlia",
+      "ts": 1798550441263,
+      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "c793fc8187",
       "type": "drama",
       "title": "Drama baru: True Love in Disguise Episode 18",
@@ -5029,16 +5040,6 @@
       "href": "/anime-indo/n/kyou-no-go-no-ni-2008-sub-indo",
       "ts": 1798472136095,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZDY4MDBiMzZkZGZlMzNhZDUyNDEzNzAud2VicA&s=sk6fAUfaLXpRKAXY_-k2QaJQsIKJJ_vx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5a7ae99132",
-      "type": "anime",
-      "title": "Anime baru: Nazo no Kanojo X: Nazo no Natsu Matsuri",
-      "body": "Nazo no Kanojo X: Nazo no Natsu Matsuri sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nazo-no-kanojo-x-nazo-no-natsu-matsuri-ova-sub-indo",
-      "ts": 1798471848468,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MTRhNGExM2Y4YjZmMGJmOWRiMDQ2NDIud2VicA&s=BnyNevEr2MeCiiqfQf_4N86xrrLmeWqQ",
       "tag": "Anime baru"
     }
   ],
