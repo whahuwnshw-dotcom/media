@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7612a914d",
+      "type": "anime",
+      "title": "Anime baru: Malice@doll",
+      "body": "Malice@doll sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/malice-doll-ova-sub-indo",
+      "ts": 1798509937448,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOWYwZDZjMzM0ODhiYWUzNjBjNWEyYzQud2VicA&s=nlEKcnpbbCSX4SqGgJNHf_5_FpE6dvYB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ebe2e526d",
       "type": "anime",
       "title": "Anime baru: Granblue Fantasy The Animation Season 2: Djeeta-hen",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/danjo-no-yuujou-wa-seiritsu-suru-sub-indo",
       "ts": 1798441245718,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjRiMDg4ZDM0OTI0NmYzNWE0ZmZlOGIuanBn&s=B-zFX4s9atew0AqmWsVUvxZam0HAQNsH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "581d366d55",
-      "type": "anime",
-      "title": "Anime baru: Initial D BATTLE STAGE 2",
-      "body": "Initial D BATTLE STAGE 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/initial-d-battle-stage-2-ova-sub-indo",
-      "ts": 1798440938921,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmU1MmM4ZTJjYjk3MzVjMDdlNjUwM2Iud2VicA&s=skDzeLWnXVZJTCi6zxq_PeYR0AkBcCPf",
       "tag": "Anime baru"
     }
   ],
