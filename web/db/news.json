@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "70b6befc36",
+      "type": "anime",
+      "title": "Anime baru: Modao Zushi 3",
+      "body": "Modao Zushi 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/modao-zushi-3-ona-sub-indo",
+      "ts": 1798520139033,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWIyYWU4MzhmYTVhMjA3Mjk4YjViNmUud2VicA&s=qZ0b41MPPmxBNwUGAIjmAkgKw1BBtaJy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ac1bc6031",
       "type": "anime",
       "title": "Anime baru: Ookamikakushi",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798449039579,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d369546b88",
-      "type": "anime",
-      "title": "Anime baru: Kakegurui Twin",
-      "body": "Kakegurui Twin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakegurui-twin-ona-sub-indo",
-      "ts": 1798449037639,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWE1NGUwY2Q1MjRlN2M0YmQ1YzhlMGIuanBn&s=kHgwjOoWYnybq2pF0p1IiV9uuQMIIDRo",
       "tag": "Anime baru"
     }
   ],
