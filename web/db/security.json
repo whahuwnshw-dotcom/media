@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798535436082,
+      "ip": "98.83.147.79",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfm": "cors",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "my8imsue.725…(58)",
+        "sesExp": 1798537235846,
+        "akey": "B9ndSR…(44)",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "98.83.147.79"
+      }
+    },
+    {
       "t": 1798535358723,
       "ip": "182.8.42.105",
       "dev": "f0db9c06311e5e2be7d068ab9b19a33c",
@@ -10061,35 +10094,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "23.20.117.200"
-      }
-    },
-    {
-      "t": 1798514824921,
-      "ip": "114.79.3.248",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/animeindo2",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (rute)",
-        "sfs": "same-origin",
-        "sfm": "no-cors",
-        "sfd": "empty",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36",
-        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
-        "cty": "ID",
-        "city": "Jakarta",
-        "xff": "114.79.3.248"
       }
     }
   ],
