@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "89d32cb937",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long 3",
+      "body": "Yuan Long 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-3-ona-sub-indo",
+      "ts": 1798572335922,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTcwMzI2ZDJjYmE2Nzc3MGZkNzVlYTAud2VicA&s=XHGKvTWE7IqhSNiWQ6qyH_j3LHL6g5yF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "895a1b143e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/tsukiuta-the-animation-2-sub-indo",
       "ts": 1798487740673,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTZkNmQ2YmRlMTZmNzcxZGY2NWViMjguanBn&s=bP3j59u3eLh6OIFLdsQeU97ssroILukj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "43dfe570ef",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798487738804,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
