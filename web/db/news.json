@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf4111d605",
+      "type": "anime",
+      "title": "Anime baru: Kenpuu Denki Berserk",
+      "body": "Kenpuu Denki Berserk sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kenpuu-denki-berserk-sub-indo",
+      "ts": 1798576838609,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGFjOWE5M2IxMDc5N2IwMGVhODQxYjEuanBn&s=5SDrql4trQ4b3YlPsuzkzqzfnDyH8LL_",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c05474924c",
       "type": "anime",
       "title": "Anime baru: Shinryaku! Ika Musume Season 1",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/the-god-of-high-school-sub-indo",
       "ts": 1798490739865,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWRhMDFjZWE0MTFmNTNkYjZjNjMyNjAud2VicA&s=k-Oa7Sk00HaQwuZt_Mx-SbcH5lz4bukj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b24f0560ce",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798490447901,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
