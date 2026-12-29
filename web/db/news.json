@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6aa61223e9",
+      "type": "anime",
+      "title": "Anime baru: Merc Storia",
+      "body": "Merc Storia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/merc-storia-sub-indo",
+      "ts": 1798539638542,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZGQxMmRkY2YyMWUxYzZjOGVkYzQ2N2UuanBn&s=1UxI_9zrkcdlgpUB6uinjDdNtG-w5k_r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aaae7f3c41",
       "type": "anime",
       "title": "Anime baru: Gundam: Iron-Blooded Orphans",
@@ -5028,16 +5038,6 @@
       "href": "/anime-indo/n/one-piece-episode-of-nami-koukaishi-no-namida-to-nakama-no-kizuna-special-sub-indo",
       "ts": 1798462850546,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzhjZTQ0ZmVmYWUwYWE3YzFiNzljOTQud2VicA&s=tLyp4d_O22mKwnpTvj-ssmLAm0JbwhTR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "305b727d02",
-      "type": "anime",
-      "title": "Anime baru: Kaiba",
-      "body": "Kaiba sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaiba-sub-indo",
-      "ts": 1798462848680,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMWJlNGFiNTI4NjBhNzRmMzM5NjYyMDIud2VicA&s=nyTn26s6wvJ2RRkSKEvi9iDwfWcgirDI",
       "tag": "Anime baru"
     }
   ],
