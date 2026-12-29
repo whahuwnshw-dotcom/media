@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3cb4f1fc41",
+      "type": "anime",
+      "title": "Anime baru: Violence Jack: Jigokugai",
+      "body": "Violence Jack: Jigokugai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/violence-jack-jigokugai-ova-sub-indo",
+      "ts": 1798553443227,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZTVmZDc5ZTU5N2E2NTYwNzYzNTU2ZjUud2VicA&s=By1UfiCVVC3QlLlkOftlGydHTzCY4QDD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65e7de212c",
       "type": "anime",
       "title": "Anime baru: Ququ Bucai, Zaixia Ye Guai",
@@ -5029,16 +5039,6 @@
       "href": "/anime-indo/n/toshokan-sensou-koi-no-shougai-special-sub-indo",
       "ts": 1798474241236,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjVlODFkNThhNjliZGE0OTYwZGQ0ZmIud2VicA&s=e6K3N2wv_so3jFylmTsiXMFJtYNZw9ex",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ff83a5a115",
-      "type": "anime",
-      "title": "Anime baru: Cardfight!! Vanguard Gaiden: If",
-      "body": "Cardfight!! Vanguard Gaiden: If sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardfight-vanguard-gaiden-if-sub-indo",
-      "ts": 1798474238770,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzZlMmJhMjMyZGE2YzVkOWY4MTkzNDIuanBn&s=__ErFcnuX_GlTkzw8F0LWfb6GRptYspe",
       "tag": "Anime baru"
     }
   ],
