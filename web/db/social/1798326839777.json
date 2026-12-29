@@ -33,5 +33,20 @@
   "dmRead": {
     "admin-master": 1798527097292
   },
-  "watchSecs": 351
+  "watchSecs": 351,
+  "e2e": {
+    "kid": "wvKq1fywm1QU",
+    "pub": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "cGwuQhk277TCYal0bNnkL_TC10vdTgebMQ4KkloF4Po",
+      "y": "EuYpUbmpFiUWhMF25-1P7zkEkTXtDkKEt4cHHhhi_z0"
+    },
+    "box": {
+      "s": "ysfq5pXimVX0kOnHIv+puw==",
+      "iv": "mGP28MyUJJPDFArD",
+      "c": "Y8DKlcT6kaq1e87ZFQBF+B8GsFHyyEnEJ2ira9yTOthrGyKwhCLSVkCZmPfr6+ktZslNeRG1gU60QoU0DhQFeFVQC72S4fM0CG6AUjep8GtaYYJ4D9+CbLJp6SwDXbdoq5bhQ3U96lE1X9F9wm4KVeyYE3Al9UT3rKGLrMWLjYlbvEGiVy8gKtFQ3i+it4sEjYq11FTs7/ZfDcg0nXDD5ZbJOfe3V0Q0+VPYSoP7LPM4Kj3O8/94Iz+zonObZH5QCFXdwvi+x2GmxNguN0Ql3/g5S2jaSbgvCTFeduf77WaUC1s="
+    },
+    "at": 1798527104191
+  }
 }
