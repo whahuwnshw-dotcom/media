@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "56793d68c1",
+      "type": "anime",
+      "title": "Anime baru: Star Dust",
+      "body": "Star Dust sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/star-dust-ova-sub-indo",
+      "ts": 1798541143996,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjZhNmZmOTE4YjU3M2IyZmVkOTFjNTAud2VicA&s=ZMUBmfiuM1gg9SmiI_OciCCzyxOVk21y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ab37a3533b",
       "type": "anime",
       "title": "Anime baru: Mayoiga",
@@ -5024,17 +5034,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 30"
-    },
-    {
-      "id": "09ab1c6822",
-      "type": "drama",
-      "title": "Drama baru: Running Man Episode 833",
-      "body": "Running Man Episode 833 Episode 833 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.running-man",
-      "ts": 1798463438683,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796654911-2037-MV5BN2VlOTY1NzYtM2NlZi00OWZiLWE4ZGItNTViZTVmZmRlOTI3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 833"
     }
   ],
   "seen": {
