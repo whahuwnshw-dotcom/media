@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e518d39d79",
+      "type": "anime",
+      "title": "Anime baru: FLCL Progressive",
+      "body": "FLCL Progressive sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/flcl-progressive-sub-indo",
+      "ts": 1798506045682,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWQ5NWNjMmY4YzE1MmVkYTZhZjYyZjIud2VicA&s=AH2yBwKxozJ9c7nPKmHswaQfpWv0Gr6b",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0fd1573610",
       "type": "anime",
       "title": "Anime baru: Macross 7 Plus",
@@ -5038,16 +5048,6 @@
       "href": "/anime-indo/n/lupin-iii-otakara-henkyaku-daisakusen-special-sub-indo",
       "ts": 1798438238898,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MmEzNjEyYjlkZWIzZjQ0YTA2ZjBhYTEud2VicA&s=82RA-NbYbA0fp9NUcEKWyAk6V8S3E88E",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d5a46d42cb",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798438237002,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
