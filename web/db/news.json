@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6028dbd424",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798506335567,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ab93bac561",
       "type": "anime",
       "title": "Anime baru: NARUTO: Takigakure no Shitou - Ore ga Eiyuu Dattebayo!",
@@ -5039,16 +5049,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798437997-4808-MV5BOWNiMjI1MzItMDkwNy00YzNjLWIwYjUtZTM5ZGIyYTVkZDhiXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "e6040910b7",
-      "type": "anime",
-      "title": "Anime baru: Kino no Tabi: the Beautiful World - Tou no Kuni: Free Lance",
-      "body": "Kino no Tabi: the Beautiful World - Tou no Kuni: Free Lance sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kino-no-tabi-the-beautiful-world-tou-no-kuni-free-lance-ova-sub-indo",
-      "ts": 1798438240585,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTBhY2NhNmE5YzIyZmI3Yjk1OTZhM2Uud2VicA&s=b1rWJan_lI_Z-WI9xLjDsZt3_FyGOfe8",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
