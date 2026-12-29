@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "daedc8db58",
+      "type": "anime",
+      "title": "Anime baru: Bokutachi wa Benkyou ga Dekinai OVA",
+      "body": "Bokutachi wa Benkyou ga Dekinai OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bokutachi-wa-benkyou-ga-dekinai-ova-sub-indo",
+      "ts": 1798509042794,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOWIxODM2MTYzMjVkMTA4MmVjZTBjYzguanBn&s=CNxlx-It3ChSuGUIh7X9YHtRYevCDYNJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c922422742",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5031,17 +5041,6 @@
       "ts": 1798439443035,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOGU1Mjg1Mjg3MzIxZTk4Njc0NzUwOTQud2VicA&s=-AE-FUeAvH-V7VpzBvLYKJ7ND-W8Vdqd",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5387fc6ae3",
-      "type": "drama",
-      "title": "Drama baru: Movie The Hunger Games: Sunrise on the Reaping (2026) WEBDL",
-      "body": "Movie The Hunger Games: Sunrise on the Reaping (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-hunger-games-sunrise-on-the-reaping-2026-webdl",
-      "ts": 1798439137004,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438771-5300-MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
