@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d0b92af68",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798551044864,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d9eb1cd355",
       "type": "anime",
       "title": "Anime baru: Shin Majin Den Battle Royal High School",
@@ -5032,17 +5042,6 @@
       "ts": 1798473337595,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGRhYjdmM2I3N2NhNTFlMzBkN2YzMzgud2VicA&s=lyo1QWh12eyoSYYef_MOnsshb_jDycQg",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b285811d38",
-      "type": "drama",
-      "title": "Drama baru: Extraordinary Attorney Minami Episode 11 END",
-      "body": "Extraordinary Attorney Minami Episode 11 END Episode 11 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.extraordinary-attorney-minami",
-      "ts": 1798473038438,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1792427244-5648-ONgm0y_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
