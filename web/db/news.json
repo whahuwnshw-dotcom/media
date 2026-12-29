@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0164ad1623",
+      "type": "anime",
+      "title": "Anime baru: Ozanari Dungeon: Kaze no Tou",
+      "body": "Ozanari Dungeon: Kaze no Tou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ozanari-dungeon-kaze-no-tou-ova-sub-indo",
+      "ts": 1798529137236,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDU1NTMyOGVjMzExOWZmYTRkMzI4YmUud2VicA&s=ImkSR-rUUVPf0Z5N45N-9ZihidGlPf_z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a7d0bc4727",
       "type": "anime",
       "title": "Anime baru: Yami Shibai 3",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/violet-evergarden-movie-sub-indo",
       "ts": 1798455647606,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzkwOTlmOTc2MTgwM2NjY2E2MjFiNTUuanBn&s=Y69hQnsXunZEtF7TZNPcN_ca-zBbWD3W",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bbfb7264bf",
-      "type": "anime",
-      "title": "Anime baru: Gintama: The Final",
-      "body": "Gintama: The Final sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gintama-the-final-movie-sub-indo",
-      "ts": 1798455335598,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTQyZjNjZWExOTU2OTRmNjQwM2UxNzkuanBn&s=_SoKqcpst--c1qroN7rop5nOYD4CIMTi",
       "tag": "Anime baru"
     }
   ],
