@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a90135d947",
+      "type": "drama",
+      "title": "Drama baru: Berpindah antar dunia, selamatkan kelaparan dengan masak",
+      "body": "Berpindah antar dunia, selamatkan kelaparan dengan masak Episode 97 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7723142142877307925",
+      "ts": 1798627538206,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/ce59013d3423461e818b7a76f2cc43fd~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=1de34e7e&x-expires=1798711200&x-signature=ExtqT%2FmhNIphlmt3grBnfVT6LpU%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 97"
+    },
+    {
       "id": "1184eb4cb3",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5055,16 +5066,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798526440196,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "94e8c83c25",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798526438314,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
