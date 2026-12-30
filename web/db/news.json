@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bc5af4fb3d",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798616440260,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "999a9d5972",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/nurse-witch-komugi-chan-magikarte-z-ova-sub-indo",
       "ts": 1798515942111,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjM1YjZkOTA0N2Y0M2Y4ZGQ2ZDJmYjkud2VicA&s=icdSsd1kyl90jJqBdo7ExUrV0T8sdIiR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7b6aefabf3",
-      "type": "anime",
-      "title": "Anime baru: Okusama ga Seitokaichou! OVA",
-      "body": "Okusama ga Seitokaichou! OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/okusama-ga-seitokaichou-ova-sub-indo",
-      "ts": 1798515940359,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2VhNGVhZjAwOGQ5ZTI4NWM4YzkzNDkud2VicA&s=uDCDySs1Y2PNETVX_DLkGX02EOcbEQQA",
       "tag": "Anime baru"
     }
   ],
