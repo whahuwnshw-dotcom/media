@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3af9979dbd",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798617648630,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38b4154c12",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/the-great-ruler-ona-sub-indo",
       "ts": 1798516536491,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTkyYzM2ZmMwNjYzNzQ0ODMzZmIzMDcuanBn&s=lbJJQPh1cuzgIbfZkWPixfK2t0wG_Z7B",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f14282fd67",
-      "type": "anime",
-      "title": "Anime baru: Overlord: Ple Ple Pleiades - Clementine Toubou-hen",
-      "body": "Overlord: Ple Ple Pleiades - Clementine Toubou-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/overlord-ple-ple-pleiades-clementine-toubou-hen-ona-sub-indo",
-      "ts": 1798516238931,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjM2NmRkZTJmNjQ4NWMwNDVjYmNmMWMud2VicA&s=S2yOAmdf12UFSdTx29mgrmf_Dar_socI",
       "tag": "Anime baru"
     }
   ],
