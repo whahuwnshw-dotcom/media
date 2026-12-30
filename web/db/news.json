@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "499e4a5cab",
+      "type": "anime",
+      "title": "Anime baru: 3D Kanojo Real Girl Live Action",
+      "body": "3D Kanojo Real Girl Live Action sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/3d-kanojo-real-girl-live-action-sub-indo",
+      "ts": 1798642536021,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzdmZmQzNTcyYjdmZmQ2YmE5NTI0YzUuanBn&s=o03g-w6eaeqAJ5j_LhJowToQM60oN0TA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a219c6eb8",
       "type": "film",
       "title": "Film baru: Sewu Dino",
@@ -5065,16 +5075,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798533325-3658-MV5BYjA2NGZiN2QtMDcyMi00MmE3LTlmYzEtODc3OTA1Yjc3OWE2XkEyXkFqcGc@._V1_QL75_UY562_CR340380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "3e213ec470",
-      "type": "anime",
-      "title": "Anime baru: Rokuhoudou Yotsuiro Biyori",
-      "body": "Rokuhoudou Yotsuiro Biyori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rokuhoudou-yotsuiro-biyori-sub-indo",
-      "ts": 1798533335864,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTYxZjZmNjkwYjczNzcyOTk0Y2FlYTcuanBn&s=fuJvZ0ggiVB2MGt4lJ65dcmHaieCFjvp",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
