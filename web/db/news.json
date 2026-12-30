@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d4e8b6020f",
+      "type": "komik",
+      "title": "Komik baru: The Young Werther’s Fraudulent Marriage",
+      "body": "The Young Werther’s Fraudulent Marriage Chapter 12 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-young-werthers-fraudulent-marriage?src=komikstation",
+      "ts": 1798619447722,
+      "thumb": "https://komikstation.org/wp-content/uploads/2018/04/The-Young-Werthers-Fraudulent-Marriage-210x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 12"
+    },
+    {
       "id": "f384743f0c",
       "type": "komik",
       "title": "Komik baru: The Youngest Daughter of the Snake Family",
@@ -5057,16 +5068,6 @@
       "href": "/anime-indo/n/modao-zushi-3-ona-sub-indo",
       "ts": 1798520139033,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MWIyYWU4MzhmYTVhMjA3Mjk4YjViNmUud2VicA&s=qZ0b41MPPmxBNwUGAIjmAkgKw1BBtaJy",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5ac1bc6031",
-      "type": "anime",
-      "title": "Anime baru: Ookamikakushi",
-      "body": "Ookamikakushi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ookamikakushi-sub-indo",
-      "ts": 1798520137223,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjMyNmM1ZGZhNGNmOTI1MzM1MDUyNDYuanBn&s=_UC0sZchs5G6A3da8NEeVQ7o2dQ-aarG",
       "tag": "Anime baru"
     }
   ],
