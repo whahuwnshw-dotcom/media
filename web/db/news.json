@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4c90510565",
+      "type": "komik",
+      "title": "Komik baru: Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
+      "body": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru Chapter 190 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/tsuihou-sareta-tenshou-juu-kishi-wa-game-chishiki-de-musou-suru?src=komikstation",
+      "ts": 1798619443995,
+      "thumb": "https://komikstation.org/wp-content/uploads/2022/02/Tsuihou-Sareta-Tensei-Juukishi-wa-Game-Sashiki-de-Musou-Suru-Vol-19-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 190"
+    },
+    {
       "id": "0633c875ae",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5055,16 +5066,6 @@
       "href": "/anime-indo/n/pastel-life-sub-indo",
       "ts": 1798520135262,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNGI2OGQ1YmNlYzU1N2U1Y2FiNTdiYWUud2VicA&s=w2oQ5rvRrKqSJ_sNi0QXRi7up8PW3UgR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "44e003c718",
-      "type": "anime",
-      "title": "Anime baru: Owarimonogatari Season 2",
-      "body": "Owarimonogatari Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/owarimonogatari-season-2-sub-indo",
-      "ts": 1798519540675,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWQ0ZTQ1ZTZmYzJhYWMxYTNiNmNhYTIuanBn&s=QHw1p9TdrptH0fi8p3qYHYNXw3DSzZf6",
       "tag": "Anime baru"
     }
   ],
