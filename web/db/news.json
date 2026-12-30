@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "652b2c45fa",
+      "type": "anime",
+      "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
+      "body": "Yi Nian Yongheng: Chuancheng Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
+      "ts": 1798656039383,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1074c30d4b",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5073,17 +5083,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
       "tag": "Film baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "70c49d20cc",
-      "type": "komik",
-      "title": "Komik baru: Watashi, Kumo na Monster wo Tame Shitanode, Spider Silk de Saiho wo Ganbarimasu!",
-      "body": "Watashi, Kumo na Monster wo Tame Shitanode, Spider Silk de Saiho wo Ganbarimasu! Chapter 14 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/watashi-kumo-na-monster-wo-tame-shitanode-spider-silk-de-saiho-wo-ganbarimasu?src=komikstation",
-      "ts": 1798542642371,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Watashi-Kumo-na-Monster-wo-Tame-Shitanode-Spider-Silk-de-Saiho-wo-Ganbarimasu-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 14"
     }
   ],
   "seen": {
