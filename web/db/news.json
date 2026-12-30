@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6fec377b63",
+      "type": "anime",
+      "title": "Anime baru: Mahoutsukai no Yome",
+      "body": "Mahoutsukai no Yome sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
+      "ts": 1798599648954,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=KjgMg1rFQL7OwF0_4CWoqxt__FDmBdvp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d84a93f1c4",
       "type": "donghua",
       "title": "Donghua baru: The Guardian of Daxia Episode 29 Subtitle Indonesia",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/kaze-tachinu-movie-sub-indo",
       "ts": 1798505141125,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTc1NDJlMjUzY2IyYzU2NjQ4YmEwZjkuanBn&s=6LJiLm24f3hN_FPdVTkFzBC6GJPwM_S6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1fec688f80",
-      "type": "anime",
-      "title": "Anime baru: Sumomomo Momomo: Chijou Saikyou no Yome Specials",
-      "body": "Sumomomo Momomo: Chijou Saikyou no Yome Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sumomomo-momomo-chijou-saikyou-no-yome-specials-special-sub-indo",
-      "ts": 1798504837804,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWRhYWU4MjIwN2Q1MTE3YmIzNTc4Y2Yud2VicA&s=V4yeaIWt4RSAbqv7uvXAstbugfw03Viz",
       "tag": "Anime baru"
     }
   ],
