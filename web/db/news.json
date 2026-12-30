@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8c66cdd0e6",
+      "type": "film",
+      "title": "Film baru: The Wandering Earth",
+      "body": "The Wandering Earth Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3784",
+      "ts": 1798604444333,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798603836985-7oulrfrl.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "d90b27eb7b",
       "type": "film",
       "title": "Film baru: The Wandering Earth 2",
@@ -5047,16 +5058,6 @@
       "href": "/anime-indo/n/fate-stay-night-movie-heaven-s-feel-i-presage-flower-sub-indo",
       "ts": 1798509044873,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWNhZWFiMGU0NGJmOTNhZGY2NGNkYWUuanBn&s=D3BL1Bs9TzyVDvr7lEthYe5yYbyaHPvT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "daedc8db58",
-      "type": "anime",
-      "title": "Anime baru: Bokutachi wa Benkyou ga Dekinai OVA",
-      "body": "Bokutachi wa Benkyou ga Dekinai OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bokutachi-wa-benkyou-ga-dekinai-ova-sub-indo",
-      "ts": 1798509042794,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOWIxODM2MTYzMjVkMTA4MmVjZTBjYzguanBn&s=CNxlx-It3ChSuGUIh7X9YHtRYevCDYNJ",
       "tag": "Anime baru"
     }
   ],
