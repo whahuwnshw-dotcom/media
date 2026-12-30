@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1e46c2d521",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798611040279,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "22e541cc19",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/yowamushi-pedal-glory-line-sub-indo",
       "ts": 1798512337972,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDQ5ZTc3MmQwMTFiODM3YTE4Mzk1NmEuanBn&s=eubvIjSraUbhKMxXN-RG-0zzo4PN-vcM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "884ad66e02",
-      "type": "anime",
-      "title": "Anime baru: Sonic the Hedgehog",
-      "body": "Sonic the Hedgehog sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sonic-the-hedgehog-ova-sub-indo",
-      "ts": 1798512044302,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTVmYTI2YWMzNTQ3YTk5NGFhOTg4NTQud2VicA&s=qSv14c1Mguq0EzBe9X2aL9m4vNW99gqu",
       "tag": "Anime baru"
     }
   ],
