@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4faab6856c",
+      "type": "anime",
+      "title": "Anime baru: Dushi Gu Xian Yi",
+      "body": "Dushi Gu Xian Yi sudah tersedia, tonton sekarang!",
+      "href": "/anime/dushi-gu-xian-yi-6wkdcd",
+      "ts": 1798594542776,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NTcyNS13UldpaUVNU2U4MUUuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3a5207f70d",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5040,16 +5050,6 @@
       "body": "Quanzhi Fashi 3nd Season sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/quanzhi-fashi-season-3-anime-sub-indo",
       "ts": 1798501588109,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NzU5YTYwOGRkNThkNDc5OTg5Y2NiODcuanBn&s=lZs-5fPwh-EtyaUHBQcW1DFco6k2zoyo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "63ffee2cd9",
-      "type": "anime",
-      "title": "Anime baru: Quanzhi Fashi 3nd Season",
-      "body": "Quanzhi Fashi 3nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/quanzhi-fashi-season-3-anime-sub-indo",
-      "ts": 1798501539833,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NzU5YTYwOGRkNThkNDc5OTg5Y2NiODcuanBn&s=lZs-5fPwh-EtyaUHBQcW1DFco6k2zoyo",
       "tag": "Anime baru"
     }
