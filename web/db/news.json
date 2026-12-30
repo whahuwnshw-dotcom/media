@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a9c0eeeafe",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798621246608,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5139443935",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5058,17 +5068,6 @@
       "ts": 1798521637464,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTBkZDEwMmFmMDc5MmUyZDU0YTQ5MTIud2VicA&s=p00lI8QiSyayenP_fXb0ymOSs3CajGtD",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7f26d990b2",
-      "type": "drama",
-      "title": "Drama baru: Diklaim tunangan mafia kakak perempuannya",
-      "body": "Diklaim tunangan mafia kakak perempuannya Episode 59 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7719319479338996744",
-      "ts": 1798521039042,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/85bab1fad5f74880a13cca1f4f4b21a4~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=87c139a2&x-expires=1798606800&x-signature=q5NK%2BKzkEsuh%2FSLDjJhjemxN%2Fk4%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 59"
     }
   ],
   "seen": {
