@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f4f88319d0",
+      "type": "anime",
+      "title": "Anime baru: Ya She",
+      "body": "Ya She sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ya-she-ona-sub-indo",
+      "ts": 1798627240395,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dd5f32a52e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5054,16 +5064,6 @@
       "body": "Itazura na Kiss sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/itazura-na-kiss-sub-indo",
       "ts": 1798524639143,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YWM5ZmE5M2VkNmQ4ZTA3M2JiNjRmMzYuanBn&s=9WIYusVTv2kadAvggWf97y0Z6euDstGz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5208d7f440",
-      "type": "anime",
-      "title": "Anime baru: Itazura na Kiss",
-      "body": "Itazura na Kiss sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/itazura-na-kiss-sub-indo",
-      "ts": 1798524344793,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YWM5ZmE5M2VkNmQ4ZTA3M2JiNjRmMzYuanBn&s=9WIYusVTv2kadAvggWf97y0Z6euDstGz",
       "tag": "Anime baru"
     }
