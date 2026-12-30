@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8078ed265a",
+      "type": "anime",
+      "title": "Anime baru: Yi Kong Zhan Ge",
+      "body": "Yi Kong Zhan Ge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-kong-zhan-ge-ona-sub-indo",
+      "ts": 1798636538894,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjgwZDVkMmY1ZGZlYjBiYjAwZmYwY2Iud2VicA&s=ueCp_G1Z9Y7Se48PfIk15STshgtQNeXe",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e7e326ed47",
       "type": "drama",
       "title": "Drama baru: Beast Games Season 3 Episode 7",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/bungou-stray-dogs-hitori-ayumu-ova-anime-sub-indo",
       "ts": 1798530039623,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmJkZWM4OGI3ZjFkODIwOGRiM2E1N2UuanBn&s=81N8piCjNfAN9imq6GRlx37BlT749hsz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3c3ac24a9e",
-      "type": "anime",
-      "title": "Anime baru: Cardfight!! Vanguard (2018)",
-      "body": "Cardfight!! Vanguard (2018) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardfight-vanguard-2018-sub-indo",
-      "ts": 1798530037655,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZmZhZDJmOTg4NjhiYjY2NzQ5MGJjNDcuanBn&s=GFerS6JnbrmKcI_FMbAABc--X3_HgMln",
       "tag": "Anime baru"
     }
   ],
