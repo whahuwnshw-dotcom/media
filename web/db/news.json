@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7a753d1497",
+      "type": "film",
+      "title": "Film baru: Keramat",
+      "body": "Keramat Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3799",
+      "ts": 1798642240758,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798642146951-saojup3x.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "c049856aa6",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5062,16 +5073,6 @@
       "href": "/anime-indo/n/okama-hakusho-ova-sub-indo",
       "ts": 1798533047223,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTY3ZDIxMTYxMDRjOTY2NDVjY2JlOTIud2VicA&s=29a5dLNti6PKZm9FxADZuWiYzopdp1HZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9ecb76c490",
-      "type": "anime",
-      "title": "Anime baru: Rokuhoudou Yotsuiro Biyori",
-      "body": "Rokuhoudou Yotsuiro Biyori sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rokuhoudou-yotsuiro-biyori-sub-indo",
-      "ts": 1798533045450,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTYxZjZmNjkwYjczNzcyOTk0Y2FlYTcuanBn&s=fuJvZ0ggiVB2MGt4lJ65dcmHaieCFjvp",
       "tag": "Anime baru"
     }
   ],
