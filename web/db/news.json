@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "22e541cc19",
+      "type": "anime",
+      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
+      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
+      "ts": 1798611038264,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf77438dba",
       "type": "anime",
       "title": "Anime baru: Chuunibyou demo Koi ga Shitai! Ren Specials",
@@ -5051,17 +5061,6 @@
       "ts": 1798512044302,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMTVmYTI2YWMzNTQ3YTk5NGFhOTg4NTQud2VicA&s=qSv14c1Mguq0EzBe9X2aL9m4vNW99gqu",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7c13f3d08f",
-      "type": "donghua",
-      "title": "Donghua baru: Lord of the Ancient God Grave Episode 513 Subtitle Indonesia",
-      "body": "Lord of the Ancient God Grave Episode 513 Subtitle Indonesia Episode 513 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/lord-of-the-ancient-god-grave-episode-513-subtitle-indonesia",
-      "ts": 1798512042542,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
-      "tag": "Donghua",
-      "ep": "Episode 513"
     }
   ],
   "seen": {
