@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9192e36189",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wu Shen",
+      "body": "Xiuluo Wu Shen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wu-shen-ona-sub-indo",
+      "ts": 1798626042628,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY0ZWEwYjY5YTAxOTZhZTBjODYxZDUud2VicA&s=loJ0E4nzaAKUs3Y0VAAUCfWuBU24RTVO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9c66c4de02",
       "type": "anime",
       "title": "Anime baru: Ya She",
@@ -5056,17 +5066,6 @@
       "ts": 1798524341267,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNjExYjY1MmEwOWExMjY2ZTM2NDIzN2EuanBn&s=H8GNnBFgYqqJsEnLvK5ctw4BS-6L9Ord",
       "tag": "Anime baru"
-    },
-    {
-      "id": "65a6e0eb6b",
-      "type": "komik",
-      "title": "Komik baru: World Extinction War",
-      "body": "World Extinction War Chapter 24 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/world-extinction-war?src=komikstation",
-      "ts": 1798524339529,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/World-Extinction-War-207x300.jpg.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 24"
     }
   ],
   "seen": {
