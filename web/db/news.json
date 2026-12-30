@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8a634afd1a",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798602937466,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "07be362d58",
       "type": "anime",
       "title": "Anime baru: Xing Wu Shen Jue",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/naruto-narutimate-hero-3-tsui-ni-gekitotsu-jounin-vs-genin-musabetsu-dairansen-taikai-kaisai-ova-sub-indo",
       "ts": 1798506339078,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84N2NjZGMxNzNmZjViOTUyMjY5YTFkMmEud2VicA&s=AykY69l0k2e6gVheWcqPCssTkpLzlvQR",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f1471286c2",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798506337310,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
