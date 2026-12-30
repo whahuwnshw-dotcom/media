@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0471fb8cdd",
+      "type": "anime",
+      "title": "Anime baru: Aikatsu!: Nerawareta Mahou no Aikatsu! Card",
+      "body": "Aikatsu!: Nerawareta Mahou no Aikatsu! Card sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aikatsu-nerawareta-sub-indo",
+      "ts": 1798667137357,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTFjOTY5MWZlMDFmN2U2ZjZhMDllNmIuanBn&s=hLtasRcZY4AWBT7vr5nuOEU0OKJ3WFaL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f22b16e291",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5068,16 +5078,6 @@
       "ts": 1798546246658,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "6bada49f1c",
-      "type": "anime",
-      "title": "Baru tayang: Yi Nian Yong Heng: Wanjie Ji",
-      "body": "Yi Nian Yong Heng: Wanjie Ji sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6532",
-      "ts": 1798546244874,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYjMyMjNmNWFiOTM1MzZkYmU0NTM0ZjU4NzZiOGQ3NDguanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
