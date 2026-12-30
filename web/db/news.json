@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f384743f0c",
+      "type": "komik",
+      "title": "Komik baru: The Youngest Daughter of the Snake Family",
+      "body": "The Youngest Daughter of the Snake Family Chapter 27 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-youngest-daughter-of-the-snake-family?src=komikstation",
+      "ts": 1798619445839,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/The-Youngest-Daughter-of-the-Snake-Family-222x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 27"
+    },
+    {
       "id": "4c90510565",
       "type": "komik",
       "title": "Komik baru: Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
@@ -5056,16 +5067,6 @@
       "href": "/anime-indo/n/ookamikakushi-sub-indo",
       "ts": 1798520137223,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjMyNmM1ZGZhNGNmOTI1MzM1MDUyNDYuanBn&s=_UC0sZchs5G6A3da8NEeVQ7o2dQ-aarG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a676dea2e4",
-      "type": "anime",
-      "title": "Anime baru: Pastel Life",
-      "body": "Pastel Life sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pastel-life-sub-indo",
-      "ts": 1798520135262,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNGI2OGQ1YmNlYzU1N2U1Y2FiNTdiYWUud2VicA&s=w2oQ5rvRrKqSJ_sNi0QXRi7up8PW3UgR",
       "tag": "Anime baru"
     }
   ],
