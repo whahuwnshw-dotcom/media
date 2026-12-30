@@ -1,6 +1,11 @@
 {
-  "balance": 11000,
+  "balance": 10500,
   "log": [
+    {
+      "at": 1798661374086,
+      "delta": -500,
+      "why": "Beli Hujan Meteor"
+    },
     {
       "at": 1798661264957,
       "delta": -4000,
@@ -59,6 +64,7 @@
     "bd-emas",
     "an-sakura",
     "bd-neon",
-    "sb-galaksi"
+    "sb-galaksi",
+    "an-meteor"
   ]
 }
