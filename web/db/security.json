@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798594835467,
+      "ip": "35.171.183.96",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/donghua2",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfm": "cors",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "my9hzxo4.a9e…(58)",
+        "sesExp": 1798596635188,
+        "akey": "B9ndSR…(44)",
+        "ua": "subs-check",
+        "lang": "*",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "35.171.183.96"
+      }
+    },
+    {
       "t": 1798594835396,
       "ip": "35.171.183.96",
       "dev": "",
@@ -9920,36 +9953,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "34.239.134.101"
-      }
-    },
-    {
-      "t": 1798535436949,
-      "ip": "182.8.42.105",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "/api/animeindo2",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (rute)",
-        "sfs": "same-origin",
-        "sfm": "no-cors",
-        "sfd": "video",
-        "ref": "https://komik2-ten.vercel.app/film/x/3691/43553",
-        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
-        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
-        "cty": "ID",
-        "city": "Bekasi",
-        "xff": "182.8.42.105"
       }
     }
   ],
