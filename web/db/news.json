@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1cf2f81607",
+      "type": "anime",
+      "title": "Anime baru: SHUFFLE!",
+      "body": "SHUFFLE! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shuffle-sub-indo",
+      "ts": 1798611935598,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjQ4YjIzMDU5MzlkYzU2MDhjZjZiOWEuanBn&s=1oQIebUs5n_aRbweaHWtUbrc9atqMxl0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1e46c2d521",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798512339992,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "746d84cfda",
-      "type": "anime",
-      "title": "Anime baru: Yowamushi Pedal: Glory Line",
-      "body": "Yowamushi Pedal: Glory Line sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yowamushi-pedal-glory-line-sub-indo",
-      "ts": 1798512337972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZDQ5ZTc3MmQwMTFiODM3YTE4Mzk1NmEuanBn&s=eubvIjSraUbhKMxXN-RG-0zzo4PN-vcM",
       "tag": "Anime baru"
     }
   ],
