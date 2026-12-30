@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a129f033a",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798628451483,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65b16fe1e3",
       "type": "anime",
       "title": "Anime baru: Ya She",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/n/cinderella-girls-gekijou-climax-season-sub-indo",
       "ts": 1798526650255,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzFmNjNkZGQ5MmMwMTgwNzEyNGQ3OGIuanBn&s=-pDda_3V4EyVKOS460whyqSVCOEPC067",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1c4ac807c8",
-      "type": "anime",
-      "title": "Anime baru: ef: a tale of melodies.",
-      "body": "ef: a tale of melodies. sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ef-a-tale-of-melodies-sub-indo",
-      "ts": 1798526647137,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDA5MmZlY2E5NmJjMGJjNjdkYzcxZGMud2VicA&s=7BD0FjkPKVbmK03XS69Iu5GBpO5zKuXa",
       "tag": "Anime baru"
     }
   ],
