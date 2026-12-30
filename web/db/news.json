@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "54eceb87db",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798647638447,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "04f637e510",
       "type": "anime",
       "title": "Anime baru: The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan B",
@@ -5070,17 +5080,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/5b94972d900e42948240521ff9114067~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=5e4171b1&x-expires=1798621200&x-signature=GuZ0qbVYPdlPUiO94LIg4ELbJa4%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
       "tag": "Drama · Server 2",
       "ep": "Episode 66"
-    },
-    {
-      "id": "b70523fd88",
-      "type": "drama",
-      "title": "Drama baru: Jalan jujur yang terbukti",
-      "body": "Jalan jujur yang terbukti Episode 159 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7723136792518185991",
-      "ts": 1798536347804,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/bf2a76b6f8ba4a569692fd785461eaa7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=d22c9d9d&x-expires=1798621200&x-signature=0xScknLu5ktcBokXmVuIMwykETs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 159"
     }
   ],
   "seen": {
