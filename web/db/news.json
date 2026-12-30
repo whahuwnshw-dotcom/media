@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "435b161794",
+      "type": "anime",
+      "title": "Baru tayang: DARK MACHINE THE ANIMATION",
+      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2788",
+      "ts": 1798635649313,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 11"
+    },
+    {
       "id": "145d8791c6",
       "type": "anime",
       "title": "Baru tayang: Sasaki to Pii-chan Season 2",
@@ -5062,16 +5073,6 @@
       "body": "Butlers Chitose Momotose Monogatari sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/butlers-chitose-momotose-monogatari-sub-indo",
       "ts": 1798529738888,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b88bbb0f3a",
-      "type": "anime",
-      "title": "Anime baru: Shoujo-tachi wa Kouya wo Mezasu: Iubeki Monokashira",
-      "body": "Shoujo-tachi wa Kouya wo Mezasu: Iubeki Monokashira sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shoujo-tachi-wa-kouya-wo-mezasu-iubeki-monokashira-ova-sub-indo",
-      "ts": 1798529399425,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTJiMjNhOTkyNWFhNjg2NDZjNGM3ZTMud2VicA&s=00IE1X-Eup7LTo_ApS33XT3Sdry1H27X",
       "tag": "Anime baru"
     }
   ],
