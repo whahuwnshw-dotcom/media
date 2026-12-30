@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cec496c987",
+      "type": "anime",
+      "title": "Anime baru: Xing Wu Shen Jue",
+      "body": "Xing Wu Shen Jue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
+      "ts": 1798593041143,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a161c6966b",
       "type": "anime",
       "title": "Anime baru: Chitose-chan",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798500937485,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6434d74ba1",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798500935788,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
