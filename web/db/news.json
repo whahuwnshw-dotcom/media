@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5316343d9f",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 13 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1798670738185,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 13"
+    },
+    {
       "id": "e5c7ec4585",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5068,16 +5079,6 @@
       "ts": 1798549251205,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0ba9743c67",
-      "type": "anime",
-      "title": "Baru tayang: Tunshi Xingkong 4th Season",
-      "body": "Tunshi Xingkong 4th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5897",
-      "ts": 1798549247414,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvM2Q1MGUxODcyZTIyZTkyZTc4NThjZWQzYjRjMmExYTAuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
