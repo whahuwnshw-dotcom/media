@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "735a7f40a5",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798625135518,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ef64a0711a",
       "type": "drama",
       "title": "Drama baru: Stick Season 2 Episode 10 END",
@@ -5058,17 +5068,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 13"
-    },
-    {
-      "id": "3fb582b14f",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 11 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798524336112,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png.webp",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 11"
     }
   ],
   "seen": {
