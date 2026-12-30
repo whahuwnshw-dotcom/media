@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "43aeb38f86",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wu Shen",
+      "body": "Xiuluo Wu Shen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wu-shen-ona-sub-indo",
+      "ts": 1798624535519,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY0ZWEwYjY5YTAxOTZhZTBjODYxZDUud2VicA&s=loJ0E4nzaAKUs3Y0VAAUCfWuBU24RTVO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "680324b2a4",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/n/itsuka-tenma-no-kuro-usagi-sub-indo",
       "ts": 1798523738956,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YmE0ZTcwZTY0NWQyNzMyOWU3YjEwZmYud2VicA&s=ymIlR8vAewmv0HAByZpQDzO-nk5zpJrE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bb23b35dca",
-      "type": "anime",
-      "title": "Anime baru: Winter Garden",
-      "body": "Winter Garden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/winter-garden-special-sub-indo",
-      "ts": 1798523437786,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODRiY2E4OGIzNWUwZjM4OWRjMzM5MjUud2VicA&s=Q2z5JRiQKzxZWj6Mky3knFk8_xlUSG8Z",
       "tag": "Anime baru"
     }
   ],
