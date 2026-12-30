@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d84a93f1c4",
+      "type": "donghua",
+      "title": "Donghua baru: The Guardian of Daxia Episode 29 Subtitle Indonesia",
+      "body": "The Guardian of Daxia Episode 29 Subtitle Indonesia Episode 29 sudah tersedia, tonton sekarang!",
+      "href": "/donghua2/detail/the-guardian-of-daxia-episode-29-subtitle-indonesia",
+      "ts": 1798599647117,
+      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
+      "tag": "Donghua",
+      "ep": "Episode 29"
+    },
+    {
       "id": "dcb54823be",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5045,16 +5056,6 @@
       "href": "/anime-indo/n/sumomomo-momomo-chijou-saikyou-no-yome-specials-special-sub-indo",
       "ts": 1798504837804,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWRhYWU4MjIwN2Q1MTE3YmIzNTc4Y2Yud2VicA&s=V4yeaIWt4RSAbqv7uvXAstbugfw03Viz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cf4620d998",
-      "type": "anime",
-      "title": "Anime baru: Switch",
-      "body": "Switch sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/switch-ova-sub-indo",
-      "ts": 1798504537084,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ODI4MmIwZTRmNjU4MDFjYzg2Y2QyNDgud2VicA&s=5O7Cd2AQkxkCQgcvy6pYxvTvqX4mSR8q",
       "tag": "Anime baru"
     }
   ],
