@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0633c875ae",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798619137446,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "439fc4912e",
       "type": "anime",
       "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/owarimonogatari-season-2-sub-indo",
       "ts": 1798519540675,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWQ0ZTQ1ZTZmYzJhYWMxYTNiNmNhYTIuanBn&s=QHw1p9TdrptH0fi8p3qYHYNXw3DSzZf6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "79ae30d510",
-      "type": "anime",
-      "title": "Anime baru: Yami Shibai 2",
-      "body": "Yami Shibai 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yami-shibai-2-sub-indo",
-      "ts": 1798519538993,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mY2Q1MTEzMTQ1Y2ExNjc2YzhjNjZiNmIud2VicA&s=b02ylh73th4AZMsPUsV1o9j1em-co6o-",
       "tag": "Anime baru"
     }
   ],
