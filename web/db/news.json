@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c0e65e5a83",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798641045558,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "41c331271d",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5063,17 +5073,6 @@
       "ts": 1798532735344,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDFjNmVhMmE4ODgwNjJiNmNlZDE3Y2Qud2VicA&s=u4ZyzGC_g2aHeZAx_tR_27os0aJxJc8C",
       "tag": "Anime baru"
-    },
-    {
-      "id": "da67a058a8",
-      "type": "drama",
-      "title": "Drama baru: Movie By Design (2026) BluRay",
-      "body": "Movie By Design (2026) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-by-design-2026-bluray",
-      "ts": 1798532443858,
-      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
