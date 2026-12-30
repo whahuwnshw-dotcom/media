@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "19dec17c4b",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798656638633,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b640092f3",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5071,17 +5081,6 @@
       "ts": 1798542938888,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
       "tag": "Anime baru"
-    },
-    {
-      "id": "183cf18091",
-      "type": "drama",
-      "title": "Drama baru: High Korea: Under the Influence Episode 7 END",
-      "body": "High Korea: Under the Influence Episode 7 END Episode 7 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.high-korea-under-the-influence",
-      "ts": 1798542646003,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798541789-7086-MV5BMTVhY2JmZTgtMWZmMC00YzY5LWE5MDktZjhmNmM1MDc1MGNhXkEyXkFqcGdeQWNydXphem1h._V1_QL75_UX1000_CR001000563_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
