@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3b23c1b0db",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798653648392,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "42cade6306",
       "type": "anime",
       "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
@@ -5077,17 +5087,6 @@
       "ts": 1798542343045,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zM2QwYzY3OGMxYmVlNWIxODg3OTExYmIud2VicA&s=-C4ctPB-dCVrIXIJ3HeEDgIzcfMhvVYK",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c0789c3da3",
-      "type": "drama",
-      "title": "Drama baru: High Korea: Under the Influence",
-      "body": "High Korea: Under the Influence Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.high-korea-under-the-influence",
-      "ts": 1798542052040,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798541789-7086-MV5BMTVhY2JmZTgtMWZmMC00YzY5LWE5MDktZjhmNmM1MDc1MGNhXkEyXkFqcGdeQWNydXphem1h._V1_QL75_UX1000_CR001000563_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
