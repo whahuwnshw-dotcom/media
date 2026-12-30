@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63b0116aa1",
+      "type": "anime",
+      "title": "Anime baru: Xing Wu Shen Jue",
+      "body": "Xing Wu Shen Jue sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
+      "ts": 1798605641689,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e1d37a584f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/space-dandy-sub-indo",
       "ts": 1798509646596,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDRhZmZjMjMwNDNkOTY4MDZiYzZiNjIuanBn&s=KZtJbltN91ldxs6RVoHtdimNvMxSG10Q",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7889832025",
-      "type": "anime",
-      "title": "Anime baru: Piyoko ni Omakase pyo!",
-      "body": "Piyoko ni Omakase pyo! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/piyoko-ni-omakase-pyo-ova-sub-indo",
-      "ts": 1798509337362,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYTZlN2E4YjkwN2E4N2U4ZGQyZDU5YTgud2VicA&s=IIkGY9f5ZBX7yvcKl5UfdxHrjcME-Jvx",
       "tag": "Anime baru"
     }
   ],
