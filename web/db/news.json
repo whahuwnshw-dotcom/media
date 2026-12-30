@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e3ccc665b8",
+      "type": "anime",
+      "title": "Anime baru: Ranpo Kitan: Game of Laplace",
+      "body": "Ranpo Kitan: Game of Laplace sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ranpo-kitan-game-of-laplace-sub-indo",
+      "ts": 1798604140005,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWM5YTI4ZmIyZTNkNzBiOTg1ZmQ5ZTYuanBn&s=l5kuzGY576bXd1lmgQ1Iia7x1Av41Grt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bbc84757f0",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/z-x-ignition-sub-indo",
       "ts": 1798508440081,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGU1MTg0NGU4MDhiNjY3N2Y5N2VkZmIuanBn&s=LdFo2sfmnpf-xIX7GMXijoBqdl14RwbQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1b7b6adf39",
-      "type": "anime",
-      "title": "Anime baru: Sukitte Ii na yo. Specials",
-      "body": "Sukitte Ii na yo. Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sukitte-ii-na-yo-specials-special-sub-indo",
-      "ts": 1798508137669,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTYyZDQzMjhiNWIwNGMwZjQ5OGYzNTEud2VicA&s=UicBmTAgRQLM8XUmZH9O9OTriXhBnh2W",
       "tag": "Anime baru"
     }
   ],
