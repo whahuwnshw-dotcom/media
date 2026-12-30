@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f785157327",
+      "type": "anime",
+      "title": "Anime baru: 30-sai no Hoken Taiiku",
+      "body": "30-sai no Hoken Taiiku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/30-sai-no-hoken-taiiku-sub-indo",
+      "ts": 1798632639234,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTQ1NDNkNmQ1MDk0MGU2ODkwN2MyNTYuanBn&s=2DH6PZpsaSEiQw3KoFw9lsU2KHF_DtwW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3e66acd607",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5061,16 +5071,6 @@
       "href": "/anime-indo/n/ef-a-tale-of-melodies-sub-indo",
       "ts": 1798527651709,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDA5MmZlY2E5NmJjMGJjNjdkYzcxZGMud2VicA&s=7BD0FjkPKVbmK03XS69Iu5GBpO5zKuXa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "77699421ea",
-      "type": "anime",
-      "title": "Anime baru: Seikon no Qwaser II",
-      "body": "Seikon no Qwaser II sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seikon-no-qwaser-ii-sub-indo",
-      "ts": 1798527649895,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTVkMjgyMGQ2MjIyMTVjZjAyYmU5MTQud2VicA&s=v1ztK0UVKvGXO4cpLS-o2r8kwBrbE0kR",
       "tag": "Anime baru"
     }
   ],
