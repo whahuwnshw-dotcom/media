@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f5ff66c583",
+      "type": "anime",
+      "title": "Anime baru: Kanata kara",
+      "body": "Kanata kara Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2980",
+      "ts": 1798661447995,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1791328346831-roirbbiu.jpg",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "48598d7236",
       "type": "anime",
       "title": "Anime baru: Kyouran Reijou Nia Liston",
@@ -5067,16 +5078,6 @@
       "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
       "ts": 1798545040113,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9842eafebb",
-      "type": "anime",
-      "title": "Anime baru: Run & Roll",
-      "body": "Run & Roll sudah tersedia, tonton sekarang!",
-      "href": "/anime/run-roll-3qv7va",
-      "ts": 1798545038444,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vMTAyNjkwLWlReEhjTURkeHM4Ny5qcGc",
       "tag": "Anime baru"
     }
   ],
