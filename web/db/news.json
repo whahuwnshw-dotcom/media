@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39e5037422",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798639247898,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99aa8b128c",
       "type": "anime",
       "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
@@ -5065,17 +5075,6 @@
       "ts": 1798532438749,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80N2IzNmRiMzBiNDIyNzc2NjQ1M2ViNzkuanBn&s=8KL2oCvoxq6x4OjGdI5De13PdIlK0_Eb",
       "tag": "Anime baru"
-    },
-    {
-      "id": "28a6ab6d91",
-      "type": "drama",
-      "title": "Drama baru: 1 Night 2 Days Season 4 Episode 355",
-      "body": "1 Night 2 Days Season 4 Episode 355 Episode 355 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.1-night-2-days-season-4",
-      "ts": 1798532141666,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796104889-3612-8QQd82_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 355"
     }
   ],
   "seen": {
