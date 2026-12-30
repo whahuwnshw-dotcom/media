@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aea718ab07",
+      "type": "anime",
+      "title": "Anime baru: PSYREN",
+      "body": "PSYREN sudah tersedia, tonton sekarang!",
+      "href": "/anime/psyren-9qpamm",
+      "ts": 1798673136438,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDAxMS1qNDVSWm9xWWJkWksuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "76f306fc82",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5069,17 +5079,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796815026-9075-MV5BMDFjZDg5MzItYmQxYS00ZmJkLWIwZGEtMjc0Y2QwYzRlNzg5XkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 6"
-    },
-    {
-      "id": "155b0ec44e",
-      "type": "drama",
-      "title": "Drama baru: Purple Dahlia Episode 8",
-      "body": "Purple Dahlia Episode 8 Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.purple-dahlia",
-      "ts": 1798550441263,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
