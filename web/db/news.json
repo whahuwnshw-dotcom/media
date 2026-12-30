@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "153a14a999",
+      "type": "anime",
+      "title": "Anime baru: Ya She",
+      "body": "Ya She sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ya-she-ona-sub-indo",
+      "ts": 1798629935721,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "faf60ab404",
       "type": "donghua",
       "title": "Donghua baru: Spirit Realm Walker Episode 19 Subtitle Indonesia",
@@ -5059,15 +5069,6 @@
       "href": "/anime-indo/n/cinderella-girls-gekijou-climax-season-sub-indo",
       "ts": 1798526743421,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzFmNjNkZGQ5MmMwMTgwNzEyNGQ3OGIuanBn&s=-pDda_3V4EyVKOS460whyqSVCOEPC067",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "38ff46d809",
-      "type": "anime",
-      "title": "Anime baru: ef: A Tale of Memories",
-      "body": "ef: A Tale of Memories sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ef-a-tale-of-memories-sub-indo",
-      "ts": 1798526741732,
       "tag": "Anime baru"
     }
   ],
