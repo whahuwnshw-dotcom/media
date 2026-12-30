@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d96f17a8b8",
+      "type": "anime",
+      "title": "Anime baru: Tenki no Ko",
+      "body": "Tenki no Ko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tenki-no-ko-sub-indo",
+      "ts": 1798604141856,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjQ3NmQ1OWVlNTBiNTk1MzkyOTE3YjYucG5n&s=l9Umx_lwoBqa9VOhl_dXMCYveem1FQ1J",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e3ccc665b8",
       "type": "anime",
       "title": "Anime baru: Ranpo Kitan: Game of Laplace",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/da-wang-bu-gaoxing-ona-sub-indo",
       "ts": 1798508441760,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzc0YmQ2NzViMjY3NzYyZmI0NzJhNzEuanBn&s=OS3ekwZOtu8kJ9LKiQ9V051hPLG9JQfq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3f5e6ddf73",
-      "type": "anime",
-      "title": "Anime baru: Z/X: Ignition",
-      "body": "Z/X: Ignition sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/z-x-ignition-sub-indo",
-      "ts": 1798508440081,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGU1MTg0NGU4MDhiNjY3N2Y5N2VkZmIuanBn&s=LdFo2sfmnpf-xIX7GMXijoBqdl14RwbQ",
       "tag": "Anime baru"
     }
   ],
