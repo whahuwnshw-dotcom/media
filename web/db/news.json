@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b011d89fef",
+      "type": "anime",
+      "title": "Anime baru: Action Heroine Cheer Fruits",
+      "body": "Action Heroine Cheer Fruits sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/action-heroine-cheer-fruits-sub-indo",
+      "ts": 1798651536200,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ODU0NmQ4MjVhODM1YTk0ZGQ4YTU5NWMuanBn&s=7L7ADYOvvqFvTDwSqqP_B_wAZ-qRzHGO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c979a2001f",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/i-my-me-strawberry-eggs-sub-indo",
       "ts": 1798540243132,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDdlNmM2MmE4MWM3MjE2NjRmMmZkYjEud2VicA&s=dWl5Sj4OiNRA05_nhSX5gfEREm405Q4p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9550d86bf7",
-      "type": "anime",
-      "title": "Anime baru: Shibai Taroka",
-      "body": "Shibai Taroka sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shibai-taroka-ova-sub-indo",
-      "ts": 1798539937837,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MmMwZmQxZDNlNTJhMzdiN2YzYmQ4YTEud2VicA&s=BHjpUT1DmbmO6ofBaBIWv9svTql059j9",
       "tag": "Anime baru"
     }
   ],
