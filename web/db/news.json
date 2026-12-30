@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "145d8791c6",
+      "type": "anime",
+      "title": "Baru tayang: Sasaki to Pii-chan Season 2",
+      "body": "Sasaki to Pii-chan Season 2 Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2781",
+      "ts": 1798635646094,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789611324707-57n65rla.jpg",
+      "tag": "Baru tayang",
+      "ep": "Episode 12"
+    },
+    {
       "id": "1e4d17f422",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5061,16 +5072,6 @@
       "href": "/anime-indo/n/shoujo-tachi-wa-kouya-wo-mezasu-iubeki-monokashira-ova-sub-indo",
       "ts": 1798529399425,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTJiMjNhOTkyNWFhNjg2NDZjNGM3ZTMud2VicA&s=00IE1X-Eup7LTo_ApS33XT3Sdry1H27X",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0164ad1623",
-      "type": "anime",
-      "title": "Anime baru: Ozanari Dungeon: Kaze no Tou",
-      "body": "Ozanari Dungeon: Kaze no Tou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ozanari-dungeon-kaze-no-tou-ova-sub-indo",
-      "ts": 1798529137236,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMDU1NTMyOGVjMzExOWZmYTRkMzI4YmUud2VicA&s=ImkSR-rUUVPf0Z5N45N-9ZihidGlPf_z",
       "tag": "Anime baru"
     }
   ],
