@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "efcc167acc",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798629937750,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "153a14a999",
       "type": "anime",
       "title": "Anime baru: Ya She",
@@ -5059,16 +5069,6 @@
       "href": "/anime-indo/n/sono-hanabira-ni-kuchizuke-wo-risa-x-miya-gekijou-ona-sub-indo",
       "ts": 1798526745201,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDEwNDZlMGM3NzZhNDQ2OGU0YTg5N2Iud2VicA&s=5K5OstdGXkVCw6Py8AHYD1g_U1Q0ieR1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "724adb437a",
-      "type": "anime",
-      "title": "Anime baru: Cinderella Girls Gekijou: Climax Season",
-      "body": "Cinderella Girls Gekijou: Climax Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cinderella-girls-gekijou-climax-season-sub-indo",
-      "ts": 1798526743421,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzFmNjNkZGQ5MmMwMTgwNzEyNGQ3OGIuanBn&s=-pDda_3V4EyVKOS460whyqSVCOEPC067",
       "tag": "Anime baru"
     }
   ],
