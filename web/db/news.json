@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "24470aa013",
+      "type": "anime",
+      "title": "Anime baru: Grisaia no Rakuen",
+      "body": "Grisaia no Rakuen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/grisaia-rakuen-sub-indo",
+      "ts": 1798593043036,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hOGUwMmNhMjIyOWE1ZmMzZjczOTJkY2MuanBn&s=UNiy6FpUIepBDrkx3tBRoVR-wn9s5uYU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cec496c987",
       "type": "anime",
       "title": "Anime baru: Xing Wu Shen Jue",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798501537842,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a6aa75e488",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798500937485,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
