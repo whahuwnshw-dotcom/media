@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "42cade6306",
+      "type": "anime",
+      "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
+      "body": "Yi Nian Yongheng: Chuancheng Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
+      "ts": 1798653646309,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8efa95e487",
       "type": "drama",
       "title": "Drama baru: Movie No Breathing (2013) BluRay",
@@ -5078,17 +5088,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798541789-7086-MV5BMTVhY2JmZTgtMWZmMC00YzY5LWE5MDktZjhmNmM1MDc1MGNhXkEyXkFqcGdeQWNydXphem1h._V1_QL75_UX1000_CR001000563_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "ac428bff27",
-      "type": "film",
-      "title": "Film baru: Home School",
-      "body": "Home School Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3776",
-      "ts": 1798542050141,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798541006861-nespipfz.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
