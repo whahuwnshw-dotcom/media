@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "9b868e6a74",
+      "type": "drama",
+      "title": "Drama baru: Do You Like Brahms? Episode 12",
+      "body": "Do You Like Brahms? Episode 12 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.do-you-like-brahms",
+      "ts": 1798644041371,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797237260-4821-dWyEW_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "311cbbcf37",
       "type": "drama",
       "title": "Drama baru: Movie Lion vs. Lion (1981) BluRay",
@@ -5064,16 +5075,6 @@
       "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
       "ts": 1798534540249,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bf81af6d65",
-      "type": "anime",
-      "title": "Anime baru: Revisions",
-      "body": "Revisions sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/revisions-ona-sub-indo",
-      "ts": 1798534537152,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MGRhNmNiYWQwYjgxNGQ3Yjk3NWUxZDYuanBn&s=Zdo0GWsXVqER2L5AClQMn9-eQGNPgbCg",
       "tag": "Anime baru"
     }
   ],
