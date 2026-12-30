@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d471fe7afd",
+      "type": "anime",
+      "title": "Anime baru: Xiuluo Wu Shen",
+      "body": "Xiuluo Wu Shen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xiuluo-wu-shen-ona-sub-indo",
+      "ts": 1798645542803,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY0ZWEwYjY5YTAxOTZhZTBjODYxZDUud2VicA&s=loJ0E4nzaAKUs3Y0VAAUCfWuBU24RTVO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f480d05158",
       "type": "anime",
       "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
@@ -5068,15 +5078,6 @@
       "href": "/anime-indo/n/regalia-the-three-sacred-stars-sub-indo",
       "ts": 1798535142477,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NWNiOWRhZjJmY2U5YTFkNWE4ZGY0NDQud2VicA&s=1f_CpzZUKI-cpQZGQfG4WRB7UVew2kTe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7d0568ff9b",
-      "type": "anime",
-      "title": "Anime baru: RahXephon",
-      "body": "RahXephon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rahxephon-sub-indo",
-      "ts": 1798535140490,
       "tag": "Anime baru"
     }
   ],
