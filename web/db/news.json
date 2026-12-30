@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf77438dba",
+      "type": "anime",
+      "title": "Anime baru: Chuunibyou demo Koi ga Shitai! Ren Specials",
+      "body": "Chuunibyou demo Koi ga Shitai! Ren Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chuunibyou-demo-koi-ga-shitai-ren-specials-special-sub-indo",
+      "ts": 1798610735676,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzQ3ZDNmYTdiYmI5NzMwYzczOTMxZTEud2VicA&s=xgnEKWuIGs31NkGme1UnPqj1Qij04jSs",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be5326ee8a",
       "type": "drama",
       "title": "Drama baru: Movie Always Yours, Never Mine (2026) WEBDL",
@@ -5052,17 +5062,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
       "tag": "Donghua",
       "ep": "Episode 513"
-    },
-    {
-      "id": "e02d0d59ba",
-      "type": "donghua",
-      "title": "Donghua baru: Martial Master Episode 722 Subtitle Indonesia",
-      "body": "Martial Master Episode 722 Subtitle Indonesia Episode 722 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/martial-master-episode-722-subtitle-indonesia",
-      "ts": 1798512039365,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
-      "tag": "Donghua",
-      "ep": "Episode 722"
     }
   ],
   "seen": {
