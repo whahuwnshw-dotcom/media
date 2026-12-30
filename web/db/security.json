@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1798654768350,
+      "ip": "13.57.148.235",
+      "dev": "603036f0e8034ee847b97b6f8eb18128",
+      "site": "komik2-cqa2hopg9-branpedias-projects-878fde53.vercel.app",
+      "path": "/api/auth/handshake",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/53",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "ENC_SESSION_REQUIRED",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "org": "https://komik2-cqa2hopg9-branpedias-projects-878fde53.vercel.app",
+        "ref": "https://komik2-cqa2hopg9-branpedias-projects-878fde53.vercel.app/",
+        "ver": "2",
+        "dv": "603036f0…(32)",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36",
+        "cty": "US",
+        "city": "San Jose",
+        "xff": "13.57.148.235"
+      }
+    },
+    {
       "t": 1798654536821,
       "ip": "13.221.252.180",
       "dev": "",
@@ -9876,39 +9908,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "98.81.30.235"
-      }
-    },
-    {
-      "t": 1798592304809,
-      "ip": "54.242.214.152",
-      "dev": "",
-      "site": "komik2-ten.vercel.app",
-      "path": "home",
-      "ua": "subs-check",
-      "blocked": false,
-      "why": "",
-      "det": {
-        "m": "GET",
-        "own": true,
-        "key": true,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "bebas (kunci API)",
-        "sfm": "cors",
-        "org": "https://komik2-ten.vercel.app",
-        "ref": "https://komik2-ten.vercel.app/",
-        "ver": "3",
-        "ses": "my9ghp2t.10a…(58)",
-        "sesExp": 1798594104629,
-        "akey": "B9ndSR…(44)",
-        "ua": "subs-check",
-        "lang": "*",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "54.242.214.152"
       }
     }
   ],
