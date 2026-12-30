@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "668358e2bd",
+      "type": "anime",
+      "title": "Anime baru: Rilakkuma",
+      "body": "Rilakkuma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rilakkuma-sub-indo",
+      "ts": 1798638340701,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZjU2ODdlNTM4ZDRlMzY3NDVhMzRkZGYud2VicA&s=Epz_Kww5DZBAmhm4E3EixI6XDCcy4agb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1f03d9f1f2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/stand-my-heroes-piece-of-truth-sub-indo",
       "ts": 1798532137911,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYzgzOWY4NmQyMjBhZGZkOWYxMDdiMmQuanBn&s=vo8daDF_paneIRn59P9IiQcqItsehUz_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "45bf3895e6",
-      "type": "anime",
-      "title": "Anime baru: Assasin Pride",
-      "body": "Assasin Pride sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/assasin-pride-sub-indo",
-      "ts": 1798531838576,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZWNiYmUxMzA0ZDIwYzM1YTMzZGI4NTYuanBn&s=DxFnrNjj5wcCnSs_BBEwwzo0bZYSC2UQ",
       "tag": "Anime baru"
     }
   ],
