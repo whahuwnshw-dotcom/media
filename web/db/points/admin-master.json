@@ -1,6 +1,11 @@
 {
-  "balance": 15000,
+  "balance": 11000,
   "log": [
+    {
+      "at": 1798661264957,
+      "delta": -4000,
+      "why": "Beli Galaksi"
+    },
     {
       "at": 1798526805193,
       "delta": -300,
@@ -53,6 +58,7 @@
     "sb-sultan",
     "bd-emas",
     "an-sakura",
-    "bd-neon"
+    "bd-neon",
+    "sb-galaksi"
   ]
 }
