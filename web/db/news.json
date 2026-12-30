@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "880a606a0c",
+      "type": "drama",
+      "title": "Drama baru: Bad Monkey Season 2 Episode 5",
+      "body": "Bad Monkey Season 2 Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.bad-monkey-season-2",
+      "ts": 1798610449381,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/Bad-Monkey-Season-2-2026.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 5"
+    },
+    {
       "id": "fb284c78e9",
       "type": "drama",
       "title": "Drama baru: Stick Season 2 Episode 10",
@@ -5050,16 +5061,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798511739190,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3366a2cdfe",
-      "type": "anime",
-      "title": "Anime baru: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
-      "ts": 1798511737416,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
     }
   ],
