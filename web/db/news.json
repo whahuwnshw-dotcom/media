@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "adca87de88",
+      "type": "anime",
+      "title": "Baru tayang: Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "body": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6715",
+      "ts": 1798622138537,
+      "thumb": "/api/img/aHR0cHM6Ly9hc3NldHMuYW5pbWVpbi5uZXQvaW1hZ2VzL21vdmllL3Bvc3Rlci8xNzk4MzA1MDcyX2FlMjY5NjNjZWMxZS5qcGc",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "fb628f340e",
       "type": "drama",
       "title": "Drama baru: Reivindicada pelo noivo da máfia da sua irmã",
@@ -5057,17 +5067,6 @@
       "ts": 1798522241963,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
       "tag": "Anime baru"
-    },
-    {
-      "id": "27835d607c",
-      "type": "drama",
-      "title": "Drama baru: I Hear Your Voice Episode 13",
-      "body": "I Hear Your Voice Episode 13 Episode 13 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.i-hear-your-voice",
-      "ts": 1798521936174,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798378770-5777-MK62Xf.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
