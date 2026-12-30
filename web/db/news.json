@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "31fbb380ce",
+      "type": "anime",
+      "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
+      "body": "Yi Nian Yongheng: Chuancheng Pian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
+      "ts": 1798654839484,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "50b809aaf3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5076,17 +5086,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Detective-Agency-for-Regretful-Male-Leads-Is-Open-for-Business-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 77"
-    },
-    {
-      "id": "fa2dea8c9f",
-      "type": "drama",
-      "title": "Drama baru: High Korea: Under the Influence Episode 4",
-      "body": "High Korea: Under the Influence Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.high-korea-under-the-influence",
-      "ts": 1798542344728,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798541789-7086-MV5BMTVhY2JmZTgtMWZmMC00YzY5LWE5MDktZjhmNmM1MDc1MGNhXkEyXkFqcGdeQWNydXphem1h._V1_QL75_UX1000_CR001000563_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
