@@ -326,5 +326,24 @@
     "mediaTitle": "PSYREN",
     "mediaCover": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789624452850-scwz3dro.jpg",
     "mediaHref": "/anime-indo/x/2790/35732"
+  },
+  {
+    "id": "1798661002818",
+    "mediaId": "animeindo-295410",
+    "userId": "admin-master",
+    "username": "branpediaid.com",
+    "userRole": "owner",
+    "userAvatar": "",
+    "text": "",
+    "imageUrl": "/media/stickers/miku/wkwk.png",
+    "sticker": true,
+    "replyTo": null,
+    "isPinned": false,
+    "likes": [],
+    "dislikes": [],
+    "createdAt": 1798661002818,
+    "mediaTitle": "Tsue to Tsurugi no Wistoria",
+    "mediaCover": "/api/img/aHR0cHM6Ly9hcGkuYW5pbWVpbi5uZXQvL2Fzc2V0cy9pbWFnZXMvbW92aWUvcG9zdGVyLzc4NGFkYTJlMDQwNjM1ZmQwMGU1OGJlZmJlMDZkNGU2LmpwZw",
+    "mediaHref": "/anime-indo/episode/295410"
   }
 ]
