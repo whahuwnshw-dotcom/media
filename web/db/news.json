@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2ea6cd34f0",
+      "type": "anime",
+      "title": "Anime baru: Innocence",
+      "body": "Innocence sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/innocence-sub-indo",
+      "ts": 1798755938268,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlM2RjOWY3NjgwZDcwNGJkNGY5ZjMuanBn&s=B5wAIiQGJEIrQhZhPXLu2cpObf_uI3wz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "636ed541c2",
       "type": "anime",
       "title": "Anime baru: Innocence",
@@ -5063,16 +5073,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798629937750,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "153a14a999",
-      "type": "anime",
-      "title": "Anime baru: Ya She",
-      "body": "Ya She sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ya-she-ona-sub-indo",
-      "ts": 1798629935721,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
       "tag": "Anime baru"
     }
   ],
