@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fdc112b093",
+      "type": "anime",
+      "title": "Anime baru: Fate/Grand Order: First Order",
+      "body": "Fate/Grand Order: First Order sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fgo-first-sub-indo",
+      "ts": 1798749339020,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZGVhMzJjZWE5MWRiOTA5Y2QwZTMxN2QucG5n&s=veVxrd1wY3qUl5_U29SXrDHbPdFeKyZ7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff8856b034",
       "type": "anime",
       "title": "Anime baru: Eureka Seven Hi-Evolution 1",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798616440260,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "999a9d5972",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
-      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
-      "ts": 1798616438208,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
       "tag": "Anime baru"
     }
   ],
