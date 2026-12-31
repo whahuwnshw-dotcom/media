@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b5781a57ee",
+      "type": "drama",
+      "title": "Drama baru: Soldiers of Glory Episode 4",
+      "body": "Soldiers of Glory Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.soldiers-of-glory",
+      "ts": 1798698130446,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798697890-5970-y6oB8R_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 4"
+    },
+    {
       "id": "c234d1fee2",
       "type": "anime",
       "title": "Anime baru: Matsurika Kanriden",
@@ -5069,17 +5080,6 @@
       "ts": 1798566038661,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
       "tag": "Anime baru"
-    },
-    {
-      "id": "22aac5d2d0",
-      "type": "komik",
-      "title": "Komik baru: This Dungeon Is Full of Mushrooms!",
-      "body": "This Dungeon Is Full of Mushrooms! Chapter ? sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/this-dungeon-is-full-of-mushrooms?src=komikstation",
-      "ts": 1798565739911,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/This-Dungeon-Is-Full-of-Mushrooms-212x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter ?"
     }
   ],
   "seen": {
