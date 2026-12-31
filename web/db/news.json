@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2bc43e74a0",
+      "type": "anime",
+      "title": "Anime baru: Ikkitousen: Xtreme Xecutor",
+      "body": "Ikkitousen: Xtreme Xecutor sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ikkitousen-xtreme-xecutor-sub-indo",
+      "ts": 1798754737226,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTQwNDIyYWE5ZDhjMDVlNzQ4ODBjODUuanBn&s=3nr98ATHxZZ5LjK6KANOx581ok3j628F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a661f2bb06",
       "type": "anime",
       "title": "Anime baru: Ikkitousen",
@@ -5065,16 +5075,6 @@
       "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
       "ts": 1798627242179,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f4f88319d0",
-      "type": "anime",
-      "title": "Anime baru: Ya She",
-      "body": "Ya She sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ya-she-ona-sub-indo",
-      "ts": 1798627240395,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
       "tag": "Anime baru"
     }
   ],
