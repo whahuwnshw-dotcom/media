@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c5a3f0fc7f",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798727442982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "71a8fedede",
       "type": "anime",
       "title": "Anime baru: GHOST IN THE SHELL: Koukaku Kidoutai",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/space-pirate-captain-herlock-outside-legend-the-endless-odyssey-sub-indo",
       "ts": 1798592309913,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZWEyODNiZWQ4NzJhYmIwNWZjMzczM2YuanBn&s=5885_4pv-2siROshZyNmisUX1SMaz9z0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d9e5ce1b68",
-      "type": "anime",
-      "title": "Anime baru: Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru",
-      "body": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/akuyaku-reijou-wa-ringoku-no-outaishi-ni-dekiai-sareru-sub-indo",
-      "ts": 1798592308014,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZjFjYjhlYjZlYmZkZmMxZTQyNDZjYzMuanBn&s=OobKa4E4H3qrqLeceZQVpIGCvMW3n9wz",
       "tag": "Anime baru"
     }
   ],
