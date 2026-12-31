@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5bdcf2ef97",
+      "type": "anime",
+      "title": "Anime baru: Fairy Gone 2",
+      "body": "Fairy Gone 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fairy-gone-season-2-sub-indo-3",
+      "ts": 1798751445420,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zM2RkNWExYzhiZGM4N2YxY2YyZDFjMTcuanBn&s=t9Egf34igpkLO1E-GgNUXvu3JS22GwIO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b9d692c18b",
       "type": "anime",
       "title": "Anime baru: Hashiri Tsuzukete Yokattatte",
@@ -5071,17 +5081,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/09/The-Youngest-Daughter-of-the-Snake-Family-222x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 27"
-    },
-    {
-      "id": "4c90510565",
-      "type": "komik",
-      "title": "Komik baru: Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
-      "body": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru Chapter 190 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/tsuihou-sareta-tenshou-juu-kishi-wa-game-chishiki-de-musou-suru?src=komikstation",
-      "ts": 1798619443995,
-      "thumb": "https://komikstation.org/wp-content/uploads/2022/02/Tsuihou-Sareta-Tensei-Juukishi-wa-Game-Sashiki-de-Musou-Suru-Vol-19-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 190"
     }
   ],
   "seen": {
