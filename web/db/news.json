@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "228ee64ee3",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798697438844,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2452322cf3",
       "type": "anime",
       "title": "Anime baru: The Guardian of Daxia",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
       "ts": 1798565138663,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d118da8a3",
-      "type": "anime",
-      "title": "Anime baru: Battle Spirits [Re] Zekkai No Ku",
-      "body": "Battle Spirits [Re] Zekkai No Ku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/battle-spirits-re-zekkai-no-ku-sub-indo",
-      "ts": 1798565136676,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWEzNjJiNzAzNzIwMWQ3NGY5NjdhZGIud2VicA&s=CT7JH7YM9dn1bOxzwVUtsbgdGU9r8jcS",
       "tag": "Anime baru"
     }
   ],
