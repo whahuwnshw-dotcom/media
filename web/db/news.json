@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "769a7b4319",
+      "type": "anime",
+      "title": "Anime baru: Hand Maid May",
+      "body": "Hand Maid May sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hand-maid-may-sub-indo",
+      "ts": 1798752044513,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGZhNGEzZTgyMjE4OTE0NDE3MzU0ZDUuanBn&s=tRarQSEHt1B9rkkgwiSdKt1JoTPrFUEN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b5dcfef326",
       "type": "anime",
       "title": "Anime baru: Higashi no Eden Movie I: The King of Eden",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
       "ts": 1798620641767,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "699f954d06",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
-      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
-      "ts": 1798620640033,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
       "tag": "Anime baru"
     }
   ],
