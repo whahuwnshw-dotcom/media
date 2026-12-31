@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "7c9f2b8d4e",
+      "type": "anime",
+      "title": "Anime baru: Bang Dream Its Mygo Movie",
+      "body": "Bang Dream Its Mygo Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bang-dream-its-mygo-movie-sub-indo",
+      "ts": 1798720537779,
+      "tag": "Anime baru"
+    },
+    {
       "id": "7376500f16",
       "type": "anime",
       "title": "Anime baru: Code Geass: Hangyaku no Lelouch III - Oudou",
@@ -5073,17 +5082,6 @@
       "ts": 1798581335732,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "274b319ba9",
-      "type": "drama",
-      "title": "Drama baru: Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri",
-      "body": "Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri Episode 108 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7723214286084117525",
-      "ts": 1798581038718,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/427a77e36182405dba85b0565e31c0c7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=22b2f6cd&x-expires=1798664400&x-signature=4%2FwSaFb9Qcdj4uQRMwZu4bwJqqE%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 108"
     }
   ],
   "seen": {
