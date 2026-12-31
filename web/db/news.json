@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5e4222dcb6",
+      "type": "film",
+      "title": "Film baru: Your Eyes Tell",
+      "body": "Your Eyes Tell Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3805",
+      "ts": 1798695338884,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798694905791-kyejtxdu.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "03eeaabbba",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5068,16 +5079,6 @@
       "ts": 1798564539204,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvYTI1ZWVmNTc3MjhhOGM5MWYxYzljNTJkNjI1MTdiNzMuanBn",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "1d29562d0d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798563902858,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
