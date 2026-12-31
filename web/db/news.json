@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "636ed541c2",
+      "type": "anime",
+      "title": "Anime baru: Innocence",
+      "body": "Innocence sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/innocence-bd-sub-indo",
+      "ts": 1798755936409,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlM2RjOWY3NjgwZDcwNGJkNGY5ZjMuanBn&s=B5wAIiQGJEIrQhZhPXLu2cpObf_uI3wz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "534bc9d955",
       "type": "anime",
       "title": "Anime baru: Hitori no Shita: The Outcast 3rd Season",
@@ -5064,17 +5074,6 @@
       "ts": 1798629935721,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
       "tag": "Anime baru"
-    },
-    {
-      "id": "faf60ab404",
-      "type": "donghua",
-      "title": "Donghua baru: Spirit Realm Walker Episode 19 Subtitle Indonesia",
-      "body": "Spirit Realm Walker Episode 19 Subtitle Indonesia Episode 19 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/spirit-realm-walker-episode-19-subtitle-indonesia",
-      "ts": 1798629638379,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/Spirit-Realm-Walker.webp",
-      "tag": "Donghua",
-      "ep": "Episode 19"
     }
   ],
   "seen": {
