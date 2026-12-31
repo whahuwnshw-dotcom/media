@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "740f8d8d68",
+      "type": "komik",
+      "title": "Komik baru: You’re the Only One I Can See",
+      "body": "You’re the Only One I Can See Chapter 43 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/youre-the-only-one-i-can-see?src=komikstation",
+      "ts": 1798721441022,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/04/Youre-the-Only-One-I-Can-See-207x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 43"
+    },
+    {
       "id": "a85a8e69b9",
       "type": "anime",
       "title": "Anime baru: Donten ni Warau Gaiden: Ketsubetsu, Yamainu no Chikai",
@@ -5073,16 +5084,6 @@
       "href": "/anime-indo/n/kirakira-kirari-ona-sub-indo",
       "ts": 1798582240079,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZmM1MzA1MjRjMTQ2ZWRlZWQ1YWFiMGIud2VicA&s=TvyGWI-z8AYoGuEF5xE74vxEJEXu5ywf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b265c64d02",
-      "type": "anime",
-      "title": "Anime baru: Kiitarou Shounen no Youkai Enikki: Jonan no Saijitsu",
-      "body": "Kiitarou Shounen no Youkai Enikki: Jonan no Saijitsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kiitarou-shounen-no-youkai-enikki-jonan-no-saijitsu-special-sub-indo",
-      "ts": 1798582238314,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNGZjZGUxYmM3NmY1MGRjNDE0NTcxMGEud2VicA&s=G5QL5gm3GLjay29Jaw-IO2h8jILIH6vL",
       "tag": "Anime baru"
     }
   ],
