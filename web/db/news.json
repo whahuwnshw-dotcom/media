@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "63b9b24213",
+      "type": "anime",
+      "title": "Anime baru: Doukyuusei (Movie)",
+      "body": "Doukyuusei (Movie) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/doukyuusei-movie-sub-indo",
+      "ts": 1798721449233,
+      "tag": "Anime baru"
+    },
+    {
       "id": "d70efc89fa",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5076,16 +5085,6 @@
       "href": "/anime-indo/n/kakegurui-live-action-sub-indo",
       "ts": 1798582840546,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDVjMzRkMWI3ZjYyZGI3ZjY1Nzg2NmQuanBn&s=RWK3GPJF2Vzv2bE0xCIn9PWxlpBgxDQV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3a48fd5caa",
-      "type": "anime",
-      "title": "Anime baru: Tayutama: Kiss on my Deity",
-      "body": "Tayutama: Kiss on my Deity sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tayutama-kiss-on-my-deity-sub-indo",
-      "ts": 1798582542080,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmNlYzdlYWZhMjNmOGQ5YjM4NzU1ZTYud2VicA&s=P8AkbA3LDcFzzT957H0Qa5KPNmxAUo8Q",
       "tag": "Anime baru"
     }
   ],
