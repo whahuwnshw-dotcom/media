@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b01c0fe225",
+      "type": "anime",
+      "title": "Anime baru: Captain Earth",
+      "body": "Captain Earth sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/captain-earth-sub-indo",
+      "ts": 1798722938466,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjhkOWYwMzEyOTU3YTExYzE5NmQwNzYuanBn&s=Jx_KwSpI1828_RytyDBZ9FhLTXdNm9FX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "113925ff65",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/tales-of-zestiria-doushi-no-yoake-sub-indo",
       "ts": 1798583737395,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmE0ZGRmYjY0ZTI5NjY4YTMzY2I0Zjcud2VicA&s=M9RbtYgw9FQO25RBhdwRX2F9nCaVDxRw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "69b96b9c21",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798583735555,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
