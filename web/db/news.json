@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b735b469cf",
+      "type": "anime",
+      "title": "Anime baru: Bakuon!!",
+      "body": "Bakuon!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bakuon-sub-indo",
+      "ts": 1798714537317,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDQzY2JjZDg3NTUzNzRhMzBhNmMyZGMuanBn&s=K-V74x3CYbjDEAfluyoJoNk8UkObkX-N",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99e26a236f",
       "type": "anime",
       "title": "Anime baru: Baoh Raihousha",
@@ -5070,16 +5080,6 @@
       "href": "/anime-indo/n/star-driver-kagayaki-no-takuto-sub-indo",
       "ts": 1798575039009,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OWU1OGY0M2I5MGE2ZTY0ZTRmYjBlMzEud2VicA&s=4pSsaBLrx-rGmvI7nDOf6AR1EJ-dnmVa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e6f770b3b1",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798574736112,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
