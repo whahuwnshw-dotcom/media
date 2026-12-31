@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "b4d37024c7",
+      "type": "anime",
+      "title": "Anime baru: Iya na Kao sare nagara Opantsu Misete Moraitai",
+      "body": "Iya na Kao sare nagara Opantsu Misete Moraitai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/iya-na-kao-sare-nagara-opantsu-misete-moraitai-sub-indo",
+      "ts": 1798756535925,
+      "tag": "Anime baru"
+    },
+    {
       "id": "63be2cda23",
       "type": "anime",
       "title": "Anime baru: Inu to Hasami wa Tsukaiyou",
@@ -5063,17 +5072,6 @@
       "ts": 1798631138437,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNDYzZWYxZTY5ODMzODZhYTFkMWZlYmMud2VicA&s=EgaMEHWlSTgVsNg3Pm4Aq9GePeggNwIU",
       "tag": "Anime baru"
-    },
-    {
-      "id": "21a058b0d4",
-      "type": "donghua",
-      "title": "Donghua baru: Warriors Brisk in Snow Episode 06 Subtitle Indonesia",
-      "body": "Warriors Brisk in Snow Episode 06 Subtitle Indonesia Episode 06 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/warriors-brisk-in-snow-episode-06-subtitle-indonesia",
-      "ts": 1798630839240,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/Warriors-Brisk-in-Snow-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 06"
     }
   ],
   "seen": {
