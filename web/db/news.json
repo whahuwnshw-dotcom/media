@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9bdc5bed5e",
+      "type": "anime",
+      "title": "Anime baru: Detective Conan Movie 23: The Fist of Blue Sapphire",
+      "body": "Detective Conan Movie 23: The Fist of Blue Sapphire sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/detective-conan-movie-23-the-fist-of-blue-sapphire-sub-indo",
+      "ts": 1798724742726,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzI5MTQ1ZTVjMjI5OTQ2NTJhOTE5YWIuanBn&s=Xu9Sy_aCm7sDC3gnnXHHSGwcJBngXHtH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b09d8ec9b",
       "type": "anime",
       "title": "Anime baru: Fumikiri Jikan",
@@ -5075,17 +5085,6 @@
       "ts": 1798587337123,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjEzODNjNmZmYzIxMzc4MTk1MzIyMGIud2VicA&s=n-nN7pbO9z9VCnUEJpq_yqt-qcp_RkVY",
       "tag": "Anime baru"
-    },
-    {
-      "id": "3046c385be",
-      "type": "donghua",
-      "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season Episode 7 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3456",
-      "ts": 1798586735691,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
