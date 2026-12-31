@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a787bd9454",
+      "type": "anime",
+      "title": "Anime baru: God Eater",
+      "body": "God Eater sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/god-eater-sub-indo",
+      "ts": 1798746936827,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk1NzNhZjk3MjhiMzMzOTZkZGM2NTMuanBn&s=agstrQThC0BeY7siEoNNzEs9cTD-1SUj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "050679bddc",
       "type": "anime",
       "title": "Anime baru: Bocchi the Rock! Movie",
@@ -5079,16 +5089,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793777561-9967-MV5BOTQyYjE2NjgtMTA1OC00YWQwLWE0NDUtMDg2MGFiNGQ0ZDJkXkEyXkFqcGc@._V1_QL75_UX380_CR057380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "4e311596ba",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798610445467,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
