@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91fcf09275",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798723538434,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8943b89cfb",
       "type": "anime",
       "title": "Anime baru: Eromanga-sensei",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
       "ts": 1798584638116,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=kRYXbe6ymlfW_mRcMbg5ll0ZcMhye3Kx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e7a8b2c47a",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798584340781,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
