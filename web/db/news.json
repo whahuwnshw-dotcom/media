@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cdbdc2883d",
+      "type": "anime",
+      "title": "Anime baru: Yun Zhong Ju San Zi",
+      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
+      "ts": 1798685438565,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1e1de81401",
       "type": "donghua",
       "title": "Donghua baru: The Guardian of Daxia Episode 30 Subtitle Indonesia",
@@ -5070,16 +5080,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1791306085442-bqhbj0ci.webp",
       "tag": "Baru tayang",
       "ep": "Episode 11"
-    },
-    {
-      "id": "ef827870ee",
-      "type": "anime",
-      "title": "Anime baru: Douluo Dalu 2nd Season",
-      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
-      "ts": 1798558247835,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
