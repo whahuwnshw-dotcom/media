@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "489862170d",
+      "type": "anime",
+      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
+      "body": "Tokyo Revengers: Santen Sensou-hen Episode 13 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2779",
+      "ts": 1798736451493,
+      "thumb": "/api/img/e.L14ujQEm-jPN9PwJAAAAAGiDQIJeBOJgdTp068YBYot4WOwOZDE69Zt3fFWDMiofeOOMRTOivK3VqjXflLyQCCan-3Pah9Z_dcOiKOhjZLxgc7uMJnlCqHreXluSwPTxiBBrZWIM-GexGe595WCsPoEYuJKV0R8",
+      "tag": "Baru tayang",
+      "ep": "Episode 13"
+    },
+    {
       "id": "b61da2e4b0",
       "type": "drama",
       "title": "Drama baru: Berhenti jadi penurut, jadi kaya raya",
@@ -5079,16 +5090,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798601446810,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e49bd28677",
-      "type": "anime",
-      "title": "Anime baru: Xiang Huo Er Sheng",
-      "body": "Xiang Huo Er Sheng sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
-      "ts": 1798601445114,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
       "tag": "Anime baru"
     }
   ],
