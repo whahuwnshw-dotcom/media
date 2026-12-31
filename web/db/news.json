@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "51ec7e3c2d",
+      "type": "film",
+      "title": "Film baru: silent",
+      "body": "silent Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3803",
+      "ts": 1798693248261,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "b78bc93c47",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5064,17 +5075,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 31"
-    },
-    {
-      "id": "4f35a75e41",
-      "type": "drama",
-      "title": "Drama baru: The Hidden Shadows Episode 14",
-      "body": "The Hidden Shadows Episode 14 Episode 14 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-hidden-shadows",
-      "ts": 1798561248274,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841013-2436-bv34p6_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 14"
     }
   ],
   "seen": {
