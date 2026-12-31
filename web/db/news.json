@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8a0dd44506",
+      "type": "anime",
+      "title": "Baru tayang: Princession Orchestra",
+      "body": "Princession Orchestra sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5884",
+      "ts": 1798740335656,
+      "thumb": "/api/img/e.27Ce6aA8K0gsMsf4AAAAAAHh_9xjPAYa-uf4t-LS_Y_kujHsrMHMZyAjPHfikHWz81-KRIKNvxIvJuPFu-eIvJ3RpjbrchWYxV_ZMGqX8MSt0TD7eazOqQCLeG5MRq1LVpRpU1iGOKjsQjIOSPG9-Q",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "54d51084b3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/tenki-no-ko-sub-indo",
       "ts": 1798604141856,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjQ3NmQ1OWVlNTBiNTk1MzkyOTE3YjYucG5n&s=l9Umx_lwoBqa9VOhl_dXMCYveem1FQ1J",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e3ccc665b8",
-      "type": "anime",
-      "title": "Anime baru: Ranpo Kitan: Game of Laplace",
-      "body": "Ranpo Kitan: Game of Laplace sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ranpo-kitan-game-of-laplace-sub-indo",
-      "ts": 1798604140005,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWM5YTI4ZmIyZTNkNzBiOTg1ZmQ5ZTYuanBn&s=l5kuzGY576bXd1lmgQ1Iia7x1Av41Grt",
       "tag": "Anime baru"
     }
   ],
