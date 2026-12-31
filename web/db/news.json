@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7487a4b6a4",
+      "type": "anime",
+      "title": "Anime baru: Zhanguo Qiannian",
+      "body": "Zhanguo Qiannian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhanguo-qiannian-ona-sub-indo",
+      "ts": 1798703735065,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU3OGE0MGZkNjA2YTg0N2RkMTc4YmEud2VicA&s=_fbHXtCStmTDD8P1jNUlhZjb1dJu00DK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e31d6b7ed0",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5070,16 +5080,6 @@
       "body": "HaruChika: Haruta to Chika wa Seishun suru sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/haruchika-haruta-to-chika-wa-seishun-suru-sub-indo",
       "ts": 1798568741109,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c0f14f0c7a",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798568739326,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
