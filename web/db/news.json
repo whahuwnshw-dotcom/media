@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b7ec28aaa3",
+      "type": "anime",
+      "title": "Anime baru: FX Senshi Kurumi-chan",
+      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2776",
+      "ts": 1798734642379,
+      "thumb": "/api/img/e.WfY1I-lvW8ItMIS9AAAAADfzlazq_Rvgz0W-9FcL1YhP4c-RUOhp1IqHTUwYxn5YunqTLHSMy4MGDwBfzUnwhD2zZkRtJB58uV-R2vH-x6lCEBEmFa0EnVs3oUJ8wBZKnrvhalKnmxnTC_2r8djhGir_JShp7S8",
+      "tag": "Anime baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "173ab8ca1e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5076,16 +5087,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-3-ona-sub-indo",
       "ts": 1798600246351,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzRlNGZjNjkwMjU5MzA0MjMwYzFhZDUud2VicA&s=Z9uf7ZXjFrlXL0SSGdDIbA31d0ebsKBH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6142ec49d6",
-      "type": "anime",
-      "title": "Anime baru: Xing Wu Shen Jue",
-      "body": "Xing Wu Shen Jue sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
-      "ts": 1798600244662,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
       "tag": "Anime baru"
     }
   ],
