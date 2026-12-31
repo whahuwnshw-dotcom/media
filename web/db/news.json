@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0b25bac43",
+      "type": "anime",
+      "title": "Anime baru: Arakawa Under the Bridge",
+      "body": "Arakawa Under the Bridge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
+      "ts": 1798752046293,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=MkDp0jmjEu9Utlf5wfDJLHBhr0RxixYi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "769a7b4319",
       "type": "anime",
       "title": "Anime baru: Hand Maid May",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798620643462,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f490a9cab2",
-      "type": "anime",
-      "title": "Anime baru: Xing Wu Shen Jue",
-      "body": "Xing Wu Shen Jue sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
-      "ts": 1798620641767,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
       "tag": "Anime baru"
     }
   ],
