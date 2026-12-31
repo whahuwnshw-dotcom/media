@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f37a126c2a",
+      "type": "anime",
+      "title": "Anime baru: Asa Made Jugyou Chu!",
+      "body": "Asa Made Jugyou Chu! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/asa-made-jugyou-chu-sub-indo",
+      "ts": 1798716939359,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjgwNjZiZTQxYWY1NzgwNWE1YTY3ZTkuanBn&s=aopc5XvVTBFI9DsAhX3phQF1YRHIDd4v",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36fa9615ab",
       "type": "anime",
       "title": "Anime baru: Ao no Exorcist Movie",
@@ -5072,15 +5082,6 @@
       "href": "/anime-indo/n/kenpuu-denki-berserk-sub-indo",
       "ts": 1798576838609,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGFjOWE5M2IxMDc5N2IwMGVhODQxYjEuanBn&s=5SDrql4trQ4b3YlPsuzkzqzfnDyH8LL_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c05474924c",
-      "type": "anime",
-      "title": "Anime baru: Shinryaku! Ika Musume Season 1",
-      "body": "Shinryaku! Ika Musume Season 1 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shinryaku-ika-musume-season-1-sub-indo",
-      "ts": 1798576246919,
       "tag": "Anime baru"
     }
   ],
