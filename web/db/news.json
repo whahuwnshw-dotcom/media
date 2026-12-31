@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6851e56932",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798683041456,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "756922a04a",
       "type": "anime",
       "title": "Anime baru: Yun Zhong Ju San Zi",
@@ -5069,17 +5079,6 @@
       "ts": 1798557639036,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
       "tag": "Anime baru"
-    },
-    {
-      "id": "af509232db",
-      "type": "film",
-      "title": "Film baru: Inglorius Basterds",
-      "body": "Inglorius Basterds Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3780",
-      "ts": 1798556450145,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798552038549-91feh2b3.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
