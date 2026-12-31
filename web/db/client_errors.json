@@ -1,5 +1,15 @@
 [
   {
+    "msg": "Cannot set properties of null (setting 'onclick')",
+    "src": "at socOpenGlobal (/assets/app.2a7e3fbe46.js:1135:4132)",
+    "page": "/settings",
+    "ver": "2.9.95",
+    "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "user": "branpediaid.com",
+    "at": 1798720294153,
+    "n": 1
+  },
+  {
     "msg": "Uncaught TypeError: Cannot read properties of undefined (reading 'items')",
     "src": "/assets/app.1c82f6f34f.js:1175:9722",
     "page": "/",
