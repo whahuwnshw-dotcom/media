@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5c4eab0a63",
+      "type": "anime",
+      "title": "Anime baru: Zhanguo Qiannian",
+      "body": "Zhanguo Qiannian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhanguo-qiannian-ona-sub-indo",
+      "ts": 1798702536981,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU3OGE0MGZkNjA2YTg0N2RkMTc4YmEud2VicA&s=_fbHXtCStmTDD8P1jNUlhZjb1dJu00DK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5d4ed0ebc3",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/hataraku-onii-san-sub-indo",
       "ts": 1798568139187,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMjI5NDBhMjE4MmExMGRhMTdiZThkZTEuanBn&s=I1EpkOUl3LPXBKBgvCM_GdaezVEW1OTp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9855f1bb07",
-      "type": "anime",
-      "title": "Anime baru: Hero Mask",
-      "body": "Hero Mask sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hero-mask-ona-sub-indo",
-      "ts": 1798567839185,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2E0YmFhMzY2NWJkYTUyZWIwMDNlNmMuanBn&s=r2U5nHOUSmhd0d7YTYUPynTvPp5MSNw_",
       "tag": "Anime baru"
     }
   ],
