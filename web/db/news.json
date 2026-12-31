@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f8b985ec57",
+      "type": "anime",
+      "title": "Anime baru: Denki-Gai no Honya-san",
+      "body": "Denki-Gai no Honya-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/denki-gai-no-honya-san-sub-indo",
+      "ts": 1798751738114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2NkMzAyMTY1MWYzZjdiYTkwMGMwMmIuanBn&s=ZZ8kZeVaPmV016CHf0AVE_vssPKpHezr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "946906cad7",
       "type": "anime",
       "title": "Anime baru: Denpa Onna to Seishun Otoko",
@@ -5069,17 +5079,6 @@
       "ts": 1798619450170,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYmEwMGFmNmNkZTk4NWJiZjg3MzJmYmYuanBn&s=Te5M5014wRjSf7EMk4m4z5XxcECEuO7Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d4e8b6020f",
-      "type": "komik",
-      "title": "Komik baru: The Young Werther’s Fraudulent Marriage",
-      "body": "The Young Werther’s Fraudulent Marriage Chapter 12 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-young-werthers-fraudulent-marriage?src=komikstation",
-      "ts": 1798619447722,
-      "thumb": "https://komikstation.org/wp-content/uploads/2018/04/The-Young-Werthers-Fraudulent-Marriage-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 12"
     }
   ],
   "seen": {
