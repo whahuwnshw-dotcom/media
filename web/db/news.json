@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c7d1c87906",
+      "type": "anime",
+      "title": "Anime baru: GHOST IN THE SHELL: Koukaku Kidoutai",
+      "body": "GHOST IN THE SHELL: Koukaku Kidoutai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koukaku-kidoutai-bd-sub-indo",
+      "ts": 1798726839404,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDVhZmQxNjc5ODlhM2I1Yjc2NjhmYmMucG5n&s=M3-MfQ_vyFP6dhMdOw_XIel5QmtNdUUM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9389ce63d2",
       "type": "anime",
       "title": "Anime baru: Gakuen Heaven",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798590641454,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8ec2a2ea9b",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798590039871,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
