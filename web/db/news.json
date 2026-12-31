@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "31b007fcf5",
+      "type": "anime",
+      "title": "Anime baru: Final Fantasy VII: Advent Children",
+      "body": "Final Fantasy VII: Advent Children sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/final-fantasy-vii-advent-children-sub-indo",
+      "ts": 1798724137271,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Njg4NWUyNDdjZWMyYzU4ZWZiOWNkOGYuanBn&s=8mT6DH5lD7Yi3mtXip7jLAXMEGOl-GK6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "551f3a7d5c",
       "type": "anime",
       "title": "Anime baru: Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xiling-jiyuan-ona-sub-indo",
       "ts": 1798585842829,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTA5NWUyODU0YTc0MmMzYjRjMzgyYTgud2VicA&s=LeQf9Jw6jM2xRrfynWwH5-t6bv0IHNgq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7d2f1cca31",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Conan: Hanamaru na Answer",
-      "body": "Meitantei Conan: Hanamaru na Answer sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meitantei-conan-hanamaru-na-answer-sub-indo",
-      "ts": 1798585839585,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGYyNWFiYmViMDYxZDRlZjAzNmE4YTMud2VicA&s=5HdKGiSkIpk8cul2ePh70W9MsXIhKIOS",
       "tag": "Anime baru"
     }
   ],
