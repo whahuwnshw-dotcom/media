@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "261fcf8349",
+      "type": "film",
+      "title": "Film baru: silent",
+      "body": "silent Episode 10 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3803",
+      "ts": 1798694142991,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 10"
+    },
+    {
       "id": "1060cb60fe",
       "type": "anime",
       "title": "Anime baru: Chiikawa",
@@ -5065,16 +5076,6 @@
       "href": "/anime-indo/detail/6295",
       "ts": 1798563338431,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjRmZDc5ZTExZTMwNWYxNzcwOTg1OGE1MjcyNTMwODQuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "6488a9600f",
-      "type": "anime",
-      "title": "Baru tayang: Wushen Zhuzai",
-      "body": "Wushen Zhuzai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5854",
-      "ts": 1798563336217,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvY2MwYzBlMWZmMWQ0MDc3YzRiM2RkNWNjNTRiYzgzMzYuanBn",
       "tag": "Baru tayang"
     }
   ],
