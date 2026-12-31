@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|zombie-prison",
+    "scope": "comic",
+    "key": "zombie-prison",
+    "ep": "",
+    "chapter": "zombie-prison-chapter-12",
+    "page": 7,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Zombie Prison Chapter 12",
+    "href": "/chapter/zombie-prison-chapter-12?src=ks&comic=zombie-prison",
+    "chs": "{\"zombie-prison-chapter-12\":[7,14,1798720306702]}",
+    "updatedAt": 1798720313507
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|yane-no-shita-no-artemis",
     "scope": "comic",
     "key": "yane-no-shita-no-artemis",
@@ -14,22 +30,6 @@
     "href": "/chapter/yane-no-shita-no-artemis-chapter-25?src=ks&comic=yane-no-shita-no-artemis",
     "chs": "{\"yane-no-shita-no-artemis-chapter-25\":[1,20,1798719208248]}",
     "updatedAt": 1798719214156
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|zombie-prison",
-    "scope": "comic",
-    "key": "zombie-prison",
-    "ep": "",
-    "chapter": "zombie-prison-chapter-12",
-    "page": 8,
-    "off": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Zombie Prison Chapter 12",
-    "href": "/chapter/zombie-prison-chapter-12?src=ks&comic=zombie-prison",
-    "chs": "{\"zombie-prison-chapter-12\":[8,14,1798719049779]}",
-    "updatedAt": 1798719056837
   },
   {
     "userId": "admin-master",
