@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dbd8ca0038",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798693535244,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a1ed5d473d",
       "type": "film",
       "title": "Film baru: silent",
@@ -5064,16 +5074,6 @@
       "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
       "ts": 1798562136077,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bb0a7bbb01",
-      "type": "anime",
-      "title": "Anime baru: Xiuluo Wu Shen",
-      "body": "Xiuluo Wu Shen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiuluo-wu-shen-ona-sub-indo",
-      "ts": 1798561536498,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY0ZWEwYjY5YTAxOTZhZTBjODYxZDUud2VicA&s=loJ0E4nzaAKUs3Y0VAAUCfWuBU24RTVO",
       "tag": "Anime baru"
     }
   ],
