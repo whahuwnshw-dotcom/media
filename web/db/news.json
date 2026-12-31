@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7ac3999848",
+      "type": "anime",
+      "title": "Anime baru: SHY",
+      "body": "SHY sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shy-sub-indo",
+      "ts": 1798750238542,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2YwZmI1Y2IxMjE0MWYzZTljYjkyZGIucG5n&s=o4aXy3QK12F23hh-WrumjfN-Bhch7dLx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a098af2585",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5078,16 +5088,6 @@
       "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "3af9979dbd",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798617648630,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
