@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c14d907a0a",
+      "type": "drama",
+      "title": "Drama baru: Soldiers of Glory Episode 2",
+      "body": "Soldiers of Glory Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.soldiers-of-glory",
+      "ts": 1798698040122,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798697890-5970-y6oB8R_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 2"
+    },
+    {
       "id": "38c51df35f",
       "type": "anime",
       "title": "Anime baru: Kaketa Tsuki no Mercedes",
@@ -5070,17 +5081,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Yaraare-yaku-no-Akutoku-Kojin-inchou-ni-Tensei-Shita-Ore-Main-Heroine-no-Musume-tachi-ni-Suka-rete-Shimau-225x300.jpeg",
       "tag": "Komik · Server 2",
       "ep": "Chapter ?"
-    },
-    {
-      "id": "7cf90f895a",
-      "type": "komik",
-      "title": "Komik baru: Zenbu Kowashite Jigoku de Aishite",
-      "body": "Zenbu Kowashite Jigoku de Aishite Chapter 17 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zenbu-kowashite-jigoku-de-aishite?src=komikstation",
-      "ts": 1798565736071,
-      "thumb": "https://komikstation.org/wp-content/uploads/2023/03/Zenbu-Kowashite-Jigoku-de-Aishite-209x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 17"
     }
   ],
   "seen": {
