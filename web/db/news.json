@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6406053275",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798724744441,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9bdc5bed5e",
       "type": "anime",
       "title": "Anime baru: Detective Conan Movie 23: The Fist of Blue Sapphire",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xin-jue-ona-sub-indo",
       "ts": 1798587338944,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "26647416ac",
-      "type": "anime",
-      "title": "Anime baru: Kaitei Choutokkyuu: Marine Express",
-      "body": "Kaitei Choutokkyuu: Marine Express sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kaitei-choutokkyuu-marine-express-special-sub-indo",
-      "ts": 1798587337123,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YjEzODNjNmZmYzIxMzc4MTk1MzIyMGIud2VicA&s=n-nN7pbO9z9VCnUEJpq_yqt-qcp_RkVY",
       "tag": "Anime baru"
     }
   ],
