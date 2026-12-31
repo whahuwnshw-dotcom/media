@@ -1,0 +1,28 @@
+{
+  "privacy": "public",
+  "pv": {
+    "comments": "public",
+    "activity": "public",
+    "online": "public"
+  },
+  "profile": {
+    "name": "",
+    "bio": "",
+    "gender": "",
+    "birth": "",
+    "banner": ""
+  },
+  "watchDays": {
+    "2026-12-31": 28
+  },
+  "friends": [],
+  "incoming": [],
+  "outgoing": [],
+  "likedBy": [],
+  "followers": [],
+  "following": [],
+  "blocked": [],
+  "checkins": {},
+  "dmRead": {},
+  "watchSecs": 28
+}
