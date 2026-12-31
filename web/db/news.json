@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c234d1fee2",
+      "type": "anime",
+      "title": "Anime baru: Matsurika Kanriden",
+      "body": "Matsurika Kanriden sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6721",
+      "ts": 1798698128671,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTAzLzE2MTg0OC53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c14d907a0a",
       "type": "drama",
       "title": "Drama baru: Soldiers of Glory Episode 2",
@@ -5068,17 +5078,6 @@
       "href": "/komik/this-dungeon-is-full-of-mushrooms?src=komikstation",
       "ts": 1798565739911,
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/This-Dungeon-Is-Full-of-Mushrooms-212x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter ?"
-    },
-    {
-      "id": "ad9ffc7831",
-      "type": "komik",
-      "title": "Komik baru: Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi n",
-      "body": "Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi ni Suka rete Shimau Chapter ? sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/yaraare-yaku-no-akutoku-kojin-inchou-ni-tensei-shita-ore-main-heroine-no-musume-tachi-ni-suka-rete-shimau?src=komikstation",
-      "ts": 1798565738142,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/Yaraare-yaku-no-Akutoku-Kojin-inchou-ni-Tensei-Shita-Ore-Main-Heroine-no-Musume-tachi-ni-Suka-rete-Shimau-225x300.jpeg",
       "tag": "Komik · Server 2",
       "ep": "Chapter ?"
     }
