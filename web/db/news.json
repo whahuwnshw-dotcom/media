@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a6c219934",
+      "type": "anime",
+      "title": "Anime baru: Genjitsu no Yohane: SUNSHINE in the MIRROR",
+      "body": "Genjitsu no Yohane: SUNSHINE in the MIRROR sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/genjitsu-no-yohane-sunshine-in-the-mirror-sub-indo",
+      "ts": 1798750240264,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWU0MDM4ZjcyNTUzZTEwMGE0YmIyNjEuanBn&s=CKEZnZljLdRFLRv5rB4x2dpvmqcy-XWP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7ac3999848",
       "type": "anime",
       "title": "Anime baru: SHY",
@@ -5075,17 +5085,6 @@
       "href": "/drama/detail/s3.movie-dune-part-three-2026-camrip",
       "ts": 1798617652057,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798617511-8944-MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_QL75_UY562_CR350380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "ca799fb24b",
-      "type": "drama",
-      "title": "Drama baru: Mirai (2025)",
-      "body": "Mirai (2025) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mirai-2025",
-      "ts": 1798617650361,
-      "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
