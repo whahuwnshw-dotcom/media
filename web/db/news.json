@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "b61da2e4b0",
+      "type": "drama",
+      "title": "Drama baru: Berhenti jadi penurut, jadi kaya raya",
+      "body": "Berhenti jadi penurut, jadi kaya raya Episode 120 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7716008199040455686",
+      "ts": 1798736449551,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/1249bcd98a7f45549eba52f479ab348a~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=52dba781&x-expires=1798822800&x-signature=9I5zAdzM63JVm9yvffNJAiO%2ByMs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 120"
+    },
+    {
       "id": "4ad78b8aba",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5078,16 +5089,6 @@
       "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
       "ts": 1798601445114,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f5d5af1608",
-      "type": "anime",
-      "title": "Anime baru: Pokemon Sun & Moon",
-      "body": "Pokemon Sun & Moon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
-      "ts": 1798601443369,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=kRYXbe6ymlfW_mRcMbg5ll0ZcMhye3Kx",
       "tag": "Anime baru"
     }
   ],
