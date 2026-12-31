@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63be2cda23",
+      "type": "anime",
+      "title": "Anime baru: Inu to Hasami wa Tsukaiyou",
+      "body": "Inu to Hasami wa Tsukaiyou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inu-to-hasami-wa-tsukaiyou-sub-indo",
+      "ts": 1798756246256,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOWFjMWZlMmI1MTM5MmVmMTY1ZjA2MDIuanBn&s=M-RMteASSHKxewa5iMFvQCGHD62n0VRU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "640bee1f3e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5064,16 +5074,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/12/Warriors-Brisk-in-Snow-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 06"
-    },
-    {
-      "id": "0b66ad4e5c",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798630535887,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
