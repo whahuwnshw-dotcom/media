@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "835ce64626",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798698643084,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "45b3607827",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/glamorous-heroes-sub-indo",
       "ts": 1798566338546,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lM2QzZDFlMDg5YWQ2ZjI2NjRlYzEyODkud2VicA&s=C9hAzJJmJXr5s5vJm2otrN61xckwJpwv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9c4d40fa99",
-      "type": "anime",
-      "title": "Anime baru: Higurashi no Naku Koro ni Kaku: Outbreak",
-      "body": "Higurashi no Naku Koro ni Kaku: Outbreak sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/higurashi-no-naku-koro-ni-kaku-outbreak-ova-anime-sub-indo",
-      "ts": 1798566044846,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTIxZjBhMmJiNTA2YWZjMWRmMDFhY2UuanBn&s=XKpUA50A49c-PXBTMUJ7j6qvfwPAMznF",
       "tag": "Anime baru"
     }
   ],
