@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "756922a04a",
+      "type": "anime",
+      "title": "Anime baru: Yun Zhong Ju San Zi",
+      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
+      "ts": 1798683039784,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a3644f9fb",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5070,16 +5080,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798552038549-91feh2b3.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "4b363d5d3d",
-      "type": "anime",
-      "title": "Anime baru: Douluo Dalu 2nd Season",
-      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
-      "ts": 1798555841099,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
