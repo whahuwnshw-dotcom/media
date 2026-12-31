@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d188bdd7c9",
+      "type": "film",
+      "title": "Film baru: silent",
+      "body": "silent Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3803",
+      "ts": 1798693537580,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "dbd8ca0038",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5064,16 +5075,6 @@
       "href": "/anime-indo/n/yishi-zhi-zun-ona-sub-indo",
       "ts": 1798562138197,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDk3ZGFjNzk5NDA5MDAxZWM3ZDVmZDYud2VicA&s=wj-LKlZf7qUoDDvHIySAZtxcPwb7ooQd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3eaf07adbc",
-      "type": "anime",
-      "title": "Anime baru: Douluo Dalu 2nd Season",
-      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
-      "ts": 1798562136077,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
       "tag": "Anime baru"
     }
   ],
