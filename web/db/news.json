@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "78190f0f54",
+      "type": "anime",
+      "title": "Anime baru: Crusher Joe",
+      "body": "Crusher Joe sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/crusher-joe-sub-indo",
+      "ts": 1798748442570,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzNlOTZjZmY4OTM5ZThhMGJkN2NiNzkuanBn&s=d_KLZP5PtE29IFVm9Q73u2LjeKQLFBNW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "38cde88470",
       "type": "anime",
       "title": "Anime baru: Candy☆Boy",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798613737511,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed92716345",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
-      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
-      "ts": 1798613735655,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
       "tag": "Anime baru"
     }
   ],
