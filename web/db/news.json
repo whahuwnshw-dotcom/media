@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b094e66a1b",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798756242042,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2ea6cd34f0",
       "type": "anime",
       "title": "Anime baru: Innocence",
@@ -5063,16 +5073,6 @@
       "href": "/anime-indo/n/douse-koishite-shimaunda-season-2-sub-indo",
       "ts": 1798630242689,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDE4NGJjOGJmZmI4MWEyYjllNWRjZDUud2VicA&s=LcNkAoYXnVY6vwzmlN7U-tpvUmakMPgO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "efcc167acc",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798629937750,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
