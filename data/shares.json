@@ -249,6 +249,31 @@
       "createdAt": "2026-12-31T17:26:58.806Z",
       "expiresAt": 1801330018806,
       "ownerId": null
+    },
+    "smybyvmv32b51": {
+      "id": "smybyvmv32b51",
+      "url": "https://waifu2-eta.vercel.app/api/image-proxy?filename=animal-ears/6aea37925895b7171af9564a.png",
+      "server": "server1",
+      "tags": [
+        "catgirl",
+        "cat-ears",
+        "animal-ears",
+        "1girl",
+        "blue-dress"
+      ],
+      "size": "1.03 MB",
+      "artist": "九十三ビス",
+      "source": "https://www.pixiv.net/en/artworks/147860692",
+      "uploaded": "2026-12-31T19:38:40.383Z",
+      "isNsfw": false,
+      "views": 0,
+      "likes": 0,
+      "downloads": 0,
+      "likedBy": [],
+      "uploadedByName": "anonymous",
+      "createdAt": "2026-12-31T19:38:40.383Z",
+      "expiresAt": 1801337920383,
+      "ownerId": null
     }
   }
 }
