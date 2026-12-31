@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "36fa9615ab",
+      "type": "anime",
+      "title": "Anime baru: Ao no Exorcist Movie",
+      "body": "Ao no Exorcist Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-exorcist-movie-sub-indo",
+      "ts": 1798716937435,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWYxNmQ3YzQ3YjAwM2E3MzRmM2JmMTQuanBn&s=VYHz8XdM-i9heNFpKEtov9iwSaVU6IMz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0fa7fc53ec",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5071,16 +5081,6 @@
       "body": "Shinryaku! Ika Musume Season 1 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/shinryaku-ika-musume-season-1-sub-indo",
       "ts": 1798576246919,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f7372a192d",
-      "type": "anime",
-      "title": "Anime baru: Yomigaeru Sora: RESCUE WINGS - Saigo no Shigoto",
-      "body": "Yomigaeru Sora: RESCUE WINGS - Saigo no Shigoto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yomigaeru-sora-rescue-wings-saigo-no-shigoto-special-sub-indo",
-      "ts": 1798576245122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTcxNmU4NWE1MDNiOGQyMDhmMTcxODcud2VicA&s=NWOOQqG--hFluSbthgFSPunM8mlULf4w",
       "tag": "Anime baru"
     }
   ],
