@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "71a8fedede",
+      "type": "anime",
+      "title": "Anime baru: GHOST IN THE SHELL: Koukaku Kidoutai",
+      "body": "GHOST IN THE SHELL: Koukaku Kidoutai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koukaku-kidoutai-sub-indo",
+      "ts": 1798727141749,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDVhZmQxNjc5ODlhM2I1Yjc2NjhmYmMucG5n&s=M3-MfQ_vyFP6dhMdOw_XIel5QmtNdUUM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cced4f159d",
       "type": "anime",
       "title": "Anime baru: Giniro no Kami no Agito",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/akuyaku-reijou-wa-ringoku-no-outaishi-ni-dekiai-sareru-sub-indo",
       "ts": 1798592308014,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZjFjYjhlYjZlYmZkZmMxZTQyNDZjYzMuanBn&s=OobKa4E4H3qrqLeceZQVpIGCvMW3n9wz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f55782ffa7",
-      "type": "anime",
-      "title": "Anime baru: Aharen-san wa Hakarenai Season 2",
-      "body": "Aharen-san wa Hakarenai Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aharen-san-wa-hakarenai-season-2-sub-indo",
-      "ts": 1798592306209,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjMwZmRmMTU0Y2JiYjQ1ZWI1YmEyZDEuanBn&s=04L3bLqoAjmTK5XlbHCCPxwVl3cwmwmx",
       "tag": "Anime baru"
     }
   ],
