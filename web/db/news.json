@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e665843a56",
+      "type": "anime",
+      "title": "Anime baru: Yun Zhong Ju San Zi",
+      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
+      "ts": 1798684245111,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "84144a8d88",
       "type": "anime",
       "title": "Anime baru: Aiura",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
       "ts": 1798557937718,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "109b3da771",
-      "type": "anime",
-      "title": "Anime baru: Wu Shan Wu Xing: Xi Chuan Huan Zi Lin",
-      "body": "Wu Shan Wu Xing: Xi Chuan Huan Zi Lin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-shan-wu-xing-xi-chuan-huan-zi-lin-ona-sub-indo",
-      "ts": 1798557935986,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNzZiMGQ4MjQ4ZWE0NTc5MzYzMGE4MTgud2VicA&s=Hu5qQM6Z1pZ-vuueVGh-iLN6thbXv7QY",
       "tag": "Anime baru"
     }
   ],
