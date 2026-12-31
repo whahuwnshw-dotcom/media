@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "message": "Website sedang dalam tahap pemeliharaan. Silakan kembali beberapa saat lagi.",
   "sections": {
     "anime": false,
@@ -9,6 +9,6 @@
     "drama": false,
     "film": false
   },
-  "updatedAt": "2026-12-31T22:40:56.986Z",
+  "updatedAt": "2026-12-31T22:41:09.290Z",
   "updatedBy": "branpediaid.com"
 }
