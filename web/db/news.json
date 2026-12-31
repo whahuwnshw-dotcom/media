@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9ddef1a8b2",
+      "type": "anime",
+      "title": "Anime baru: Dragon Nest: Throne of Elves",
+      "body": "Dragon Nest: Throne of Elves sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-nest-throne-of-elves-sub-indo",
+      "ts": 1798721736378,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTQ3MTI0MDU3YWY1Y2E0MjBkZmVmNTguanBn&s=bbQT5OvOANMarlzOjRsogQBLf0zLoOiI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "63b9b24213",
       "type": "anime",
       "title": "Anime baru: Doukyuusei (Movie)",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/xiling-jiyuan-ona-sub-indo",
       "ts": 1798583135769,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTA5NWUyODU0YTc0MmMzYjRjMzgyYTgud2VicA&s=LeQf9Jw6jM2xRrfynWwH5-t6bv0IHNgq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b729544533",
-      "type": "anime",
-      "title": "Anime baru: Kakegurui Live Action",
-      "body": "Kakegurui Live Action sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kakegurui-live-action-sub-indo",
-      "ts": 1798582840546,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDVjMzRkMWI3ZjYyZGI3ZjY1Nzg2NmQuanBn&s=RWK3GPJF2Vzv2bE0xCIn9PWxlpBgxDQV",
       "tag": "Anime baru"
     }
   ],
