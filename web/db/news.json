@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d3c1a6da3b",
+      "type": "anime",
+      "title": "Anime baru: BLACK BLOOD BROTHERS",
+      "body": "BLACK BLOOD BROTHERS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-blood-brothers-sub-indo",
+      "ts": 1798714845086,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjRiNmE4MDk1MmYzODViMjYyNDI4MGYucG5n&s=r0nPOkZWxFDmIDvjEUFHi9XH-ddD0IGS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5a4f35a8ea",
       "type": "anime",
       "title": "Anime baru: Baki Season 2",
@@ -5070,16 +5080,6 @@
       "body": "Special A sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/special-a-sub-indo",
       "ts": 1798575640761,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e57577ff4e",
-      "type": "anime",
-      "title": "Anime baru: Wuliao Jiu Wanjie",
-      "body": "Wuliao Jiu Wanjie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wuliao-jiu-wanjie-ona-sub-indo",
-      "ts": 1798575638909,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjVlMTFlZWQ5NGU5OTg5OGEzNDA4ZGMud2VicA&s=w6xzWgquJLwvanbrsc4hQhXmZg5ELlSZ",
       "tag": "Anime baru"
     }
   ],
