@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c2e483e7c3",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qiankun 7",
+      "body": "Wu Dong Qiankun 7 sudah tersedia, tonton sekarang!",
+      "href": "/anime/wu-dong-qiankun-7-nrprsg",
+      "ts": 1798687841611,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjIxNS1ibXJpUldGdFNTbzAuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4a50c03cee",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5068,17 +5078,6 @@
       "ts": 1798560336083,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxODkzOC1pMjlROTBnYlFjWlEucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "dd8f4865ea",
-      "type": "anime",
-      "title": "Baru tayang: Kyouran Reijou Nia Liston",
-      "body": "Kyouran Reijou Nia Liston Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/1096",
-      "ts": 1798560051074,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789569613516-jguw5b2p.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
