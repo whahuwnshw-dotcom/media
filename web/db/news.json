@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7754e9e0c",
+      "type": "anime",
+      "title": "Anime baru: Captain Tsubasa Special",
+      "body": "Captain Tsubasa Special sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/captain-tsubasa-special-sub-indo",
+      "ts": 1798747539171,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjgxNmIyMzcyZjIyNWI0ZmE3OWU1ZjEuanBn&s=Anf_hQTAkx1-LpudIczk116R5sgIEy76",
+      "tag": "Anime baru"
+    },
+    {
       "id": "29f16d8ea6",
       "type": "anime",
       "title": "Anime baru: Bungaku Shoujo: Kyou no Oyatsu - Hatsukoi",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/shuffle-sub-indo",
       "ts": 1798611935598,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjQ4YjIzMDU5MzlkYzU2MDhjZjZiOWEuanBn&s=1oQIebUs5n_aRbweaHWtUbrc9atqMxl0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1e46c2d521",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798611040279,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
