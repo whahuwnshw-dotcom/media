@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1bc1a563c6",
+      "type": "anime",
+      "title": "Anime baru: Zhe Tian",
+      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhe-tian-ona-sub-indo",
+      "ts": 1798709135167,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NGUwNjhhN2U2MmIzYzY1NjBlZjI0Zjcud2VicA&s=-j21u065smIW7Y9o9vnNC0XnPPq7cPKj",
+      "tag": "Anime baru"
+    },
+    {
       "id": "87a44ec9eb",
       "type": "anime",
       "title": "Anime baru: BEAN BANDIT",
@@ -5074,17 +5084,6 @@
       "href": "/drama/detail/s3.movie-i-play-rocky-2026-webdl",
       "ts": 1798572344744,
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797340731-5264-MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR01380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "159bc33b58",
-      "type": "drama",
-      "title": "Drama baru: Movie Fatherland (2026) WEBDL",
-      "body": "Movie Fatherland (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-fatherland-2026-webdl",
-      "ts": 1798572342979,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798356144-6346-MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
