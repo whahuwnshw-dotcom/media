@@ -1,6 +1,16 @@
 [
   {
     "type": "komik",
+    "key": "zombie-prison",
+    "sub": "Zombie Prison Chapter 12",
+    "title": "Zombie Prison Bahasa Indonesia",
+    "cover": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison.png.webp",
+    "related": "",
+    "href": "/chapter/zombie-prison-chapter-12?src=ks&comic=zombie-prison",
+    "updatedAt": 1798720305509
+  },
+  {
+    "type": "komik",
     "key": "yane-no-shita-no-artemis",
     "sub": "Yane no Shita no Artemis Chapter 25",
     "title": "Yane no Shita no Artemis Bahasa Indonesia",
@@ -8,16 +18,6 @@
     "related": "",
     "href": "/chapter/yane-no-shita-no-artemis-chapter-25?src=ks&comic=yane-no-shita-no-artemis",
     "updatedAt": 1798719205542
-  },
-  {
-    "type": "komik",
-    "key": "zombie-prison",
-    "sub": "Zombie Prison Chapter 12",
-    "title": "Zombie Prison Bahasa Indonesia",
-    "cover": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison.png.webp",
-    "related": "",
-    "href": "/chapter/zombie-prison-chapter-12?src=ks&comic=zombie-prison",
-    "updatedAt": 1798719020862
   },
   {
     "type": "animeindo",
