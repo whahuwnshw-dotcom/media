@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dc4cd72e66",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798709138883,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "759d7b6210",
       "type": "anime",
       "title": "Anime baru: Zhanguo Qiannian",
@@ -5074,17 +5084,6 @@
       "ts": 1798572935811,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNTE0NmQzMDIyYmE5YmI2MDY4YjA1NjkuanBn&s=X_53uiDCphP7oMttx9XhAjSMT_zLmQdt",
       "tag": "Anime baru"
-    },
-    {
-      "id": "eaec7ed5c4",
-      "type": "drama",
-      "title": "Drama baru: Movie Prahaar: The Untold Story of Ujjwal Nikam (2026) WEBDL",
-      "body": "Movie Prahaar: The Untold Story of Ujjwal Nikam (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-prahaar-the-untold-story-of-ujjwal-nikam-2026-webdl",
-      "ts": 1798572346523,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796976152-8320-MV5BODc2MTM1YjgtZjIyOC00ZTA2LWJmMTUtOGJiMzQwNGUzMjZkXkEyXkFqcGc@._V1_QL75_UY562_CR360380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
