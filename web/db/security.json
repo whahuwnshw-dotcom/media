@@ -3,6 +3,38 @@
   "devices": [],
   "log": [
     {
+      "t": 1798693581211,
+      "ip": "182.8.42.105",
+      "dev": "f0db9c06311e5e2be7d068ab9b19a33c",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/animeindo3",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.3",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "GET",
+        "own": true,
+        "key": false,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (rute)",
+        "sfs": "same-origin",
+        "sfm": "cors",
+        "sfd": "empty",
+        "ref": "https://komik2-ten.vercel.app/film/x/3691/43553",
+        "dv": "f0db9c06…(32)",
+        "model": "V2344 · Android 14",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "lang": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+        "cty": "ID",
+        "city": "Bekasi",
+        "xff": "182.8.42.105"
+      }
+    },
+    {
       "t": 1798693243077,
       "ip": "23.20.24.183",
       "dev": "",
