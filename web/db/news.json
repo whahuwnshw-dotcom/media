@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ca0f2c2628",
+      "type": "film",
+      "title": "Film baru: Oshi no Ko Live Action",
+      "body": "Oshi no Ko Live Action Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3802",
+      "ts": 1798681242204,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1798680639498-gat5cogi.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "bbc3f8dfeb",
       "type": "donghua",
       "title": "Donghua baru: Against the Gods Episode 70 Subtitle Indonesia",
@@ -5068,16 +5079,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798554937818,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2d5857a090",
-      "type": "anime",
-      "title": "Anime baru: Xin Jue",
-      "body": "Xin Jue sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xin-jue-ona-sub-indo",
-      "ts": 1798554935996,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
       "tag": "Anime baru"
     }
   ],
