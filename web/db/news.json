@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c9581ba393",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798705842523,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "605aa02864",
       "type": "drama",
       "title": "Drama baru: We Live in Nanjing Episode 2",
@@ -5075,16 +5085,6 @@
       "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-2-ona-sub-indo",
       "ts": 1798571442356,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjI0MTQ0YTZlYTBjZjc4MjcxNzU4MDYud2VicA&s=luHfS4uy0V-qnRqSSQt0FPo2AEUVz__9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "08b85764b0",
-      "type": "anime",
-      "title": "Anime baru: Kimi ga Aruji de Shitsuji ga Ore de",
-      "body": "Kimi ga Aruji de Shitsuji ga Ore de sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimi-ga-aruji-de-shitsuji-ga-ore-de-sub-indo",
-      "ts": 1798571438981,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNWFhNjdjMzg2YWY1MTgwM2I4ZjJhODMud2VicA&s=8aNNukOfLG167ux5LBxfyVducIhPHLhV",
       "tag": "Anime baru"
     }
   ],
