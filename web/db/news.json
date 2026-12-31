@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1076cb778",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798742738011,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1df22fafce",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5081,17 +5091,6 @@
       "ts": 1798605044605,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "77a196753b",
-      "type": "film",
-      "title": "Film baru: Chaser Game W: Power Harassment Joshi wa Watashi no Moto Kano",
-      "body": "Chaser Game W: Power Harassment Joshi wa Watashi no Moto Kano Episode 8 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3786",
-      "ts": 1798604735567,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1798604546510-q3k7aoi3.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
