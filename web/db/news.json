@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "382a57b413",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798684246890,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e665843a56",
       "type": "anime",
       "title": "Anime baru: Yun Zhong Ju San Zi",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/si-ge-yongzhe-ona-sub-indo",
       "ts": 1798557939428,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmU3MWQzYWQ0ZDk1ZGU1ZTIwNjZiNjIud2VicA&s=tGgADURXSni2FGmr3muBiuCesL5o9_J6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "93ef5019ed",
-      "type": "anime",
-      "title": "Anime baru: Douluo Dalu 2nd Season",
-      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
-      "ts": 1798557937718,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
       "tag": "Anime baru"
     }
   ],
