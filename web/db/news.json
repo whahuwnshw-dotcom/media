@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d4f513246",
+      "type": "anime",
+      "title": "Anime baru: Genshiken Season 1 & 2",
+      "body": "Genshiken Season 1 & 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/genshiken-season-1-2-sub-indo",
+      "ts": 1798726240555,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjBiY2E2MmUzNGFiZjYwODk3MzBiN2IuanBn&s=f_hnFqbXnfJ0iuB8lFE1mxljFULshij0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91644cca25",
       "type": "anime",
       "title": "Anime baru: Ensemble Stars!",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798589440694,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4035b5c410",
-      "type": "anime",
-      "title": "Anime baru: Namu Amida Butsu!: Rendai Utena",
-      "body": "Namu Amida Butsu!: Rendai Utena sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/namu-amida-butsu-rendai-utena-sub-indo",
-      "ts": 1798588850817,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDYxOTgyZmY2YzZjN2EyYWFhMWYxNTIuanBn&s=ek4BQC74C4UgZQ0tpZ0HFlVTczjT94zA",
       "tag": "Anime baru"
     }
   ],
