@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1d58e2b195",
+      "type": "anime",
+      "title": "Anime baru: corpse party",
+      "body": "corpse party sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/corpse-party-sub-indo",
+      "ts": 1798719937398,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGI2ZWZiZWZkYTQ3NjllYTk0M2Y3YmQuanBn&s=p_StwBU6vPwQy5xhptByCJ7RMQJkzhAz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "498ac265be",
       "type": "anime",
       "title": "Anime baru: Brave Witches",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
       "ts": 1798580438630,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b53e3e8ceb",
-      "type": "anime",
-      "title": "Anime baru: Altered Carbon: Resleeved",
-      "body": "Altered Carbon: Resleeved sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/altered-carbon-resleeved-ona-sub-indo",
-      "ts": 1798580139862,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zODVlNzQ4ODExNGYwNmE1YTA4MjhmY2Yud2VicA&s=iW0BUkiYsrPrVzGwaToNvNbYYlwxDavp",
       "tag": "Anime baru"
     }
   ],
