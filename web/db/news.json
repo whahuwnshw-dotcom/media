@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38cde88470",
+      "type": "anime",
+      "title": "Anime baru: Candy☆Boy",
+      "body": "Candy☆Boy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/candy-boy-sub-indo",
+      "ts": 1798748440899,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjc1NTIzZTU1OTU2ODJhOGU0MDZiYzgucG5n&s=Orjfi6xMX1FsjS9mQXbzbKwEKWnFgZm6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "dc2cd85268",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5077,16 +5087,6 @@
       "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
       "ts": 1798613735655,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f502ee2953",
-      "type": "anime",
-      "title": "Anime baru: Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
-      "body": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai-sub-indo",
-      "ts": 1798613438122,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYTYyZWRkZTIwMzMwYmNlODlkMmNjMzcuanBn&s=FHWwpyGjD72Y7h6VFRhQoP2ctdjp8-Qd",
       "tag": "Anime baru"
     }
   ],
