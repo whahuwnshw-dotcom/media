@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d5cee26658",
+      "type": "anime",
+      "title": "Anime baru: Gakkou Gurashi Live Action",
+      "body": "Gakkou Gurashi Live Action sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gakkou-gurashi-live-action-sub-indo",
+      "ts": 1798725938290,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzk1NTkyMjQwY2UzZmNmYjZkNDhjY2IuanBn&s=HqQx6n1EsA3np_AVAZjx3lEVZP-qXmkg",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65f1ac2436",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/xin-jue-ona-sub-indo",
       "ts": 1798588535756,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "43ba5ec88f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798587938079,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
