@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8aa674c940",
+      "type": "anime",
+      "title": "Anime baru: Umayuru: Full Gate!",
+      "body": "Umayuru: Full Gate! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/umayuru-full-gate-ona-sub-indo",
+      "ts": 1798733438686,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGUzMjRkMjY0ODczZjRkZTdlNGI1YmIud2VicA&s=tyoi-Zuy7zVroiCw7OziUwtanY9tNeIU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ee78e0e4e8",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5077,17 +5087,6 @@
       "ts": 1798599648954,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=KjgMg1rFQL7OwF0_4CWoqxt__FDmBdvp",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d84a93f1c4",
-      "type": "donghua",
-      "title": "Donghua baru: The Guardian of Daxia Episode 29 Subtitle Indonesia",
-      "body": "The Guardian of Daxia Episode 29 Subtitle Indonesia Episode 29 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-guardian-of-daxia-episode-29-subtitle-indonesia",
-      "ts": 1798599647117,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 29"
     }
   ],
   "seen": {
