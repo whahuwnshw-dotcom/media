@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "25a033420a",
+      "type": "anime",
+      "title": "Anime baru: Guomin Laogong Dai Huijia",
+      "body": "Guomin Laogong Dai Huijia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guomin-laogong-dai-huijia-sub-indo",
+      "ts": 1798760440148,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZTE5ODI1NjU2YWE3YzU2M2JmYWVkYWQuanBn&s=RTBYp--5Elzr8NBSjsPlEGglXfjSCDbJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1aaee7a9b0",
       "type": "anime",
       "title": "Anime baru: K-On! Movie",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
       "ts": 1798637736058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8a01226f52",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798637135679,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
