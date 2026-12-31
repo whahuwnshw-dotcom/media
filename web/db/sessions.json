@@ -68,5 +68,16 @@
       "cty": "ID"
     }
   ],
-  "1798369248469": []
+  "1798369248469": [],
+  "1798693798079": [
+    {
+      "sid": "JCEZhR4ZGATL",
+      "name": "V2344 · Android 14 · Chrome",
+      "t": 1798693801212,
+      "ip": "182.8.42.105",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "dev": "f0db9c06311e5e2be7d068ab9b19a33c",
+      "cty": "ID"
+    }
+  ]
 }
