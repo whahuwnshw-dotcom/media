@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "352d04d062",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798741535170,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "972d8e3c35",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5081,17 +5091,6 @@
       "href": "/film/x/3784",
       "ts": 1798604444333,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798603836985-7oulrfrl.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
-    },
-    {
-      "id": "d90b27eb7b",
-      "type": "film",
-      "title": "Film baru: The Wandering Earth 2",
-      "body": "The Wandering Earth 2 Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3785",
-      "ts": 1798604442483,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798603914232-0aiwt17f.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
     }
