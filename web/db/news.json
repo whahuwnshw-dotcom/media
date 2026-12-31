@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "6b09d8ec9b",
+      "type": "anime",
+      "title": "Anime baru: Fumikiri Jikan",
+      "body": "Fumikiri Jikan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fumikiri-jikan-sub-indo",
+      "ts": 1798724739125,
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f05d7638a",
       "type": "drama",
       "title": "Drama baru: Family Register Episode 106",
@@ -5077,17 +5086,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "bd46c404f4",
-      "type": "donghua",
-      "title": "Donghua baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season Episode 6 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3456",
-      "ts": 1798586442396,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/20/1795927186961-ycwhm4i6.jpg",
-      "tag": "Donghua baru",
-      "ep": "Episode 6"
     }
   ],
   "seen": {
