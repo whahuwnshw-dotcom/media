@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39fbe53789",
+      "type": "anime",
+      "title": "Anime baru: Hunter x Hunter Movie 2: The Last Mission",
+      "body": "Hunter x Hunter Movie 2: The Last Mission sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hunter-x-hunter-movie-2-the-last-mission-sub-indo",
+      "ts": 1798754137496,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYjRmYTU5MGUyZDA5ZjU4MTUzNWZkOTcuanBn&s=FrxXOGaPCluEtDk77SJjAr_oWri51z48",
+      "tag": "Anime baru"
+    },
+    {
       "id": "02913bd5da",
       "type": "anime",
       "title": "Anime baru: HUMAN LOST",
@@ -5066,17 +5076,6 @@
       "ts": 1798625135518,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "ef64a0711a",
-      "type": "drama",
-      "title": "Drama baru: Stick Season 2 Episode 10 END",
-      "body": "Stick Season 2 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.stick-season-2",
-      "ts": 1798624540984,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793777561-9967-MV5BOTQyYjE2NjgtMTA1OC00YWQwLWE0NDUtMDg2MGFiNGQ0ZDJkXkEyXkFqcGc@._V1_QL75_UX380_CR057380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
