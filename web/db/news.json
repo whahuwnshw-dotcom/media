@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "26d67fedb1",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798740337350,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a0dd44506",
       "type": "anime",
       "title": "Baru tayang: Princession Orchestra",
@@ -5083,16 +5093,6 @@
       "href": "/anime-indo/n/xing-wu-shen-jue-ona-sub-indo",
       "ts": 1798604440693,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDNlMjY2ZTFhZjRjMTVkZTE1MWIwZDMud2VicA&s=-SPfF0IftFZe9-vTDaqGzEjk1iRufpWf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d96f17a8b8",
-      "type": "anime",
-      "title": "Anime baru: Tenki no Ko",
-      "body": "Tenki no Ko sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tenki-no-ko-sub-indo",
-      "ts": 1798604141856,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NjQ3NmQ1OWVlNTBiNTk1MzkyOTE3YjYucG5n&s=l9Umx_lwoBqa9VOhl_dXMCYveem1FQ1J",
       "tag": "Anime baru"
     }
   ],
