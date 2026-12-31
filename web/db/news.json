@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39028d62a0",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798729841040,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99fed23766",
       "type": "anime",
       "title": "Anime baru: BanG Dream! Ave Mujica: Prima Aurora",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/saikyou-onmyouji-no-isekai-tenseiki-sub-indo",
       "ts": 1798596336432,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDIwZDEzYzBjYzBlZWNhZmQ0YmFjMWUuanBn&s=-mYM9Acy1SWs392zLy_G2yRgMSbadkih",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "af7fe7b452",
-      "type": "anime",
-      "title": "Anime baru: Yamada-kun to Lv999 no Koi wo Suru",
-      "body": "Yamada-kun to Lv999 no Koi wo Suru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yamada-kun-to-lv999-no-koi-wo-suru-sub-indo",
-      "ts": 1798595442887,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Y2RjMzRkMjM3YjA1NjIwYmZlNzRiMTcuanBn&s=xSnAsVfrxovZLX4IWBToa3D7Z3eKulTT",
       "tag": "Anime baru"
     }
   ],
