@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "99e26a236f",
+      "type": "anime",
+      "title": "Anime baru: Baoh Raihousha",
+      "body": "Baoh Raihousha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baoh-raihousha-sub-indo",
+      "ts": 1798714535625,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YzMwZDY3ZTkwMmNkYjBlNzViNTA4ZjcuanBn&s=xlmdThZ8CBfWrDNMFus4OLTKC-hFItiY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c124e86760",
       "type": "anime",
       "title": "Anime baru: Amnesia",
@@ -5071,17 +5081,6 @@
       "ts": 1798574736112,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7e6bebd75b",
-      "type": "drama",
-      "title": "Drama baru: Movie The Crossing 2 (2015) BluRay",
-      "body": "Movie The Crossing 2 (2015) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-crossing-2-2015-bluray",
-      "ts": 1798574452950,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438618-9638-MV5BMTk2ZmNlMTktODY2MS00OTI0LWI2YTctYTVmZjU5MDdiNGY3XkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
