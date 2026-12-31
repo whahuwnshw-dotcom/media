@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "15fc7561e4",
+      "type": "anime",
+      "title": "Anime baru: Cardcaptor Sakura Movie",
+      "body": "Cardcaptor Sakura Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cardcaptor-sakura-movie-1-sub-indo",
+      "ts": 1798717545540,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTA1Njg1Y2NiZWVlOGU1YzlmZmQ3MzIuanBn&s=q7EgfEVTJTKYvUYGVDsHw0uDX9loA_uQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a540a9a5c",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/xiang-huo-er-sheng-ona-sub-indo",
       "ts": 1798579243042,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMjA0ZDk4MTAwY2U3NzcyZjlkOWNiZDIud2VicA&s=bCCQMvLBwyoE_tgCfwd2Zh1KP_e_vRS1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "82a3df2b88",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798579241242,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
