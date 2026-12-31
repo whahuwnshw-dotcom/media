@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6a02cba56d",
+      "type": "anime",
+      "title": "Anime baru: Sekiro: No Defeat (TV)",
+      "body": "Sekiro: No Defeat (TV) sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6719",
+      "ts": 1798697738020,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTI3LzE2MDI0OS53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "228ee64ee3",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
       "ts": 1798565443730,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=vONaVYI7RqEjeMR_eKpFTDnv99MMWjW1",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bac6530fb5",
-      "type": "anime",
-      "title": "Anime baru: Xingchen Bian: An Xing Jie Pian",
-      "body": "Xingchen Bian: An Xing Jie Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
-      "ts": 1798565138663,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
       "tag": "Anime baru"
     }
   ],
