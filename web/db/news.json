@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "09cfc811f6",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798675250457,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e1c8aac74",
       "type": "anime",
       "title": "Anime baru: Yishi Zhi Zun",
@@ -5066,16 +5076,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798551638687,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9c1efd2fb7",
-      "type": "anime",
-      "title": "Anime baru: Qian Cong Shou",
-      "body": "Qian Cong Shou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/qian-cong-shou-ona-sub-indo",
-      "ts": 1798551336570,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MGIyM2M5Mjc5ODcwOGFkMTE3MzI3MjYud2VicA&s=9UWLiQEdQn_QKBP-JclmFMK8Rium_3Vr",
       "tag": "Anime baru"
     }
   ],
