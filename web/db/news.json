@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "04606d973d",
+      "type": "film",
+      "title": "Film baru: silent",
+      "body": "silent Episode 11 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3803",
+      "ts": 1798694438164,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 11"
+    },
+    {
       "id": "261fcf8349",
       "type": "film",
       "title": "Film baru: silent",
@@ -5066,16 +5077,6 @@
       "href": "/anime-indo/detail/6171",
       "ts": 1798563651044,
       "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZDk1OGJkMDRjMTQ2NjkwMzAzYmM5M2IzZTA2MzJmYTIuanBn",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "9dd680317a",
-      "type": "anime",
-      "title": "Baru tayang: Zhe Tian",
-      "body": "Zhe Tian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6295",
-      "ts": 1798563338431,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvZjRmZDc5ZTExZTMwNWYxNzcwOTg1OGE1MjcyNTMwODQuanBn",
       "tag": "Baru tayang"
     }
   ],
