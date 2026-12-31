@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a28d1bb50",
+      "type": "anime",
+      "title": "Anime baru: GuAn",
+      "body": "GuAn sudah tersedia, tonton sekarang!",
+      "href": "/anime/guan-k6kpbb",
+      "ts": 1798757439998,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI3My1wcVExdERrRElMSmkuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5959d84ae8",
       "type": "anime",
       "title": "Anime baru: The Fledgling Demon Lord's Starter Shop",
@@ -5061,16 +5071,6 @@
       "href": "/anime-indo/n/yi-kong-zhan-ge-ona-sub-indo",
       "ts": 1798632640987,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjgwZDVkMmY1ZGZlYjBiYjAwZmYwY2Iud2VicA&s=ueCp_G1Z9Y7Se48PfIk15STshgtQNeXe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f785157327",
-      "type": "anime",
-      "title": "Anime baru: 30-sai no Hoken Taiiku",
-      "body": "30-sai no Hoken Taiiku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/30-sai-no-hoken-taiiku-sub-indo",
-      "ts": 1798632639234,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTQ1NDNkNmQ1MDk0MGU2ODkwN2MyNTYuanBn&s=2DH6PZpsaSEiQw3KoFw9lsU2KHF_DtwW",
       "tag": "Anime baru"
     }
   ],
