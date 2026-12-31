@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ddf08d61d1",
+      "type": "anime",
+      "title": "Anime baru: Yagate Kimi ni Naru",
+      "body": "Yagate Kimi ni Naru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yagate-kimi-ni-naru-sub-indo",
+      "ts": 1798751137291,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NjkxZWZkYTM4M2FkNDI4MGFlOWY3MzguanBn&s=8bvhCkBkyfJEUsbTkJeTFWeXmH2zAzei",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f0faa42980",
       "type": "anime",
       "title": "Anime baru: Hacka Doll The Animation",
@@ -5071,16 +5081,6 @@
       "href": "/anime-indo/n/xingchen-bian-an-xing-jie-pian-ona-sub-indo",
       "ts": 1798619135765,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZDliN2RlYTBkYzExZWE3YWUwYWQ5ZTQud2VicA&s=hIlltYHXbuLUzkYyz6PIk3Pc_AhMkW-V",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "14d2667fdd",
-      "type": "anime",
-      "title": "Anime baru: DOG SIGNAL",
-      "body": "DOG SIGNAL sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/dog-signal-sub-indo",
-      "ts": 1798618840269,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzM2YjY1OGJiNjFlYzNmNGY5ZWE4ZTQuanBn&s=8ndDVP6W-Gdv2QQoamqkfTIl3IGljs4a",
       "tag": "Anime baru"
     }
   ],
