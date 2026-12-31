@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f0306774cf",
+      "type": "anime",
+      "title": "Anime baru: Pokemon Horizons",
+      "body": "Pokemon Horizons Episode 156 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/2054",
+      "ts": 1798746938473,
+      "thumb": "/api/img/e.4bCbSJaq2QjZWI1eAAAAAIsCgXoVoC1ZsYrdUVq3umIxp51uwCN8lCmNEWvT_LvhxJs2H91vO_K1QtQoFA3wGnBIdOOJiFumw7DhHo72754qIvFqfOCPypae0bwj5lJ62F4FHbkmEa_RcO2Xhf3WVzcdZ3Z4Y4Y",
+      "tag": "Anime baru",
+      "ep": "Episode 156"
+    },
+    {
       "id": "a787bd9454",
       "type": "anime",
       "title": "Anime baru: God Eater",
@@ -5078,17 +5089,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/Bad-Monkey-Season-2-2026.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 5"
-    },
-    {
-      "id": "fb284c78e9",
-      "type": "drama",
-      "title": "Drama baru: Stick Season 2 Episode 10",
-      "body": "Stick Season 2 Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.stick-season-2",
-      "ts": 1798610447350,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1793777561-9967-MV5BOTQyYjE2NjgtMTA1OC00YWQwLWE0NDUtMDg2MGFiNGQ0ZDJkXkEyXkFqcGc@._V1_QL75_UX380_CR057380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
