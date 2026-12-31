@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "48879d2545",
+      "type": "anime",
+      "title": "Anime baru: Kizuguchi to Houtai",
+      "body": "Kizuguchi to Houtai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6727",
+      "ts": 1798699837229,
+      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNDc3LzE2MDg5Mi53ZWJw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7c0cfca81",
       "type": "anime",
       "title": "Anime baru: Isekai Tensei Soudouki",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/hero-mask-ona-sub-indo",
       "ts": 1798567249072,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iM2E0YmFhMzY2NWJkYTUyZWIwMDNlNmMuanBn&s=r2U5nHOUSmhd0d7YTYUPynTvPp5MSNw_",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cc448c8fed",
-      "type": "anime",
-      "title": "Anime baru: Sousei Kishi Gaiarth",
-      "body": "Sousei Kishi Gaiarth sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousei-kishi-gaiarth-ova-sub-indo",
-      "ts": 1798567247258,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGQ1YjRhMWVjYzM1MzM2MWNiODVjMmMud2VicA&s=yN96wzKA_rQO3bfPs0_LzkUKWNuTXdjr",
       "tag": "Anime baru"
     }
   ],
