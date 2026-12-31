@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "551f3a7d5c",
+      "type": "anime",
+      "title": "Anime baru: Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm",
+      "body": "Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fate-kaleid-liner-prisma%25E2%2598%2586illya-prisma-phantasm-bd-sub-indo",
+      "ts": 1798724135536,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NzMwN2YwODE3Mjg5ZTYxMzJlMmMzODYuanBn&s=TkMQG0D_7e4qbiPNOBvmr6XHgIIgH0s2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4836256993",
       "type": "anime",
       "title": "Anime baru: Escaflowne",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/meitantei-conan-hanamaru-na-answer-sub-indo",
       "ts": 1798585839585,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGYyNWFiYmViMDYxZDRlZjAzNmE4YTMud2VicA&s=5HdKGiSkIpk8cul2ePh70W9MsXIhKIOS",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e6e51870b7",
-      "type": "anime",
-      "title": "Anime baru: Terror Man",
-      "body": "Terror Man sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/terror-man-ona-sub-indo",
-      "ts": 1798585535530,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MWQ3NGJjODUwNjRjYmViYjQxNmE1ZTgud2VicA&s=7wcGu1cf2XmL7kCUBhQA4Y_COVrnTv7P",
       "tag": "Anime baru"
     }
   ],
