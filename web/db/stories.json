@@ -43,5 +43,29 @@
       "admin-master"
     ],
     "pub": 1
+  },
+  {
+    "layers": [
+      {
+        "t": "sticker",
+        "x": 0.5221914392738527,
+        "y": 0.3832448544709579,
+        "src": "/media/stickers/miku/hiks.png"
+      },
+      {
+        "t": "question",
+        "x": 0.5144726444557669,
+        "y": 0.5776894610861073,
+        "q": "Hi"
+      }
+    ],
+    "id": "df36d1ba617a3206",
+    "uid": "admin-master",
+    "type": "text",
+    "text": "",
+    "url": "",
+    "bg": 0,
+    "at": 1798699593323,
+    "views": []
   }
 ]
