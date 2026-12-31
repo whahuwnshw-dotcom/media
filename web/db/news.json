@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f72767e3df",
+      "type": "anime",
+      "title": "Anime baru: [TEST] Subtitle ASS & SRT",
+      "body": "[TEST] Subtitle ASS & SRT Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3621",
+      "ts": 1798734644173,
+      "thumb": "/api/img/e.16OPolGRscsGO11TAAAAAEkQqsrNihyDnvV_RoCOebjzwJLkzirTBj3XuS2X83fthTHVy5uBTagFqTLWC3GwmUoA2J2UmIKu3RWR-tDzotGEhkRHtfU0cNbCV-wMlYgWdIpb6zS0MVb3u3DIDGR4207ZW_9iiZDK7jquB1I",
+      "tag": "Anime baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "b7ec28aaa3",
       "type": "anime",
       "title": "Anime baru: FX Senshi Kurumi-chan",
@@ -5077,16 +5088,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798600248259,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "27a22d0eaa",
-      "type": "anime",
-      "title": "Anime baru: Xian Wang De Richang Shenghuo 3",
-      "body": "Xian Wang De Richang Shenghuo 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-wang-de-richang-shenghuo-3-ona-sub-indo",
-      "ts": 1798600246351,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYzRlNGZjNjkwMjU5MzA0MjMwYzFhZDUud2VicA&s=Z9uf7ZXjFrlXL0SSGdDIbA31d0ebsKBH",
       "tag": "Anime baru"
     }
   ],
