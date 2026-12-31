@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "62601d6124",
+      "type": "film",
+      "title": "Film baru: I Give My First Love to You (2009)",
+      "body": "I Give My First Love to You (2009) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3806",
+      "ts": 1798696241733,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798695745770-as1plz6t.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "c810ebaab0",
       "type": "anime",
       "title": "Anime baru: Zettai Muteki Raijin-Oh",
@@ -5068,16 +5079,6 @@
       "href": "/anime-indo/n/hoozuki-no-reitetsu-season-2-sub-indo",
       "ts": 1798564545419,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDAwZGRhN2IyZWU5YjIxOTY1MjE1MjEuanBn&s=bG3svCX_DWedB2oSqXzMnvIK18bJNCHQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6f648ebf6a",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798564543642,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
