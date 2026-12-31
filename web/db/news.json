@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bd07253904",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798699240150,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0846ee4f62",
       "type": "anime",
       "title": "Anime baru: Neko to Ryuu 2nd Season",
@@ -5069,16 +5079,6 @@
       "href": "/anime-indo/n/hitsugi-no-chaika-avenging-battle-sub-indo",
       "ts": 1798566936537,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGQ3NzI0MDdhOWMxOGNkN2UwNDI1MTguanBn&s=yqgXZSFGTwByUaYQWDzexu9uvuVN7mdw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "151a38625e",
-      "type": "anime",
-      "title": "Anime baru: Douluo Dalu 2nd Season",
-      "body": "Douluo Dalu 2nd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/douluo-dalu-season-2-ona-sub-indo",
-      "ts": 1798566638559,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTMxYTdiYThlMjg4OGJmMjcwYTZiZGIuanBn&s=i-kopcFgdE18grrtR-Eb3gpWPO21VAl7",
       "tag": "Anime baru"
     }
   ],
