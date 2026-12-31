@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91644cca25",
+      "type": "anime",
+      "title": "Anime baru: Ensemble Stars!",
+      "body": "Ensemble Stars! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ensemble-stars-sub-indo",
+      "ts": 1798726238827,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZDhlYWMzODE1ZWQ2YjBiNDBkYTAxZDMucG5n&s=ckS1MxHV6Qtp1d1fkyraQV3gIqI5fnor",
+      "tag": "Anime baru"
+    },
+    {
       "id": "026a857526",
       "type": "anime",
       "title": "Anime baru: Gake no Ue no Ponyo",
@@ -5074,16 +5084,6 @@
       "href": "/anime-indo/n/namu-amida-butsu-rendai-utena-sub-indo",
       "ts": 1798588850817,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDYxOTgyZmY2YzZjN2EyYWFhMWYxNTIuanBn&s=ek4BQC74C4UgZQ0tpZ0HFlVTczjT94zA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "20310387fb",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798588537798,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
