@@ -39,7 +39,9 @@
     "url": "",
     "bg": 0,
     "at": 1798694208848,
-    "views": [],
+    "views": [
+      "admin-master"
+    ],
     "pub": 1
   }
 ]
