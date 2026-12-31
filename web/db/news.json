@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "39b05cbb82",
+      "type": "anime",
+      "title": "Anime baru: Yun Zhong Ju San Zi",
+      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
+      "ts": 1798690840306,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2da2e8d0cf",
       "type": "anime",
       "title": "Anime baru: Odekake Kozame Season 2",
@@ -5067,17 +5077,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798560314333-x40574xp.jpg",
       "tag": "Donghua baru",
       "ep": "Episode 3"
-    },
-    {
-      "id": "23151ede46",
-      "type": "anime",
-      "title": "Anime baru: Hyouken no Majutsushi ga Sekai wo Suberu II",
-      "body": "Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2773",
-      "ts": 1798560940670,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/13/1789570112935-l77g1lw1.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
