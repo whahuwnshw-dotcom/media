@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8e9a274d75",
+      "type": "anime",
+      "title": "Anime baru: Heart no Kuni no Alice: Wonderful Wonder World",
+      "body": "Heart no Kuni no Alice: Wonderful Wonder World sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/heart-no-kuni-no-alice-wonderful-wonder-world-sub-indo",
+      "ts": 1798752644982,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTcwYWE4MzRiMzBkZTBkZGVjYzg3OTQuanBn&s=w21xr3xO4qAdRtXi-aeTsmeTye2yUQwA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "72d4da587a",
       "type": "anime",
       "title": "Anime baru: 86: Eighty Six Part 2",
@@ -5069,16 +5079,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/6f1ac53e41ba4360bf69961ed6ef701f~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=a6c25d67&x-expires=1798707600&x-signature=yrjdFuSW%2BWnBJp9uAzMgFydpDCc%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "afb0984484",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798621840321,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
