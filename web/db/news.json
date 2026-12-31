@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "946906cad7",
+      "type": "anime",
+      "title": "Anime baru: Denpa Onna to Seishun Otoko",
+      "body": "Denpa Onna to Seishun Otoko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/denpa-onna-to-seishun-otoko-sub-indo",
+      "ts": 1798751447159,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzlhZGQ3YTdkZmY3MGM1NzYzMDU3Y2MuanBn&s=tahtLVfnABaKxUXrkZJ-nOKu-jnq_wV-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5bdcf2ef97",
       "type": "anime",
       "title": "Anime baru: Fairy Gone 2",
@@ -5070,17 +5080,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2018/04/The-Young-Werthers-Fraudulent-Marriage-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 12"
-    },
-    {
-      "id": "f384743f0c",
-      "type": "komik",
-      "title": "Komik baru: The Youngest Daughter of the Snake Family",
-      "body": "The Youngest Daughter of the Snake Family Chapter 27 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-youngest-daughter-of-the-snake-family?src=komikstation",
-      "ts": 1798619445839,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/The-Youngest-Daughter-of-the-Snake-Family-222x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 27"
     }
   ],
   "seen": {
