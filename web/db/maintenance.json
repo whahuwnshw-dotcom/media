@@ -2,13 +2,13 @@
   "enabled": true,
   "message": "Website sedang dalam tahap pemeliharaan. Silakan kembali beberapa saat lagi.",
   "sections": {
-    "anime": false,
+    "anime": true,
     "animeindo": false,
     "donghua": false,
     "komik": false,
     "drama": false,
     "film": false
   },
-  "updatedAt": "2026-12-31T13:18:13.038Z",
+  "updatedAt": "2026-12-31T13:19:37.606Z",
   "updatedBy": "branpediaid.com"
 }
