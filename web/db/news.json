@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "03eeaabbba",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798695337113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "16953a4ad3",
       "type": "anime",
       "title": "Anime baru: Ajin Part 1: Shoudou",
@@ -5068,16 +5078,6 @@
       "ts": 1798563902858,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d8260ffc7d",
-      "type": "anime",
-      "title": "Baru tayang: Ni Tian Zhizun",
-      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6584",
-      "ts": 1798563900928,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTA4Zjk2NTBkOTUyOTMxMjM3MWY4YjM0YjIzZTgzYmQuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
