@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "18ab8848eb",
+      "type": "anime",
+      "title": "Anime baru: Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-Sareta Ken",
+      "body": "Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-Sareta Ken sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ore-ga-ojou-sama-gakkou-ni-shomin-sample-toshite-gets-sareta-ken-sub-indo",
+      "ts": 1798750536296,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDc3NzE1MWUwZWY4Yjg2YTdmODY0ODQuanBn&s=VnKqJLAanRxVmbdOer5m8eIEu4A4khDA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5bfef66f8c",
       "type": "anime",
       "title": "Anime baru: Uma Musume: Pretty Derby Season 3",
@@ -5073,17 +5083,6 @@
       "href": "/drama/detail/s3.movie-the-furious-pertaruhan-maruah-2026-webdl",
       "ts": 1798617937577,
       "thumb": "https://oppadrama.io/wp-content/themes/oppa/assets/images/noimg165px.png",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "91874230cd",
-      "type": "drama",
-      "title": "Drama baru: The Rope Curse 4: Kuntilanak (2026)",
-      "body": "The Rope Curse 4: Kuntilanak (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.the-rope-curse-4-kuntilanak-2026",
-      "ts": 1798617935812,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798617835-1975-MV5BMGRhYTZmMzItZjVjMy00NzY4LWIxMzUtYWE5MWJkMzRhOWYwXkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
