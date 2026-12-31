@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "649b303af8",
+      "type": "film",
+      "title": "Film baru: Oshi no Ko Live Action",
+      "body": "Oshi no Ko Live Action Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3802",
+      "ts": 1798680938309,
+      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1798680639498-gat5cogi.jpg",
+      "tag": "Film baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "0a140877be",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5066,16 +5077,6 @@
       "href": "/anime-indo/n/xin-jue-ona-sub-indo",
       "ts": 1798554340952,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MzMwMDgxYzcwZTdkZmU0NzBlMzM5Y2Mud2VicA&s=SBaqLwMnhucVWZYOAdRbs1Ds1BWbZjTz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6f23348d03",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798554339221,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
