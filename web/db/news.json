@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "de8f59d166",
+      "type": "anime",
+      "title": "Anime baru: Azumanga Daioh",
+      "body": "Azumanga Daioh sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/azumanga-daioh-sub-indo",
+      "ts": 1798704938425,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmQ1NDI4NDJiNDgwNmQwOWVmN2RmMjAuanBn&s=qUfdUCcJu2g5UAxLHOpyl_HQ19HFzrgx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "832704918b",
       "type": "drama",
       "title": "Drama baru: Bayi lucu membawa pupil emas ajaib",
@@ -5073,16 +5083,6 @@
       "href": "/anime-indo/n/hamatora-the-animation-season-2-sub-indo",
       "ts": 1798569335739,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MTE3N2I0MmFmNzg3ZDkxYzMwZTk5NTAuanBn&s=U4IfKtgk1LJqe3aFh1Bq9yfvkS8S5FIs",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36aa0082da",
-      "type": "anime",
-      "title": "Anime baru: Tianmei de Yaohen",
-      "body": "Tianmei de Yaohen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tianmei-de-yaohen-ona-sub-indo",
-      "ts": 1798569046969,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjUxNWZjN2MwOGFkMzdiODU3OWUzYmUud2VicA&s=o_ugICsNMQxzISM3tURDU9F-LE9nYqnS",
       "tag": "Anime baru"
     }
   ],
