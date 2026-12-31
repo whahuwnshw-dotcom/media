@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c810ebaab0",
+      "type": "anime",
+      "title": "Anime baru: Zettai Muteki Raijin-Oh",
+      "body": "Zettai Muteki Raijin-Oh sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zettai-muteki-raijin-oh-sub-indo",
+      "ts": 1798696238415,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjAxNjI2NTM4N2IyYjgxMDk1ODQ3YTkud2VicA&s=nA33I8F2f6I6sN6RZi87it-6_FEG3Qi7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9fdfe3171a",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5068,16 +5078,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798564543642,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dad702aa58",
-      "type": "anime",
-      "title": "Anime baru: Xiuluo Wu Shen",
-      "body": "Xiuluo Wu Shen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xiuluo-wu-shen-ona-sub-indo",
-      "ts": 1798564541690,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzY0ZWEwYjY5YTAxOTZhZTBjODYxZDUud2VicA&s=loJ0E4nzaAKUs3Y0VAAUCfWuBU24RTVO",
       "tag": "Anime baru"
     }
   ],
