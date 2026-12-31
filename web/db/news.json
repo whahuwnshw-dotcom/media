@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2516219d32",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798759535420,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2677624fbb",
       "type": "anime",
       "title": "Anime baru: K SEVEN STORIES: Lost Small World ~Ori no Mukou ni~",
@@ -5060,17 +5070,6 @@
       "ts": 1798635935896,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "435b161794",
-      "type": "anime",
-      "title": "Baru tayang: DARK MACHINE THE ANIMATION",
-      "body": "DARK MACHINE THE ANIMATION Episode 11 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2788",
-      "ts": 1798635649313,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/24/1789623045920-bc3ghfk0.jpg",
-      "tag": "Baru tayang",
-      "ep": "Episode 11"
     }
   ],
   "seen": {
