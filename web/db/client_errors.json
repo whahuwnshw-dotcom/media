@@ -1,5 +1,15 @@
 [
   {
+    "msg": "Uncaught TypeError: Cannot read properties of undefined (reading 'items')",
+    "src": "/assets/app.1c82f6f34f.js:1175:9722",
+    "page": "/",
+    "ver": "2.9.94",
+    "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "user": "azrii",
+    "at": 1798694121879,
+    "n": 1
+  },
+  {
     "msg": "Cannot set properties of null (setting 'onclick')",
     "src": "at socOpenConv (/assets/app.ba6754b037.js:1130:2335)",
     "page": "/u/admin-master",
