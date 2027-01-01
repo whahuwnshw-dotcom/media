@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "641dc2827d",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798822237910,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fb686cfc25",
       "type": "anime",
       "title": "Anime baru: Bt X Solid",
@@ -5040,16 +5050,6 @@
       "href": "/anime-indo/n/kemurikusa-sub-indo",
       "ts": 1798765536891,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZmNlY2VlNTlmYzRjN2IyNGRjNDJjMzQuanBn&s=ETkfo-giiYyBfLyyggeb0-IhPz0BpvcA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d628bd476e",
-      "type": "anime",
-      "title": "Anime baru: Karakuri Circus",
-      "body": "Karakuri Circus sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/karakuri-circus-sub-indo",
-      "ts": 1798765534975,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMTU5NWMxNDk5ZGI1MDA0MzIzNDY2ZTYuanBn&s=7hQaP_wVaPiKB-ObbKzLgwkcvd69U8Gu",
       "tag": "Anime baru"
     }
   ],
