@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8c68c44b56",
+      "type": "komik",
+      "title": "Komik baru: Tanaka ke, Tensei Suru.",
+      "body": "Tanaka ke, Tensei Suru. Chapter 70 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/tanaka-ke-tensei-suru?src=komikstation",
+      "ts": 1798812051575,
+      "thumb": "https://komikstation.org/wp-content/uploads/2021/05/Tanaka-ke-Tensei-Suru-Vol-5-211x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 70"
+    },
+    {
       "id": "a030d2367d",
       "type": "komik",
       "title": "Komik baru: The Swindler Couple of Ardel",
@@ -5015,16 +5026,6 @@
       "href": "/anime-indo/n/cardcaptor-sakura-movie-2-fuuin-sareta-card-sub-indo",
       "ts": 1798748140364,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWE0MjBkOTZhNjUxMjIyNWY3MjliNTgucG5n&s=zCNWF8aHbx8ir7BeM2jtsa4T4ua-cRQY",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d32189a73a",
-      "type": "anime",
-      "title": "Anime baru: ANEMONE: Koukyoushihen Eureka Seven Hi-Evolution",
-      "body": "ANEMONE: Koukyoushihen Eureka Seven Hi-Evolution sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koukyoushihen-eureka-seven-hi-evolution-2-anemone-sub-indo",
-      "ts": 1798748137906,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTVhOGY0NDlkMjM3ZmQ3NTcwNzk2ZDguanBn&s=HEQlKg09WUifw5RdZ8LELa4l5kHUSUAX",
       "tag": "Anime baru"
     }
   ],
