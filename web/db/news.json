@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "06ec058550",
+      "type": "anime",
+      "title": "Anime baru: Re:Zero kara Hajimeru Break Time",
+      "body": "Re:Zero kara Hajimeru Break Time sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/re-zero-kara-hajimeru-break-time-sub-indo",
+      "ts": 1798782640476,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMGU2YjQ5NDQ0NDhjMDllZTdjMDI5ZjQuanBn&s=s_iLubs9jLTzwcpd_w5-VQry3KxvC0b7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7bb4c3b030",
       "type": "anime",
       "title": "Anime baru: Sakasama no Patema",
@@ -5025,17 +5035,6 @@
       "ts": 1798694736459,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "48d5f496f4",
-      "type": "drama",
-      "title": "Drama baru: Whenever Possible Season 5 Episode 20",
-      "body": "Whenever Possible Season 5 Episode 20 Episode 20 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.whenever-possible-season-5",
-      "ts": 1798694439910,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/09/1788449702-5632-g03gZo_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 20"
     }
   ],
   "seen": {
