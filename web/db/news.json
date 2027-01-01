@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a927cb536a",
+      "type": "anime",
+      "title": "Anime baru: Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+      "body": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sayonara-no-asa-ni-yakusoku-no-hana-wo-kazarou-subtitle-indonesia",
+      "ts": 1798784140504,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjcyNmVhODZmNGI5NzgzZmM4ZGNkY2IucG5n&s=SQc7u32grxJ_k3b4RfT7pAJM3Zqi065m",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4d49052529",
       "type": "drama",
       "title": "Drama baru: Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri",
@@ -5022,16 +5032,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798696847127,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dddf8b173a",
-      "type": "anime",
-      "title": "Anime baru: Nitian Xie Shen: Nian Fan",
-      "body": "Nitian Xie Shen: Nian Fan sudah tersedia, tonton sekarang!",
-      "href": "/anime/nitian-xie-shen-nian-fan-u95wmf",
-      "ts": 1798696845245,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4NDg3Mi1pdExrWXEzWXIzSG8uanBn",
       "tag": "Anime baru"
     }
   ],
