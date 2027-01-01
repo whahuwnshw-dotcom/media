@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "04c61cff51",
+      "type": "anime",
+      "title": "Anime baru: Okusama wa Mahou Shoujo",
+      "body": "Okusama wa Mahou Shoujo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/okusama-wa-mahou-shoujo-sub-indo",
+      "ts": 1798778739981,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMmUxNzQ3ZTE2NjIzMGQwNTg1Y2UyMTguanBn&s=-5BpcCJ-lTgcldARagHkQny1uJlM8SXP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1aa5987b58",
       "type": "anime",
       "title": "Anime baru: Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-Sareta Ken: Kujou-san no Doesu S",
@@ -5033,16 +5043,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
       "tag": "Donghua",
       "ep": "Episode 30"
-    },
-    {
-      "id": "9dcee7fe64",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798684836897,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
