@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ee053ebcd",
+      "type": "anime",
+      "title": "Anime baru: Shin Samurai-den Yaiba: Kaguya-hen",
+      "body": "Shin Samurai-den Yaiba: Kaguya-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6733",
+      "ts": 1798814445127,
+      "thumb": "/api/img/e.IXUb4fBvEXpksU0iAAAAAOcJtl1uScXbOZ3gFfhSlwTGN1GMVqfTfjbJhEM4_eyQSymjnQQvUbs1BTcoUvw3v3XZ_4gmb4PFmQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "371cf6e5fe",
       "type": "drama",
       "title": "Drama baru: Family Matters Season 2 Episode 5",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/demi-chan-wa-kataritai-sub-indo",
       "ts": 1798751740807,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzdjNjQ4N2MwYjEzYTA1MjQzMzhmNTYuanBn&s=3odrUnaMDPtZ1b92MlCrxexe5Ao1ESnc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f8b985ec57",
-      "type": "anime",
-      "title": "Anime baru: Denki-Gai no Honya-san",
-      "body": "Denki-Gai no Honya-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/denki-gai-no-honya-san-sub-indo",
-      "ts": 1798751738114,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2NkMzAyMTY1MWYzZjdiYTkwMGMwMmIuanBn&s=ZZ8kZeVaPmV016CHf0AVE_vssPKpHezr",
       "tag": "Anime baru"
     }
   ],
