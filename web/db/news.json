@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17d0887b41",
+      "type": "anime",
+      "title": "Anime baru: Amagami SS OVA",
+      "body": "Amagami SS OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amagami-ss-ova-sub-indo",
+      "ts": 1798841741282,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDM4MDVjMDg5ODAwMjFkNDg4NGUxZGEud2VicA&s=V1XPXLnq-KEpnANlUAi8cihnAB3hk_Fw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0dc1d73fc7",
       "type": "anime",
       "title": "Anime baru: Amagi Brilliant Park: Nonbirishiteiru Hima ga Nai!",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/moshidora-sub-indo",
       "ts": 1798776338834,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODA3ZmEzNGQ2ZjM5YmFmNDI1Zjk3OWUuanBn&s=3_uwGXhdNW-Ko5mTEeGXv0gLJHX3CCiX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4bf2d0cd31",
-      "type": "anime",
-      "title": "Anime baru: Muteki Kanban Musume",
-      "body": "Muteki Kanban Musume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/muteki-kanban-musume-sub-indo",
-      "ts": 1798776337174,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWU3NjBiMjc4MWMxYTA2MWMxODg5YmQuanBn&s=4A3Ez57AMJ2OBaoCHHXa0i_3V-5cb62s",
       "tag": "Anime baru"
     }
   ],
