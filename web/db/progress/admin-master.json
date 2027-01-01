@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei",
+    "scope": "comic",
+    "key": "jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei",
+    "ep": "",
+    "chapter": "jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei-chapter-1",
+    "page": 1,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Jibun wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei Chapter 1",
+    "href": "/chapter/jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei-chapter-1?src=ks&comic=jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei",
+    "chs": "{\"jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei-chapter-1\":[1,53,1798765238181]}",
+    "updatedAt": 1798765248050
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|in-her-eyes",
     "scope": "comic",
     "key": "in-her-eyes",
