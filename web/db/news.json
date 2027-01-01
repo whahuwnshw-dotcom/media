@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a5391cfe6",
+      "type": "anime",
+      "title": "Anime baru: Kobato",
+      "body": "Kobato sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kobato-sub-indo",
+      "ts": 1798771843236,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjM0ZGU2NWY2MWI0ODRkMzdlNmQ1NmEuanBn&s=oorFZ4vYUAPWSt--crGSfZT5jg2ElUOp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a6e78ceaef",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5045,16 +5055,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789611324707-57n65rla.jpg",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "393022ed51",
-      "type": "anime",
-      "title": "Anime baru: Aikatsu! 10th STORY: Mirai e no STARWAY (2023)",
-      "body": "Aikatsu! 10th STORY: Mirai e no STARWAY (2023) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aikatsu-10th-story-mirai-e-no-starway-2023-sub-indo",
-      "ts": 1798661441093,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNGRkMmNmNWJmYmExNGI1OGMzOTg3N2YuanBn&s=QMSVm-HSyi47bCw7OfUb0g9lXUhASbh_",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
