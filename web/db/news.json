@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1014c6d127",
+      "type": "anime",
+      "title": "Anime baru: Romeo x Juliet",
+      "body": "Romeo x Juliet sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/romeo-x-juliet-sub-indo",
+      "ts": 1798783253364,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTliZDM2MjBjMzdiOGQ4ZDk0NWIzZjcuanBn&s=yAwl8DSYwWPqWJsx9PkMePAD_-LDHRM8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bffb7c691c",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5023,17 +5033,6 @@
       "ts": 1798695937947,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
-    },
-    {
-      "id": "5e4222dcb6",
-      "type": "film",
-      "title": "Film baru: Your Eyes Tell",
-      "body": "Your Eyes Tell Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3805",
-      "ts": 1798695338884,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798694905791-kyejtxdu.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
