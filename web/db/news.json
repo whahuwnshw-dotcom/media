@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2b0b94d972",
+      "type": "anime",
+      "title": "Anime baru: Zhui Xu",
+      "body": "Zhui Xu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
+      "ts": 1798800641101,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=uaRTBEjeFmeSCpW7QaVITrsZHqv6IAy-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2647c3518c",
       "type": "anime",
       "title": "Anime baru: Yamada-kun to Lv999 no Koi wo Suru",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/fairy-ranmaru-anata-no-kokoro-otasuke-shimasu-sub-indo",
       "ts": 1798724139058,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOTk1Y2Q2ZjdlNzliYzJiMzlmYzFiZjYuanBn&s=yC43HNHRuCRsbIdItXNBJwSeYQNXv-yq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "31b007fcf5",
-      "type": "anime",
-      "title": "Anime baru: Final Fantasy VII: Advent Children",
-      "body": "Final Fantasy VII: Advent Children sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/final-fantasy-vii-advent-children-sub-indo",
-      "ts": 1798724137271,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Njg4NWUyNDdjZWMyYzU4ZWZiOWNkOGYuanBn&s=8mT6DH5lD7Yi3mtXip7jLAXMEGOl-GK6",
       "tag": "Anime baru"
     }
   ],
