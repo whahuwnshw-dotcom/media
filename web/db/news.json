@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d62758ec0a",
+      "type": "anime",
+      "title": "Anime baru: Zhen Yang Wushen",
+      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
+      "ts": 1798796139240,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=YHEmzhc2k6YE94dTx5Cqmdo-fWfnoyPX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a612a6d01",
       "type": "anime",
       "title": "Anime baru: Märchen Mädchen",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798719043362,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "48c85dc140",
-      "type": "anime",
-      "title": "Anime baru: BNA",
-      "body": "BNA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bna-sub-indo-1",
-      "ts": 1798719041594,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWNlZjIxMzk3MjU3MThkZjM0MzUxNmEuanBn&s=jS1hKp2sYmlD2GeOnhX188amWzVYQcK-",
       "tag": "Anime baru"
     }
   ],
