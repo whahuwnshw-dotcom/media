@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "3c088ead3b",
+      "type": "anime",
+      "title": "Anime baru: Kamisama Kazoku",
+      "body": "Kamisama Kazoku sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamisama-kazoku-sub-indo",
+      "ts": 1798763442067,
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf5f33ba1e",
       "type": "anime",
       "title": "Anime baru: Kamichama Karin",
@@ -5056,17 +5065,6 @@
       "href": "/film/x/3798",
       "ts": 1798642242598,
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798641958254-m4pdh4bl.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
-    },
-    {
-      "id": "7a753d1497",
-      "type": "film",
-      "title": "Film baru: Keramat",
-      "body": "Keramat Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3799",
-      "ts": 1798642240758,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798642146951-saojup3x.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
     }
