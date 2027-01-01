@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "da1a2f869d",
+      "type": "anime",
+      "title": "Anime baru: NANA",
+      "body": "NANA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
+      "ts": 1798798539836,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "750785c1da",
       "type": "anime",
       "title": "Anime baru: Zhui Xu",
@@ -5023,16 +5033,6 @@
       "body": "Canvas 2: Niji-iro no Sketch sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/canvas-2-niji-iro-no-sketch-sub-indo",
       "ts": 1798722638282,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6cb1a62265",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798722047370,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
