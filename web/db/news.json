@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "445d44a009",
+      "type": "anime",
+      "title": "Anime baru: Baumkuchen End",
+      "body": "Baumkuchen End sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/baumkuchen-end-sub-indo",
+      "ts": 1798844137813,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjA5MTE2ZmY2YmFhM2FjMzNjMjhhZWMud2VicA&s=JDlbiXvHWlCIGEDxOeoXAPf8xrtQnIAz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f7f1ee2638",
       "type": "anime",
       "title": "Anime baru: Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -5058,16 +5068,6 @@
       "thumb": "/api/img/e.OuPw_jc5ewm-Q-xdAAAAAKpkLyyNQasqW_sqRWNFyK1h4UT-6RXsBLePXCTI_PBKdRToqFNz1p394PNrSRfOnpFWvk7ZKlpQCLMTr6B_yLYMgV5-Lnk9BTnZDDO26ZtmLB_G16w32EYr52UujiVQ5UJ2oPQ9wAo",
       "tag": "Tokusatsu baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "cdc4c0062c",
-      "type": "anime",
-      "title": "Anime baru: One Piece 3D2Y",
-      "body": "One Piece 3D2Y sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/one-piece-3d2y-sub-indo",
-      "ts": 1798778439688,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OWZlZDE4ZTY3YWRhZjYxY2M1MmQ2ZDguanBn&s=XB_AHBI3QiEBXUefyemZVmKakntfMynY",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
