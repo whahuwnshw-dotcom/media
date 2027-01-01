@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "18edf9fd94",
+      "type": "anime",
+      "title": "Anime baru: Saikin Yatotta Maid ga Ayashii",
+      "body": "Saikin Yatotta Maid ga Ayashii sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saikin-yatotta-maid-ga-ayashii-sub-indo",
+      "ts": 1798805904954,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjFjNDlhNDkwMjU1OTc3N2YwZTc3YmMuanBn&s=YjirPjWjq6JEKTcT5XbRFHAwOAuNqycq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d718f79fdb",
       "type": "anime",
       "title": "Anime baru: Ore wo Suki nano wa Omae dake ka yo",
@@ -5015,17 +5025,6 @@
       "href": "/drama/detail/s3.movie-ebenezer-2026-webdl",
       "ts": 1798730446861,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438392-1276-MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "48ec4eba64",
-      "type": "drama",
-      "title": "Drama baru: Movie The Hunger Games: Sunrise on the Reaping (2026) WEBDL",
-      "body": "Movie The Hunger Games: Sunrise on the Reaping (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-the-hunger-games-sunrise-on-the-reaping-2026-webdl",
-      "ts": 1798730444936,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438771-5300-MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
