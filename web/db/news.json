@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "2c09a7cf39",
+      "type": "film",
+      "title": "Film baru: Doctor Strange (2016)",
+      "body": "Doctor Strange (2016) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3842",
+      "ts": 1798842646758,
+      "thumb": "/api/img/e.l2FTdePFDYvlsDUHAAAAAMox7LgGrurKHnPsodTFRFATbDyad4XGRGAmDy2HTrhrehURyYN7hZdr8YdTCvbyAvyw71lr6tZ-j77KG-95kNTmjtJ2jy5ADLD_HYleZ2bLPPU6XAsUSiouyI0OCIk6Wp4HhVRzbQY",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "fbdabb0f26",
       "type": "anime",
       "title": "Anime baru: Asobi Asobase OVA",
@@ -5052,15 +5063,6 @@
       "href": "/anime-indo/n/ngnl-movie-sub-indo",
       "ts": 1798777842018,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGRhZThkZDRhMjFhYzI2NGYzZDVkYjIucG5n&s=tjE-zBV01bP604w5g_GigkKVbV-Xfw2i",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ba50871c2",
-      "type": "anime",
-      "title": "Anime baru: Nisekoi 2",
-      "body": "Nisekoi 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nisekoi-2-sub-indo",
-      "ts": 1798777539651,
       "tag": "Anime baru"
     }
   ],
