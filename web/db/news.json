@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "39cb8db834",
+      "type": "anime",
+      "title": "Anime baru: Amaenaide yo!!",
+      "body": "Amaenaide yo!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/amaenaide-yo-sub-indo",
+      "ts": 1798817141508,
+      "tag": "Anime baru"
+    },
+    {
       "id": "6e41952dcf",
       "type": "anime",
       "title": "Anime baru: Boku no Hero Academia: Ikinokore! Kesshi no Survival Kunren",
@@ -5030,16 +5039,6 @@
       "href": "/anime-indo/n/hitori-no-shita-the-outcast-3rd-season-sub-indo",
       "ts": 1798757140808,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OGMzMjllNzRhMzZmYzU1MzhlZGNhZWQuanBn&s=HyBj6g1pVEkTB_YjgBU1TQsaSZdA8uN9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e1a9d92f11",
-      "type": "anime",
-      "title": "Anime baru: i☆Ris the Movie: Full Energy!!",
-      "body": "i☆Ris the Movie: Full Energy!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/i%25E2%2598%2586ris-the-movie-full-energy-sub-indo",
-      "ts": 1798757139013,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGM0MGIyYzQ4ZDU5YzgyOTE2MGEwYzkuanBn&s=7McYtMY-5pYlzn4zikXLDWObWuP-g7OM",
       "tag": "Anime baru"
     }
   ],
