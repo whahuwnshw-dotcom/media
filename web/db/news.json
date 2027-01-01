@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3331ac387a",
+      "type": "anime",
+      "title": "Anime baru: Ni no Kuni",
+      "body": "Ni no Kuni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ni-no-kuni-sub-indo",
+      "ts": 1798777238093,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wY2ZkNzhkMWY5YzUwYzU0ZGEzODRmMTYucG5n&s=2JVte3qCFCyhsJK--K5sDuDfd_ivLKqi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c80bf3f93e",
       "type": "anime",
       "title": "Anime baru: Nekopara OVA",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798679737766,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ca27a2f896",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798679136953,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
