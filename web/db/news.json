@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4d50edfea1",
+      "type": "anime",
+      "title": "Anime baru: Kidou Shinseiki Gundam X",
+      "body": "Kidou Shinseiki Gundam X sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-shinseiki-gundam-x-sub-indo",
+      "ts": 1798839338804,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9tZWRpYS9iNzEwYjc3Ny02ZTkyLWExOTItMjZiMy1hYzY5YzgyYTg2ODUud2VicA&s=Plqmqp-I5ZXm4Wu8JuyFAwJQqbIisD46",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c234a75b7b",
       "type": "anime",
       "title": "Anime baru: Argonavis Movie: Ryuusei no Obligato",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/mardock-scramble-the-third-exhaust-sub-indo",
       "ts": 1798773935437,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYzcyZjJlMjA5MWI4NjUwZTcxODBhMjEuanBn&s=Pc1zSiI_nR8kUJ3EQSHC5Ddm46xjLmyO",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d589d3ec20",
-      "type": "anime",
-      "title": "Anime baru: Majimoji Rurumo",
-      "body": "Majimoji Rurumo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/majimoji-rurumo-sub-indo",
-      "ts": 1798773641929,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmMxYjY5NDExYzI4ODEzMGY0NWQzMTcuanBn&s=e_eCxPHxZgybrtolnZremDZC27okCyZi",
       "tag": "Anime baru"
     }
   ],
