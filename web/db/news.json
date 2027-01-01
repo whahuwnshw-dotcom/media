@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "da1266eaaf",
+      "type": "anime",
+      "title": "Anime baru: Metallic Rouge",
+      "body": "Metallic Rouge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/metallic-rouge-sub-indo",
+      "ts": 1798778437984,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYTVkNTI5Njk1ZDZlMWM3NjE1MWEyYWMuanBn&s=Ip7rKoyyU5EVw0ucpSIPHBIT_5-t8sgt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "78afe2762e",
       "type": "tokusatsu",
       "title": "Tokusatsu baru: Ultraman Ginga",
@@ -5031,16 +5041,6 @@
       "href": "/anime-indo/n/aiura-sub-indo-episode-1-12-end",
       "ts": 1798683935556,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTdhOTRjMGRkOGIyOGQ5ZDRhMTE4Y2YuanBn&s=tqecj5SzxxBpxGQ0d44loiwOMP6CJZX4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1ae52c0cab",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798683639964,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
