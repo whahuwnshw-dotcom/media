@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa57a51757",
+      "type": "anime",
+      "title": "Anime baru: Nozoki Ana",
+      "body": "Nozoki Ana sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nozoki-ana-sub-indo",
+      "ts": 1798778136870,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzUwNGJlOWMwYTU4YjBmNzRhZDYyYjQuanBn&s=qi35ylPt1O6eCJnhSmJMTroIbqpdG-mF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2362f7a5c1",
       "type": "anime",
       "title": "Anime baru: Nisekoi OVA",
@@ -5032,16 +5042,6 @@
       "ts": 1798681841873,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f96f3ecc8a",
-      "type": "anime",
-      "title": "Baru tayang: Princession Orchestra",
-      "body": "Princession Orchestra sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/5884",
-      "ts": 1798681840176,
-      "thumb": "/api/img/aHR0cHM6Ly94eXotYXBpLmFuaW1laW4ubmV0Ly9hc3NldHNfeHl6L2ltYWdlcy9tb3ZpZS9wb3N0ZXIvOTI2YTlmMjc2OWZhOTQzZjY2ZWU3ZWI1OGNlZjJjN2UuanBn",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
