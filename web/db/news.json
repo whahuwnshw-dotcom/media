@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1a1ef021ae",
+      "type": "anime",
+      "title": "Anime baru: Mujaki no Rakuen",
+      "body": "Mujaki no Rakuen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mujaki-no-rakuen-sub-indo",
+      "ts": 1798796135747,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMDRhZDIzODZjMGQzNzBlYTJhNjRlZjkuanBn&s=yW1i2khJaFKVfXJimAzKaHfF7uQOUkrE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e072aedd55",
       "type": "anime",
       "title": "Anime baru: Mobile Suit Gundam NT",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798718445420,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "31efa74b3f",
-      "type": "anime",
-      "title": "Anime baru: Atasha Kawashiri Kodama da yo: Dangerous Lifehacker no Tadareta Seikatsu",
-      "body": "Atasha Kawashiri Kodama da yo: Dangerous Lifehacker no Tadareta Seikatsu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/atasha-kawashiri-kodama-da-yo-dangerous-lifehacker-no-tadareta-seikatsu-sub-indo-episode-1-24-end",
-      "ts": 1798717547558,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjMwZjgwNzQ0ODRlYTcyYWQyMzBiNzUuanBn&s=13Kh-5LQeRMFap-RQiPbf8tv6-mrGBVB",
       "tag": "Anime baru"
     }
   ],
