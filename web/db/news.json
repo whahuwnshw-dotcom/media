@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6ede4e0d02",
+      "type": "film",
+      "title": "Film baru: The Medium",
+      "body": "The Medium Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3824",
+      "ts": 1798823739962,
+      "thumb": "/api/img/e.4Uqx8BiT6rre75C3AAAAABsUhuWR5pc8jECpjyI54-xUs2o_CKQCcTx9L2XBHEO1bnYk6ELxb77T0CAYQug28BwtMzLOaxtIoxtMFMr-mQJQNhe8yQv-Oz_dtAFW8r-JIWXIbYzzgwKuQu2E1cRTkq13VXPWeKo",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "c0688dfac6",
       "type": "film",
       "title": "Film baru: Nightcrawler (2014)",
@@ -5037,16 +5048,6 @@
       "href": "/anime-indo/n/kizumonogatari-ii-nekketsu-hen-sub-indo",
       "ts": 1798767045412,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmFlYmZjNWRjMmYxNDk2OGVjNmJmMjMuanBn&s=UNpBlPV1y8Bq8Uf0LRWhbUhL0pljD4v3",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4c8efffb88",
-      "type": "anime",
-      "title": "Anime baru: Kizumonogatari III: Reiketsu-hen",
-      "body": "Kizumonogatari III: Reiketsu-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kizumonogatari-iii-reiketsu-hen-sub-indo",
-      "ts": 1798767043721,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmY5ODU4MGYxMjA5YTUwYmVhZjI2ZWEuanBn&s=QCzVslBjC7C11SgeMwlKmUyw3_qR08aN",
       "tag": "Anime baru"
     }
   ],
