@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c39053230f",
+      "type": "anime",
+      "title": "Anime baru: Dakaretai Otoko 1-i ni Odosarete Imasu.",
+      "body": "Dakaretai Otoko 1-i ni Odosarete Imasu. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dakaretai-otoko-1-i-ni-odosarete-imasu-sub-indo",
+      "ts": 1798847142104,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjE5YTE2NTM4YzFmN2E5ODhhODNkMjYud2VicA&s=baoo9UqAswg3d6MpT1Hc9LGJcveYScce",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f8096b501b",
       "type": "anime",
       "title": "Anime baru: Dame x Prince Anime Caravan",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/room-mate-sub-indo",
       "ts": 1798781444400,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMDdjY2Y3MDJjMmIxMTEwNjlhMWZlOGMuanBn&s=0C1eqE72a77KapthBWaw23ybTqTxEaiw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9988967cbf",
-      "type": "anime",
-      "title": "Anime baru: Rilakkuma to Kaoru-san",
-      "body": "Rilakkuma to Kaoru-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rilakkuma-to-kaoru-san-sub-indo",
-      "ts": 1798781138634,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMjY3YzI1ZWQ0NGZhMzZlZGY5YTRmNDMuanBn&s=cQGVsYDDsTgpMm-vK8Uk0lYSB5zv1LH_",
       "tag": "Anime baru"
     }
   ],
