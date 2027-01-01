@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d9ff3b24a",
+      "type": "anime",
+      "title": "Anime baru: Nagasarete Airantou",
+      "body": "Nagasarete Airantou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nagasarete-airantou-sub-indo",
+      "ts": 1798778140365,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOGM2YTVhZTRmZDdkYmZlNjE2NWQ3OTguanBn&s=JkFzjC3BzNzJWwd54wbQoiI_DPTAwNi5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "edf6e97e32",
       "type": "anime",
       "title": "Anime baru: Nozo x Kimi",
@@ -5030,16 +5040,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798682445507,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d5a90a7493",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798681843607,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
