@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5bde9d0004",
+      "type": "anime",
+      "title": "Anime baru: Druaga no Tou: the Sword of URUK",
+      "body": "Druaga no Tou: the Sword of URUK sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/druaga-no-tou-the-sword-of-uruk-sub-indo",
+      "ts": 1798825539252,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MjE2ZjMyNDhmNDgwNWRiNDA4Yjg5YzQucG5n&s=5MIPKFgENvUpTyrsT_Mt2kBLzeMUacnh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e3449b126e",
       "type": "anime",
       "title": "Anime baru: Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
@@ -5042,16 +5052,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/The-Great-Ruler-3D-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 106"
-    },
-    {
-      "id": "6093c28afb",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798768539628,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
