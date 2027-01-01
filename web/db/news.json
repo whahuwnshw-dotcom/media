@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7b00f26716",
+      "type": "anime",
+      "title": "Anime baru: Devils' Crest",
+      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime/devils-crest-nycpn4",
+      "ts": 1798805437798,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7641d8ffa2",
       "type": "anime",
       "title": "Anime baru: ReLIFE: Kanketsu-hen BD",
@@ -5020,17 +5030,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794841013-2436-bv34p6_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "cc2ddf716a",
-      "type": "drama",
-      "title": "Drama baru: Loveless Heroine Episode 10",
-      "body": "Loveless Heroine Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.loveless-heroine",
-      "ts": 1798729842840,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
