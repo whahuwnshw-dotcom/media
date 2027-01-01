@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f0aa900213",
+      "type": "anime",
+      "title": "Anime baru: Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "body": "Zombie no Afureta Sekai de Ore dake ga Osowarenai sudah tersedia, tonton sekarang!",
+      "href": "/anime/zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai-6qefnu",
+      "ts": 1798821939667,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE3NDQyNy1venYzYkZ0d0IwOG0uanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9df9619bff",
       "type": "anime",
       "title": "Anime baru: Boku no Tonari ni Ankoku Hakaishin ga Imasu.",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/kiitarou-shounen-no-youkai-enikki-sub-indo",
       "ts": 1798765247750,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mOTMwYjI1NjliNTJhOTBiYjgzMWM1YjUuanBn&s=pUCg7dF8KWf7GxSs-YITBm680AmdneYB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7c21d3de7f",
-      "type": "anime",
-      "title": "Anime baru: Kemonozume",
-      "body": "Kemonozume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kemonozume-sub-indo",
-      "ts": 1798764935314,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yOTM3OTNkYjYwOTZkMTk3Y2I2ODlmMTkuanBn&s=1Pnz-b7SmInaYxQr9Wep-EDnu0cWqIfB",
       "tag": "Anime baru"
     }
   ],
