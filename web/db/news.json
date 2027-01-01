@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "220bf7a9f1",
+      "type": "komik",
+      "title": "Komik baru: Zombie Prison",
+      "body": "Zombie Prison Chapter 14 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-prison?src=komikstation",
+      "ts": 1798766137939,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 14"
+    },
+    {
       "id": "1c11c7f817",
       "type": "anime",
       "title": "Anime baru: Kimi no Suizou wo Tabetai",
@@ -5050,16 +5061,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
       "ts": 1798647039774,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b77d617b7d",
-      "type": "anime",
-      "title": "Anime baru: Warriors Brisk in Snow",
-      "body": "Warriors Brisk in Snow sudah tersedia, tonton sekarang!",
-      "href": "/anime/warriors-brisk-in-snow-zgdmxx",
-      "ts": 1798646736766,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEyMjUxMC1ESktYQ1JKY3B4ZEYuanBn",
       "tag": "Anime baru"
     }
   ],
