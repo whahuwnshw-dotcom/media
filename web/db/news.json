@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "4de15e66e0",
+      "type": "komik",
+      "title": "Komik baru: The Maid With a Child",
+      "body": "The Maid With a Child Chapter 44 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-maid-with-a-child?src=komikstation",
+      "ts": 1798791940811,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/08/The-Maid-With-a-Child-210x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 44"
+    },
+    {
       "id": "d8c41fa9d8",
       "type": "komik",
       "title": "Komik baru: Third-Rate Martial Family Becomes the Best Under Heaven",
@@ -5017,16 +5028,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798713043174,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5b4f012a39",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798712438713,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
