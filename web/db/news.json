@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e545c6c460",
+      "type": "anime",
+      "title": "Anime baru: Tokyo Ghoul: [JACK]",
+      "body": "Tokyo Ghoul: [JACK] sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ghoul-tokyo-jack-sub-indo",
+      "ts": 1798827043109,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDdhZmFhYTVmMzkzOTBkZTk1OWNmODMuanBn&s=z0C_Z2NT1GXph-AuHWCKy5L9_rPwxzD3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99734583d9",
       "type": "donghua",
       "title": "Donghua baru: The First Order Season 2 Episode 04 Subtitle Indonesia",
@@ -5041,17 +5051,6 @@
       "thumb": "/api/img/e.e8v60SwvOOPBPPVGAAAAAMyoCYQTkHJYUpw7F_tDVU4ZhDAzDISXWvRq5pEsgRI5PNc4Q6zirGCGRTxBVW6cHWxOUCSlqHnbklRnU-_qsYFYSd-pNagYyb5OywM5xkmTYUKVPN5Snl45onDRCWTC-nbbo8xw89pu",
       "tag": "Donghua baru",
       "ep": "Episode 290"
-    },
-    {
-      "id": "7e6b700de3",
-      "type": "anime",
-      "title": "Anime baru: Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Na",
-      "body": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3063",
-      "ts": 1798768851345,
-      "thumb": "/api/img/e.3BUfrkUEI1MJPTuFAAAAAN_ppbJzWd-LbUGLc2_ZxmIrRxW5PjV5hv-5t-IAt4Wn0eMPmkZMzgfJf7IUuAiAv2LbkJldjDP0ia_XkLHl9T4tGLSuBf7_ECS0DRqGkWaYgpBbaa6eWRkMU7Zd4PXcdhnaY2N6Jp4",
-      "tag": "Anime baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
