@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "639caed2b5",
+      "type": "anime",
+      "title": "Anime baru: Dan Dao Zhizun",
+      "body": "Dan Dao Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dan-dao-zhizun-ona-sub-indo",
+      "ts": 1798847138313,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzY1Y2E2ZmIxNGU2M2M3YTQ4OGNlNTIud2VicA&s=S0xgAy8JaRvYIzvs1hsDyai14Z9_f-mE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5a00913766",
       "type": "anime",
       "title": "Anime baru: Cyborg 009: The Reopening",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/rerided-tokinoderrida-sub-indo-2",
       "ts": 1798781136735,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzcwYjRkNzk4OTgxYThkMGU1NTQzNTQuanBn&s=QKfb3wn7Ya9BKDYK-CTpg8Mr7g67bfua",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "474e41b37c",
-      "type": "anime",
-      "title": "Anime baru: Persona 5 the Animation",
-      "body": "Persona 5 the Animation sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/persona-5-the-animation-sub-indo",
-      "ts": 1798780842827,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjY5NDIyNjU4ZjQ4YjA3NDFjYjkwZjIuanBn&s=fc-wqtGXcp2jDIsADKAA7E6wVz3w_jEI",
       "tag": "Anime baru"
     }
   ],
