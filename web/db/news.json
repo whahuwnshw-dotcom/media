@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8a32e265b3",
+      "type": "anime",
+      "title": "Anime baru: Dragon Ball Super",
+      "body": "Dragon Ball Super sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dragon-ball-super-sub-indo",
+      "ts": 1798824342854,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZGM0ZTk1Yzk2MmVmZTlkMjllODhmZmUuanBn&s=-KH990hQgIeB6phOvZcoj_iW4d2Ln099",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d675cbd6d4",
       "type": "anime",
       "title": "Anime baru: C: THE MONEY OF SOUL AND POSSIBILITY CONTROL",
@@ -5040,15 +5050,6 @@
       "body": "Kimikiss Pure Rouge sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/kimikiss-pure-rouge-sub-indo",
       "ts": 1798768240010,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6264357e98",
-      "type": "anime",
-      "title": "Anime baru: Koi wa Ameagari no You ni Live Action",
-      "body": "Koi wa Ameagari no You ni Live Action sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/koi-wa-ameagari-no-you-ni-live-action-sub-indo",
-      "ts": 1798768238284,
       "tag": "Anime baru"
     }
   ],
