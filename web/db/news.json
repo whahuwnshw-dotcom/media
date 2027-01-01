@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38b86aad13",
+      "type": "anime",
+      "title": "Anime baru: BanG Dream! Film Live",
+      "body": "BanG Dream! Film Live sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bang-dream-film-live-sub-indo",
+      "ts": 1798815650922,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84YzE5ODljZTZkNjhkMjM5MjVlMjkwYjEuanBn&s=sRoXNWYG0cwiQSo06cl-htd-6vbctj2Y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9385a2d92a",
       "type": "anime",
       "title": "Anime baru: Love Live! Hasunosora Jogakuin School Idol Club",
@@ -5025,16 +5035,6 @@
       "href": "/anime-indo/n/hitori-no-shita-the-outcast-3rd-season-sub-indo",
       "ts": 1798754452568,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OGMzMjllNzRhMzZmYzU1MzhlZGNhZWQuanBn&s=gtvj2B00JhtbhQpUVhGn4ALD4TstKvxb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e5f95c65bf",
-      "type": "anime",
-      "title": "Anime baru: Ikkitousen: Great Guardians",
-      "body": "Ikkitousen: Great Guardians sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ikkitousen-great-guardians-sub-indo",
-      "ts": 1798754450644,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzE4ZmRjMGRhMjUyODQwZGJjOGRhZDEuanBn&s=dMrE4zWlKs1TpWAbBzdHX99OWaNJqkt3",
       "tag": "Anime baru"
     }
   ],
