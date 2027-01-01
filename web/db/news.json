@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cb01753192",
+      "type": "anime",
+      "title": "Anime baru: Namiuchigiwa no Muromi-san",
+      "body": "Namiuchigiwa no Muromi-san sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/namiuchigiwa-no-muromi-san-sub-indo",
+      "ts": 1798776645623,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2QxMGYyMWYxOGRmNjQ0OWFjMWExZjMuanBn&s=Nd-jkULhZ5MYV2O9idU-ncipBSDV5rcN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6afbeece62",
       "type": "anime",
       "title": "Anime baru: Metallic Rouge",
@@ -5037,17 +5047,6 @@
       "ts": 1798678536048,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e15581489f",
-      "type": "donghua",
-      "title": "Donghua baru: Three-Body Problem: Parallel Realms Episode 02 Subtitle Indonesia",
-      "body": "Three-Body Problem: Parallel Realms Episode 02 Subtitle Indonesia Episode 02 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/three-body-problem-parallel-realms-episode-02-subtitle-indonesia",
-      "ts": 1798678240617,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/12/Three-Body-Problem-Parallel-Realms.webp",
-      "tag": "Donghua",
-      "ep": "Episode 02"
     }
   ],
   "seen": {
