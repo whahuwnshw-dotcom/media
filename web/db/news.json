@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e0f4a4a1a",
+      "type": "anime",
+      "title": "Anime baru: Fune wo Amu",
+      "body": "Fune wo Amu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fune-wo-amu-sub-indo",
+      "ts": 1798811442367,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMWZiYjNkNmZkOTIxMTdiYWJlZTAzNzcuanBn&s=yS0y_5mikZewVvyvOFI39X4mHaeMg5gI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7421cb119c",
       "type": "anime",
       "title": "Anime baru: Fumetsu no Anata e Season 2",
@@ -5015,16 +5025,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798747246882,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2e4df3efe8",
-      "type": "anime",
-      "title": "Anime baru: Zhen Yang Wushen",
-      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
-      "ts": 1798747245146,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=w9SO0ndM4ocLQVehiYVJYVP4eKxzvLjW",
       "tag": "Anime baru"
     }
   ],
