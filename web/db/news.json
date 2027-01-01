@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "771e1b4614",
+      "type": "anime",
+      "title": "Anime baru: Sousei no Aquarion",
+      "body": "Sousei no Aquarion sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousei-no-aquarion-sub-indo",
+      "ts": 1798787739151,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNThmMWY4MjJjYmUxODM1MzdlZDg5YTAuanBn&s=SvUISK8MLVHUcMmN1nUbe1FiQGFqREnO",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9f3fdeb6aa",
       "type": "anime",
       "title": "Anime baru: Star☆Twinkle Precure: Hoshi no Uta ni Omoi wo Komete",
@@ -5019,17 +5029,6 @@
       "ts": 1798703137728,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "107c7a66ca",
-      "type": "anime",
-      "title": "Anime baru: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2776",
-      "ts": 1798702838548,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/21/1789606361726-sx47dce1.jpg",
-      "tag": "Anime baru",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
