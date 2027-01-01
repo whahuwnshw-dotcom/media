@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "745a975db4",
+      "type": "anime",
+      "title": "Anime baru: Guomin Laogong Dai Huijia 2",
+      "body": "Guomin Laogong Dai Huijia 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/guomin-laogong-dai-huijia-season-2-sub-indo",
+      "ts": 1798837246356,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDgwZTZmMTllYmRlNzg4NzU2MDgzZTguanBn&s=etbOSyFicTzxpFQRrAKQOa2-GLeOr2PY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "84a649cd06",
       "type": "film",
       "title": "Film baru: The Rules (2026)",
@@ -5038,15 +5048,6 @@
       "href": "/anime-indo/n/love-hina-sub-indo",
       "ts": 1798772139123,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OTEyMTdlZjE5NzMxY2YzOGZjYWY1YWMuanBn&s=k7JJ6vWtOD-tdjHQDJMAgUxrxrhcxc3q",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b8af4426f",
-      "type": "anime",
-      "title": "Anime baru: Love Stage!!",
-      "body": "Love Stage!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/love-stage-sub-indo",
-      "ts": 1798772137445,
       "tag": "Anime baru"
     }
   ],
