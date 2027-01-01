@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa3b9810db",
+      "type": "anime",
+      "title": "Anime baru: Saikyou Onmyouji no Isekai Tenseiki",
+      "body": "Saikyou Onmyouji no Isekai Tenseiki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saikyou-onmyouji-no-isekai-tenseiki-sub-indo",
+      "ts": 1798797651058,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDIwZDEzYzBjYzBlZWNhZmQ0YmFjMWUuanBn&s=lQY70WK2pUdVCQK0Dnz94KiIt6yGfIps",
+      "tag": "Anime baru"
+    },
+    {
       "id": "92cf0159ed",
       "type": "anime",
       "title": "Anime baru: Natsume Yuujinchou San",
@@ -5025,17 +5035,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/06/The-Youngest-Son-of-the-Eunhae-Merchant-Group-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 91"
-    },
-    {
-      "id": "740f8d8d68",
-      "type": "komik",
-      "title": "Komik baru: You’re the Only One I Can See",
-      "body": "You’re the Only One I Can See Chapter 43 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/youre-the-only-one-i-can-see?src=komikstation",
-      "ts": 1798721441022,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/04/Youre-the-Only-One-I-Can-See-207x300.png",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 43"
     }
   ],
   "seen": {
