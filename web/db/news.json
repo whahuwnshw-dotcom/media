@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4dcb4c08f0",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798764041654,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4c936bd537",
       "type": "anime",
       "title": "Anime baru: Karakai Jouzu no Takagi-san Movie",
@@ -5052,17 +5062,6 @@
       "href": "/drama/detail/s3.movie-my-bossy-girl-2019-webdl",
       "ts": 1798644043128,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/11/1794934123-9123-e3yxQf.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "9b868e6a74",
-      "type": "drama",
-      "title": "Drama baru: Do You Like Brahms? Episode 12",
-      "body": "Do You Like Brahms? Episode 12 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.do-you-like-brahms",
-      "ts": 1798644041371,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797237260-4821-dWyEW_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
