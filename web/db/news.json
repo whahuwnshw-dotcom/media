@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c59a5fd4bf",
+      "type": "komik",
+      "title": "Komik baru: Samurai Teni: Osamurai-san wa Isekai demo Anmari Kawaranai",
+      "body": "Samurai Teni: Osamurai-san wa Isekai demo Anmari Kawaranai Chapter 1 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/samurai-teni-osamurai-san-wa-isekai-demo-anmari-kawaranai?src=komikstation",
+      "ts": 1798836936029,
+      "thumb": "https://komikstation.org/wp-content/uploads/2027/01/Samurai-Teni-225x300.jpeg.webp",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 1"
+    },
+    {
       "id": "3ab3f7e834",
       "type": "film",
       "title": "Film baru: The Rules (2026)",
@@ -5032,16 +5043,6 @@
       "body": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/love-live-hasunosora-jogakuin-school-idol-club-movie-bloom-garden-party-bd-sub-indo",
       "ts": 1798771544670,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMDc1YWUyZTc2OTg5Zjc2OTcxYzUxMmMuanBn&s=cDPouRzbEtLiJw2dTD3_Ul0B8aTLxLqI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9be6282d5b",
-      "type": "anime",
-      "title": "Anime baru: Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party",
-      "body": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/love-live-hasunosora-jogakuin-school-idol-club-movie-bloom-garden-party-sub-indo",
-      "ts": 1798771542398,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMDc1YWUyZTc2OTg5Zjc2OTcxYzUxMmMuanBn&s=cDPouRzbEtLiJw2dTD3_Ul0B8aTLxLqI",
       "tag": "Anime baru"
     }
