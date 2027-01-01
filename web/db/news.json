@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b6365bc5cb",
+      "type": "anime",
+      "title": "Anime baru: Kizumonogatari II: Nekketsu-hen",
+      "body": "Kizumonogatari II: Nekketsu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kizumonogatari-ii-nekketsu-hen-sub-indo",
+      "ts": 1798767045412,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmFlYmZjNWRjMmYxNDk2OGVjNmJmMjMuanBn&s=UNpBlPV1y8Bq8Uf0LRWhbUhL0pljD4v3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4c8efffb88",
       "type": "anime",
       "title": "Anime baru: Kizumonogatari III: Reiketsu-hen",
@@ -5051,16 +5061,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/18/1782556394210-vq8gwbld.jpg",
       "tag": "Anime baru",
       "ep": "Episode 13"
-    },
-    {
-      "id": "86bb13730f",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798648248751,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
