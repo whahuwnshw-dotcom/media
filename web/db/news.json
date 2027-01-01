@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "885e903691",
+      "type": "anime",
+      "title": "Anime baru: Ladies versus Butlers",
+      "body": "Ladies versus Butlers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ladies-versus-butlers-sub-indo",
+      "ts": 1798770340093,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzcyMzAzNzA0ZGZmMDQyNDVjMDYxOWMuanBn&s=OCODa9ZNphL4kBdhFjd2OUzH4Jp6Tx7o",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0678a31c15",
       "type": "anime",
       "title": "Anime baru: Lan Mo De Hua",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798655443969,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7520cd6355",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798654841329,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
