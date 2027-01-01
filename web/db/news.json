@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "e0728388e1",
+      "type": "film",
+      "title": "Film baru: Kapten Amerika: First Avenger (2011)",
+      "body": "Kapten Amerika: First Avenger (2011) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3840",
+      "ts": 1798842650327,
+      "thumb": "/api/img/e.Q6d38nZsyow-VJYcAAAAAIqwbAcfd_5NfWxUgVDZ0iD0vu4PkUa5lkxPJvNeKq72AlgxubTKlL8HQ49gEI2pjY7PIVYZ1jtErqZWCS57mK_SJEmu_KX8WVLDqcBl0GwiOJIajaHrddBs43jaUJ6P0rzLs-Nr3jU",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "a9a63b86e1",
       "type": "film",
       "title": "Film baru: Captain America: The Winter Soldier (2014)",
@@ -5054,16 +5065,6 @@
       "href": "/anime-indo/n/nisekoi-ova-sub-indo",
       "ts": 1798777847175,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmE4YTBmODJmN2NlY2UxNzQxOTcxMjkuanBn&s=GF6qexTEKecQft8BFLz21pt1bzgx00pp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d813607d84",
-      "type": "anime",
-      "title": "Anime baru: Nisekoi: False Love Live Action",
-      "body": "Nisekoi: False Love Live Action sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nisekoi-false-love-live-action-sub-indo",
-      "ts": 1798777845393,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGUwYTIyMGM2NGQ3NjBkYWY1NTk4MzguanBn&s=leqlW9F9ev-Z52xKDOOVoo-7euVsThkf",
       "tag": "Anime baru"
     }
   ],
