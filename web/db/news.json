@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "479efcfac4",
+      "type": "donghua",
+      "title": "Donghua baru: Da Zhuzai: Nian Fan 3",
+      "body": "Da Zhuzai: Nian Fan 3 Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3752",
+      "ts": 1798813851315,
+      "thumb": "/api/img/e.8qAfBgwdcMfCXTLzAAAAANMHNy6ftKVgAQD_mzmWDHkK8RFrznhvI_JnQUxzi3Bp7p0bEXj50qxWNJB_jEUMx08gtH7k1Z0-IC4y_VKpE2AY6qhjdIQXZtgLgHph6YUMYsXhDDU6raQxYNVTF2PU63FKjV5_PUo",
+      "tag": "Donghua baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "8896880a12",
       "type": "anime",
       "title": "Anime baru: Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
@@ -5019,16 +5030,6 @@
       "href": "/anime-indo/n/tokyo-magnitude-80-sub-indo",
       "ts": 1798750844894,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yODdhNjhlN2IzYjc4M2RjMGZlNmNjZDUucG5n&s=udPZZ5IgZgAMuf26NF93SvxO9Nc-RG22",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c33c5b5e75",
-      "type": "anime",
-      "title": "Anime baru: SHIROBAKO",
-      "body": "SHIROBAKO sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shirobako-sub-indo",
-      "ts": 1798750541466,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OTQ3OTQzMjJjMTFiMjhmZmM0OGI5MDQuanBn&s=YwrwjpHfmpcuyk5XOogvJHDnIAlhg8wv",
       "tag": "Anime baru"
     }
   ],
