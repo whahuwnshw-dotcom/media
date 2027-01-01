@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ede881b9dd",
+      "type": "film",
+      "title": "Film baru: The Usual Suspects (1995)",
+      "body": "The Usual Suspects (1995) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3829",
+      "ts": 1798838735842,
+      "thumb": "/api/img/e.vGIU4qdl0l5HWo65AAAAAMD50zmN9wfiba-SuzglBY-UpCMdTcuEvCX65_1pgPss7hFNqw0Lbj5XpboeVNXqlx7OVbTWq7Mfmn_POTUNTPwubPvERYkZ6wAVX-7ZcpCbXwPUfU2u7v0iw7wF2MJgaYfuN8jRgEE",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "0fa11f3a6e",
       "type": "anime",
       "title": "Anime baru: Harmony",
@@ -5034,16 +5045,6 @@
       "href": "/anime-indo/n/magikano-sub-indo",
       "ts": 1798773041829,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2VlYmU4NmFmZDFmMGVmYWQ0ZDFjZTkuanBn&s=LeI0hX-tEvSwVN8khsvQs8Ay52H3bqS4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4aa22a2540",
-      "type": "anime",
-      "title": "Anime baru: Mahou Sensei Negima! Movie: Anime Final",
-      "body": "Mahou Sensei Negima! Movie: Anime Final sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-sensei-negima-movie-anime-final-sub-indo",
-      "ts": 1798773040120,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kM2IyZjcyMTQwNTRlNjIwMGFmMzMzNzEuanBn&s=VorvAnwUY0qSulAD6nTExeuyvTt1Atdi",
       "tag": "Anime baru"
     }
   ],
