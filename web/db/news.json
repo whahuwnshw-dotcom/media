@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "7c2bd67d01",
+      "type": "donghua",
+      "title": "Baru tayang: Xing Men",
+      "body": "Xing Men Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3813",
+      "ts": 1798812060746,
+      "thumb": "/api/img/e.H4N81p7s9XgRiiMhAAAAAHiXTeyq5kLygZqkvj8rqFVvTZSQCL6EkWz03ZffRJeUKNjv1Kvj_vRor9XvBHl_rzhdPRAa43AQU9T6wXkvfREwV4LNmeCdgx6jDcgOX4xkiEi17mWIMa6rnTm05W1V3hJRIjS58Bk",
+      "tag": "Baru tayang",
+      "ep": "Episode 2"
+    },
+    {
       "id": "71580c7a28",
       "type": "anime",
       "title": "Baru tayang: Demons' Crest",
@@ -5018,16 +5029,6 @@
       "href": "/anime-indo/n/fairy-tail-x-rave-sub-indo",
       "ts": 1798748735370,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzQ1MjE0ZTBlMTI3ZWQyNmQzNTU2ZGYuanBn&s=vombdoQY9Bo4Di4TqMhtPyYRJgFnXiXE",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "78190f0f54",
-      "type": "anime",
-      "title": "Anime baru: Crusher Joe",
-      "body": "Crusher Joe sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/crusher-joe-sub-indo",
-      "ts": 1798748442570,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzNlOTZjZmY4OTM5ZThhMGJkN2NiNzkuanBn&s=d_KLZP5PtE29IFVm9Q73u2LjeKQLFBNW",
       "tag": "Anime baru"
     }
   ],
