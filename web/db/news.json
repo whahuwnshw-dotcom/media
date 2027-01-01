@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "45c9a8d8ee",
+      "type": "anime",
+      "title": "Anime baru: Hakyuu",
+      "body": "Hakyuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakyuu-sub-indo-1",
+      "ts": 1798811739231,
+      "tag": "Anime baru"
+    },
+    {
       "id": "da996ff0e5",
       "type": "anime",
       "title": "Anime baru: Full Metal Panic? Fumoffu",
@@ -5015,17 +5024,6 @@
       "ts": 1798747535995,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZmQxYjZmY2I2NjVmNzM1NmQ0NTAxNjAuanBn&s=ld9kUlAEJ71jyOfGvSV3JdsP1DOLeCwl",
       "tag": "Anime baru"
-    },
-    {
-      "id": "d27317ae15",
-      "type": "anime",
-      "title": "Anime baru: Detective Conan (1996)",
-      "body": "Detective Conan (1996) Episode 1125 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/878",
-      "ts": 1798747248815,
-      "thumb": "/api/img/e.Vm4UvcyM1rBQEYEFAAAAAJv2XQ3TiDiB3oUEhtcbYHj5x0jCztSLZ0QstBoLVeZ6cp9bbciUTiHZZ_urWuudsqSNpRerHLCNo7I-z2soDCW8eObA0ZdL7h2stw95QmPeRYUPB0P2R27chKb9Es2JS0eZ4qKKyvI",
-      "tag": "Anime baru",
-      "ep": "Episode 1125"
     }
   ],
   "seen": {
