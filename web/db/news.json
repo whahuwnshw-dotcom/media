@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4371961a19",
+      "type": "anime",
+      "title": "Anime baru: Maji de Watashi ni Koi Shinasai!",
+      "body": "Maji de Watashi ni Koi Shinasai! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maji-de-watashi-ni-koi-shinasai-sub-indo",
+      "ts": 1798774242195,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDVlMjJlNTg5YTIyMGU2MDg4MmVhMGMuanBn&s=wHVW2GOtUQ0HUAXdeLgJ_cQY9cXv12wx",
+      "tag": "Anime baru"
+    },
+    {
       "id": "deef2bc343",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5044,17 +5054,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 22"
-    },
-    {
-      "id": "5316343d9f",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 13 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798670738185,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 13"
     }
   ],
   "seen": {
