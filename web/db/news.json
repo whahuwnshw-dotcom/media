@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "267baf0469",
+      "type": "anime",
+      "title": "Anime baru: Nihon Chinbotsu 2020",
+      "body": "Nihon Chinbotsu 2020 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nihon-chinbotsu-2020-sub-indo",
+      "ts": 1798777535375,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDVlYjc5NDUzOWEzNzIxMGYxNDA4YTQuanBn&s=cRRJ4ruvqqopDqwdXzWwKwjKoYWjkE9H",
+      "tag": "Anime baru"
+    },
+    {
       "id": "707194f0b5",
       "type": "anime",
       "title": "Anime baru: Party kara Tsuihou sareta Sono Chiyushi, Jitsu wa Saikyou ni Tsuki",
@@ -5035,16 +5045,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798680337568,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e5083b0aa0",
-      "type": "anime",
-      "title": "Anime baru: Yun Zhong Ju San Zi",
-      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
-      "ts": 1798680335485,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
       "tag": "Anime baru"
     }
   ],
