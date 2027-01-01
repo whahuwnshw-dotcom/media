@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6cc7a66ff5",
+      "type": "anime",
+      "title": "Anime baru: Black Clover Season 2",
+      "body": "Black Clover Season 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/black-clover-season-2-sub-indo",
+      "ts": 1798839045292,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZWMxNjA3NDA1NTg3ZWZmOWYxZTI4MDUuanBn&s=Or3TMhFKe3QxV3tAHh36QZOkkM1SsBDr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "39f023f902",
       "type": "anime",
       "title": "Anime baru: Kanata kara",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/mahouka-koukou-no-rettousei-yoku-wakaru-mahouka-saiseitte-nani-sub-indo",
       "ts": 1798773342635,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODllZDAwMDA4MDI0OGE0MTRjYTJiZGIuanBn&s=K8RuOxJWCD8d6RMX-e82KuLStTvm_IQb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c91293a21f",
-      "type": "anime",
-      "title": "Anime baru: Mahou Sensei Negima!: Mou Hitotsu no Sekai Extra - Mahou Shoujo Yue♥",
-      "body": "Mahou Sensei Negima!: Mou Hitotsu no Sekai Extra - Mahou Shoujo Yue♥ sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahou-sensei-negima-mou-hitotsu-no-sekai-extra-mahou-shoujo-yue-sub-indo",
-      "ts": 1798773340819,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZGVmNTgzMTgxYTMzYWY5NzQ1YzE1N2UuanBn&s=ZkKaaFbnr0naOUX9wUByqgNGhgcKMISo",
       "tag": "Anime baru"
     }
   ],
