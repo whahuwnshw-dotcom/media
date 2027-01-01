@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3de54f8c29",
+      "type": "anime",
+      "title": "Anime baru: Dark Summoner to Dekiteiru",
+      "body": "Dark Summoner to Dekiteiru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dark-summoner-to-dekiteiru-ona-sub-indo",
+      "ts": 1798837536267,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDg4Y2JhZmM4ZTkxNWY5YTI5ZGU4NTMud2VicA&s=4IWX0ouqPw9SZoUnDeaqdd4qvAnt7CAL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "673abc3afb",
       "type": "anime",
       "title": "Anime baru: Hanasaku Iroha: Home Sweet Home",
@@ -5038,17 +5048,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Azure-Legacy-Season-3-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 110"
-    },
-    {
-      "id": "28a529d8b2",
-      "type": "film",
-      "title": "Film baru: silent",
-      "body": "silent Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3803",
-      "ts": 1798772142788,
-      "thumb": "/api/img/e.V_rEf_9yUlMveKqVAAAAAGFwo5jbWkjUlhba22jkuNJW5vdKETOuzOlcYOSdOFdbLrLA4JLXnLPBKdp4XJwaa-l4H5owumGkzuP__rX34guVKIFRY6JrLyCQSzqa8FphA0zFupfGtZErSolU_gADh7kxGSbLaXE",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
