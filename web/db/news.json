@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d447a245b",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798785941939,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "54133934bb",
       "type": "anime",
       "title": "Anime baru: Shadows House Season 2",
@@ -5020,16 +5030,6 @@
       "href": "/anime-indo/detail/6724",
       "ts": 1798699539079,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMDM0LzE2MjE1Ny53ZWJw",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9a6de252c5",
-      "type": "anime",
-      "title": "Anime baru: Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-      "body": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6725",
-      "ts": 1798699537397,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMjMwLzE2MDkxNy53ZWJw",
       "tag": "Anime baru"
     }
   ],
