@@ -1,5 +1,15 @@
 [
   {
+    "type": "animeindo",
+    "key": "5018",
+    "sub": "Episode 12",
+    "title": "Tsue to Tsurugi no Wistoria",
+    "cover": "/api/img/e.BnY6sDuFXdxplTNdAAAAALUKeN48GH_hTHHLCXxAV3wqhUu86sdCV5Vxj2gXHquCch7hgNwSxtNWwooghYTDi1UTqQvdKBa8EPDmUea1TFoKrFy-sOWGXGGYLe1EewUlf00kdmihmT4",
+    "related": "",
+    "href": "/anime-indo/episode/298001",
+    "updatedAt": 1798806787669
+  },
+  {
     "type": "komik",
     "key": "martial-peak",
     "sub": "Martial Peak Chapter 1",
@@ -28,16 +38,6 @@
     "related": "",
     "href": "/chapter/you-have-been-defended-chapter-6?src=ks&comic=you-have-been-defended",
     "updatedAt": 1798806256530
-  },
-  {
-    "type": "animeindo",
-    "key": "5018",
-    "sub": "Episode 12",
-    "title": "Tsue to Tsurugi no Wistoria",
-    "cover": "/api/img/e.BnY6sDuFXdxplTNdAAAAALUKeN48GH_hTHHLCXxAV3wqhUu86sdCV5Vxj2gXHquCch7hgNwSxtNWwooghYTDi1UTqQvdKBa8EPDmUea1TFoKrFy-sOWGXGGYLe1EewUlf00kdmihmT4",
-    "related": "",
-    "href": "/anime-indo/episode/298001",
-    "updatedAt": 1798804797185
   },
   {
     "type": "komik",
