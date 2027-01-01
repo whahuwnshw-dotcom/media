@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ef5a8789bc",
+      "type": "film",
+      "title": "Film baru: Hokum (2026)",
+      "body": "Hokum (2026) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3832",
+      "ts": 1798839342174,
+      "thumb": "/api/img/e.kwWZDs2O04o9mlJ9AAAAAHTAuemgc56G4od2cWCFy5vLG8tngNGvjPsea9-CbrC9cjvDn5CUceBTvSlk6WW6RTbk6dNWpqCswbHAJW5cdmzcP15XPRiXURp4XffP75BN9FDQXGX4d3pTuzyHojAw_GUufZWbgbo",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "be65093264",
       "type": "anime",
       "title": "Anime baru: Tantei wa Mou, Shindeiru. Season 2",
@@ -5037,16 +5048,6 @@
       "href": "/anime-indo/n/maji-de-watashi-ni-koi-shinasai-sub-indo",
       "ts": 1798774242195,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iMDVlMjJlNTg5YTIyMGU2MDg4MmVhMGMuanBn&s=wHVW2GOtUQ0HUAXdeLgJ_cQY9cXv12wx",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "deef2bc343",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798773937998,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
