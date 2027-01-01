@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a94f0f1c70",
+      "type": "tokusatsu",
+      "title": "Tokusatsu baru: Ultraman Ginga",
+      "body": "Ultraman Ginga Episode 12 sudah tersedia, tonton sekarang!",
+      "href": "/tokusatsu/x/3790",
+      "ts": 1798778743339,
+      "thumb": "/api/img/e.OuPw_jc5ewm-Q-xdAAAAAKpkLyyNQasqW_sqRWNFyK1h4UT-6RXsBLePXCTI_PBKdRToqFNz1p394PNrSRfOnpFWvk7ZKlpQCLMTr6B_yLYMgV5-Lnk9BTnZDDO26ZtmLB_G16w32EYr52UujiVQ5UJ2oPQ9wAo",
+      "tag": "Tokusatsu baru",
+      "ep": "Episode 12"
+    },
+    {
       "id": "7f48566507",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5031,16 +5042,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798685440187,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cdbdc2883d",
-      "type": "anime",
-      "title": "Anime baru: Yun Zhong Ju San Zi",
-      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
-      "ts": 1798685438565,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
       "tag": "Anime baru"
     }
   ],
