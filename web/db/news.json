@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "673abc3afb",
+      "type": "anime",
+      "title": "Anime baru: Hanasaku Iroha: Home Sweet Home",
+      "body": "Hanasaku Iroha: Home Sweet Home sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanasaku-iroha-home-sweet-home-sub-indo",
+      "ts": 1798837251091,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWU4MDdiN2E5ZmM2NDNjZGMwNmRhYTkuanBn&s=69Qpy8q22JlGYf_ydlp8zUxVL-JDLWER",
+      "tag": "Anime baru"
+    },
+    {
       "id": "33089d805e",
       "type": "anime",
       "title": "Anime baru: Tale of the Nine Tailed: The Beginning of Love",
@@ -5039,16 +5049,6 @@
       "thumb": "/api/img/e.V_rEf_9yUlMveKqVAAAAAGFwo5jbWkjUlhba22jkuNJW5vdKETOuzOlcYOSdOFdbLrLA4JLXnLPBKdp4XJwaa-l4H5owumGkzuP__rX34guVKIFRY6JrLyCQSzqa8FphA0zFupfGtZErSolU_gADh7kxGSbLaXE",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "54b6b07105",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798772140893,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
