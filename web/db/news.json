@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "18ff5eb81f",
+      "type": "anime",
+      "title": "Anime baru: Girls Bravo",
+      "body": "Girls Bravo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/girls-bravo-sub-indo",
+      "ts": 1798836047159,
+      "tag": "Anime baru"
+    },
+    {
       "id": "91b298330e",
       "type": "anime",
       "title": "Anime baru: Fanren Xiu Xian Zhuan: Mulan Zhi Zhan",
@@ -5033,16 +5042,6 @@
       "href": "/anime-indo/n/love-live-sunshine-the-school-idol-movie-over-the-rainbow-sub-indo",
       "ts": 1798771538973,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjEyYTc3Njc0Y2E1ZTAwYWY5ODJiZDAuanBn&s=a6ZXhTtPqMiAX8w5eKGw40EuYsQiw60Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "265d083645",
-      "type": "anime",
-      "title": "Anime baru: Long Riders!",
-      "body": "Long Riders! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/long-riders-sub-indo",
-      "ts": 1798771245393,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMWEwMmY2YTg5OTIxYjkzMWJmNTE4ZGQuanBn&s=_SMnUVMple2Nsco_S6o7O3Gorj9slkaR",
       "tag": "Anime baru"
     }
   ],
