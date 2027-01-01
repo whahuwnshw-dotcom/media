@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a1c84c40a",
+      "type": "anime",
+      "title": "Anime baru: Ookii Onnanoko wa Suki desu ka?",
+      "body": "Ookii Onnanoko wa Suki desu ka? sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ookii-onnanoko-wa-suki-desu-ka-ona-sub-indo",
+      "ts": 1798794048299,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTdlMTA0YzFiNjYxOTNhOGFjNGU1OWQud2VicA&s=CWZuvYxH_aRhnkKtK-Ory09ST3kuYB57",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ebbc23e959",
       "type": "anime",
       "title": "Anime baru: Fumetsu no Anata e",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/asa-made-jugyou-chu-sub-indo",
       "ts": 1798716939359,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNjgwNjZiZTQxYWY1NzgwNWE1YTY3ZTkuanBn&s=aopc5XvVTBFI9DsAhX3phQF1YRHIDd4v",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "36fa9615ab",
-      "type": "anime",
-      "title": "Anime baru: Ao no Exorcist Movie",
-      "body": "Ao no Exorcist Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ao-no-exorcist-movie-sub-indo",
-      "ts": 1798716937435,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWYxNmQ3YzQ3YjAwM2E3MzRmM2JmMTQuanBn&s=VYHz8XdM-i9heNFpKEtov9iwSaVU6IMz",
       "tag": "Anime baru"
     }
   ],
