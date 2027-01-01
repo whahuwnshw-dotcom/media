@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c0688dfac6",
+      "type": "film",
+      "title": "Film baru: Nightcrawler (2014)",
+      "body": "Nightcrawler (2014) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3823",
+      "ts": 1798823443382,
+      "thumb": "/api/img/e.cf8_D5PjlJWfvcs7AAAAAOVOH_WTt1wNRAVq9dHm1AqIJeR4zSaMZEGIRPI-Mi2AAcvTc_DBjjHppu_2JnpLvSU8QppT64DqvvBu7pfT_cKA9CzDCKiYw7gYTwtwIEh3U17Pr-T2x6BtfnO0UJLOSZpsKr_hing",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "ff45037317",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5036,16 +5047,6 @@
       "href": "/anime-indo/n/kizumonogatari-iii-reiketsu-hen-sub-indo",
       "ts": 1798767043721,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmY5ODU4MGYxMjA5YTUwYmVhZjI2ZWEuanBn&s=QCzVslBjC7C11SgeMwlKmUyw3_qR08aN",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "32becd9ad9",
-      "type": "anime",
-      "title": "Anime baru: Atashinchi NEXT 3",
-      "body": "Atashinchi NEXT 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime/atashinchi-next-3-he56bg",
-      "ts": 1798767042015,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxOTkyNC1RY1dWaTRTcVdzWG0uanBn",
       "tag": "Anime baru"
     }
   ],
