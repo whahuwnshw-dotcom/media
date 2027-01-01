@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "6280cc8d9d",
+      "type": "anime",
+      "title": "Anime baru: Ro-Kyu-Bu! SS",
+      "body": "Ro-Kyu-Bu! SS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ro-kyu-bu-ss-sub-indo",
+      "ts": 1798781735873,
+      "tag": "Anime baru"
+    },
+    {
       "id": "6cfaa4c1dd",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5030,17 +5039,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
       "tag": "Film baru",
       "ep": "Episode 7"
-    },
-    {
-      "id": "d188bdd7c9",
-      "type": "film",
-      "title": "Film baru: silent",
-      "body": "silent Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3803",
-      "ts": 1798693537580,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
