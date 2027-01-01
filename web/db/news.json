@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "aa5f1d4582",
+      "type": "anime",
+      "title": "Anime baru: Mahoutsukai no Yome",
+      "body": "Mahoutsukai no Yome sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
+      "ts": 1798806642632,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=CG_gZ_QG3Toi3ooyE3j2eep4hUHiZp3w",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f1a3b46ff",
       "type": "anime",
       "title": "Baru tayang: Demons' Crest",
@@ -5016,16 +5026,6 @@
       "thumb": "/api/img/e.782_ZFWduYw5KB6EAAAAAEK9BqgLSPQeFa_0wA79TnoiN9YttBk_o_FQlTUIvuIFj7PGn8SK_Fb47aeUQQux7ghqHSHiszpM0tfsiT-2bLH9sUu_whxTybIQa1KhZ9o9HpGpJfzIT9_8h-_h62dAlzR7J40iUxA",
       "tag": "Baru tayang",
       "ep": "Episode 26"
-    },
-    {
-      "id": "a37bb5462c",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798731044902,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
