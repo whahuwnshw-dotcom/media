@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e84ebc2be6",
+      "type": "anime",
+      "title": "Anime baru: Kimi wa Houkago Insomnia",
+      "body": "Kimi wa Houkago Insomnia sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimi-wa-houkago-insomnia-sub-indo",
+      "ts": 1798774841521,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZTlmZGRhNDViNDliNTAzMWEyNmJiYWYucG5n&s=JqwAIVfthW-uQ6gGjUKwsFNUxhGcfSLy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4e2509dcf1",
       "type": "anime",
       "title": "Anime baru: Maria-sama ga Miteru",
@@ -5041,16 +5051,6 @@
       "href": "/anime/big-brother-final-season-gje3rj",
       "ts": 1798672538957,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xNzQzLzE1ODQ2OWwuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6abc6f748e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798672101687,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
