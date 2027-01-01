@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57d6731b03",
+      "type": "anime",
+      "title": "Anime baru: D-1 Devastator",
+      "body": "D-1 Devastator sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/d-1-devastator-ova-sub-indo",
+      "ts": 1798846842570,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjdlYzJjYzVlZmJiNDUwNzQ4YmM0MGIud2VicA&s=0U9QMmqisk2DluJyMggOVJsREhKr1gNP",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5e00383c29",
       "type": "anime",
       "title": "Anime baru: ONE PIECE",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798780841055,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f13c42f074",
-      "type": "anime",
-      "title": "Anime baru: Re:Zero kara Hajimeru Isekai Seikatsu – Hyouketsu no Kizuna",
-      "body": "Re:Zero kara Hajimeru Isekai Seikatsu – Hyouketsu no Kizuna sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/re-zero-kara-hajimeru-isekai-seikatsu-hyouketsu-no-kizuna-sub-indo",
-      "ts": 1798780542128,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNzBmMmUzODE5MDVmOGMyNjkwYzExNzcuanBn&s=RN5fu43paoMNp1c_n4YSpqikWsfxzfUV",
       "tag": "Anime baru"
     }
   ],
