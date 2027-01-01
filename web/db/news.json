@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "898c5a5a4d",
+      "type": "anime",
+      "title": "Anime baru: Zhen Yang Wushen",
+      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
+      "ts": 1798795237828,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=YHEmzhc2k6YE94dTx5Cqmdo-fWfnoyPX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "265fafef3b",
       "type": "anime",
       "title": "Anime baru: Military!",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/cardcaptor-sakura-movie-1-sub-indo",
       "ts": 1798717545540,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTA1Njg1Y2NiZWVlOGU1YzlmZmQ3MzIuanBn&s=q7EgfEVTJTKYvUYGVDsHw0uDX9loA_uQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1a540a9a5c",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798717543808,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
