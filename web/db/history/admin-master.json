@@ -1,5 +1,15 @@
 [
   {
+    "type": "komik",
+    "key": "martial-peak",
+    "sub": "Martial Peak Chapter 1",
+    "title": "Martial Peak Bahasa Indonesia",
+    "cover": "https://komikstation.org/wp-content/uploads/2018/05/26158.jpg",
+    "related": "",
+    "href": "/chapter/martial-peak-chapter-1?src=ks&comic=martial-peak",
+    "updatedAt": 1798806023334
+  },
+  {
     "type": "animeindo",
     "key": "5018",
     "sub": "Episode 12",
@@ -8,16 +18,6 @@
     "related": "",
     "href": "/anime-indo/episode/298001",
     "updatedAt": 1798804797185
-  },
-  {
-    "type": "komik",
-    "key": "martial-peak",
-    "sub": "Martial Peak Chapter 1",
-    "title": "Martial Peak Bahasa Indonesia",
-    "cover": "https://komikstation.org/wp-content/uploads/2018/05/26158.jpg",
-    "related": "",
-    "href": "/chapter/martial-peak-chapter-1?src=ks&comic=martial-peak",
-    "updatedAt": 1798804628498
   },
   {
     "type": "komik",
