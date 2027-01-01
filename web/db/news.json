@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2e65018d6",
+      "type": "anime",
+      "title": "Anime baru: Ao no Exorcist Movie",
+      "body": "Ao no Exorcist Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ao-no-exorcist-movie-sub-indo",
+      "ts": 1798842041341,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWYxNmQ3YzQ3YjAwM2E3MzRmM2JmMTQuanBn&s=HDXXR_6svm33d1WnD79uinqIv-RkE9aV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "974deb43c1",
       "type": "anime",
       "title": "Anime baru: Aoi Blink",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/naruto-shippuuden-movie-1-sub-indo",
       "ts": 1798776938139,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDc2MDIyMzA1NmExMDQ0NDE3MWQ3ZDkucG5n&s=OLPQNpJpI97NmWlQRFPbwO9kVwlm-gC4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cb01753192",
-      "type": "anime",
-      "title": "Anime baru: Namiuchigiwa no Muromi-san",
-      "body": "Namiuchigiwa no Muromi-san sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/namiuchigiwa-no-muromi-san-sub-indo",
-      "ts": 1798776645623,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iY2QxMGYyMWYxOGRmNjQ0OWFjMWExZjMuanBn&s=Nd-jkULhZ5MYV2O9idU-ncipBSDV5rcN",
       "tag": "Anime baru"
     }
   ],
