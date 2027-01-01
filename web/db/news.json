@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7641d8ffa2",
+      "type": "anime",
+      "title": "Anime baru: ReLIFE: Kanketsu-hen BD",
+      "body": "ReLIFE: Kanketsu-hen BD sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/relife-kanketsu-hen-bd-sub-indo",
+      "ts": 1798805141386,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzUzYTA5OTE3OGEwMTU2YmUyY2FkYWQuanBn&s=IvKX5BHlcauC1MuM1Xew4rmyi15wAb8W",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15556b138a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5021,16 +5031,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "39028d62a0",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798729841040,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
