@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "26f2da4ac9",
+      "type": "film",
+      "title": "Film baru: Iron Man 2 (2010)",
+      "body": "Iron Man 2 (2010) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3834",
+      "ts": 1798841744685,
+      "thumb": "/api/img/e.1rgY2kKQNi3NR9eDAAAAAGLJRRXAzau0F0MlQaqaxrGXROV7R79RSr8iKRrK1jnz3rlGocIoq0gpBbXY4-eIl5iwTyE5u5ljWcFlCcHUVi_xGfr5Mjgp9W_GKt_qSAh7ykzqDiaQec5TlvtLJcg1rylguGvWmeI",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "7f585d08c4",
       "type": "anime",
       "title": "Anime baru: Altered Carbon: Resleeved",
@@ -5045,16 +5056,6 @@
       "href": "/anime-indo/detail/6104",
       "ts": 1798776640146,
       "thumb": "/api/img/e.6Ll3BlzMrci0uK10AAAAAB7Ly9uFxZ2OlKaVUW0-lqecy2-CSYxjZ3FVwl9wzbuxzE8oM0cP2OJVLf21W0vDpUQ318ONkE6-GufOw-B-zRkWdeoJtmmAk8EZw4wM4tMD5ziztT6wXcfZwBXC2zT-_Q",
-      "tag": "Baru tayang"
-    },
-    {
-      "id": "b8cbed3f83",
-      "type": "anime",
-      "title": "Baru tayang: Di Yi Xulie 2",
-      "body": "Di Yi Xulie 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6714",
-      "ts": 1798776638372,
-      "thumb": "/api/img/e.in1qyeU9IiJmXzQ6AAAAAGZVYNDdD7xpEDRNMYsR3j0ZDvF1duj0S9i7bPGnN8YtqhKAJGoUPwGlEmWbLHAoMu2Jxa4Y1fB1NNrPMXEW6pY9GO6xfDkFtYeF",
       "tag": "Baru tayang"
     }
   ],
