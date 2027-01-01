@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "53918334e1",
+      "type": "anime",
+      "title": "Anime baru: No Game No Life Zero",
+      "body": "No Game No Life Zero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ngnl-movie-sub-indo",
+      "ts": 1798777842018,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGRhZThkZDRhMjFhYzI2NGYzZDVkYjIucG5n&s=tjE-zBV01bP604w5g_GigkKVbV-Xfw2i",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1ba50871c2",
       "type": "anime",
       "title": "Anime baru: Nisekoi 2",
@@ -5034,17 +5044,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/04/Against-the-Gods-Nian-Fan-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 70"
-    },
-    {
-      "id": "649b303af8",
-      "type": "film",
-      "title": "Film baru: Oshi no Ko Live Action",
-      "body": "Oshi no Ko Live Action Episode 5 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3802",
-      "ts": 1798680938309,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1798680639498-gat5cogi.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
