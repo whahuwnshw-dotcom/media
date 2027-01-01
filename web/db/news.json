@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "903f476076",
+      "type": "anime",
+      "title": "Anime baru: Meitantei Conan",
+      "body": "Meitantei Conan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/meitantei-conan-sub-indo",
+      "ts": 1798799135313,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNjgwYTQxMDgxZTgwNjg3ZjJlYmExODMud2VicA&s=8NpEFK3SRyy049e0z0XUkLMs2sR4mswt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "da1a2f869d",
       "type": "anime",
       "title": "Anime baru: NANA",
@@ -5024,15 +5034,6 @@
       "href": "/anime-indo/n/cardfight-vanguard-g-girs-crisis-hen-sub-indo",
       "ts": 1798722779197,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZTQ1MTg3NmVkMDQwMDZhOGQ4NzYyNWYuanBn&s=h-puzNSntWQxMP5f5MStIYGd2Mes0deb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "483212180b",
-      "type": "anime",
-      "title": "Anime baru: Canvas 2: Niji-iro no Sketch",
-      "body": "Canvas 2: Niji-iro no Sketch sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/canvas-2-niji-iro-no-sketch-sub-indo",
-      "ts": 1798722638282,
       "tag": "Anime baru"
     }
   ],
