@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "23327f5b33",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798813846150,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1f79a64f8d",
       "type": "anime",
       "title": "Anime baru: Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Pl",
@@ -5019,16 +5029,6 @@
       "href": "/anime-indo/n/ore-ga-ojou-sama-gakkou-ni-shomin-sample-toshite-gets-sareta-ken-sub-indo",
       "ts": 1798750536296,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDc3NzE1MWUwZWY4Yjg2YTdmODY0ODQuanBn&s=VnKqJLAanRxVmbdOer5m8eIEu4A4khDA",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5bfef66f8c",
-      "type": "anime",
-      "title": "Anime baru: Uma Musume: Pretty Derby Season 3",
-      "body": "Uma Musume: Pretty Derby Season 3 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/uma-musume-pretty-derby-season-3-sub-indo",
-      "ts": 1798750242045,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZjRhMzk2MGZkMzhhNGYxYjdjZWFhYTEuanBn&s=yODkbxnzG9Td79k6FqWmQidQp6Qinfa6",
       "tag": "Anime baru"
     }
   ],
