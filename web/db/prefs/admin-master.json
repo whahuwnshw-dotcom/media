@@ -23,13 +23,14 @@
   "SKIN": "ramadhan",
   "SEC_SEEN": "1798778137970",
   "TASTE": {
-    "Action": 2,
-    "Fantasy": 2,
-    "Adventure": 1,
+    "Action": 3,
+    "Fantasy": 3,
+    "Adventure": 2,
+    "School": 2,
+    "Shounen": 2,
     "Comedy": 1,
-    "School": 1,
-    "Shounen": 1,
-    "Parody": 1
+    "Parody": 1,
+    "Magic": 1
   },
   "PLAYLISTS": [
     {
