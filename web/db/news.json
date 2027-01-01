@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "456b7cd00a",
+      "type": "anime",
+      "title": "Anime baru: Sekai no Yami Zukan",
+      "body": "Sekai no Yami Zukan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sekai-no-yami-zukan-sub-indo",
+      "ts": 1798784442638,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80YjJmNzg3ZTlmYThiMjRhODZlYzg5NDguanBn&s=SxZImibwHSwk0wx9BDC4JSD6nhYkAIVz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "27bdb90be3",
       "type": "anime",
       "title": "Anime baru: REDLINE",
@@ -5023,16 +5033,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798695997942-70a507is.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "6a02cba56d",
-      "type": "anime",
-      "title": "Anime baru: Sekiro: No Defeat (TV)",
-      "body": "Sekiro: No Defeat (TV) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6719",
-      "ts": 1798697738020,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTI3LzE2MDI0OS53ZWJw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
