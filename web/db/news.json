@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e2e80a0285",
+      "type": "anime",
+      "title": "Anime baru: CLASSIC★STARS",
+      "body": "CLASSIC★STARS sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/classic-stars-sub-indo",
+      "ts": 1798846536009,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjg3ZThmMDg3MzQwNjNkYzRjZmY2OWMud2VicA&s=t6-iSITRfTbZ7URjmMDeel84FfN0Crum",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bd450877cd",
       "type": "anime",
       "title": "Anime baru: Chuunibyou demo Koi ga Shitai! Lite",
@@ -5055,16 +5065,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 8"
-    },
-    {
-      "id": "25c4888e85",
-      "type": "anime",
-      "title": "Anime baru: PSYCHO-PASS Sinners of the System Case 2: First Guardian",
-      "body": "PSYCHO-PASS Sinners of the System Case 2: First Guardian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/psycho-pass-sinners-of-the-system-case-2-first-guardian-sub-indo",
-      "ts": 1798780241895,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYWY1ZmE3Y2YwMzEyNzI1NjYxMzk3ZmYuanBn&s=oV2CRKiqlbKPdu12MliaqnyKts8X7fvT",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
