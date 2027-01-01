@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5ba2a353f1",
+      "type": "anime",
+      "title": "Anime baru: PERFECT BLUE",
+      "body": "PERFECT BLUE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/perfect-blue-movie-sub-indo",
+      "ts": 1798779036917,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzQ3NWI2ZTExZmJjM2E1NTI3MjM0OWIuanBn&s=591tYbXPye3cVzDQl0Xg3znDvTIiM_XY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a94f0f1c70",
       "type": "tokusatsu",
       "title": "Tokusatsu baru: Ultraman Ginga",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798686335545,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9ef2d6cf11",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798685440187,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
