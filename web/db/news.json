@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38ec1bf623",
+      "type": "anime",
+      "title": "Anime baru: pet",
+      "body": "pet sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pet-sub-indo",
+      "ts": 1798798243782,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmNmYWNkNTFkMDE0NDY1YjkyYjZmNGEuanBn&s=xeIOrKLw1el9FB3Ba9XubYLeRxuY-3FF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a4de001f95",
       "type": "anime",
       "title": "Anime baru: NANA",
@@ -5023,15 +5033,6 @@
       "href": "/anime-indo/n/dragon-nest-throne-of-elves-sub-indo",
       "ts": 1798721736378,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNTQ3MTI0MDU3YWY1Y2E0MjBkZmVmNTguanBn&s=bbQT5OvOANMarlzOjRsogQBLf0zLoOiI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "63b9b24213",
-      "type": "anime",
-      "title": "Anime baru: Doukyuusei (Movie)",
-      "body": "Doukyuusei (Movie) sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/doukyuusei-movie-sub-indo",
-      "ts": 1798721449233,
       "tag": "Anime baru"
     }
   ],
