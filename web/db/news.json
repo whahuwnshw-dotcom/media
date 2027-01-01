@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b4c0e65cbf",
+      "type": "anime",
+      "title": "Anime baru: Tamayura: Sotsugyou Shashin BD Part 1-4",
+      "body": "Tamayura: Sotsugyou Shashin BD Part 1-4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tamayura-sotsugyou-shashin-part-1-4-sub-indo",
+      "ts": 1798788647093,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjMyZDhmNDNmZjNmODk4ZDBhOGFmNmQuanBn&s=_m2RRy5Namn7nUnUZbf8z8AwTW1dns9N",
+      "tag": "Anime baru"
+    },
+    {
       "id": "32fb6dd204",
       "type": "anime",
       "title": "Anime baru: Tomie",
@@ -5017,17 +5027,6 @@
       "ts": 1798705535525,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2EwNTA5OGM4OGRiOTUxZWMwNjljYzEuanBn&s=ljB5MWKf9mRdPpQM739EL4PFBBNKwQ2a",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2fb0ad8377",
-      "type": "drama",
-      "title": "Drama baru: Purple Dahlia Episode 10",
-      "body": "Purple Dahlia Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.purple-dahlia",
-      "ts": 1798705241796,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798095232-7386-nKA2W2_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
