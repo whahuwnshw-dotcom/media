@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "604393c7c2",
+      "type": "drama",
+      "title": "Drama baru: Mission: Mompossible Episode 62",
+      "body": "Mission: Mompossible Episode 62 Episode 62 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.mission-mompossible",
+      "ts": 1798814453393,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 62"
+    },
+    {
       "id": "fd11f3362f",
       "type": "drama",
       "title": "Drama baru: Yellowjackets Season 4 Episode 7",
@@ -5024,16 +5035,6 @@
       "href": "/anime-indo/n/arakawa-under-the-bridge-sub-indo",
       "ts": 1798752046293,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84ZmQyYTYyZjE1ODViZjczNmE2ZmY4NmUuanBn&s=MkDp0jmjEu9Utlf5wfDJLHBhr0RxixYi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "769a7b4319",
-      "type": "anime",
-      "title": "Anime baru: Hand Maid May",
-      "body": "Hand Maid May sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hand-maid-may-sub-indo",
-      "ts": 1798752044513,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGZhNGEzZTgyMjE4OTE0NDE3MzU0ZDUuanBn&s=tRarQSEHt1B9rkkgwiSdKt1JoTPrFUEN",
       "tag": "Anime baru"
     }
   ],
