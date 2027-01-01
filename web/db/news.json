@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c10ae3c67",
+      "type": "anime",
+      "title": "Anime baru: Brave 10",
+      "body": "Brave 10 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/brave-10-sub-indo",
+      "ts": 1798820740374,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mYTEwZDc5MDIyOThkZWJlNDFkNmFlM2IuanBn&s=-fD1ywG1JqMo4ev2phmHVb5tnUS9PT7Y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3ff694ed01",
       "type": "anime",
       "title": "Anime baru: Xian Ni",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/kara-no-kyoukai-2-satsujin-kousatsu-zen-sub-indo",
       "ts": 1798763597819,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjg1MWY0MDg1MGFiM2I1NjVlNjMyY2EuanBn&s=AhqVVtCMBEj-ImVZUyBi1GYENLZarwXv",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b3bc178bcc",
-      "type": "anime",
-      "title": "Anime baru: KanColle Movie",
-      "body": "KanColle Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kancolle-movie-sub-indo-3",
-      "ts": 1798763596071,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmZhYThiZjU0MmJiZDA1YjA5OTlhNTQuanBn&s=7sNdkZaVDrgYTh5nlFVLNnsZ46zE49Wl",
       "tag": "Anime baru"
     }
   ],
