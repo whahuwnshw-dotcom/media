@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "603645d603",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798790736277,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8a7df3f576",
       "type": "anime",
       "title": "Anime baru: Uchuu Senkan Yamato 2199 Hoshi-Meguru Hakobune",
@@ -5015,16 +5025,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798709138883,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "759d7b6210",
-      "type": "anime",
-      "title": "Anime baru: Zhanguo Qiannian",
-      "body": "Zhanguo Qiannian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhanguo-qiannian-ona-sub-indo",
-      "ts": 1798709137014,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU3OGE0MGZkNjA2YTg0N2RkMTc4YmEud2VicA&s=_fbHXtCStmTDD8P1jNUlhZjb1dJu00DK",
       "tag": "Anime baru"
     }
   ],
