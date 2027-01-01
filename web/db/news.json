@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1542f7e93a",
+      "type": "anime",
+      "title": "Anime baru: Given",
+      "body": "Given sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/given-sub-indo",
+      "ts": 1798807243561,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjc0OTg2OWM5OGEwOTgxYWZlNWFkZTcuanBn&s=fnTnH4u-MzSfBGvUmKlafJRh966tVy5y",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b6ebdba8e7",
       "type": "anime",
       "title": "Anime baru: Watashi ga Motete Dousunda",
@@ -5017,16 +5027,6 @@
       "thumb": "/api/img/e.WfY1I-lvW8ItMIS9AAAAADfzlazq_Rvgz0W-9FcL1YhP4c-RUOhp1IqHTUwYxn5YunqTLHSMy4MGDwBfzUnwhD2zZkRtJB58uV-R2vH-x6lCEBEmFa0EnVs3oUJ8wBZKnrvhalKnmxnTC_2r8djhGir_JShp7S8",
       "tag": "Anime baru",
       "ep": "Episode 12"
-    },
-    {
-      "id": "173ab8ca1e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798734335951,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
