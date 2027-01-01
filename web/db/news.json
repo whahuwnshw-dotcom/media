@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "47d633e6aa",
+      "type": "anime",
+      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
+      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
+      "ts": 1798806644449,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "aa5f1d4582",
       "type": "anime",
       "title": "Anime baru: Mahoutsukai no Yome",
@@ -5015,17 +5025,6 @@
       "ts": 1798731938285,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9546639f4f",
-      "type": "anime",
-      "title": "Baru tayang: Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru (The Exiled Heavy Knight ",
-      "body": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru (The Exiled Heavy Knight Knows How to Game the System) Episode 26 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2335",
-      "ts": 1798731047184,
-      "thumb": "/api/img/e.782_ZFWduYw5KB6EAAAAAEK9BqgLSPQeFa_0wA79TnoiN9YttBk_o_FQlTUIvuIFj7PGn8SK_Fb47aeUQQux7ghqHSHiszpM0tfsiT-2bLH9sUu_whxTybIQa1KhZ9o9HpGpJfzIT9_8h-_h62dAlzR7J40iUxA",
-      "tag": "Baru tayang",
-      "ep": "Episode 26"
     }
   ],
   "seen": {
