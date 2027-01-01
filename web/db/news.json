@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "379d2ae461",
+      "type": "drama",
+      "title": "Drama baru: Liao Zhai Episode 35",
+      "body": "Liao Zhai Episode 35 Episode 35 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.liao-zhai",
+      "ts": 1798827044945,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 35"
+    },
+    {
       "id": "e545c6c460",
       "type": "anime",
       "title": "Anime baru: Tokyo Ghoul: [JACK]",
@@ -5039,17 +5050,6 @@
       "ts": 1798768854882,
       "thumb": "/api/img/e.e8v60SwvOOPBPPVGAAAAAMyoCYQTkHJYUpw7F_tDVU4ZhDAzDISXWvRq5pEsgRI5PNc4Q6zirGCGRTxBVW6cHWxOUCSlqHnbklRnU-_qsYFYSd-pNagYyb5OywM5xkmTYUKVPN5Snl45onDRCWTC-nbbo8xw89pu",
       "tag": "Baru tayang",
-      "ep": "Episode 290"
-    },
-    {
-      "id": "c655067cff",
-      "type": "donghua",
-      "title": "Donghua baru: Perfect World",
-      "body": "Perfect World Episode 290 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/329",
-      "ts": 1798768853076,
-      "thumb": "/api/img/e.e8v60SwvOOPBPPVGAAAAAMyoCYQTkHJYUpw7F_tDVU4ZhDAzDISXWvRq5pEsgRI5PNc4Q6zirGCGRTxBVW6cHWxOUCSlqHnbklRnU-_qsYFYSd-pNagYyb5OywM5xkmTYUKVPN5Snl45onDRCWTC-nbbo8xw89pu",
-      "tag": "Donghua baru",
       "ep": "Episode 290"
     }
   ],
