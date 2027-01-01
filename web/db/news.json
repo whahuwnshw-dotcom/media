@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ebbc23e959",
+      "type": "anime",
+      "title": "Anime baru: Fumetsu no Anata e",
+      "body": "Fumetsu no Anata e sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fumetsu-no-anata-e-sub-indo",
+      "ts": 1798794046626,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTcyNWMwMjc5MjNhYTlmZTgyMDNiNmQuanBn&s=jYJ7fadoUea9RBCmbUhHNR68LbDRVkj7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8c80dcc13f",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/ao-no-exorcist-movie-sub-indo",
       "ts": 1798716937435,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNWYxNmQ3YzQ3YjAwM2E3MzRmM2JmMTQuanBn&s=VYHz8XdM-i9heNFpKEtov9iwSaVU6IMz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0fa7fc53ec",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798716935570,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
