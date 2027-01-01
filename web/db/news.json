@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "35b28bc7ab",
+      "type": "anime",
+      "title": "Anime baru: Gyo",
+      "body": "Gyo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gyo-sub-indo",
+      "ts": 1798836943941,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzIwYWM1MTdhNDUxYTE4MmZiZjBkYjIuanBn&s=5GfXLmrvjhSVf4ibU-9Yb_b0CaKorD1p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ce342d3f99",
       "type": "komik",
       "title": "Komik baru: Kon’yaku Haki o Neratte Kioku Soushitsu no Furi o Shitara, Sokkenai Taido datta Kon’yaku",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/kobato-sub-indo",
       "ts": 1798771843236,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjM0ZGU2NWY2MWI0ODRkMzdlNmQ1NmEuanBn&s=oorFZ4vYUAPWSt--crGSfZT5jg2ElUOp",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a6e78ceaef",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798771841401,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
