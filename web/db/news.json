@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "38c6a485f4",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798811144335,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cf0411f56d",
       "type": "anime",
       "title": "Anime baru: Hakyuu",
@@ -5017,16 +5027,6 @@
       "thumb": "/api/img/e.4bCbSJaq2QjZWI1eAAAAAIsCgXoVoC1ZsYrdUVq3umIxp51uwCN8lCmNEWvT_LvhxJs2H91vO_K1QtQoFA3wGnBIdOOJiFumw7DhHo72754qIvFqfOCPypae0bwj5lJ62F4FHbkmEa_RcO2Xhf3WVzcdZ3Z4Y4Y",
       "tag": "Anime baru",
       "ep": "Episode 156"
-    },
-    {
-      "id": "a787bd9454",
-      "type": "anime",
-      "title": "Anime baru: God Eater",
-      "body": "God Eater sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/god-eater-sub-indo",
-      "ts": 1798746936827,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk1NzNhZjk3MjhiMzMzOTZkZGM2NTMuanBn&s=agstrQThC0BeY7siEoNNzEs9cTD-1SUj",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
