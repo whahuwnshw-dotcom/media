@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3218ae85a8",
+      "type": "anime",
+      "title": "Anime baru: Bungou Stray Dogs Wan!",
+      "body": "Bungou Stray Dogs Wan! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bungou-stray-dogs-wan-sub-indo",
+      "ts": 1798820440352,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lODFiODAxNGZkOThhMTAzNGUxOTkwYzAuanBn&s=2gssC9SSnfdjuldjCJ8S9ACEmtqeif5v",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bc20b0e3c8",
       "type": "anime",
       "title": "Anime baru: Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
@@ -5040,15 +5050,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798763443812,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3c088ead3b",
-      "type": "anime",
-      "title": "Anime baru: Kamisama Kazoku",
-      "body": "Kamisama Kazoku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kamisama-kazoku-sub-indo",
-      "ts": 1798763442067,
       "tag": "Anime baru"
     }
   ],
