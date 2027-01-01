@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "081c511bac",
+      "type": "drama",
+      "title": "Drama baru: Pengasuh kesayangan jenderal",
+      "body": "Pengasuh kesayangan jenderal Episode 60 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7720490522825282567",
+      "ts": 1798794051655,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/4fb71b5fdddf4c3b936164040958ae19~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=09e8d5a6&x-expires=1798880400&x-signature=S3W0WjCqQpajDf%2BzfGzd1EG37Mk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 60"
+    },
+    {
       "id": "6f5df9878e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5018,16 +5029,6 @@
       "href": "/anime-indo/n/aria-the-origination-sub-indo",
       "ts": 1798717240031,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODQ4MzEzOWJkMWYzYmMyNzZlNDM3Y2QuanBn&s=yS7h7a1qa__ypwTSyjMOzxuoSCLUUBUi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3ce87bee54",
-      "type": "anime",
-      "title": "Anime baru: Alice or Alice: Siscon Niisan to Futago no Imouto",
-      "body": "Alice or Alice: Siscon Niisan to Futago no Imouto sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/alice-or-alice-siscon-niisan-to-futago-no-imouto-sub-indo",
-      "ts": 1798717238308,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGU1MTUxYzZkNGU2YzIyYzM4YTRiYTMuanBn&s=A7sjucx788pxL8fwJ1pkm1xQiMUgkcYz",
       "tag": "Anime baru"
     }
   ],
