@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "474e41b37c",
+      "type": "anime",
+      "title": "Anime baru: Persona 5 the Animation",
+      "body": "Persona 5 the Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/persona-5-the-animation-sub-indo",
+      "ts": 1798780842827,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjY5NDIyNjU4ZjQ4YjA3NDFjYjkwZjIuanBn&s=fc-wqtGXcp2jDIsADKAA7E6wVz3w_jEI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "62494dc608",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798691967748,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "dfa2431582",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798691445117,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
