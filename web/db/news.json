@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "57b3012550",
+      "type": "film",
+      "title": "Film baru: Iron Man (2008)",
+      "body": "Iron Man (2008) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3833",
+      "ts": 1798841746449,
+      "thumb": "/api/img/e.gwhydtqRC-MR8L1vAAAAAEz0GzYcHP6qYw0fQefGrkLBKRAGCXKCUV8i4u0mdqIJc_bksQYAeoMtMuRMMQVU5DTU_tNanJFc81AQb5LLLFuHh9jgrJ-sdj6smNtmdprbMgRr7KoeB_iXUs3o8MsQd2btbT7g9AU",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "26f2da4ac9",
       "type": "film",
       "title": "Film baru: Iron Man 2 (2010)",
@@ -5047,16 +5058,6 @@
       "ts": 1798776642004,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGRlNjE3OTg5MWJmMGFiZjNlYmU3YjkuanBn&s=pNMSbtsEzgfhG_7qRua65gR7WC0cCPqz",
       "tag": "Anime baru"
-    },
-    {
-      "id": "916815b416",
-      "type": "anime",
-      "title": "Baru tayang: Wanmei Shijie",
-      "body": "Wanmei Shijie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6104",
-      "ts": 1798776640146,
-      "thumb": "/api/img/e.6Ll3BlzMrci0uK10AAAAAB7Ly9uFxZ2OlKaVUW0-lqecy2-CSYxjZ3FVwl9wzbuxzE8oM0cP2OJVLf21W0vDpUQ318ONkE6-GufOw-B-zRkWdeoJtmmAk8EZw4wM4tMD5ziztT6wXcfZwBXC2zT-_Q",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
