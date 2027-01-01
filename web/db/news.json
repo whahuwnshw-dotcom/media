@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8267c9ae75",
+      "type": "anime",
+      "title": "Anime baru: Devilman",
+      "body": "Devilman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/devilman-sub-indo",
+      "ts": 1798847736649,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YWUzYjAzZGM2YmY0NzcyZmRmN2Y1ZTgud2VicA&s=zit9sQLyX35TtV6Wplue3oKWTYyNYP8D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b728fa594",
       "type": "anime",
       "title": "Anime baru: Debu to Love to Ayamachi to!",
@@ -5054,15 +5064,6 @@
       "href": "/anime-indo/n/rolling-girls-sub-indo",
       "ts": 1798781737574,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjkxNzYxNzQyYTg5YTlmMjliNTg5ZGUuanBn&s=Pr5HITbqZZvF8Db1e9RxnqF4YTcgXYXh",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6280cc8d9d",
-      "type": "anime",
-      "title": "Anime baru: Ro-Kyu-Bu! SS",
-      "body": "Ro-Kyu-Bu! SS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ro-kyu-bu-ss-sub-indo",
-      "ts": 1798781735873,
       "tag": "Anime baru"
     }
   ],
