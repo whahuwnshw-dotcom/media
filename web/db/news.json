@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "474cf79859",
+      "type": "anime",
+      "title": "Anime baru: Ling Yu 3",
+      "body": "Ling Yu 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ling-yu-di-san-ji-sub-indo",
+      "ts": 1798792840028,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzQzY2NmNjVjNzJiZTcyNjEyMTNmMjcuanBn&s=jr5ndH4MD7lfTWbWds_wws0mNsolHLcR",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c8583125a",
       "type": "anime",
       "title": "Anime baru: Ling Yu 4",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/battle-girl-high-school-sub-indo",
       "ts": 1798714848173,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWJkM2I0NDkzZDA5OTE5MzMxNThmODguanBn&s=PCKbOn2Akdy4JLeU18uU7pVulF2seife",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d3c1a6da3b",
-      "type": "anime",
-      "title": "Anime baru: BLACK BLOOD BROTHERS",
-      "body": "BLACK BLOOD BROTHERS sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/black-blood-brothers-sub-indo",
-      "ts": 1798714845086,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjRiNmE4MDk1MmYzODViMjYyNDI4MGYucG5n&s=r0nPOkZWxFDmIDvjEUFHi9XH-ddD0IGS",
       "tag": "Anime baru"
     }
   ],
