@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a7f97cae38",
+      "type": "anime",
+      "title": "Anime baru: Kotonoha no Niwa",
+      "body": "Kotonoha no Niwa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kotonoha-no-niwa-sub-indo",
+      "ts": 1798768849570,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZjAwMjMxOGM0NjY1OGEzOTRhODI4YTEuanBn&s=uYdNWmto3Y6Rt813xekxxiflPS7zzJao",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f803043a3c",
       "type": "anime",
       "title": "Anime baru: Bungou Stray Dogs: Dead Apple",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/active-raid-kidou-kyoushuushitsu-dai-hachi-gakari-sub-indo",
       "ts": 1798652135855,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjExNjI1MjNjODBlNWNlNDgzNTI2MTUuanBn&s=2uE6N1iwa029401t6D9XWb-sB4XdYuRt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b511cc7b34",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798651537903,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
