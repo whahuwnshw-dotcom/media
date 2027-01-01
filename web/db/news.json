@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "393e47ede1",
+      "type": "anime",
+      "title": "Baru tayang: Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "body": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6737",
+      "ts": 1798815939381,
+      "thumb": "/api/img/e.IR-2e_klmyA_MaI-AAAAAGidMpt9DkeemKbfPYM28i_W3x7YPCvQmxOhkyto2V4MZMVIpYx2WNhpqW1hGd7nKROTfgtTUHmc1A",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "86d4b0916c",
       "type": "donghua",
       "title": "Baru tayang: Da Zhuzai: Nian Fan 3",
@@ -5026,16 +5036,6 @@
       "href": "/anime-indo/n/ikkitousen-xtreme-xecutor-sub-indo",
       "ts": 1798754737226,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTQwNDIyYWE5ZDhjMDVlNzQ4ODBjODUuanBn&s=3nr98ATHxZZ5LjK6KANOx581ok3j628F",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a661f2bb06",
-      "type": "anime",
-      "title": "Anime baru: Ikkitousen",
-      "body": "Ikkitousen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ikkitousen-sub-indo",
-      "ts": 1798754735472,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzAyYTM0ZjRhNGIyMGQ2MTBjM2ZjMTEuanBn&s=oRJkhCcWDg7GNBgwZH6i60Ptolq48Qxd",
       "tag": "Anime baru"
     }
   ],
