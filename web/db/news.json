@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "86d4b0916c",
+      "type": "donghua",
+      "title": "Baru tayang: Da Zhuzai: Nian Fan 3",
+      "body": "Da Zhuzai: Nian Fan 3 Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3752",
+      "ts": 1798815652666,
+      "thumb": "/api/img/e.8qAfBgwdcMfCXTLzAAAAANMHNy6ftKVgAQD_mzmWDHkK8RFrznhvI_JnQUxzi3Bp7p0bEXj50qxWNJB_jEUMx08gtH7k1Z0-IC4y_VKpE2AY6qhjdIQXZtgLgHph6YUMYsXhDDU6raQxYNVTF2PU63FKjV5_PUo",
+      "tag": "Baru tayang",
+      "ep": "Episode 2"
+    },
+    {
       "id": "38b86aad13",
       "type": "anime",
       "title": "Anime baru: BanG Dream! Film Live",
@@ -5025,16 +5036,6 @@
       "href": "/anime-indo/n/ikkitousen-sub-indo",
       "ts": 1798754735472,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNzAyYTM0ZjRhNGIyMGQ2MTBjM2ZjMTEuanBn&s=oRJkhCcWDg7GNBgwZH6i60Ptolq48Qxd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9e53b984e5",
-      "type": "anime",
-      "title": "Anime baru: Hitori no Shita: The Outcast 3rd Season",
-      "body": "Hitori no Shita: The Outcast 3rd Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hitori-no-shita-the-outcast-3rd-season-sub-indo",
-      "ts": 1798754452568,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OGMzMjllNzRhMzZmYzU1MzhlZGNhZWQuanBn&s=gtvj2B00JhtbhQpUVhGn4ALD4TstKvxb",
       "tag": "Anime baru"
     }
   ],
