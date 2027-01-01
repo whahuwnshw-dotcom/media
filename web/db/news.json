@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1161cbad35",
+      "type": "anime",
+      "title": "Anime baru: Ga-Rei-Zero",
+      "body": "Ga-Rei-Zero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ga-rei-zero-sub-indo",
+      "ts": 1798833340184,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OGQ0NzI5NmVkZTgyY2MyN2RlOTc1NjUuanBn&s=MNv1bYnyfO7FzJ2cwui36CQfen6gyNx9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2c5ef1055",
       "type": "anime",
       "title": "Anime baru: Vanitas no Carte",
@@ -5032,16 +5042,6 @@
       "body": "Level E sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/level-e-sub-indo",
       "ts": 1798770935697,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "48a2a1376f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798770646890,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
