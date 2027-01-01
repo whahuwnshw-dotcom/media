@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "06538f4270",
+      "type": "anime",
+      "title": "Anime baru: RILAKKUMA",
+      "body": "RILAKKUMA sudah tersedia, tonton sekarang!",
+      "href": "/anime/rilakkuma-sxskcu",
+      "ts": 1798812053391,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4MzIzMS16N1Nnam1YWkJjb1gucG5n",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8c68c44b56",
       "type": "komik",
       "title": "Komik baru: Tanaka ke, Tensei Suru.",
@@ -5016,16 +5026,6 @@
       "href": "/anime-indo/n/city-hunter-movie-shinjuku-private-eyes-sub-indo",
       "ts": 1798748142247,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTJiN2IxMGZiNWQwNGFmODk3OWI3M2YuanBn&s=WrvTgKERFuPeD9X4PKfdyb3abGmMH1uF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a48e2a3baa",
-      "type": "anime",
-      "title": "Anime baru: Cardcaptor Sakura Movie: Fuinsareta Card",
-      "body": "Cardcaptor Sakura Movie: Fuinsareta Card sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardcaptor-sakura-movie-2-fuuin-sareta-card-sub-indo",
-      "ts": 1798748140364,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWE0MjBkOTZhNjUxMjIyNWY3MjliNTgucG5n&s=zCNWF8aHbx8ir7BeM2jtsa4T4ua-cRQY",
       "tag": "Anime baru"
     }
   ],
