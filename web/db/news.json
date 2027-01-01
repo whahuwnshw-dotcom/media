@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "74c46bb748",
+      "type": "drama",
+      "title": "Drama baru: Loveless Heroine Episode 10",
+      "body": "Loveless Heroine Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.loveless-heroine",
+      "ts": 1798796446690,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "50934d6c83",
       "type": "drama",
       "title": "Drama baru: Dead or Love Episode 8 END",
@@ -5020,16 +5031,6 @@
       "href": "/anime-indo/n/corpse-party-sub-indo",
       "ts": 1798719937398,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGI2ZWZiZWZkYTQ3NjllYTk0M2Y3YmQuanBn&s=p_StwBU6vPwQy5xhptByCJ7RMQJkzhAz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "498ac265be",
-      "type": "anime",
-      "title": "Anime baru: Brave Witches",
-      "body": "Brave Witches sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/brave-witches-sub-indo",
-      "ts": 1798719935763,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGQ2NzU2MWI2NjIyYmU5NGQwMjFmNjcuanBn&s=awCZBrizRJryv9j3s-mKNGXJwb6b8uDF",
       "tag": "Anime baru"
     }
   ],
