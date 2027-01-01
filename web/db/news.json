@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fbdabb0f26",
+      "type": "anime",
+      "title": "Anime baru: Asobi Asobase OVA",
+      "body": "Asobi Asobase OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/asobi-asobase-ova-sub-indo",
+      "ts": 1798842645089,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNmM1NWEyNzdlOGFiNDllYjJmMzcwMTkud2VicA&s=PLYfxfzI4wP0a4LMZuqEMC3SQaFUO61a",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bab7429dd0",
       "type": "anime",
       "title": "Anime baru: Astro Boy Tetsuwan Atom",
@@ -5051,16 +5061,6 @@
       "body": "Nisekoi 2 sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/nisekoi-2-sub-indo",
       "ts": 1798777539651,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f591b6e689",
-      "type": "anime",
-      "title": "Anime baru: Mokke",
-      "body": "Mokke sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mokke-sub-indo",
-      "ts": 1798777537820,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzcxMDAzZWE3Njc3OWY3NTFmMWViY2QuanBn&s=vx-snfRtFDituvgVH8UnqfGkp7MJ1WBJ",
       "tag": "Anime baru"
     }
   ],
