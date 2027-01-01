@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3a09f06015",
+      "type": "anime",
+      "title": "Anime baru: Yi Nian Yongheng 4",
+      "body": "Yi Nian Yongheng 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yi-nian-yongheng-4-ona-sub-indo",
+      "ts": 1798806935663,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTM3NDk4ZDVkMTZmZDMzZmIyYmVhYjQud2VicA&s=AS-84fDrsYVwCK6_Vc0a9H7r3iWRnN6g",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b045a0dd5b",
       "type": "anime",
       "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -5015,16 +5025,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798732539220,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "af88e7a2fc",
-      "type": "anime",
-      "title": "Anime baru: Zhen Yang Wushen",
-      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
-      "ts": 1798732536261,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=w9SO0ndM4ocLQVehiYVJYVP4eKxzvLjW",
       "tag": "Anime baru"
     }
   ],
