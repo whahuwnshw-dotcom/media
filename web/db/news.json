@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "899ff53044",
+      "type": "anime",
+      "title": "Anime baru: Doraemon Movie 39: Nobita no Getsumen Tansaki",
+      "body": "Doraemon Movie 39: Nobita no Getsumen Tansaki sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/doraemon-movie-39-nobita-no-getsumen-tansaki-sub-indo",
+      "ts": 1798769441897,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDg0MzE0Yjc1NDlkOTZkYmUxN2ZjODcuanBn&s=wg7DVLfKTrbAFg2OB_AMVu-3dQyzftgS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9c27247a2b",
       "type": "donghua",
       "title": "Donghua baru: The Great Ruler Chibi: Kota Kecil Great Qian Episode 47 Subtitle Indonesia",
@@ -5049,17 +5059,6 @@
       "ts": 1798652739555,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "c7dc834bf7",
-      "type": "drama",
-      "title": "Drama baru: Mission: Mompossible Episode 60",
-      "body": "Mission: Mompossible Episode 60 Episode 60 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mission-mompossible",
-      "ts": 1798652438856,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 60"
     }
   ],
   "seen": {
