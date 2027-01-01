@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0fa11f3a6e",
+      "type": "anime",
+      "title": "Anime baru: Harmony",
+      "body": "Harmony sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/harmony-movie-bd-subtitle-indonesia",
+      "ts": 1798838438728,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDNmZmFkNmU0ZDk1OWM1ZDMxNTYwZTQuanBn&s=wtThdPGm51R6SPyavkjjcZ9ytHtGtNHl",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1dff1f5f22",
       "type": "anime",
       "title": "Anime baru: Glasslip",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/mahou-sensei-negima-movie-anime-final-sub-indo",
       "ts": 1798773040120,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kM2IyZjcyMTQwNTRlNjIwMGFmMzMzNzEuanBn&s=VorvAnwUY0qSulAD6nTExeuyvTt1Atdi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "878c3fa730",
-      "type": "anime",
-      "title": "Anime baru: Lucky☆Star",
-      "body": "Lucky☆Star sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/lucky-star-sub-indo",
-      "ts": 1798773038211,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjBhZmQ5YzIwMjc4NGM1NWNjNDMxMjcuanBn&s=3Zg4qyidqYc_FXSgDxjc2AeHRSipEnRN",
       "tag": "Anime baru"
     }
   ],
