@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6d261dde5a",
+      "type": "anime",
+      "title": "Anime baru: Special A",
+      "body": "Special A sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/special-a-sub-indo",
+      "ts": 1798840535824,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNTE1OWQxMTdhZjMyMWE4ZmEyY2VjYzEud2VicA&s=Ed8o1XyQ--nb7h7FBLNI6McJtoEy8mNn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "48c3b3e3c5",
       "type": "anime",
       "title": "Anime baru: Lord of Vermilion: Guren no Ou",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798775138141,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5ef623f6cf",
-      "type": "anime",
-      "title": "Anime baru: Genjitsu no Yohane: SUNSHINE in the MIRROR",
-      "body": "Genjitsu no Yohane: SUNSHINE in the MIRROR sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/genjitsu-no-yohane-sunshine-in-the-mirror-sub-indo",
-      "ts": 1798774843295,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWU0MDM4ZjcyNTUzZTEwMGE0YmIyNjEuanBn&s=FgMnD4te_7-fw870j4BTxTrsufd2zlMx",
       "tag": "Anime baru"
     }
   ],
