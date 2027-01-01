@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "65ecf04de5",
+      "type": "anime",
+      "title": "Anime baru: NANA",
+      "body": "NANA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
+      "ts": 1798799442506,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a379dbbd44",
       "type": "anime",
       "title": "Anime baru: Nanatsu no Taizai: Imashime no Fukkatsu",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka-movie-orion-no-ya-sub-indo",
       "ts": 1798722940245,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZjk3NmQxNDI5Mzc3YWRlMjRiY2YxMTAuanBn&s=qI_XJYB2apuem3k6AMbeXObbt1Am8qsI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b01c0fe225",
-      "type": "anime",
-      "title": "Anime baru: Captain Earth",
-      "body": "Captain Earth sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/captain-earth-sub-indo",
-      "ts": 1798722938466,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYjhkOWYwMzEyOTU3YTExYzE5NmQwNzYuanBn&s=Jx_KwSpI1828_RytyDBZ9FhLTXdNm9FX",
       "tag": "Anime baru"
     }
   ],
