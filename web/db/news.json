@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d64359195e",
+      "type": "anime",
+      "title": "Anime baru: Fire Emblem: Monshou no Nazo",
+      "body": "Fire Emblem: Monshou no Nazo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fire-emblem-sub-indo",
+      "ts": 1798792537221,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmI4YjEzN2M1NzI0YjJhN2MwZGE0YjIuanBn&s=wN4oSkOMs0hZrRPT_DyWJOfRTVN9iKX0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "afdbc73584",
       "type": "anime",
       "title": "Anime baru: Huowang",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/baki-season-2-sub-indo",
       "ts": 1798714539001,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTczYjUyY2VkMDZiNWZkODU3ZGY2NDIuanBn&s=fHgiRTwqwR3RZvqYTMSnTLp538mRpvFu",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b735b469cf",
-      "type": "anime",
-      "title": "Anime baru: Bakuon!!",
-      "body": "Bakuon!! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bakuon-sub-indo",
-      "ts": 1798714537317,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDQzY2JjZDg3NTUzNzRhMzBhNmMyZGMuanBn&s=K-V74x3CYbjDEAfluyoJoNk8UkObkX-N",
       "tag": "Anime baru"
     }
   ],
