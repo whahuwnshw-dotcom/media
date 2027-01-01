@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2240237960",
+      "type": "anime",
+      "title": "Baru tayang: Soul Land 2: The Peerless Tang Clan",
+      "body": "Soul Land 2: The Peerless Tang Clan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6580",
+      "ts": 1798819249745,
+      "thumb": "/api/img/e.w_TcHjU5oMxjB8K3AAAAAOH5mPIY50PKQcIz_bZ_Orol7txk_tRAlyZvj3Mjv8dCXIhTYpbxPY_NJsAPy-pbPofdIjDdZDGXz2arEDXdHNg_D1d_aAnrEXTPUQ6MK5_mWPvWN5J20MSWGQ7mMP152w",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "956d4dcee0",
       "type": "drama",
       "title": "Drama baru: Good Partner Season 2 Episode 13",
@@ -5034,16 +5044,6 @@
       "href": "/anime-indo/n/kaguya-sama-wa-kokurasetai-first-kiss-wa-owaranai-sub-indo",
       "ts": 1798761044050,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTljZDc4ZmU0MTcyYjAxODNlMzEzYWYuanBn&s=81-z6CPjX8eGM3Euo94_Uht8vUUHTop0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "37f759bc1e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798761042141,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
