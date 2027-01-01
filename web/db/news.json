@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1af0270987",
+      "type": "anime",
+      "title": "Anime baru: Macross Δ: Zettai LIVE!!!!!!",
+      "body": "Macross Δ: Zettai LIVE!!!!!! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/macross-delta-movie-2-zettai-live-sub-indo",
+      "ts": 1798773638071,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMDQ1ZDg5Yzg4YzJlMGY5Y2Y5NjYyMmIucG5n&s=sRohmM5L8BdPTcQZ2938ucUXAfa3-lUW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "204dfcaa2d",
       "type": "anime",
       "title": "Anime baru: Mahouka Koukou no Rettousei: Yoku Wakaru Mahouka! - Saiseitte Nani?",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798668939648,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "043209f3d3",
-      "type": "anime",
-      "title": "Anime baru: Yinhe Zhi Xin",
-      "body": "Yinhe Zhi Xin sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yinhe-zhi-xin-ona-sub-indo",
-      "ts": 1798668937866,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NDc5NTFkNWUyMWQ0NDYzNjY5MmNlYmIud2VicA&s=kvnWgu6YVO9aKCTnnJ_-qctJafgjD4fs",
       "tag": "Anime baru"
     }
   ],
