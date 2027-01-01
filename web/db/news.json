@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "767887cb34",
+      "type": "anime",
+      "title": "Anime baru: Ring of Gundam",
+      "body": "Ring of Gundam sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ring-of-gundam-special-sub-indo",
+      "ts": 1798780538018,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjE1MGNjMmJlOTViNTU4ZDZkYWQyOGMud2VicA&s=5onDtp09BOScZU9IJF73cvV_A5GauUL-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8f1f6e6b6d",
       "type": "drama",
       "title": "Drama baru: Dead or Love Episode 8 END",
@@ -5032,16 +5042,6 @@
       "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
       "ts": 1798690840306,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2da2e8d0cf",
-      "type": "anime",
-      "title": "Anime baru: Odekake Kozame Season 2",
-      "body": "Odekake Kozame Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/odekake-kozame-season-2-sub-indo",
-      "ts": 1798690541521,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzhjOGFmZmNlZjc5ZjcwMGViOGMyZjcud2VicA&s=j2nZPhsVj3UmND3dH8Ob2ucO2LQa4U9T",
       "tag": "Anime baru"
     }
   ],
