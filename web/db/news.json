@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "10f484a7df",
+      "type": "drama",
+      "title": "Drama baru: Dead or Love Episode 8 END",
+      "body": "Dead or Love Episode 8 END Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.dead-or-love",
+      "ts": 1798797338882,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "a1f2667802",
       "type": "drama",
       "title": "Drama baru: We Live in Nanjing Episode 4",
@@ -5024,17 +5035,6 @@
       "ts": 1798720842218,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTUzM2U2NGNjMWYyNGI2NDFiOWYxZDIuanBn&s=gDSoM51J7hVdE2B5_yQUfwYiyr98h8bY",
       "tag": "Anime baru"
-    },
-    {
-      "id": "bea429257b",
-      "type": "donghua",
-      "title": "Donghua baru: Perfect World Episode 290 Subtitle Indonesia",
-      "body": "Perfect World Episode 290 Subtitle Indonesia Episode 290 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/perfect-world-episode-290-subtitle-indonesia",
-      "ts": 1798720840548,
-      "thumb": "https://anichin.moe/wp-content/uploads/2021/01/Perfect-World-Subtitle-Indonesia-5.webp",
-      "tag": "Donghua",
-      "ep": "Episode 290"
     }
   ],
   "seen": {
