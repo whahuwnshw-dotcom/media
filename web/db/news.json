@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e5fb2cbbbe",
+      "type": "anime",
+      "title": "Anime baru: Overtake!",
+      "body": "Overtake! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/overtake-sub-indo",
+      "ts": 1798816542449,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDQ5MzliZDA5NjQzYjBiM2U3NGEzNWUuanBn&s=xDsFGh2f6sXRlQfEuXAphyk38bV6rZga",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d248fbf0a1",
       "type": "anime",
       "title": "Anime baru: MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
@@ -5025,16 +5035,6 @@
       "body": "Innocence sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/innocence-sub-indo",
       "ts": 1798755938268,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlM2RjOWY3NjgwZDcwNGJkNGY5ZjMuanBn&s=B5wAIiQGJEIrQhZhPXLu2cpObf_uI3wz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "636ed541c2",
-      "type": "anime",
-      "title": "Anime baru: Innocence",
-      "body": "Innocence sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/innocence-bd-sub-indo",
-      "ts": 1798755936409,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGRlM2RjOWY3NjgwZDcwNGJkNGY5ZjMuanBn&s=B5wAIiQGJEIrQhZhPXLu2cpObf_uI3wz",
       "tag": "Anime baru"
     }
