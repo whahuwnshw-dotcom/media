@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "4d36514456",
+      "type": "anime",
+      "title": "Anime baru: Samurai Flamenco",
+      "body": "Samurai Flamenco sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/samurai-flamenco-sub-indo",
+      "ts": 1798784444436,
+      "tag": "Anime baru"
+    },
+    {
       "id": "456b7cd00a",
       "type": "anime",
       "title": "Anime baru: Sekai no Yami Zukan",
@@ -5022,17 +5031,6 @@
       "ts": 1798698038540,
       "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xMTYxLzE2MTI3MC53ZWJw",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0954cca61f",
-      "type": "film",
-      "title": "Film baru: Taiyou no uta",
-      "body": "Taiyou no uta Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3807",
-      "ts": 1798697739901,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798695997942-70a507is.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
