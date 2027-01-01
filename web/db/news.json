@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "319db2c5fe",
+      "type": "anime",
+      "title": "Anime baru: Chibi☆Devi!",
+      "body": "Chibi☆Devi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chibi-devi-sub-indo",
+      "ts": 1798845935884,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZWY2ZmYxNGNmMDMzN2JiYWQ5MmUxNTEud2VicA&s=iPFxbobApruBtncyxi7iswnl64VCo0Gb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bffd7957c0",
       "type": "anime",
       "title": "Anime baru: Chainsaw Biyori",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/ousama-game-the-animation-sub-indo",
       "ts": 1798779938648,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNzY5YmJlOTU0MjM5YWQ2YmVjNTAxZTkuanBn&s=q-VoN5TM6qHOcA-yy0VCSoGzXXX5aNLn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0aa03dd9db",
-      "type": "anime",
-      "title": "Anime baru: PSYCHO-PASS 3: FIRST INSPECTOR",
-      "body": "PSYCHO-PASS 3: FIRST INSPECTOR sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/psycho-pass-3-first-inspector-sub-indo",
-      "ts": 1798779645993,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmJhYTNiNWNiNjk0Y2VjOGIxYWUzY2UucG5n&s=f12JAw0zTMISdz-MrTL-0GDxT7LWrnAQ",
       "tag": "Anime baru"
     }
   ],
