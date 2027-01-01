@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd5c457546",
+      "type": "anime",
+      "title": "Anime baru: RahXephon Kansoukyoku: Kanojo to Kanojo Jishin to - Thatness And Thereness",
+      "body": "RahXephon Kansoukyoku: Kanojo to Kanojo Jishin to - Thatness And Thereness sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rahxephon-kansoukyoku-kanojo-to-kanojo-jishin-to-thatness-and-thereness-ova-sub-indo",
+      "ts": 1798782341115,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMGYyMzgxNjE3YTYxNjAxZTUzZjhlNDMud2VicA&s=Ozd82a0xby8NJK5arUFZAO0dah8mEHH4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "33a755261e",
       "type": "anime",
       "title": "Anime baru: Saishuu Heiki Kanojo",
@@ -5027,17 +5037,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
       "tag": "Film baru",
       "ep": "Episode 11"
-    },
-    {
-      "id": "261fcf8349",
-      "type": "film",
-      "title": "Film baru: silent",
-      "body": "silent Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/film/x/3803",
-      "ts": 1798694142991,
-      "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
-      "tag": "Film baru",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
