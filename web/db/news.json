@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c7b252a69a",
+      "type": "anime",
+      "title": "Anime baru: Sengoku BASARA: The Last Party",
+      "body": "Sengoku BASARA: The Last Party sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sengoku-basara-movie-the-last-party-bd-sub-indo",
+      "ts": 1798784740119,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YjViZmM5OGYzMzAzZjZiMDA4MWU1OTUuanBn&s=Xue8LK4uR6BCcFsjfVctJc64SgzblM_u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8d495bdfbb",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5021,16 +5031,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798697890-5970-y6oB8R_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "c234d1fee2",
-      "type": "anime",
-      "title": "Anime baru: Matsurika Kanriden",
-      "body": "Matsurika Kanriden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6721",
-      "ts": 1798698128671,
-      "thumb": "/api/img/aHR0cHM6Ly9jZG4ubXlhbmltZWxpc3QubmV0L2ltYWdlcy9hbmltZS8xOTAzLzE2MTg0OC53ZWJw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
