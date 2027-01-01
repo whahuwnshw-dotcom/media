@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "863ceab78a",
+      "type": "komik",
+      "title": "Komik baru: Zombie Apocalypse 82-08",
+      "body": "Zombie Apocalypse 82-08 Chapter 139 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/zombie-apocalypse-82-08?src=komikstation",
+      "ts": 1798812046534,
+      "thumb": "https://komikstation.org/wp-content/uploads/2023/09/Zombie-Apocalypse-82-08-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 139"
+    },
+    {
       "id": "d64c0d98a4",
       "type": "anime",
       "title": "Anime baru: Futsal Boys!!!!!",
@@ -5013,16 +5024,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798747838157,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a7754e9e0c",
-      "type": "anime",
-      "title": "Anime baru: Captain Tsubasa Special",
-      "body": "Captain Tsubasa Special sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/captain-tsubasa-special-sub-indo",
-      "ts": 1798747539171,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNjgxNmIyMzcyZjIyNWI0ZmE3OWU1ZjEuanBn&s=Anf_hQTAkx1-LpudIczk116R5sgIEy76",
       "tag": "Anime baru"
     }
   ],
