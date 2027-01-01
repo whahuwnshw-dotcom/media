@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "3ab3f7e834",
+      "type": "film",
+      "title": "Film baru: The Rules (2026)",
+      "body": "The Rules (2026) Episode 5 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3324",
+      "ts": 1798836638644,
+      "thumb": "/api/img/e.gvAg7-wKV516LogiAAAAAInGAdIfo0UI7z-CjSF66JwWYBlyJ9Q4UVxBzyMuJZmO4VTAg4zcRsdKZy5Bh1gy6woe_SHKiZIhYn2X36JKco6qnRRnJ1_uyuWg2bW_yFQ8Y_Pt9eHcZ-DLjzDufio-o4b3wN90vco",
+      "tag": "Film baru",
+      "ep": "Episode 5"
+    },
+    {
       "id": "18ff5eb81f",
       "type": "anime",
       "title": "Anime baru: Girls Bravo",
@@ -5032,16 +5043,6 @@
       "href": "/anime-indo/n/love-live-hasunosora-jogakuin-school-idol-club-movie-bloom-garden-party-sub-indo",
       "ts": 1798771542398,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMDc1YWUyZTc2OTg5Zjc2OTcxYzUxMmMuanBn&s=cDPouRzbEtLiJw2dTD3_Ul0B8aTLxLqI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e1005529a2",
-      "type": "anime",
-      "title": "Anime baru: Love Live! Sunshine!! The School Idol Movie: Over the Rainbow",
-      "body": "Love Live! Sunshine!! The School Idol Movie: Over the Rainbow sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/love-live-sunshine-the-school-idol-movie-over-the-rainbow-sub-indo",
-      "ts": 1798771538973,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZjEyYTc3Njc0Y2E1ZTAwYWY5ODJiZDAuanBn&s=a6ZXhTtPqMiAX8w5eKGw40EuYsQiw60Z",
       "tag": "Anime baru"
     }
   ],
