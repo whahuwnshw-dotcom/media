@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a612a6d01",
+      "type": "anime",
+      "title": "Anime baru: Märchen Mädchen",
+      "body": "Märchen Mädchen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marchen-madchen-sub-indo",
+      "ts": 1798796137562,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYzlmY2M5ZWU0OTBjMTM1ODMyMGQ0MDkuanBn&s=z1dklFodX-Z0Guv_I2hEi9Njj12MbbSw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1a1ef021ae",
       "type": "anime",
       "title": "Anime baru: Mujaki no Rakuen",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/bna-sub-indo-1",
       "ts": 1798719041594,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZWNlZjIxMzk3MjU3MThkZjM0MzUxNmEuanBn&s=jS1hKp2sYmlD2GeOnhX188amWzVYQcK-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4396d8a4bc",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798718445420,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
