@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30fb46890b",
+      "type": "anime",
+      "title": "Anime baru: Tari Tari",
+      "body": "Tari Tari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tari-tari-sub-indo",
+      "ts": 1798788341619,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTAwOTcyMzNmZGQwMzgxYzhiMjhkY2EuanBn&s=QwWEkKaHahgk0fwzEEKgSXZnKiSk2626",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a961d61b82",
       "type": "anime",
       "title": "Anime baru: Overtake!",
@@ -5017,16 +5027,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798705239908,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0cb14e6560",
-      "type": "anime",
-      "title": "Anime baru: Zhanguo Qiannian",
-      "body": "Zhanguo Qiannian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhanguo-qiannian-ona-sub-indo",
-      "ts": 1798705238118,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU3OGE0MGZkNjA2YTg0N2RkMTc4YmEud2VicA&s=_fbHXtCStmTDD8P1jNUlhZjb1dJu00DK",
       "tag": "Anime baru"
     }
   ],
