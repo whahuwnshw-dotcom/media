@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f2125eeedb",
+      "type": "anime",
+      "title": "Anime baru: FAIRY TAIL: Houou no Miko",
+      "body": "FAIRY TAIL: Houou no Miko sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fairy-tail-movie-1-houou-no-miko-sub-indo",
+      "ts": 1798830048337,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZDU2NjQwMDY3N2U0MmY5OGMyZTAyYjgucG5n&s=dekzojBgFN0TtqsV9px9c1wPuyeNUvzM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cd45cf0751",
       "type": "anime",
       "title": "Anime baru: Katsugeki Touken Ranbu",
@@ -5033,16 +5043,6 @@
       "href": "/anime-indo/n/lan-mo-de-hua-sub-indo",
       "ts": 1798770336152,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNzI2NzVkNTU5MWNjNjNiMzliNWUyYzguanBn&s=R7I0glPn6hFbJ4jj9mPfXJ_bo9K-ZcrQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "be34ccd613",
-      "type": "anime",
-      "title": "Anime baru: Kyochuu Rettou Movie",
-      "body": "Kyochuu Rettou Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kyochuu-rettou-movie-sub-indo",
-      "ts": 1798770041859,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNDJjNzIwMDRmY2E3ODk0ZjQ2ZTllYmUuanBn&s=5G_FcwLyaDrRQFm8TnHxJdCbKiTDd4Xn",
       "tag": "Anime baru"
     }
   ],
