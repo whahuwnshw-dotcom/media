@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "d083a59c59",
+      "type": "donghua",
+      "title": "Donghua baru: Xing Men",
+      "body": "Xing Men Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/3813",
+      "ts": 1798772453289,
+      "thumb": "/api/img/e.H4N81p7s9XgRiiMhAAAAAHiXTeyq5kLygZqkvj8rqFVvTZSQCL6EkWz03ZffRJeUKNjv1Kvj_vRor9XvBHl_rzhdPRAa43AQU9T6wXkvfREwV4LNmeCdgx6jDcgOX4xkiEi17mWIMa6rnTm05W1V3hJRIjS58Bk",
+      "tag": "Donghua baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "b33798037d",
       "type": "anime",
       "title": "Anime baru: Ling Wu Dalu",
@@ -5042,16 +5053,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798666246608,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5948b3e0b0",
-      "type": "anime",
-      "title": "Anime baru: Yi Ren Zhi Xia 5",
-      "body": "Yi Ren Zhi Xia 5 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-ren-zhi-xia-5-ona-sub-indo",
-      "ts": 1798666244909,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGZiOWJkM2ZjMjNmZTI4Y2JlZGU2ZTAud2VicA&s=9BgZEx4KRWbgLMwotjU0wLHEuLrBUCZ-",
       "tag": "Anime baru"
     }
   ],
