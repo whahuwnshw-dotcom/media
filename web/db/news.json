@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "126ec8b43c",
+      "type": "anime",
+      "title": "Anime baru: Futakoi",
+      "body": "Futakoi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/futakoi-sub-indo",
+      "ts": 1798813540659,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNTA2Yzc1ZDYzYmU2Y2E1YmFhOTcuanBn&s=r8Np9U4Vk2u6tufbvLH_SxOrtRwKVLP2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "349942c230",
       "type": "anime",
       "title": "Anime baru: Around 40 Kenja no Isekai Seikatsu Nikki",
@@ -5019,16 +5029,6 @@
       "href": "/anime-indo/n/genjitsu-no-yohane-sunshine-in-the-mirror-sub-indo",
       "ts": 1798750240264,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wOWU0MDM4ZjcyNTUzZTEwMGE0YmIyNjEuanBn&s=CKEZnZljLdRFLRv5rB4x2dpvmqcy-XWP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ac3999848",
-      "type": "anime",
-      "title": "Anime baru: SHY",
-      "body": "SHY sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shy-sub-indo",
-      "ts": 1798750238542,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xY2YwZmI1Y2IxMjE0MWYzZTljYjkyZGIucG5n&s=o4aXy3QK12F23hh-WrumjfN-Bhch7dLx",
       "tag": "Anime baru"
     }
   ],
