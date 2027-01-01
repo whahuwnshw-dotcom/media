@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "890c8eb8b9",
+      "type": "anime",
+      "title": "Anime baru: Quanzhi Fashi",
+      "body": "Quanzhi Fashi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/quanzhi-fashi-sub-indo",
+      "ts": 1798803042396,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZjMwZWI0ZmU5MzA2Nzk3NDJlYmViOWIucG5n&s=8ZF6aVslvVKsscLjP47bUd6AdnT2LY0-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b02bead38c",
       "type": "anime",
       "title": "Anime baru: Zuoshou Shanglan 2",
@@ -5022,16 +5032,6 @@
       "body": "Gakuen Heaven sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/gakuen-heaven-sub-indo",
       "ts": 1798726540721,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "814b0ddf2f",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798726537880,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
       "tag": "Anime baru"
     }
   ],
