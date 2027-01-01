@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1544cd8dce",
+      "type": "anime",
+      "title": "Anime baru: Battle Spirits: Brave",
+      "body": "Battle Spirits: Brave sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/battle-spirits-brave-sub-indo",
+      "ts": 1798843542253,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWUyNTlmYmU4YjNkYjBlY2I5NTM4NDkud2VicA&s=T03NTXhTJqg1knSx8RujYnJV6p6In1au",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2b8311a15c",
       "type": "anime",
       "title": "Anime baru: Battle Spirits: Heroes",
@@ -5058,17 +5068,6 @@
       "ts": 1798778437984,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYTVkNTI5Njk1ZDZlMWM3NjE1MWEyYWMuanBn&s=Ip7rKoyyU5EVw0ucpSIPHBIT_5-t8sgt",
       "tag": "Anime baru"
-    },
-    {
-      "id": "78afe2762e",
-      "type": "tokusatsu",
-      "title": "Tokusatsu baru: Ultraman Ginga",
-      "body": "Ultraman Ginga Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/tokusatsu/x/3790",
-      "ts": 1798778363809,
-      "thumb": "/api/img/e.OuPw_jc5ewm-Q-xdAAAAAKpkLyyNQasqW_sqRWNFyK1h4UT-6RXsBLePXCTI_PBKdRToqFNz1p394PNrSRfOnpFWvk7ZKlpQCLMTr6B_yLYMgV5-Lnk9BTnZDDO26ZtmLB_G16w32EYr52UujiVQ5UJ2oPQ9wAo",
-      "tag": "Tokusatsu baru",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
