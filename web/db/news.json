@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "478b36a4ad",
+      "type": "anime",
+      "title": "Anime baru: Dareka no Manazashi",
+      "body": "Dareka no Manazashi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dareka-no-manazashi-sub-indo",
+      "ts": 1798821943182,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OGE1MTE0MWYzMjc5YzJhODVmN2E1MGUuanBn&s=W6GsJ7ATBeO0oKv68B6l2p9M4OeRMrT9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3f4ef9791",
       "type": "anime",
       "title": "Anime baru: Choboraunyopomi Gekijou Dai Ni Maku ai mai mi: Surgical Friends",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/keishichou-tokumubu-tokushu-kyouakuhan-taisakushitsu-dainanaka-tokunana-sub-indo",
       "ts": 1798765252951,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MmJjNDU4ZmY1ZTZjYjY1MzYwZjk1ZWEuanBn&s=nbmRsYIPo1zCXFKGEV5CJ5685c9ZUUiZ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c1184b26fb",
-      "type": "anime",
-      "title": "Anime baru: Katsugeki Touken Ranbu",
-      "body": "Katsugeki Touken Ranbu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ranbutouken-katsukige-sub-indo",
-      "ts": 1798765249560,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTg0NmYxZmRjNWMzZmVhODA4OTE2ZmIuanBn&s=CAg7GogBAK00wL6RbztXRFTzhilb_6zA",
       "tag": "Anime baru"
     }
   ],
