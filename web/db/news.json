@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f6594bcb29",
+      "type": "film",
+      "title": "Film baru: Thor: The Dark World (2023)",
+      "body": "Thor: The Dark World (2023) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3838",
+      "ts": 1798842338266,
+      "thumb": "/api/img/e.Y6SzLeta4fH4mHMAAAAAAKlNh1PVxRNYKfuriu_PY2QhLUnLhk3ULlIvS9VKM1-yEPOAgwF3H9SURcwlLA8t-M9jAIJvNIX9nwByq-QJWDs7YZ9_XW3XLThxuXQ-O98EUU1y8o8u01HYNDNFkt2_xTbd5s0-GU8",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "9076c1a47b",
       "type": "film",
       "title": "Film baru: Ant-Man (2015)",
@@ -5050,16 +5061,6 @@
       "href": "/anime-indo/n/party-kara-tsuihou-sareta-sono-chiyushi-jitsu-wa-saikyou-ni-tsuki-sub-indo",
       "ts": 1798777241852,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2E1NWExNjAwMWI1NGQzZDBhYmFhZmMuanBn&s=M7U3KrPNlGQ4KCjaSyloE9SpNuTvU11T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "df81ffd5f7",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798777239812,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
