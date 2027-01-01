@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c93d8f45b",
+      "type": "anime",
+      "title": "Baru tayang: Huowang",
+      "body": "Huowang sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6712",
+      "ts": 1798819535423,
+      "thumb": "/api/img/e.ST_7TEGHsrB15CV1AAAAAP73KcXC30Q-nqDg0IT5Yq_-MYjKitS1nY8rPVcDX3jAsm6Jrdq3oCm03OrmwFtprinumVFgZ_-5EZiQeRpwzxM0yHeCodxm47S8",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "182f6abccf",
       "type": "drama",
       "title": "Drama baru: Movie Hope (2026) HC BluRay",
@@ -5036,16 +5046,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798761652047,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5925165fc7",
-      "type": "anime",
-      "title": "Anime baru: Kami Kuzu☆Idol",
-      "body": "Kami Kuzu☆Idol sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kami-kuzu-idol-sub-indo",
-      "ts": 1798761648543,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YWJhMzA3NzNlOTI2NmNiOGIyYjBkNjcuanBn&s=PkIe4QYULQ4qtf760BSQF0h0XKr_a3nZ",
       "tag": "Anime baru"
     }
   ],
