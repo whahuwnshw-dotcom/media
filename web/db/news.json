@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7e0aad5a3f",
+      "type": "anime",
+      "title": "Anime baru: ARP Backstage Pass",
+      "body": "ARP Backstage Pass sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/arp-backstage-pass-sub-indo",
+      "ts": 1798816539110,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzFkZTMzMzI4NTRlM2NmYWE5NGY4NzcuanBn&s=GAQyY4cIsY0STZWIQlx4Bjt6zQq2xQJ4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "65f8880675",
       "type": "anime",
       "title": "Anime baru: Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
@@ -5026,16 +5036,6 @@
       "href": "/anime-indo/n/hitori-no-shita-the-outcast-3rd-season-sub-indo",
       "ts": 1798755636976,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81OGMzMjllNzRhMzZmYzU1MzhlZGNhZWQuanBn&s=gtvj2B00JhtbhQpUVhGn4ALD4TstKvxb",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8f52554bc0",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798755559814,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
       "tag": "Anime baru"
     }
   ],
