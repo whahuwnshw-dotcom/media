@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "0ea4d3eb2a",
+      "type": "anime",
+      "title": "Baru tayang: Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "body": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3816",
+      "ts": 1798812062489,
+      "thumb": "/api/img/e.h55yRQBkgKBtEtCVAAAAACA-ggl1pqjZL-y89wHJfT9bl0MMZs-K3-TCadXRQ-BpPRs6SF2BMSO0BKPDz_IzvL0ZD6JMWmCY57W5r5OMDlfE7L34hgZ4GAcBnPFguCZhiGqH_sUzODVThtx4G4QpXUOc27sPANo",
+      "tag": "Baru tayang",
+      "ep": "Episode 1"
+    },
+    {
       "id": "7c2bd67d01",
       "type": "donghua",
       "title": "Baru tayang: Xing Men",
@@ -5019,16 +5030,6 @@
       "href": "/anime-indo/n/date-a-live-movie-mayuri-judgment-sub-indo-1",
       "ts": 1798748737701,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTg5ZDkzMWY4YmU3NTg2NWE4ZTZkMzkuanBn&s=kuK3iAfAVsQO_AUS2Y3JTcKO83LX8lrk",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f53493d3cc",
-      "type": "anime",
-      "title": "Anime baru: FAIRY TAIL × RAVE",
-      "body": "FAIRY TAIL × RAVE sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fairy-tail-x-rave-sub-indo",
-      "ts": 1798748735370,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzQ1MjE0ZTBlMTI3ZWQyNmQzNTU2ZGYuanBn&s=vombdoQY9Bo4Di4TqMhtPyYRJgFnXiXE",
       "tag": "Anime baru"
     }
   ],
