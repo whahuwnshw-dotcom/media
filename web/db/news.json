@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9dbaae7ff4",
+      "type": "anime",
+      "title": "Anime baru: Planetarian: Chiisana Hoshi no Yume",
+      "body": "Planetarian: Chiisana Hoshi no Yume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/planetarian-chiisana-hoshi-no-yume-sub-indo",
+      "ts": 1798779579651,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2IxMzk3MDJjZjQwNDNhNTRjMDVkYjIuanBn&s=iRtNxz8EUtqyWfWjCpS10qRkxTyPigd9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "399cdfad27",
       "type": "anime",
       "title": "Anime baru: Panty & Stocking with Garterbelt",
@@ -5033,16 +5043,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Oriental-Master-Academy.webp",
       "tag": "Donghua",
       "ep": "Episode 25"
-    },
-    {
-      "id": "6e4013def8",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798688737907,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
