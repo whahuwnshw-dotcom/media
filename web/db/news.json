@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d813607d84",
+      "type": "anime",
+      "title": "Anime baru: Nisekoi: False Love Live Action",
+      "body": "Nisekoi: False Love Live Action sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nisekoi-false-love-live-action-sub-indo",
+      "ts": 1798777845393,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGUwYTIyMGM2NGQ3NjBkYWY1NTk4MzguanBn&s=leqlW9F9ev-Z52xKDOOVoo-7euVsThkf",
+      "tag": "Anime baru"
+    },
+    {
       "id": "53918334e1",
       "type": "anime",
       "title": "Anime baru: No Game No Life Zero",
@@ -5033,17 +5043,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/10/1798680639498-gat5cogi.jpg",
       "tag": "Film baru",
       "ep": "Episode 8"
-    },
-    {
-      "id": "bbc3f8dfeb",
-      "type": "donghua",
-      "title": "Donghua baru: Against the Gods Episode 70 Subtitle Indonesia",
-      "body": "Against the Gods Episode 70 Subtitle Indonesia Episode 70 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/against-the-gods-episode-70-subtitle-indonesia",
-      "ts": 1798681240337,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/04/Against-the-Gods-Nian-Fan-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 70"
     }
   ],
   "seen": {
