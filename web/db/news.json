@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0aa03dd9db",
+      "type": "anime",
+      "title": "Anime baru: PSYCHO-PASS 3: FIRST INSPECTOR",
+      "body": "PSYCHO-PASS 3: FIRST INSPECTOR sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/psycho-pass-3-first-inspector-sub-indo",
+      "ts": 1798779645993,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmJhYTNiNWNiNjk0Y2VjOGIxYWUzY2UucG5n&s=f12JAw0zTMISdz-MrTL-0GDxT7LWrnAQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9dbaae7ff4",
       "type": "anime",
       "title": "Anime baru: Planetarian: Chiisana Hoshi no Yume",
@@ -5032,17 +5042,6 @@
       "ts": 1798689647306,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE4Nzk5MC10TnlRUG1yOVRrWWkucG5n",
       "tag": "Anime baru"
-    },
-    {
-      "id": "918ca3d70f",
-      "type": "donghua",
-      "title": "Donghua baru: Oriental Martial Academy Episode 25 Tamat Subtitle Indonesia",
-      "body": "Oriental Martial Academy Episode 25 Tamat Subtitle Indonesia Episode 25 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/oriental-martial-academy-episode-25-tamat-subtitle-indonesia",
-      "ts": 1798689645515,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Oriental-Master-Academy.webp",
-      "tag": "Donghua",
-      "ep": "Episode 25"
     }
   ],
   "seen": {
