@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a2654850a",
+      "type": "anime",
+      "title": "Anime baru: Breakers",
+      "body": "Breakers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/breakers-sub-indo",
+      "ts": 1798807985016,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWVhZmVmNmU3YjEwZWE0MTkzZGFhMmIucG5n&s=HewjRtM4Z_HhD12aitggv_lmv4JPsnWi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "32449b4fcb",
       "type": "anime",
       "title": "Anime baru: Soul Eater",
@@ -5013,17 +5023,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/02/Jibun-Wo-SSS-Kyuda-to-Omoikondeiru-C-Kyu-Majutsu-Gakusei-211x300.jpg.webp",
       "tag": "Komik · Server 2",
       "ep": "Chapter 8"
-    },
-    {
-      "id": "489862170d",
-      "type": "anime",
-      "title": "Baru tayang: Tokyo Revengers: Santen Sensou-hen",
-      "body": "Tokyo Revengers: Santen Sensou-hen Episode 13 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2779",
-      "ts": 1798736451493,
-      "thumb": "/api/img/e.L14ujQEm-jPN9PwJAAAAAGiDQIJeBOJgdTp068YBYot4WOwOZDE69Zt3fFWDMiofeOOMRTOivK3VqjXflLyQCCan-3Pah9Z_dcOiKOhjZLxgc7uMJnlCqHreXluSwPTxiBBrZWIM-GexGe595WCsPoEYuJKV0R8",
-      "tag": "Baru tayang",
-      "ep": "Episode 13"
     }
   ],
   "seen": {
