@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9c28694374",
+      "type": "anime",
+      "title": "Anime baru: Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
+      "body": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seija-musou-salaryman-isekai-de-ikinokoru-tame-ni-ayumu-michi-sub-indo",
+      "ts": 1798822541780,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWNjMTMyYzE4MzFlZDVlOTU5Zjg0OTIuanBn&s=kFUyN4J00bDh9fA9Ic87N54ox1xCYC9r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c27e2dbb1b",
       "type": "anime",
       "title": "Anime baru: Buta no Liver wa Kanetsu Shiro",
@@ -5039,17 +5049,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/04/The-Lowest-Ranking-NIS-Agent-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 47"
-    },
-    {
-      "id": "220bf7a9f1",
-      "type": "komik",
-      "title": "Komik baru: Zombie Prison",
-      "body": "Zombie Prison Chapter 14 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-prison?src=komikstation",
-      "ts": 1798766137939,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/11/Zombie-Prison-207x300.png",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 14"
     }
   ],
   "seen": {
