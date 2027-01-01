@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "72d21b2e1a",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798774537446,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "adc72b4996",
       "type": "anime",
       "title": "Anime baru: Marmalade Boy Movie",
@@ -5041,17 +5051,6 @@
       "ts": 1798670743660,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e33fc464c9",
-      "type": "komik",
-      "title": "Komik baru: The World’s Strongest Regime",
-      "body": "The World’s Strongest Regime Chapter 32 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-worlds-strongest-regime?src=komikstation",
-      "ts": 1798670741727,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/06/The-Worlds-Strongest-Regime-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 32"
     }
   ],
   "seen": {
