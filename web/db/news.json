@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "841d996947",
+      "type": "anime",
+      "title": "Anime baru: Nobunaga-sensei no Osanazuma",
+      "body": "Nobunaga-sensei no Osanazuma sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nobunaga-sensei-no-osanazuma-sub-indo",
+      "ts": 1798804239915,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjIwZTllOGU2ZTMzMmFlYzE0NDk2NmYucG5n&s=aS0Y0xiQzphIS2CKMPmEm9p3yZL2HllV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "037e6d8f51",
       "type": "anime",
       "title": "Anime baru: Saikyou Onmyouji no Isekai Tenseiki",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798728638722,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2802b29fa1",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798728041196,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
       "tag": "Anime baru"
     }
   ],
