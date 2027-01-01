@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "df3969fc2f",
+      "type": "anime",
+      "title": "Anime baru: Sudachi no Maoujou",
+      "body": "Sudachi no Maoujou Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/x/3767",
+      "ts": 1798769448551,
+      "thumb": "/api/img/e.5M01ITFzqcN1ta1EAAAAAJo7HXjHelq1SkE1eEhhiCGFEJQGYxOWitaxe3O-DYkmahYggVM8BoXJwZshyf_KDcFvh43QcV2E9OfJtmejwYxBdyjIB4tLZt20xIpHokXP-XjqwNngMWyOI93DCMEaVZpt703uTg",
+      "tag": "Anime baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "3551983eaf",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5047,17 +5058,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 105"
-    },
-    {
-      "id": "27cd502514",
-      "type": "drama",
-      "title": "Drama baru: True Love in Disguise Episode 19",
-      "body": "True Love in Disguise Episode 19 Episode 19 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.true-love-in-disguise",
-      "ts": 1798652743626,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797497969-8956-Kn52O8_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 19"
     }
   ],
   "seen": {
