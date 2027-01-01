@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7c51e3f2ee",
+      "type": "anime",
+      "title": "Anime baru: Gakkou Gurashi!",
+      "body": "Gakkou Gurashi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gakkou-gurashi-sub-indo",
+      "ts": 1798812055396,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZWRhNWNiMmRhY2Y5MzIzOTg0OGY2MDkuanBn&s=hYtV0eHhvYdKgcNbh17KmOZfNUFmfOZL",
+      "tag": "Anime baru"
+    },
+    {
       "id": "06538f4270",
       "type": "anime",
       "title": "Anime baru: RILAKKUMA",
@@ -5016,16 +5026,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798748438930,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "18183dd84b",
-      "type": "anime",
-      "title": "Anime baru: City Hunter: Shinjuku Private Eyes",
-      "body": "City Hunter: Shinjuku Private Eyes sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/city-hunter-movie-shinjuku-private-eyes-sub-indo",
-      "ts": 1798748142247,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTJiN2IxMGZiNWQwNGFmODk3OWI3M2YuanBn&s=WrvTgKERFuPeD9X4PKfdyb3abGmMH1uF",
       "tag": "Anime baru"
     }
   ],
