@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b67f05de01",
+      "type": "anime",
+      "title": "Anime baru: Five Star Stories",
+      "body": "Five Star Stories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/five-star-stories-sub-indo",
+      "ts": 1798827341531,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OWZlMzUyYjBkY2UzNDA3M2NjYzQ5ZDYuanBn&s=V_ttHoxSfSeMDYJVGRstpxqQpnyByIEA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "07fb26aa6d",
       "type": "anime",
       "title": "Anime baru: Uchi no Otouto-domo ga Sumimasen",
@@ -5039,17 +5049,6 @@
       "ts": 1798769441897,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDg0MzE0Yjc1NDlkOTZkYmUxN2ZjODcuanBn&s=wg7DVLfKTrbAFg2OB_AMVu-3dQyzftgS",
       "tag": "Anime baru"
-    },
-    {
-      "id": "9c27247a2b",
-      "type": "donghua",
-      "title": "Donghua baru: The Great Ruler Chibi: Kota Kecil Great Qian Episode 47 Subtitle Indonesia",
-      "body": "The Great Ruler Chibi: Kota Kecil Great Qian Episode 47 Subtitle Indonesia Episode 47 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-great-ruler-chibi-kota-kecil-great-qian-episode-47-subtitle-indonesia",
-      "ts": 1798769440081,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 47"
     }
   ],
   "seen": {
