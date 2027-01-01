@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "591c193e53",
+      "type": "anime",
+      "title": "Anime baru: Mamoru-kun ni Megami no Shukufuku wo!",
+      "body": "Mamoru-kun ni Megami no Shukufuku wo! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mamoru-kun-ni-megami-no-shukufuku-wo-sub-indo",
+      "ts": 1798775142168,
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe6e3cbb57",
       "type": "anime",
       "title": "Anime baru: Mini Toji",
@@ -5041,16 +5050,6 @@
       "href": "/anime/psyren-9qpamm",
       "ts": 1798673136438,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNDAxMS1qNDVSWm9xWWJkWksuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "76f306fc82",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798672840913,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
