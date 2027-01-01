@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1163c10e08",
+      "type": "anime",
+      "title": "Anime baru: Aoki Denshou: Welsh & Shedar",
+      "body": "Aoki Denshou: Welsh & Shedar sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/aoki-denshou-welsh-shedar-sub-indo",
+      "ts": 1798842037894,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzA1MmEyNzgzZjlmNDI3OWM3MjdjNmMud2VicA&s=dVJnQkGP-Sbtb1DMGrSRqpIyMraKcczk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57b3012550",
       "type": "film",
       "title": "Film baru: Iron Man (2008)",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/metallic-rouge-sub-indo",
       "ts": 1798776643800,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYTVkNTI5Njk1ZDZlMWM3NjE1MWEyYWMuanBn&s=qMy_ULE1CqTEljXNcdI_14oOuRYobCDT",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7cb125d1e",
-      "type": "anime",
-      "title": "Anime baru: Monochrome Factor",
-      "body": "Monochrome Factor sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/monochrome-factor-sub-indo",
-      "ts": 1798776642004,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGRlNjE3OTg5MWJmMGFiZjNlYmU3YjkuanBn&s=pNMSbtsEzgfhG_7qRua65gR7WC0cCPqz",
       "tag": "Anime baru"
     }
   ],
