@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "cf0411f56d",
+      "type": "anime",
+      "title": "Anime baru: Hakyuu",
+      "body": "Hakyuu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hakyuu-sub-indo-1",
+      "ts": 1798811141227,
+      "tag": "Anime baru"
+    },
+    {
       "id": "a9f196664e",
       "type": "anime",
       "title": "Anime baru: Fujimoto Tatsuki 17-26",
@@ -5017,15 +5026,6 @@
       "href": "/anime-indo/n/god-eater-sub-indo",
       "ts": 1798746936827,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk1NzNhZjk3MjhiMzMzOTZkZGM2NTMuanBn&s=agstrQThC0BeY7siEoNNzEs9cTD-1SUj",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "050679bddc",
-      "type": "anime",
-      "title": "Anime baru: Bocchi the Rock! Movie",
-      "body": "Bocchi the Rock! Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bocchi-the-rock-movie-sub-indo",
-      "ts": 1798746935149,
       "tag": "Anime baru"
     }
   ],
