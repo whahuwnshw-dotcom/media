@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7cb125d1e",
+      "type": "anime",
+      "title": "Anime baru: Monochrome Factor",
+      "body": "Monochrome Factor sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/monochrome-factor-sub-indo",
+      "ts": 1798776642004,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGRlNjE3OTg5MWJmMGFiZjNlYmU3YjkuanBn&s=pNMSbtsEzgfhG_7qRua65gR7WC0cCPqz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "916815b416",
       "type": "anime",
       "title": "Baru tayang: Wanmei Shijie",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798677942001,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ce4d7475e",
-      "type": "anime",
-      "title": "Anime baru: Yishi Zhi Zun",
-      "body": "Yishi Zhi Zun sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yishi-zhi-zun-ona-sub-indo",
-      "ts": 1798677938402,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDk3ZGFjNzk5NDA5MDAxZWM3ZDVmZDYud2VicA&s=wj-LKlZf7qUoDDvHIySAZtxcPwb7ooQd",
       "tag": "Anime baru"
     }
   ],
