@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf5f33ba1e",
+      "type": "anime",
+      "title": "Anime baru: Kamichama Karin",
+      "body": "Kamichama Karin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamichama-karin-sub-indo",
+      "ts": 1798763135079,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNjY0ZWY4Zjc5ZjY0OWM5ZDllYjFiOTEuanBn&s=JnQz7Gvr6UPE8edJMg8i9oAROaQrW9CB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "644625942b",
       "type": "anime",
       "title": "Anime baru: Kami no Tou",
@@ -5059,16 +5069,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798642146951-saojup3x.jpg",
       "tag": "Film baru",
       "ep": "Episode 1"
-    },
-    {
-      "id": "c049856aa6",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798641642550,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
