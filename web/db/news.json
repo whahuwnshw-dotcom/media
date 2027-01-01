@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5a00913766",
+      "type": "anime",
+      "title": "Anime baru: Cyborg 009: The Reopening",
+      "body": "Cyborg 009: The Reopening sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/cyborg-009-the-reopening-special-sub-indo",
+      "ts": 1798846844255,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YTQxZGFhNGFmODk2ZDg0YmI3NDkxYTMud2VicA&s=PaurFtkQkkZzsIS-Jxfxjmf24ixb8fMu",
+      "tag": "Anime baru"
+    },
+    {
       "id": "57d6731b03",
       "type": "anime",
       "title": "Anime baru: D-1 Devastator",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/persona-5-the-animation-sub-indo",
       "ts": 1798780842827,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZjY5NDIyNjU4ZjQ4YjA3NDFjYjkwZjIuanBn&s=fc-wqtGXcp2jDIsADKAA7E6wVz3w_jEI",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "62494dc608",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798780841055,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
