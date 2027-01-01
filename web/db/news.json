@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "22f6a1a93d",
+      "type": "anime",
+      "title": "Anime baru: CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen",
+      "body": "CLANNAD: Mou Hitotsu no Sekai, Tomoyo-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/clannad-mou-hitotsu-no-sekai-tomoyo-hen-ova-sub-indo",
+      "ts": 1798846537687,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MmZkOTI3YmZkMWQ0YjEzMDM1ZTc3Mzcud2VicA&s=V4r3XdiTKcPufSbpNWK0wXFjvoDF1p9q",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e2e80a0285",
       "type": "anime",
       "title": "Anime baru: CLASSIC★STARS",
@@ -5054,17 +5064,6 @@
       "ts": 1798780538018,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMjE1MGNjMmJlOTViNTU4ZDZkYWQyOGMud2VicA&s=5onDtp09BOScZU9IJF73cvV_A5GauUL-",
       "tag": "Anime baru"
-    },
-    {
-      "id": "8f1f6e6b6d",
-      "type": "drama",
-      "title": "Drama baru: Dead or Love Episode 8 END",
-      "body": "Dead or Love Episode 8 END Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dead-or-love",
-      "ts": 1798780243658,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
