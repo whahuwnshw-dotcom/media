@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3919aa6d67",
+      "type": "anime",
+      "title": "Anime baru: ef: A Tale of Memories",
+      "body": "ef: A Tale of Memories sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ef-a-tale-of-memories-sub-indo",
+      "ts": 1798839941761,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMWRiMjBjZjk4OGNhMDEyNjA5YmIyYzIud2VicA&s=JUzQAX2Q-ZfARg4dbusSGrkkCi6x8dpn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b4224da1f5",
       "type": "anime",
       "title": "Anime baru: Fumikiri Jikan",
@@ -5041,16 +5051,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 671"
-    },
-    {
-      "id": "465ae69629",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798774539198,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
