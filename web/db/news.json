@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "33a755261e",
+      "type": "anime",
+      "title": "Anime baru: Saishuu Heiki Kanojo",
+      "body": "Saishuu Heiki Kanojo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/saishuu-heiki-kanojo-sub-indo",
+      "ts": 1798782337951,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGFmYWEwZGE3MmNlZTM2OGEwOTI5MjIucG5n&s=0iK0uzVnEcN1yeXOgDZju1Gf5c2r6mdq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c7843ff4d4",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5028,16 +5038,6 @@
       "thumb": "https://cdn-stable.nanimeid.xyz/file/kv7-asset-store/catalog/anime/covers/25/1798692715826-ea2fqa7i.jpg",
       "tag": "Film baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "1060cb60fe",
-      "type": "anime",
-      "title": "Anime baru: Chiikawa",
-      "body": "Chiikawa sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chiikawa-sub-indo",
-      "ts": 1798694141300,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTE5MDA4MDFjY2RjZGUwYmE5ZTBiYzIud2VicA&s=O3higxllue_lZBfaxh0rqzxOQjALlcPJ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
