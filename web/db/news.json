@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7f48566507",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798778741644,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "04c61cff51",
       "type": "anime",
       "title": "Anime baru: Okusama wa Mahou Shoujo",
@@ -5032,17 +5042,6 @@
       "ts": 1798685438565,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1e1de81401",
-      "type": "donghua",
-      "title": "Donghua baru: The Guardian of Daxia Episode 30 Subtitle Indonesia",
-      "body": "The Guardian of Daxia Episode 30 Subtitle Indonesia Episode 30 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/the-guardian-of-daxia-episode-30-subtitle-indonesia",
-      "ts": 1798685436902,
-      "thumb": "https://anichin.moe/wp-content/uploads/2026/09/The-Guardian-of-Daxia.webp",
-      "tag": "Donghua",
-      "ep": "Episode 30"
     }
   ],
   "seen": {
