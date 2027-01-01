@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a70ab095fb",
+      "type": "anime",
+      "title": "Anime baru: Bakuman. 3 Specials",
+      "body": "Bakuman. 3 Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bakuman-3-specials-special-sub-indo",
+      "ts": 1798842935920,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjBhNzA1YTFmOTgzZmJkY2M5ODMxOWYud2VicA&s=RU9X-mk5CdnY32yUxE-xE4pXXDB5Jech",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e0728388e1",
       "type": "film",
       "title": "Film baru: Kapten Amerika: First Avenger (2011)",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/nozoki-ana-sub-indo",
       "ts": 1798778136870,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMzUwNGJlOWMwYTU4YjBmNzRhZDYyYjQuanBn&s=qi35ylPt1O6eCJnhSmJMTroIbqpdG-mF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2362f7a5c1",
-      "type": "anime",
-      "title": "Anime baru: Nisekoi OVA",
-      "body": "Nisekoi OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nisekoi-ova-sub-indo",
-      "ts": 1798777847175,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNmE4YTBmODJmN2NlY2UxNzQxOTcxMjkuanBn&s=GF6qexTEKecQft8BFLz21pt1bzgx00pp",
       "tag": "Anime baru"
     }
   ],
