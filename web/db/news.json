@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4bf2d0cd31",
+      "type": "anime",
+      "title": "Anime baru: Muteki Kanban Musume",
+      "body": "Muteki Kanban Musume sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/muteki-kanban-musume-sub-indo",
+      "ts": 1798776337174,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWU3NjBiMjc4MWMxYTA2MWMxODg5YmQuanBn&s=4A3Ez57AMJ2OBaoCHHXa0i_3V-5cb62s",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cadfa1ccd3",
       "type": "anime",
       "title": "Anime baru: Nanatsu no Taizai Movie: Tenkuu no Torawarebito",
@@ -5037,16 +5047,6 @@
       "href": "/anime-indo/n/yishi-zhi-zun-ona-sub-indo",
       "ts": 1798676438099,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZDk3ZGFjNzk5NDA5MDAxZWM3ZDVmZDYud2VicA&s=wj-LKlZf7qUoDDvHIySAZtxcPwb7ooQd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3c4a2e55bd",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798675840068,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
