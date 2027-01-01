@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e2509dcf1",
+      "type": "anime",
+      "title": "Anime baru: Maria-sama ga Miteru",
+      "body": "Maria-sama ga Miteru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/maria-sama-ga-miteru-sub-indo",
+      "ts": 1798774839770,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jOTQ1ZTU2ZGZmZWRhN2M4ZWI3ZDJjY2MuanBn&s=OWIQML2Pi00YL48zXBU9UfpirKlIEisG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "20f08e0e8f",
       "type": "donghua",
       "title": "Donghua baru: Supreme God Emperor Episode 671 Subtitle Indonesia",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798672101687,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f15908f29e",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798671649694,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
       "tag": "Anime baru"
     }
   ],
