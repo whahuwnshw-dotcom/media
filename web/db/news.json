@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8f1f6e6b6d",
+      "type": "drama",
+      "title": "Drama baru: Dead or Love Episode 8 END",
+      "body": "Dead or Love Episode 8 END Episode 8 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.dead-or-love",
+      "ts": 1798780243658,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 8"
+    },
+    {
       "id": "25c4888e85",
       "type": "anime",
       "title": "Anime baru: PSYCHO-PASS Sinners of the System Case 2: First Guardian",
@@ -5031,16 +5042,6 @@
       "href": "/anime-indo/n/odekake-kozame-season-2-sub-indo",
       "ts": 1798690541521,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYzhjOGFmZmNlZjc5ZjcwMGViOGMyZjcud2VicA&s=j2nZPhsVj3UmND3dH8Ob2ucO2LQa4U9T",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4dfe8f5c39",
-      "type": "anime",
-      "title": "Anime baru: Spiritual Realm Walker",
-      "body": "Spiritual Realm Walker sudah tersedia, tonton sekarang!",
-      "href": "/anime/spiritual-realm-walker-db24qh",
-      "ts": 1798690538536,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNjYyMC1nbWg1WXFOODVVUW4uanBn",
       "tag": "Anime baru"
     }
   ],
