@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d34806b651",
+      "type": "anime",
+      "title": "Anime baru: NANA",
+      "body": "NANA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
+      "ts": 1798799137130,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "903f476076",
       "type": "anime",
       "title": "Anime baru: Meitantei Conan",
@@ -5024,16 +5034,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798722780922,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ffb76fbdcf",
-      "type": "anime",
-      "title": "Anime baru: Cardfight Vanguard G GIRS Crisis-hen",
-      "body": "Cardfight Vanguard G GIRS Crisis-hen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardfight-vanguard-g-girs-crisis-hen-sub-indo",
-      "ts": 1798722779197,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZTQ1MTg3NmVkMDQwMDZhOGQ4NzYyNWYuanBn&s=h-puzNSntWQxMP5f5MStIYGd2Mes0deb",
       "tag": "Anime baru"
     }
   ],
