@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bab7429dd0",
+      "type": "anime",
+      "title": "Anime baru: Astro Boy Tetsuwan Atom",
+      "body": "Astro Boy Tetsuwan Atom sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/astro-boy-tetsuwan-atom-sub-indo",
+      "ts": 1798842643414,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MzQ3MGIxNzIyYjk4ZTNkYzIyMWM2NTYud2VicA&s=gc9fuHZa_GsOrREciQHaw6ncrlnCNv07",
+      "tag": "Anime baru"
+    },
+    {
       "id": "93db3fb0a9",
       "type": "anime",
       "title": "Anime baru: Attack No.1",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/mokke-sub-indo",
       "ts": 1798777537820,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzcxMDAzZWE3Njc3OWY3NTFmMWViY2QuanBn&s=vx-snfRtFDituvgVH8UnqfGkp7MJ1WBJ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "267baf0469",
-      "type": "anime",
-      "title": "Anime baru: Nihon Chinbotsu 2020",
-      "body": "Nihon Chinbotsu 2020 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nihon-chinbotsu-2020-sub-indo",
-      "ts": 1798777535375,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yNDVlYjc5NDUzOWEzNzIxMGYxNDA4YTQuanBn&s=cRRJ4ruvqqopDqwdXzWwKwjKoYWjkE9H",
       "tag": "Anime baru"
     }
   ],
