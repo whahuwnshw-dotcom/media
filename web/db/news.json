@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0c136b94d0",
+      "type": "anime",
+      "title": "Anime baru: Melty Lancer THE ANIMATION",
+      "body": "Melty Lancer THE ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/melty-lancer-the-animation-ova-sub-indo",
+      "ts": 1798782938095,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTkzM2I3ZjgyZGY3NDAxNzk1Yjc4ZDkud2VicA&s=VnB6GUArQjjuFc5uWaqC9CiB6tOYxSs9",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3efc8d0542",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5023,16 +5033,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798695337113,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "16953a4ad3",
-      "type": "anime",
-      "title": "Anime baru: Ajin Part 1: Shoudou",
-      "body": "Ajin Part 1: Shoudou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ajin-part-1-shoudou-sub-indo",
-      "ts": 1798695335385,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjUwNGMyNzU0ZjBmY2M2NWRhNjIzZDkuanBn&s=3jDkCLEE5G_Df0ilZDC1tyfsQjoP2SHS",
       "tag": "Anime baru"
     }
   ],
