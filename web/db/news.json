@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "74b28730d8",
+      "type": "anime",
+      "title": "Anime baru: Xian Ni",
+      "body": "Xian Ni sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
+      "ts": 1798761652047,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5925165fc7",
       "type": "anime",
       "title": "Anime baru: Kami Kuzu☆Idol",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798639247898,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "99aa8b128c",
-      "type": "anime",
-      "title": "Anime baru: Yi Nian Yongheng: Chuancheng Pian",
-      "body": "Yi Nian Yongheng: Chuancheng Pian sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
-      "ts": 1798639245971,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
       "tag": "Anime baru"
     }
   ],
