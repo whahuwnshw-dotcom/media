@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4c936bd537",
+      "type": "anime",
+      "title": "Anime baru: Karakai Jouzu no Takagi-san Movie",
+      "body": "Karakai Jouzu no Takagi-san Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/karakai-jouzu-no-takagi-san-movie-sub-indo",
+      "ts": 1798764039892,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mM2FmNDc4ZTA3MzQ5YjA2ZWY1ZTdiNmQucG5n&s=dvGSX-vb5n68-5JvxsylQZSv2SfDHcmJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "bca4d7db41",
       "type": "anime",
       "title": "Anime baru: Kara no Kyoukai: Mirai Fukuin",
@@ -5053,17 +5063,6 @@
       "href": "/drama/detail/s3.do-you-like-brahms",
       "ts": 1798644041371,
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797237260-4821-dWyEW_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "311cbbcf37",
-      "type": "drama",
-      "title": "Drama baru: Movie Lion vs. Lion (1981) BluRay",
-      "body": "Movie Lion vs. Lion (1981) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-lion-vs-lion-1981-bluray",
-      "ts": 1798644039584,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791543733-6013-p3WoQ_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
