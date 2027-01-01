@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a030d2367d",
+      "type": "komik",
+      "title": "Komik baru: The Swindler Couple of Ardel",
+      "body": "The Swindler Couple of Ardel Chapter 29 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/the-swindler-couple-of-ardel?src=komikstation",
+      "ts": 1798812049778,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Swindler-Couple-of-Ardel-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 29"
+    },
+    {
       "id": "863ceab78a",
       "type": "komik",
       "title": "Komik baru: Zombie Apocalypse 82-08",
@@ -5014,16 +5025,6 @@
       "href": "/anime-indo/n/koukyoushihen-eureka-seven-hi-evolution-2-anemone-sub-indo",
       "ts": 1798748137906,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTVhOGY0NDlkMjM3ZmQ3NTcwNzk2ZDguanBn&s=HEQlKg09WUifw5RdZ8LELa4l5kHUSUAX",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "592ec8ecd1",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798747838157,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
       "tag": "Anime baru"
     }
   ],
