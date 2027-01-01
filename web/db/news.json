@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "78afe2762e",
+      "type": "tokusatsu",
+      "title": "Tokusatsu baru: Ultraman Ginga",
+      "body": "Ultraman Ginga Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/tokusatsu/x/3790",
+      "ts": 1798778363809,
+      "thumb": "/api/img/e.OuPw_jc5ewm-Q-xdAAAAAKpkLyyNQasqW_sqRWNFyK1h4UT-6RXsBLePXCTI_PBKdRToqFNz1p394PNrSRfOnpFWvk7ZKlpQCLMTr6B_yLYMgV5-Lnk9BTnZDDO26ZtmLB_G16w32EYr52UujiVQ5UJ2oPQ9wAo",
+      "tag": "Tokusatsu baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "d9017d7e65",
       "type": "anime",
       "title": "Anime baru: Momochi-san Chi no Ayakashi Ouji",
@@ -5030,16 +5041,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798683639964,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9a625ade67",
-      "type": "anime",
-      "title": "Anime baru: Star Gate",
-      "body": "Star Gate sudah tersedia, tonton sekarang!",
-      "href": "/anime/star-gate-4m4kew",
-      "ts": 1798683338117,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDE2ODEwMi13dEkwbzhubW02Ym4uanBn",
       "tag": "Anime baru"
     }
   ],
