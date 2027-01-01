@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "cca638ae13",
+      "type": "anime",
+      "title": "Anime baru: Momo Kyun Sword",
+      "body": "Momo Kyun Sword sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/momo-kyun-sword-sub-indo",
+      "ts": 1798776045345,
+      "tag": "Anime baru"
+    },
+    {
       "id": "330533ce2e",
       "type": "anime",
       "title": "Anime baru: Murenase! Seton Gakuen Special",
@@ -5039,17 +5048,6 @@
       "ts": 1798674638205,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2a064296d3",
-      "type": "drama",
-      "title": "Drama baru: Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri",
-      "body": "Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri Episode 105 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7723214286084117525",
-      "ts": 1798674043548,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/427a77e36182405dba85b0565e31c0c7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=095c2fc4&x-expires=1798758000&x-signature=2XNhNt8Aj8xYAjcznSTUdX7cOf4%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 105"
     }
   ],
   "seen": {
