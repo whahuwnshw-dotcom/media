@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f1a3b46ff",
+      "type": "anime",
+      "title": "Baru tayang: Demons' Crest",
+      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6654",
+      "ts": 1798806336915,
+      "thumb": "/api/img/e.zxEQlJtJ1xg5tA6jAAAAAOlXLcCjNdNK8JrIBa61Z9LgakLMcyJS4wGmJjd3wkw4I-wAc8KjHN6VNpfecpJzc74M1w1RfaRSv1USd341s74bwZdvDCIxS5xG9zII-dmmaJOplr4XVn9CacaUUPrXGA",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "18edf9fd94",
       "type": "anime",
       "title": "Anime baru: Saikin Yatotta Maid ga Ayashii",
@@ -5016,17 +5026,6 @@
       "ts": 1798731044902,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
       "tag": "Anime baru"
-    },
-    {
-      "id": "01d21a22d9",
-      "type": "drama",
-      "title": "Drama baru: Movie Ebenezer (2026) WEBDL",
-      "body": "Movie Ebenezer (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-ebenezer-2026-webdl",
-      "ts": 1798730446861,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798438392-1276-MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
