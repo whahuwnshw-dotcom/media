@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e9f670b3b7",
+      "type": "anime",
+      "title": "Anime baru: Kono Yo no Hate de Koi wo Utau Shoujo YU-NO",
+      "body": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kono-yo-no-hate-de-koi-wo-utau-shoujo-yu-no-sub-indo",
+      "ts": 1798794938921,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOWI2YmM4MTc1NzJkYWJmNTcyMTY1NmMuanBn&s=LHdGMK_kkhn65hdDLOW4IjSRd_WQ5CZA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9100a54c34",
       "type": "anime",
       "title": "Anime baru: Zhen Yang Wushen",
@@ -5020,16 +5030,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2021/01/Perfect-World-Subtitle-Indonesia-4.webp",
       "tag": "Donghua",
       "ep": "Episode 289"
-    },
-    {
-      "id": "7afe9ad6d9",
-      "type": "anime",
-      "title": "Anime baru: Aru Zombie Shoujo no Sainan",
-      "body": "Aru Zombie Shoujo no Sainan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/aru-zombie-shoujo-no-sainan-sub-indo",
-      "ts": 1798717241819,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWVmMGI2ODFhNjI3ZjEyYTM0MTRhNjQuanBn&s=VTvrsVzvulxNG4pBf8R4uGeQpZRP3-vQ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
