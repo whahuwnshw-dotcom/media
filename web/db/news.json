@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "07fb26aa6d",
+      "type": "anime",
+      "title": "Anime baru: Uchi no Otouto-domo ga Sumimasen",
+      "body": "Uchi no Otouto-domo ga Sumimasen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uchi-no-otouto-domo-ga-sumimasen-sub-indo",
+      "ts": 1798827338250,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjg3ZTdiNzdjMzA5MzU5MzUzNGQzODMuanBn&s=xXm6UU8iGJ1zGUtWTkZrvxsxXaW9GgfD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "379d2ae461",
       "type": "drama",
       "title": "Drama baru: Liao Zhai Episode 35",
@@ -5040,17 +5050,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
       "tag": "Donghua",
       "ep": "Episode 47"
-    },
-    {
-      "id": "865bb4f870",
-      "type": "donghua",
-      "title": "Baru tayang: Perfect World",
-      "body": "Perfect World Episode 290 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/329",
-      "ts": 1798768854882,
-      "thumb": "/api/img/e.e8v60SwvOOPBPPVGAAAAAMyoCYQTkHJYUpw7F_tDVU4ZhDAzDISXWvRq5pEsgRI5PNc4Q6zirGCGRTxBVW6cHWxOUCSlqHnbklRnU-_qsYFYSd-pNagYyb5OywM5xkmTYUKVPN5Snl45onDRCWTC-nbbo8xw89pu",
-      "tag": "Baru tayang",
-      "ep": "Episode 290"
     }
   ],
   "seen": {
