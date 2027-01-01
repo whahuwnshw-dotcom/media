@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75c79abbdd",
+      "type": "anime",
+      "title": "Anime baru: Ginga Tokkyuu Milky☆Subway",
+      "body": "Ginga Tokkyuu Milky☆Subway sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ginga-tokkyuu-milky-subway-sub-indo",
+      "ts": 1798814144857,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNDQzMDZmMDk2MTg5NWZmYjVlNWUud2VicA&s=VxirvyYVFYWJ6j-aDk-gjuwvmAY-EcUw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91d39ee186",
       "type": "anime",
       "title": "Anime baru: Vampire Dormitory",
@@ -5020,16 +5030,6 @@
       "href": "/anime-indo/n/hashiri-tsuzukete-yokattatte-sub-indo",
       "ts": 1798751443685,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNzljZDkwZTk1MDVlY2RmZmRmY2VmNTAuanBn&s=lMnvY7sGKvtWz1SjvojUmEu2eG-lXUzz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6b1baa78e0",
-      "type": "anime",
-      "title": "Anime baru: Wizard Barristers: Benmashi Cecil",
-      "body": "Wizard Barristers: Benmashi Cecil sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wizard-barristers-benmashi-cecil-sub-indo",
-      "ts": 1798751138948,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODUxYTQwZTcwMGE3ZWIwMDJhZmEyYTEuanBn&s=wpbmdjvnUMu1-b8oUAcsrIyQ1bZ1Df0V",
       "tag": "Anime baru"
     }
   ],
