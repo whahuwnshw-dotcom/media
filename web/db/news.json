@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3ecec9495c",
+      "type": "anime",
+      "title": "Anime baru: Kanokon",
+      "body": "Kanokon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kanokon-sub-indo",
+      "ts": 1798825242157,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTY1NDYxNzYzYzVmZDdjNDU2N2NmNTIuanBn&s=ZN6_xHjbbG2CDsWRIIsWh7sP4DGlyvAb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9466a36470",
       "type": "anime",
       "title": "Anime baru: Bureau of Paranormal Investigation",
@@ -5041,16 +5051,6 @@
       "href": "/anime/the-great-ruler-3-eq3pm6",
       "ts": 1798768536091,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIyMTU1Ny1zazVZa3Rlekc4QzIuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7318b93b19",
-      "type": "anime",
-      "title": "Anime baru: Girls & Panzer: Saishuushou Part 2",
-      "body": "Girls & Panzer: Saishuushou Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/girls-panzer-saishuushou-part-2-sub-indo",
-      "ts": 1798768241712,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNWFjMmVjYWRlYmIxNTU0NGNkZjFjNWUuanBn&s=dhnyWciZ0kn3reDJiZkX0o8LpcxQbYX4",
       "tag": "Anime baru"
     }
   ],
