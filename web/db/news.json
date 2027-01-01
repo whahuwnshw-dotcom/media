@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4944c6f055",
+      "type": "anime",
+      "title": "Anime baru: Bokurano",
+      "body": "Bokurano sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/bokura-no-sub-indo",
+      "ts": 1798791038610,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGJkZjA1NjI3OTJlYWNiNzFmYmZmMGUuanBn&s=vxhnrQ76Dmggsewh7jMCYgsADvfUL9Sn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c85c3ec28a",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5015,16 +5025,6 @@
       "href": "/anime/wanmei-shijie-7-xa8474",
       "ts": 1798710338229,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNzYyOC1TMXhESVNuaUZtZE0uanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a0d2552798",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798709735734,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
