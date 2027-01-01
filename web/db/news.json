@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "84a649cd06",
+      "type": "film",
+      "title": "Film baru: The Rules (2026)",
+      "body": "The Rules (2026) Episode 8 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3324",
+      "ts": 1798836945621,
+      "thumb": "/api/img/e.gvAg7-wKV516LogiAAAAAInGAdIfo0UI7z-CjSF66JwWYBlyJ9Q4UVxBzyMuJZmO4VTAg4zcRsdKZy5Bh1gy6woe_SHKiZIhYn2X36JKco6qnRRnJ1_uyuWg2bW_yFQ8Y_Pt9eHcZ-DLjzDufio-o4b3wN90vco",
+      "tag": "Film baru",
+      "ep": "Episode 8"
+    },
+    {
       "id": "35b28bc7ab",
       "type": "anime",
       "title": "Anime baru: Gyo",
@@ -5036,16 +5047,6 @@
       "body": "Love Stage!! sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/love-stage-sub-indo",
       "ts": 1798772137445,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2a5391cfe6",
-      "type": "anime",
-      "title": "Anime baru: Kobato",
-      "body": "Kobato sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kobato-sub-indo",
-      "ts": 1798771843236,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMjM0ZGU2NWY2MWI0ODRkMzdlNmQ1NmEuanBn&s=oorFZ4vYUAPWSt--crGSfZT5jg2ElUOp",
       "tag": "Anime baru"
     }
   ],
