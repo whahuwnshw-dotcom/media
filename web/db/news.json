@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1184b26fb",
+      "type": "anime",
+      "title": "Anime baru: Katsugeki Touken Ranbu",
+      "body": "Katsugeki Touken Ranbu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ranbutouken-katsukige-sub-indo",
+      "ts": 1798765249560,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNTg0NmYxZmRjNWMzZmVhODA4OTE2ZmIuanBn&s=CAg7GogBAK00wL6RbztXRFTzhilb_6zA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "399071bec8",
       "type": "anime",
       "title": "Anime baru: Kiitarou Shounen no Youkai Enikki",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-chuancheng-pian-ona-sub-indo",
       "ts": 1798645540385,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82Y2RhOTM2ZTNmZjI2NDNiYzNmZDIwY2Uud2VicA&s=k65dRe7i8jF4-YsG83H4PS8SDQZL_Znn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "72c6800f15",
-      "type": "anime",
-      "title": "Anime baru: Accel World Movie : Infinite Burst",
-      "body": "Accel World Movie : Infinite Burst sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/accel-world-movie-infinite-burst-sub-indo",
-      "ts": 1798644938131,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MzcxNjRiMWJlM2I1Y2U0N2E4NDczMTUuanBn&s=B8VCJ5hSEJ32B1pWpf8y19_4mYmMce-v",
       "tag": "Anime baru"
     }
   ],
