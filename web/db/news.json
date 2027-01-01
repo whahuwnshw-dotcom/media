@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "265fafef3b",
+      "type": "anime",
+      "title": "Anime baru: Military!",
+      "body": "Military! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/military-sub-indo",
+      "ts": 1798794942126,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZWE2MzgxYjBhNjZiNjdiODQ0MmRkM2MuanBn&s=P49pzwUXIV1Vu16m4Dquy-N6DRZP9hj5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e9f670b3b7",
       "type": "anime",
       "title": "Anime baru: Kono Yo no Hate de Koi wo Utau Shoujo YU-NO",
@@ -5019,17 +5029,6 @@
       "ts": 1798717543808,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b935b12538",
-      "type": "donghua",
-      "title": "Donghua baru: Perfect World Episode 289 Subtitle Indonesia",
-      "body": "Perfect World Episode 289 Subtitle Indonesia Episode 289 sudah tersedia, tonton sekarang!",
-      "href": "/donghua2/detail/perfect-world-episode-289-subtitle-indonesia",
-      "ts": 1798717540586,
-      "thumb": "https://anichin.moe/wp-content/uploads/2021/01/Perfect-World-Subtitle-Indonesia-4.webp",
-      "tag": "Donghua",
-      "ep": "Episode 289"
     }
   ],
   "seen": {
