@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fa84a5ed77",
+      "type": "anime",
+      "title": "Anime baru: Mitsuboshi Colors",
+      "body": "Mitsuboshi Colors sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mitsuboshi-colors-sub-indo",
+      "ts": 1798796737737,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGNmMzY3NTk2OGZiYjU4MTE2M2JlOTUuanBn&s=NPHkx0-c648DTd5O1Lu04_iLsNI7Gcn6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "74c46bb748",
       "type": "drama",
       "title": "Drama baru: Loveless Heroine Episode 10",
@@ -5021,16 +5031,6 @@
       "body": "Basilisk: Ouka Ninpouchou sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/basilisk-ouka-ninpouchou-sub-indo",
       "ts": 1798720244122,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1d58e2b195",
-      "type": "anime",
-      "title": "Anime baru: corpse party",
-      "body": "corpse party sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/corpse-party-sub-indo",
-      "ts": 1798719937398,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MGI2ZWZiZWZkYTQ3NjllYTk0M2Y3YmQuanBn&s=p_StwBU6vPwQy5xhptByCJ7RMQJkzhAz",
       "tag": "Anime baru"
     }
   ],
