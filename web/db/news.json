@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cf9b572e02",
+      "type": "anime",
+      "title": "Anime baru: Isekai Quartet",
+      "body": "Isekai Quartet sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/isekai-quartet-sub-indo",
+      "ts": 1798801844648,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGFhZDg5MDY3Y2Y0MjU1ODVhNTg1MDYuanBn&s=4_Kn2AkLw1ZqlxeUK1VagMub_Z7q7myV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8ec5d9fe8a",
       "type": "anime",
       "title": "Anime baru: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 2",
@@ -5023,17 +5033,6 @@
       "ts": 1798725936579,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
       "tag": "Anime baru"
-    },
-    {
-      "id": "34b36191ab",
-      "type": "anime",
-      "title": "Baru tayang: FX Senshi Kurumi-chan",
-      "body": "FX Senshi Kurumi-chan Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2776",
-      "ts": 1798725651144,
-      "thumb": "/api/img/e.WfY1I-lvW8ItMIS9AAAAADfzlazq_Rvgz0W-9FcL1YhP4c-RUOhp1IqHTUwYxn5YunqTLHSMy4MGDwBfzUnwhD2zZkRtJB58uV-R2vH-x6lCEBEmFa0EnVs3oUJ8wBZKnrvhalKnmxnTC_2r8djhGir_JShp7S8",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
