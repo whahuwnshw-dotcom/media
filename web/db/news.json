@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cbdda1f02a",
+      "type": "anime",
+      "title": "Anime baru: Gin no Guardian",
+      "body": "Gin no Guardian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gin-no-guardian-sub-indo-2",
+      "ts": 1798813244077,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=ch9RrpUnPMN77ef67SaYlLz3sIawt-m4",
+      "tag": "Anime baru"
+    },
+    {
       "id": "063da3f57e",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5019,16 +5029,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798749941474,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3a506c10e9",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798749939648,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=3V6w7OKSt8XPoojWEhWIy3941ncBiMuB",
       "tag": "Anime baru"
     }
   ],
