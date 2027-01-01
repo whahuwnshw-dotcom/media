@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "adc72b4996",
+      "type": "anime",
+      "title": "Anime baru: Marmalade Boy Movie",
+      "body": "Marmalade Boy Movie sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/marmalade-boy-movie-sub-indo",
+      "ts": 1798774535696,
+      "tag": "Anime baru"
+    },
+    {
       "id": "4371961a19",
       "type": "anime",
       "title": "Anime baru: Maji de Watashi ni Koi Shinasai!",
@@ -5043,17 +5052,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/06/The-Worlds-Strongest-Regime-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 32"
-    },
-    {
-      "id": "bef5b502a4",
-      "type": "komik",
-      "title": "Komik baru: Yane no Shita no Artemis",
-      "body": "Yane no Shita no Artemis Chapter 22 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/yane-no-shita-no-artemis?src=komikstation",
-      "ts": 1798670739915,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/11/Yane-no-Shita-no-Artemis-Vol-2-211x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 22"
     }
   ],
   "seen": {
