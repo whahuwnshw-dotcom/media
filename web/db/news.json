@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "df4cfdb1fd",
+      "type": "anime",
+      "title": "Anime baru: Zhui Xu",
+      "body": "Zhui Xu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
+      "ts": 1798797935685,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=uaRTBEjeFmeSCpW7QaVITrsZHqv6IAy-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fa3b9810db",
       "type": "anime",
       "title": "Anime baru: Saikyou Onmyouji no Isekai Tenseiki",
@@ -5024,17 +5034,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2025/11/The-Wandering-Knights-Survival-Manual-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 74"
-    },
-    {
-      "id": "a6db6a849d",
-      "type": "komik",
-      "title": "Komik baru: The Youngest Son of the Eunhae Merchant Group",
-      "body": "The Youngest Son of the Eunhae Merchant Group Chapter 91 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-youngest-son-of-the-eunhae-merchant-group?src=komikstation",
-      "ts": 1798721442849,
-      "thumb": "https://komikstation.org/wp-content/uploads/2025/06/The-Youngest-Son-of-the-Eunhae-Merchant-Group-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 91"
     }
   ],
   "seen": {
