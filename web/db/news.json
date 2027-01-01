@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "325096428a",
+      "type": "film",
+      "title": "Film baru: Iron Man 3 (2013)",
+      "body": "Iron Man 3 (2013) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3835",
+      "ts": 1798842044847,
+      "thumb": "/api/img/e.uSk6ztZ732j7ntj2AAAAAKPuRlN8X_tNGFcgBrM1GH5dUn8aVo_KcSDu5bhchXu0Is14H0s_clBb1DuOW3OsuPPFLr-sO1R5LQoIDpko7XWSP0crrjEidJZYD4uKEETbK5YDu0x1MNLLGWdrPQHrHxv8Ihn8aA8",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "ac1607246f",
       "type": "film",
       "title": "Film baru: Thor (2011)",
@@ -5048,16 +5059,6 @@
       "href": "/anime-indo/n/ni-no-kuni-sub-indo",
       "ts": 1798777238093,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wY2ZkNzhkMWY5YzUwYzU0ZGEzODRmMTYucG5n&s=2JVte3qCFCyhsJK--K5sDuDfd_ivLKqi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c80bf3f93e",
-      "type": "anime",
-      "title": "Anime baru: Nekopara OVA",
-      "body": "Nekopara OVA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nekopara-ova-sub-indo",
-      "ts": 1798776941358,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZDNmZWNiNzQ3YmI4NGYyMmI1NDMxMzUucG5n&s=X7iRSTPI4nMFgoltwe1GtyJhgv3kKE5D",
       "tag": "Anime baru"
     }
   ],
