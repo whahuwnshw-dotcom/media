@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e1ec5df6bd",
+      "type": "anime",
+      "title": "Anime baru: Kurozuka",
+      "body": "Kurozuka sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kurozuka-sub-indo",
+      "ts": 1798771243590,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hODkwOWQ2NTJkMjUxYTdkNWRjYTdhMjQuanBn&s=uEWtQVZbGR22AHNz_pAnGoErBgph7Kqq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "faba2e21bc",
       "type": "anime",
       "title": "Anime baru: Layton Mystery Tanteisha: Katri no Nazotoki File",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/n/africa-no-salaryman-sub-indo",
       "ts": 1798658735660,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOGY3N2FhMTI2OTUzZGIwMWVlM2MxZWMuanBn&s=qHiK7GXOrvseYpo8AwbHGl4YVzF4Lzou",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "069f83939b",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798658138166,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
