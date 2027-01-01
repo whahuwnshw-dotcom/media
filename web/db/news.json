@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "ac1607246f",
+      "type": "film",
+      "title": "Film baru: Thor (2011)",
+      "body": "Thor (2011) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3836",
+      "ts": 1798842043016,
+      "thumb": "/api/img/e.m6itiAtb06KH7nCiAAAAACt75bj8R-BU3k40hp8vMlzuPjc_fOJz0uGhTbSePdb257PNmGw4s7O6ZJB6A3CX2h0im2sNSzBEOoZxrKVCcIxPslqKQbxVfkFz_O8DF5uDS_JlqT7ZWN4qhgwewxeLlqE6rmF7UGY",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "e2e65018d6",
       "type": "anime",
       "title": "Anime baru: Ao no Exorcist Movie",
@@ -5047,16 +5058,6 @@
       "href": "/anime-indo/n/nekopara-ova-sub-indo",
       "ts": 1798776941358,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZDNmZWNiNzQ3YmI4NGYyMmI1NDMxMzUucG5n&s=X7iRSTPI4nMFgoltwe1GtyJhgv3kKE5D",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5d13338fd5",
-      "type": "anime",
-      "title": "Anime baru: NARUTO: Shippuuden Movie",
-      "body": "NARUTO: Shippuuden Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/naruto-shippuuden-movie-1-sub-indo",
-      "ts": 1798776938139,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDc2MDIyMzA1NmExMDQ0NDE3MWQ3ZDkucG5n&s=OLPQNpJpI97NmWlQRFPbwO9kVwlm-gC4",
       "tag": "Anime baru"
     }
   ],
