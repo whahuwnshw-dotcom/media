@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b02bead38c",
+      "type": "anime",
+      "title": "Anime baru: Zuoshou Shanglan 2",
+      "body": "Zuoshou Shanglan 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zuoshou-shanglan-2-ona-sub-indo",
+      "ts": 1798802744908,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYjliNWU5MzlhNWIwNDdmZDNiYTE4NGIud2VicA&s=JRTh7w9Tts3vi0eoLGpLIGS1nSFmtAp3",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b597e03afb",
       "type": "anime",
       "title": "Anime baru: Kemono Friends 2",
@@ -5022,16 +5032,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798726537880,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=xpJoZo7635XmqhDjob8VFjSynovq6OJa",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6d4f513246",
-      "type": "anime",
-      "title": "Anime baru: Genshiken Season 1 & 2",
-      "body": "Genshiken Season 1 & 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/genshiken-season-1-2-sub-indo",
-      "ts": 1798726240555,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjBiY2E2MmUzNGFiZjYwODk3MzBiN2IuanBn&s=f_hnFqbXnfJ0iuB8lFE1mxljFULshij0",
       "tag": "Anime baru"
     }
   ],
