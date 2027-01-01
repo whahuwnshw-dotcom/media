@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0db3680ca7",
+      "type": "anime",
+      "title": "Anime baru: Ajin OVA",
+      "body": "Ajin OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ajin-ova-sub-indo",
+      "ts": 1798841443362,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMzNhZTk1MGRhZmY3YTgwNWVmNjAyMzEud2VicA&s=EH09_iseKX0k4oFp5tbTCc0o5ORFpc5D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9fd9d19e4e",
       "type": "anime",
       "title": "Anime baru: Ajin Part 1: Shoudou",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/nanatsu-no-taizai-movie-tenkuu-no-torawarebito-sub-indo",
       "ts": 1798776335427,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOTRlMjhiNmE4NmFhZTY5YjBkNWVmY2YuanBn&s=PkG6gGMa9aRg-2c4-VS_xLoORMlNv5Zc",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "ed5de02f26",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798776050567,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
