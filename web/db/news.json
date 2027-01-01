@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bffd7957c0",
+      "type": "anime",
+      "title": "Anime baru: Chainsaw Biyori",
+      "body": "Chainsaw Biyori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/chainsaw-biyori-ona-sub-indo",
+      "ts": 1798845641824,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NmFhZmU5YjViNzVlN2ZlZjE3OWEyMWMud2VicA&s=mEOAPfFOuSh4opF-P35Zx_r0jm9MZyzS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6e521cd07f",
       "type": "anime",
       "title": "Anime baru: Chainsaw Man Recap",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/psycho-pass-3-first-inspector-sub-indo",
       "ts": 1798779645993,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wMmJhYTNiNWNiNjk0Y2VjOGIxYWUzY2UucG5n&s=f12JAw0zTMISdz-MrTL-0GDxT7LWrnAQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9dbaae7ff4",
-      "type": "anime",
-      "title": "Anime baru: Planetarian: Chiisana Hoshi no Yume",
-      "body": "Planetarian: Chiisana Hoshi no Yume sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/planetarian-chiisana-hoshi-no-yume-sub-indo",
-      "ts": 1798779579651,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2IxMzk3MDJjZjQwNDNhNTRjMDVkYjIuanBn&s=iRtNxz8EUtqyWfWjCpS10qRkxTyPigd9",
       "tag": "Anime baru"
     }
   ],
