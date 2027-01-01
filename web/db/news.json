@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "a9a63b86e1",
+      "type": "film",
+      "title": "Film baru: Captain America: The Winter Soldier (2014)",
+      "body": "Captain America: The Winter Soldier (2014) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3841",
+      "ts": 1798842648590,
+      "thumb": "/api/img/e.6jUisIYMFkbA3wAVAAAAAPD78QMR90IlmIk5kBXfGUmDJhu0p783ZCv5ONiEm5Bz8-hwEM4Xnqmz5gMDEIYEeezhOcjVXKv1lvI8eGJiaFfbfN3UZLC6VCWrT_Gg-al8Ze8DHcHHsKRSXORpzIHOjdei8zDsJTs",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "2c09a7cf39",
       "type": "film",
       "title": "Film baru: Doctor Strange (2016)",
@@ -5053,16 +5064,6 @@
       "href": "/anime-indo/n/nisekoi-false-love-live-action-sub-indo",
       "ts": 1798777845393,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NGUwYTIyMGM2NGQ3NjBkYWY1NTk4MzguanBn&s=leqlW9F9ev-Z52xKDOOVoo-7euVsThkf",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "53918334e1",
-      "type": "anime",
-      "title": "Anime baru: No Game No Life Zero",
-      "body": "No Game No Life Zero sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ngnl-movie-sub-indo",
-      "ts": 1798777842018,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGRhZThkZDRhMjFhYzI2NGYzZDVkYjIucG5n&s=tjE-zBV01bP604w5g_GigkKVbV-Xfw2i",
       "tag": "Anime baru"
     }
   ],
