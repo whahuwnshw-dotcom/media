@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "e63edd7edf",
+      "type": "anime",
+      "title": "Anime baru: Sudachi no Maoujou",
+      "body": "Sudachi no Maoujou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sudachi-no-maoujou-sub-indo",
+      "ts": 1798828844990,
+      "tag": "Anime baru"
+    },
+    {
       "id": "57bc3bd769",
       "type": "anime",
       "title": "Anime baru: Monster Strike: Mera×Death",
@@ -5035,16 +5044,6 @@
       "href": "/anime-indo/n/koukaku-no-pandora-sub-indo",
       "ts": 1798769743938,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hNWQ5YjQwOTNlYjY3ZGIzY2E5MmM1ZWMuanBn&s=OX__uVuakrBflgxKlT4gA_F2CvSIBFWn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2ca28af2ec",
-      "type": "anime",
-      "title": "Anime baru: Kujira no Kora wa Sajou ni Utau",
-      "body": "Kujira no Kora wa Sajou ni Utau sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kujira-no-kora-wa-sajou-ni-sub-indo",
-      "ts": 1798769742233,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lOTM0Zjg5NGE4Mzg4ZjlhNjQ3MGFmODQuanBn&s=AinmRkLurBuallDH_rPiV45u0lQWWlrz",
       "tag": "Anime baru"
     }
   ],
