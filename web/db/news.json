@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e072aedd55",
+      "type": "anime",
+      "title": "Anime baru: Mobile Suit Gundam NT",
+      "body": "Mobile Suit Gundam NT sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mobile-suit-gundam-nt-sub-indo",
+      "ts": 1798795841825,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmRjMzUwMzY1OTcxZTZiMTExYzE0YmUuanBn&s=_C3AnxwkBxkZq9uHjtOsJuTe5Z-5MLen",
+      "tag": "Anime baru"
+    },
+    {
       "id": "898c5a5a4d",
       "type": "anime",
       "title": "Anime baru: Zhen Yang Wushen",
@@ -5018,16 +5028,6 @@
       "href": "/anime-indo/n/atasha-kawashiri-kodama-da-yo-dangerous-lifehacker-no-tadareta-seikatsu-sub-indo-episode-1-24-end",
       "ts": 1798717547558,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMjMwZjgwNzQ0ODRlYTcyYWQyMzBiNzUuanBn&s=13Kh-5LQeRMFap-RQiPbf8tv6-mrGBVB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "15fc7561e4",
-      "type": "anime",
-      "title": "Anime baru: Cardcaptor Sakura Movie",
-      "body": "Cardcaptor Sakura Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/cardcaptor-sakura-movie-1-sub-indo",
-      "ts": 1798717545540,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YTA1Njg1Y2NiZWVlOGU1YzlmZmQ3MzIuanBn&s=q7EgfEVTJTKYvUYGVDsHw0uDX9loA_uQ",
       "tag": "Anime baru"
     }
   ],
