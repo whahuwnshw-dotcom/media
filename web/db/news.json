@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "68c9d59640",
+      "type": "anime",
+      "title": "Anime baru: Yami Shibai 5",
+      "body": "Yami Shibai 5 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-shibai-5-sub-indo",
+      "ts": 1798789238574,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzgzMzcwNGZiOGRhY2MzZDI4MjY4MzQuanBn&s=_O6vmExtwteA1KOvt6MsyHjUklDCOfts",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cab7e86be2",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5016,17 +5026,6 @@
       "ts": 1798705842523,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
-    },
-    {
-      "id": "605aa02864",
-      "type": "drama",
-      "title": "Drama baru: We Live in Nanjing Episode 2",
-      "body": "We Live in Nanjing Episode 2 Episode 2 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.we-live-in-nanjing",
-      "ts": 1798705537212,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798705396-3439-VBNoKO_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
