@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "8c26c5f3ec",
+      "type": "drama",
+      "title": "Drama baru: Movie CODA (2021) BluRay",
+      "body": "Movie CODA (2021) BluRay Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.movie-coda-2021-bluray",
+      "ts": 1798841146263,
+      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796408378-8461-MV5BNzIzOTNjOTQtM2QzOC00NjFlLTljZDUtZmI4Yjg1YTkyMTBiXkEyXkFqcGc@._V1_QL75_UX380_CR04380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "1d68903046",
       "type": "drama",
       "title": "Drama baru: Movie Ricki and the Flash (2015) BluRay",
@@ -5042,15 +5053,6 @@
       "href": "/anime-indo/n/murenase-seton-gakuen-special-sub-indo",
       "ts": 1798775735761,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Njk0NzFmYTQ0OTdhNTY2MzZlNGQyZTQuanBn&s=OP7xuc8ux3MKlJNWpQgvz-DcmMFU8yLi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f525347faa",
-      "type": "anime",
-      "title": "Anime baru: Monster Musume no Iru Nichijou",
-      "body": "Monster Musume no Iru Nichijou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/monster-musume-no-iru-nichijou-sub-indo",
-      "ts": 1798775442579,
       "tag": "Anime baru"
     }
   ],
