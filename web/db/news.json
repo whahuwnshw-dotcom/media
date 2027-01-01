@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0316bce4b2",
+      "type": "anime",
+      "title": "Anime baru: Tomo-chan wa Onnanoko!",
+      "body": "Tomo-chan wa Onnanoko! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tomo-chan-wa-onnanoko-sub-indo",
+      "ts": 1798797038194,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODllMDI3YWViYzBjM2E3ZjQyZTgyNGEuanBn&s=2z7V9lgUN6eUKAYABjjvCcS6Oh4pDqYi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58e47f1eb0",
       "type": "anime",
       "title": "Anime baru: Zhen Yang Wushen",
@@ -5022,16 +5032,6 @@
       "href": "/anime-indo/n/code-geass-hangyaku-no-lelouch-iii-oudou-sub-indo",
       "ts": 1798720535883,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ODU1YTBhOTViOGExZDM3NjIzNjM1NGQucG5n&s=gFG8BFPvaiuVhSh29CUjgWDd7e3vMP3l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b8d48940c2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798720245972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
