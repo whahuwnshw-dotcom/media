@@ -2,78 +2,15 @@
   {
     "clip": [
       0,
-      20.2
+      21.666667
     ],
-    "id": "169457b7563fd006",
+    "id": "eb5ef2914317239b",
     "uid": "admin-master",
     "type": "video",
-    "text": "Tes",
-    "url": "https://cdn.zass.in/JK6L68IsFu.mp4",
+    "text": "Mbg, my bini gua",
+    "url": "https://cdn.zass.in/W8i5F37CpM.mp4",
     "bg": 0,
-    "at": 1798656177429,
-    "views": [
-      "1798326839777",
-      "1798693798079"
-    ],
-    "pub": 1
-  },
-  {
-    "id": "9d09ae4b0b65b21c",
-    "uid": "1798326839777",
-    "type": "text",
-    "text": "Tws",
-    "url": "",
-    "bg": 0,
-    "at": 1798656218061,
-    "views": [
-      "admin-master",
-      "1798693798079"
-    ],
-    "pub": 1
-  },
-  {
-    "id": "e9d5e4d7bfacb412",
-    "uid": "1798693798079",
-    "type": "text",
-    "text": "pp",
-    "url": "",
-    "bg": 0,
-    "at": 1798694208848,
-    "views": [
-      "admin-master",
-      "1798326839777"
-    ],
-    "pub": 1
-  },
-  {
-    "layers": [
-      {
-        "t": "sticker",
-        "x": 0.5221914392738527,
-        "y": 0.3832448544709579,
-        "src": "/media/stickers/miku/hiks.png"
-      },
-      {
-        "t": "question",
-        "x": 0.5144726444557669,
-        "y": 0.5776894610861073,
-        "q": "Hi"
-      }
-    ],
-    "id": "df36d1ba617a3206",
-    "uid": "admin-master",
-    "type": "text",
-    "text": "",
-    "url": "",
-    "bg": 0,
-    "at": 1798699593323,
-    "views": [
-      "1798326839777"
-    ],
-    "ans": {
-      "1": {
-        "1798326839777": "Apsi"
-      }
-    }
+    "at": 1798811594555,
+    "views": []
   }
 ]
