@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c84e28677d",
+      "type": "anime",
+      "title": "Anime baru: Detective Conan",
+      "body": "Detective Conan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/detective-conan-sub-indo",
+      "ts": 1798822847373,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYTU1MDQ3YTJmY2I3ZjllYjdjODc5ZWQuanBn&s=bTgbhz0Ptztc8Z020BLnHu0OTdor6UuK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c3c3096b4",
       "type": "anime",
       "title": "Anime baru: Wu Dong Qian Kun 7th Season",
@@ -5037,17 +5047,6 @@
       "ts": 1798766144085,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNzViMjU5MTNhZTVhOGQwZDRiYTRiNGIuanBn&s=evva0_UtgXXjILZmIzIjPrrduU4bVHWa",
       "tag": "Anime baru"
-    },
-    {
-      "id": "a0109cb5cb",
-      "type": "komik",
-      "title": "Komik baru: The Last Place Hero’s Return",
-      "body": "The Last Place Hero’s Return Chapter 10 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-last-place-heros-return?src=komikstation",
-      "ts": 1798766142232,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Last-Place-Heros-Return-1-210x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 10"
     }
   ],
   "seen": {
