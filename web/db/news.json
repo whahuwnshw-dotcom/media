@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "865bb4f870",
+      "type": "donghua",
+      "title": "Baru tayang: Perfect World",
+      "body": "Perfect World Episode 290 sudah tersedia, tonton sekarang!",
+      "href": "/donghua/x/329",
+      "ts": 1798768854882,
+      "thumb": "/api/img/e.e8v60SwvOOPBPPVGAAAAAMyoCYQTkHJYUpw7F_tDVU4ZhDAzDISXWvRq5pEsgRI5PNc4Q6zirGCGRTxBVW6cHWxOUCSlqHnbklRnU-_qsYFYSd-pNagYyb5OywM5xkmTYUKVPN5Snl45onDRCWTC-nbbo8xw89pu",
+      "tag": "Baru tayang",
+      "ep": "Episode 290"
+    },
+    {
       "id": "c655067cff",
       "type": "donghua",
       "title": "Donghua baru: Perfect World",
@@ -5049,16 +5060,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797429449-5415-LwR2KB_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 33"
-    },
-    {
-      "id": "09cc5a705e",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798652139470,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
