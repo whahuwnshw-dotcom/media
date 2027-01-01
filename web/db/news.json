@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "edf6e97e32",
+      "type": "anime",
+      "title": "Anime baru: Nozo x Kimi",
+      "body": "Nozo x Kimi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nozo-x-kimi-sub-indo",
+      "ts": 1798778138695,
+      "tag": "Anime baru"
+    },
+    {
       "id": "fa57a51757",
       "type": "anime",
       "title": "Anime baru: Nozoki Ana",
@@ -5031,16 +5040,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798681843607,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "af533443e2",
-      "type": "anime",
-      "title": "Anime baru: Yun Zhong Ju San Zi",
-      "body": "Yun Zhong Ju San Zi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yun-zhong-ju-san-zi-ona-sub-indo",
-      "ts": 1798681841873,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZGYwNmYwOWYwN2NkMGM0NTI4YjI3OGMud2VicA&s=rA900Zhrsf8anhmR7651ma_OwR6Yxi-P",
       "tag": "Anime baru"
     }
   ],
