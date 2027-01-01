@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e9db971083",
+      "type": "anime",
+      "title": "Baru tayang: Star Gate",
+      "body": "Star Gate sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6739",
+      "ts": 1798824038210,
+      "thumb": "/api/img/e.9gKtnf5D8DRjALtiAAAAAOtVX7EWG4yitXv68C04hsnIqAOW40uQmYjRcgCThFRSmmEr9HwjXsGJQTBaetWiB1QeYC5EHOa2h5OVUEFXB1O6_-cQ9vrN2hmz",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "c8c92b6c78",
       "type": "film",
       "title": "Film baru: Avatar (2009)",
@@ -5039,16 +5049,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798767937649,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=V80vTa0oyDteN_FWLTVy5kmHkCFrfC1l",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c568120946",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798767335480,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DSYpHF-6KGqjPm1EFuCQUaivXMWrxk4Z",
       "tag": "Anime baru"
     }
   ],
