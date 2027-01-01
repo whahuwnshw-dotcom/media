@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e25b7ff847",
+      "type": "anime",
+      "title": "Anime baru: Toratsugumi: Tsugumi Project",
+      "body": "Toratsugumi: Tsugumi Project sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/6731",
+      "ts": 1798814139705,
+      "thumb": "/api/img/e.sMH-c4zJhNN4-1_1AAAAAFIwh_8agiS9Pdjr6pQI5_eYe3D406_KSEggrJDO3V3KfBsTa4LpYeAVPXzVPW_3OwfoQWJ3hoGbFQ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d6c57d8e72",
       "type": "anime",
       "title": "Anime baru: Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
@@ -5021,16 +5031,6 @@
       "href": "/anime-indo/n/hacka-doll-the-animation-sub-indo",
       "ts": 1798751135453,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTk2NmE3OTdhM2RjMjZiODhkN2YwNzEuanBn&s=6Z-PbiILdKx3J46eL-WIez8RdOhX1M8d",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6546d73e14",
-      "type": "anime",
-      "title": "Anime baru: Gunjou no Magmel",
-      "body": "Gunjou no Magmel sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gunjou-no-magmel-sub-indo",
-      "ts": 1798750849910,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODE3MjdkNGZlYmJmZDZiM2M1ZmY3YTEuanBn&s=eRSv0qpzf2RQT1rso7JOYxf_35-niZdF",
       "tag": "Anime baru"
     }
   ],
