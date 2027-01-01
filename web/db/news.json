@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "15b60a8871",
+      "type": "film",
+      "title": "Film baru: Guardians of the Galaxy (2014)",
+      "body": "Guardians of the Galaxy (2014) Episode 1 sudah tersedia, tonton sekarang!",
+      "href": "/film/x/3843",
+      "ts": 1798842941288,
+      "thumb": "/api/img/e.F-79qRGa9orUQiXHAAAAAHSSD5J6UjKpMMIKdtoPPgWEVxHz8zbyoeSYGwcZl-ylSprT1uBzYc0HVGs_EdrgLDDoUdw1fOI5IGes-CNqxmlQvslQTx03cHL7v18XD4pxQKM2EbKzzrImCbRpIfaXTEKH6mo5qDQ",
+      "tag": "Film baru",
+      "ep": "Episode 1"
+    },
+    {
       "id": "b562ce59cf",
       "type": "anime",
       "title": "Anime baru: Baka to Test to Shoukanjuu Specials",
@@ -5056,16 +5067,6 @@
       "href": "/anime-indo/n/okusama-ga-seitokaichou-season-2-sub-indo",
       "ts": 1798778358518,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzVmYWI2ODk3ZWYxMDIxNDQ3OTEzNjMuanBn&s=azMp34tUuRfXEkc_G81LIQkbc80Tqayd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0d9ff3b24a",
-      "type": "anime",
-      "title": "Anime baru: Nagasarete Airantou",
-      "body": "Nagasarete Airantou sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nagasarete-airantou-sub-indo",
-      "ts": 1798778140365,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOGM2YTVhZTRmZDdkYmZlNjE2NWQ3OTguanBn&s=JkFzjC3BzNzJWwd54wbQoiI_DPTAwNi5",
       "tag": "Anime baru"
     }
   ],
