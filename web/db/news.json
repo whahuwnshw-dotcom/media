@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "64b92612e8",
+      "type": "anime",
+      "title": "Anime baru: Seikon no Qwaser II Picture Drama",
+      "body": "Seikon no Qwaser II Picture Drama sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikon-no-qwaser-ii-picture-drama-special-sub-indo",
+      "ts": 1798875341543,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hYWIyNGMyYTFjNDIxYmM5MTJlNjExZDgud2VicA&s=J-L3EjXTeDNpOvigBwl_fcH9wLsMa7LA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6e5e823f74",
       "type": "anime",
       "title": "Anime baru: Seikon no Qwaser II",
@@ -5049,16 +5059,6 @@
       "href": "/anime-indo/n/gakkou-gurashi-sub-indo",
       "ts": 1798812055396,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZWRhNWNiMmRhY2Y5MzIzOTg0OGY2MDkuanBn&s=hYtV0eHhvYdKgcNbh17KmOZfNUFmfOZL",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "06538f4270",
-      "type": "anime",
-      "title": "Anime baru: RILAKKUMA",
-      "body": "RILAKKUMA sudah tersedia, tonton sekarang!",
-      "href": "/anime/rilakkuma-sxskcu",
-      "ts": 1798812053391,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjE4MzIzMS16N1Nnam1YWkJjb1gucG5n",
       "tag": "Anime baru"
     }
   ],
