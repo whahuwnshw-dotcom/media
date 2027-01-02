@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c7a169c05",
+      "type": "anime",
+      "title": "Anime baru: Inuyasha: Kanketsu-hen",
+      "body": "Inuyasha: Kanketsu-hen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/inuyasha-kanketsu-hen-sub-indo",
+      "ts": 1798858851918,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YmFhOTU4NWU3YjY0ODI2NmEyZGExYzEud2VicA&s=Ha-Eq57WpiuSDPXlY3JHC3K8v8HHCcF7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "13c460325b",
       "type": "anime",
       "title": "Anime baru: Inuyasha: Kuroi Tessaiga",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/fire-emblem-sub-indo",
       "ts": 1798792537221,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmI4YjEzN2M1NzI0YjJhN2MwZGE0YjIuanBn&s=wN4oSkOMs0hZrRPT_DyWJOfRTVN9iKX0",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "afdbc73584",
-      "type": "anime",
-      "title": "Anime baru: Huowang",
-      "body": "Huowang sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/huowang-sub-indo",
-      "ts": 1798792535442,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMmRjMzhkZTBmZWY1OThkNDUyM2FkYWEud2VicA&s=y39dufEFmrG0qHzh0KZbJJ0TplCBzyl0",
       "tag": "Anime baru"
     }
   ],
