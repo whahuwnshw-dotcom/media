@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9bcfa20d28",
+      "type": "anime",
+      "title": "Anime baru: Kodomo no Jikan",
+      "body": "Kodomo no Jikan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kodomo-no-jikan-sub-indo",
+      "ts": 1798863045572,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmRhYWMzN2MxOWIzNzE5ZWM0YzE4NzQud2VicA&s=Cr8m9TwYacwxCfxKWxCUqDFJaWDB_ra2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "50d7a14dad",
       "type": "anime",
       "title": "Anime baru: Kodomo no Omocha",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
       "ts": 1798799137130,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "903f476076",
-      "type": "anime",
-      "title": "Anime baru: Meitantei Conan",
-      "body": "Meitantei Conan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/meitantei-conan-sub-indo",
-      "ts": 1798799135313,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNjgwYTQxMDgxZTgwNjg3ZjJlYmExODMud2VicA&s=8NpEFK3SRyy049e0z0XUkLMs2sR4mswt",
       "tag": "Anime baru"
     }
   ],
