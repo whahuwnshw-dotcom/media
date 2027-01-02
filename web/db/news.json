@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "863d42466d",
+      "type": "anime",
+      "title": "Anime baru: Sousei no Aquarion OVA",
+      "body": "Sousei no Aquarion OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousei-no-aquarion-ova-sub-indo",
+      "ts": 1798878643862,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iN2FiZTVlZDE1YWYxNmJiMDYxYzM0NDAud2VicA&s=HcHJO_-AlWBxl-iUB8pGq6v-WiKDXumX",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f2aef91534",
       "type": "anime",
       "title": "Anime baru: Snack HAZAMA",
@@ -5049,16 +5059,6 @@
       "thumb": "/api/img/e.8qAfBgwdcMfCXTLzAAAAANMHNy6ftKVgAQD_mzmWDHkK8RFrznhvI_JnQUxzi3Bp7p0bEXj50qxWNJB_jEUMx08gtH7k1Z0-IC4y_VKpE2AY6qhjdIQXZtgLgHph6YUMYsXhDDU6raQxYNVTF2PU63FKjV5_PUo",
       "tag": "Donghua baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "8896880a12",
-      "type": "anime",
-      "title": "Anime baru: Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
-      "body": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seija-musou-salaryman-isekai-de-ikinokoru-tame-ni-ayumu-michi-sub-indo",
-      "ts": 1798813849522,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWNjMTMyYzE4MzFlZDVlOTU5Zjg0OTIuanBn&s=kFUyN4J00bDh9fA9Ic87N54ox1xCYC9r",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
