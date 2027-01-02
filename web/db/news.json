@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b90dd4a090",
+      "type": "anime",
+      "title": "Anime baru: Sousei Kishi Gaiarth",
+      "body": "Sousei Kishi Gaiarth sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sousei-kishi-gaiarth-ova-sub-indo",
+      "ts": 1798878645579,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80MGQ1YjRhMWVjYzM1MzM2MWNiODVjMmMud2VicA&s=odsJtjw6IeSnO1jZue7_vBzZ0XE_PTx0",
+      "tag": "Anime baru"
+    },
+    {
       "id": "863d42466d",
       "type": "anime",
       "title": "Anime baru: Sousei no Aquarion OVA",
@@ -5048,17 +5058,6 @@
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793375835-9016-MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "479efcfac4",
-      "type": "donghua",
-      "title": "Donghua baru: Da Zhuzai: Nian Fan 3",
-      "body": "Da Zhuzai: Nian Fan 3 Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3752",
-      "ts": 1798813851315,
-      "thumb": "/api/img/e.8qAfBgwdcMfCXTLzAAAAANMHNy6ftKVgAQD_mzmWDHkK8RFrznhvI_JnQUxzi3Bp7p0bEXj50qxWNJB_jEUMx08gtH7k1Z0-IC4y_VKpE2AY6qhjdIQXZtgLgHph6YUMYsXhDDU6raQxYNVTF2PU63FKjV5_PUo",
-      "tag": "Donghua baru",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
