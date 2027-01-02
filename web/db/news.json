@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "46dbd1b0d8",
+      "type": "anime",
+      "title": "Anime baru: Shounan Junai Gumi!",
+      "body": "Shounan Junai Gumi! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shounan-junai-gumi-ova-sub-indo",
+      "ts": 1798877745945,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iODFmYTE0OThkMzRhNjc2ZTI2MjhmNzcud2VicA&s=KEnK5plppSPTO5pGesnxq9JpMOcdTwlv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "99332f26d3",
       "type": "anime",
       "title": "Anime baru: Shounen Ashibe: GO! GO! Goma-chan 4",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/futakoi-sub-indo",
       "ts": 1798813540659,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNTA2Yzc1ZDYzYmU2Y2E1YmFhOTcuanBn&s=r8Np9U4Vk2u6tufbvLH_SxOrtRwKVLP2",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "349942c230",
-      "type": "anime",
-      "title": "Anime baru: Around 40 Kenja no Isekai Seikatsu Nikki",
-      "body": "Around 40 Kenja no Isekai Seikatsu Nikki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6729",
-      "ts": 1798813538892,
-      "thumb": "/api/img/e.F4iBFP7QWe8KFMNhAAAAAG__O0Z_tDTp4pbBQ_AEUtnY-s8M0NCMiBojUBRZnLjRFZBMDTz6VlNeIBhnQHix8lXIgW75888WmQ",
       "tag": "Anime baru"
     }
   ],
