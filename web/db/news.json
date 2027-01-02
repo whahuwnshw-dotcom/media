@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "da8782c023",
+      "type": "anime",
+      "title": "Anime baru: Kamikaze Kaitou Jeanne",
+      "body": "Kamikaze Kaitou Jeanne sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamikaze-kaitou-jeanne-sub-indo",
+      "ts": 1798860945698,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTYzNDU1MTMxMzIzMGE1Y2RlMzBiYjcud2VicA&s=jiAKA9-xVDwExUDvHlzbSLOnDQV1f0vq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c8dd4c658",
       "type": "anime",
       "title": "Anime baru: Luck & Logic",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/mahouka-no-rettousei-sub-indo",
       "ts": 1798796441669,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMDRjZmRjYTg5ZGRiZWRlNDJkZTYwNjIuanBn&s=689kCujszSXJg4g2ChFCDnc2GsShhuMV",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "08a966d430",
-      "type": "anime",
-      "title": "Anime baru: Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?",
-      "body": "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mondaiji-tachi-ga-isekai-kara-kuru-sou-desu-yo-sub-indo",
-      "ts": 1798796439981,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmVmMTMyMWM3MTBkNjIxMmIzOTViNTMuanBn&s=Cm-L8K2uepABZHZTdujOxO0KwzSX1TJD",
       "tag": "Anime baru"
     }
   ],
