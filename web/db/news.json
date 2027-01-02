@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9e9a5d42d1",
+      "type": "anime",
+      "title": "Anime baru: Fanren Xiu Xian Zhuan Di Wu Ji",
+      "body": "Fanren Xiu Xian Zhuan Di Wu Ji sudah tersedia, tonton sekarang!",
+      "href": "/anime/fanren-xiu-xian-zhuan-di-wu-ji-azjdh7",
+      "ts": 1798875637438,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjg1MS1pSHdnNEkxTmRmTXguanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2f7a8fca74",
       "type": "anime",
       "title": "Anime baru: Seikai no Senki III",
@@ -5048,17 +5058,6 @@
       "ts": 1798812059011,
       "thumb": "/api/img/e.5tOLoIt73-duF9Q7AAAAAFBWv9ZJuIdkcDw_uqb9SUVNMN3dIMF1Mw2Qw8sCMnzWy1vicUapRaR_DJugIqAr4A21-85cvRysWBTtOjaqqY4PW0kHiU9_chpVpNq52IPP1xzoxvSpqH7Kaclm4XrDoKTsUvdCqYY",
       "tag": "Baru tayang",
-      "ep": "Episode 10"
-    },
-    {
-      "id": "c124352dbd",
-      "type": "anime",
-      "title": "Anime baru: Demons' Crest",
-      "body": "Demons' Crest Episode 10 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3267",
-      "ts": 1798812057279,
-      "thumb": "/api/img/e.5tOLoIt73-duF9Q7AAAAAFBWv9ZJuIdkcDw_uqb9SUVNMN3dIMF1Mw2Qw8sCMnzWy1vicUapRaR_DJugIqAr4A21-85cvRysWBTtOjaqqY4PW0kHiU9_chpVpNq52IPP1xzoxvSpqH7Kaclm4XrDoKTsUvdCqYY",
-      "tag": "Anime baru",
       "ep": "Episode 10"
     }
   ],
