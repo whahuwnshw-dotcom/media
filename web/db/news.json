@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "52a70c0355",
+      "type": "anime",
+      "title": "Anime baru: Zoids Wild",
+      "body": "Zoids Wild sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zoids-wild-sub-indo",
+      "ts": 1798888542539,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MmExODg0OGY5MjQzZjQ2MTRlNzM2MDkud2VicA&s=3jw_C58wb4Vs0BrnZj_AzSaCvpslIKn-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3889651f62",
       "type": "anime",
       "title": "Anime baru: Zoids Wild Zero",
@@ -5041,17 +5051,6 @@
       "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/8077ec44e6054d9abeb4dc16ad1d2d90~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=fb18e73f&x-expires=1798902000&x-signature=OudFwfWcBJc46SnVtfDp%2FE3mNvs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 47"
-    },
-    {
-      "id": "2b5abddec3",
-      "type": "tokusatsu",
-      "title": "Tokusatsu baru: Kaitou Sentai Lupinranger VS Keisatsu Sentai Patranger  LuPat (ルパパト)",
-      "body": "Kaitou Sentai Lupinranger VS Keisatsu Sentai Patranger  LuPat (ルパパト) Episode 51 sudah tersedia, tonton sekarang!",
-      "href": "/tokusatsu/x/3819",
-      "ts": 1798818637787,
-      "thumb": "/api/img/e.aalG5WIWllyIHn8ZAAAAAOeqC2gpGKhTdFv5gIFImCUNNxWHO0v7PTXqnWySeOMLcll-2ld-Zf3SrfzSaxx48RGo2MHriNZHMgTYYJ0RUi8MxQpARysn3a10NUwJJ3GXVeb_Cq5WUPPB3MfpD0WpkXtFKxaj0Ic",
-      "tag": "Tokusatsu baru",
-      "ep": "Episode 51"
     }
   ],
   "seen": {
