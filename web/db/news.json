@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e25c5e44c6",
+      "type": "anime",
+      "title": "Anime baru: Dororon Enma-kun",
+      "body": "Dororon Enma-kun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/dororon-enma-kun-sub-indo",
+      "ts": 1798848046150,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMGVmMDNiNzU5MGE0MjQ1ZDQyNjQ0YzYud2VicA&s=kPyGnZKhDdnVUm2may0GwnOq2FmpHwU1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1887ebbc39",
       "type": "anime",
       "title": "Anime baru: Detroit Metal City",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/saishuu-heiki-kanojo-sub-indo",
       "ts": 1798782337951,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kOGFmYWEwZGE3MmNlZTM2OGEwOTI5MjIucG5n&s=0iK0uzVnEcN1yeXOgDZju1Gf5c2r6mdq",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c7843ff4d4",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798782040928,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
