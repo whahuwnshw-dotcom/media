@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6e4dd3e5d5",
+      "type": "anime",
+      "title": "Anime baru: Jiyi Guanli Ju",
+      "body": "Jiyi Guanli Ju sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jiyi-guanli-ju-ona-sub-indo",
+      "ts": 1798859443960,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTFhYTg0ODg1NGVjZTFkNWI2MmNjZTIud2VicA&s=HkWj1jcXD_oaY7ka-7Gd3RWk2jT9XBMp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d318e0fab1",
       "type": "anime",
       "title": "Anime baru: Jewelpet Sunshine",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/lost-song-sub-indo",
       "ts": 1798793140286,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83MDI5OWU2MjE0MzRiYmEyMTI1NDdlNzkuanBn&s=UPtcu3TFnd4qj40uPuWcjEf7H-DRS7i9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fb54328410",
-      "type": "anime",
-      "title": "Anime baru: Umayuru: Full Gate!",
-      "body": "Umayuru: Full Gate! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/umayuru-full-gate-ona-sub-indo",
-      "ts": 1798793137899,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGUzMjRkMjY0ODczZjRkZTdlNGI1YmIud2VicA&s=7q9K3LSZIIfDpAq9OdOZ5NHZSKot-eDl",
       "tag": "Anime baru"
     }
   ],
