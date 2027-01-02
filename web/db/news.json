@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ef5ccf5657",
+      "type": "anime",
+      "title": "Anime baru: Fanpai Chushihua",
+      "body": "Fanpai Chushihua sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fanpai-chushihua-ona-sub-indo",
+      "ts": 1798848938635,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MGNiODU1NDcxYTY1MDVlNTJlZGViZDEud2VicA&s=t-ZKXdb8DjWOuxYDgfx1Izm6Me_Ef4zD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e4fdb8c115",
       "type": "anime",
       "title": "Anime baru: éphémère",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/romeo-x-juliet-sub-indo",
       "ts": 1798783253364,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTliZDM2MjBjMzdiOGQ4ZDk0NWIzZjcuanBn&s=yAwl8DSYwWPqWJsx9PkMePAD_-LDHRM8",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bffb7c691c",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798783251333,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
