@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5620802a3",
+      "type": "anime",
+      "title": "Anime baru: Rio: Rainbow Gate!",
+      "body": "Rio: Rainbow Gate! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/rio-rainbow-gate-sub-indo",
+      "ts": 1798873841836,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmQ5MDJlNzhmMDUyYzUyMTllMTc4MGMuanBn&s=0b6HokHk_rltdNMek6Rq7JsN1MNBu_gW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f116055779",
       "type": "anime",
       "title": "Anime baru: ROBOMASTERS THE ANIMATED SERIES",
@@ -5051,15 +5061,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798811144335,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cf0411f56d",
-      "type": "anime",
-      "title": "Anime baru: Hakyuu",
-      "body": "Hakyuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakyuu-sub-indo-1",
-      "ts": 1798811141227,
       "tag": "Anime baru"
     }
   ],
