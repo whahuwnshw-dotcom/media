@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d5b63f25b1",
+      "type": "anime",
+      "title": "Anime baru: Seitokai no Ichizon",
+      "body": "Seitokai no Ichizon sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seitokai-no-ichizon-sub-indo",
+      "ts": 1798886741474,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYmQ2MDgyYTZkZjlkN2JlYzYxMTBlZmMuanBn&s=LTYXVFQ8uvpI3gQYZ_VhmHJLT7QGyZWy",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cac2fcbfc0",
       "type": "anime",
       "title": "Anime baru: Yishi Zhi Zun",
@@ -5041,16 +5051,6 @@
       "href": "/anime/soul-land-2-the-peerless-tang-clan-rked7d",
       "ts": 1798817444799,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY4My1JTXV2SUVDZFpOQmgucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4db5a15867",
-      "type": "anime",
-      "title": "Anime baru: Ayakashi Triangle",
-      "body": "Ayakashi Triangle sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ayakashi-triangle-sub-indo",
-      "ts": 1798817143205,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzM3NDUxZTIxZTdhNjY2OGUwNjljMTMucG5n&s=6ReiyxVTGNl11OiG75qR2FDL2jh95SM_",
       "tag": "Anime baru"
     }
   ],
