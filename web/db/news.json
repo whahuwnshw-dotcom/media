@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4909e92ef4",
+      "type": "anime",
+      "title": "Anime baru: Yuusha-Ou GaoGaiGar",
+      "body": "Yuusha-Ou GaoGaiGar sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuusha-ou-gaogaigar-sub-indo",
+      "ts": 1798887942985,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZjUyMmRkMTgwYjE4YzhjODIwMDljMjQud2VicA&s=lH3JH2pYnsP0F71FH2w5XxCwYcGMvkMS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1f2097ba3f",
       "type": "anime",
       "title": "Anime baru: Z/X: Ignition",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/yuzuki-san-chi-no-yonkyoudai-sub-indo",
       "ts": 1798818046185,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2RjMTQyODVkZWEyN2Y0OGQyYWJlZGIuanBn&s=Mzum-gHG1dnETVBRgsbe9yz1rHFdrC89",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "f7876f78ab",
-      "type": "anime",
-      "title": "Anime baru: Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
-      "body": "Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/rougo-ni-sonaete-isekai-de-8-manmai-no-kinka-wo-tamemasu-sub-indo",
-      "ts": 1798818043070,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWI2NTU0MGU3ZTJlODU2ZTQ2YmIzNDIuanBn&s=SLfTp26jNybbjz55p0mn1O5AKu8-_NHe",
       "tag": "Anime baru"
     }
   ],
