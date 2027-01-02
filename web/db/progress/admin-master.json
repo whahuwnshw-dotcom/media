@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|pure-pure-devil-akumyon-san",
+    "scope": "comic",
+    "key": "pure-pure-devil-akumyon-san",
+    "ep": "",
+    "chapter": "pure-pure-devil-akumyon-san-chapter-4",
+    "page": 20,
+    "off": 0,
+    "time": 0,
+    "duration": 0,
+    "label": "Pure Pure Devil: Akumyon-san Chapter 4",
+    "href": "/komik/pure-pure-devil-akumyon-san?src=ks",
+    "chs": "{\"pure-pure-devil-akumyon-san-chapter-4\":[20,20,1798852787524]}",
+    "updatedAt": 1798852793030
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
     "scope": "comic",
     "key": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
