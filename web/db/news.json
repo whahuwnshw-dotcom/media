@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "59ce5d3301",
+      "type": "anime",
+      "title": "Anime baru: MIRU: Watashi no Mirai",
+      "body": "MIRU: Watashi no Mirai sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/miru-watashi-no-mirai-sub-indo",
+      "ts": 1798868441164,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYzg5ZjZjYmY3OGJjNjgxNWYxMTMwYzEud2VicA&s=6g9cZ5G_D6wsH6LyhXZnEDmx4Jb9E5Vh",
+      "tag": "Anime baru"
+    },
+    {
       "id": "03aa0e2806",
       "type": "anime",
       "title": "Anime baru: Miss Monochrome: MANAGER",
@@ -5057,16 +5067,6 @@
       "ts": 1798806336915,
       "thumb": "/api/img/e.zxEQlJtJ1xg5tA6jAAAAAOlXLcCjNdNK8JrIBa61Z9LgakLMcyJS4wGmJjd3wkw4I-wAc8KjHN6VNpfecpJzc74M1w1RfaRSv1USd341s74bwZdvDCIxS5xG9zII-dmmaJOplr4XVn9CacaUUPrXGA",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "18edf9fd94",
-      "type": "anime",
-      "title": "Anime baru: Saikin Yatotta Maid ga Ayashii",
-      "body": "Saikin Yatotta Maid ga Ayashii sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saikin-yatotta-maid-ga-ayashii-sub-indo",
-      "ts": 1798805904954,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjFjNDlhNDkwMjU1OTc3N2YwZTc3YmMuanBn&s=YjirPjWjq6JEKTcT5XbRFHAwOAuNqycq",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
