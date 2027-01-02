@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4f18c9368b",
+      "type": "anime",
+      "title": "Anime baru: Kimera",
+      "body": "Kimera sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kimera-ova-sub-indo",
+      "ts": 1798862453628,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk2MzMxZGNmZTY5OWFlNTNhZDVmYzAud2VicA&s=HFRBgZ4LH0PV_atL_kFrJRWV_SSwEcWc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "737c037138",
       "type": "anime",
       "title": "Anime baru: Kimetsu Gakuen: Valentine-hen",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
       "ts": 1798797935685,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=uaRTBEjeFmeSCpW7QaVITrsZHqv6IAy-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fa3b9810db",
-      "type": "anime",
-      "title": "Anime baru: Saikyou Onmyouji no Isekai Tenseiki",
-      "body": "Saikyou Onmyouji no Isekai Tenseiki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saikyou-onmyouji-no-isekai-tenseiki-sub-indo",
-      "ts": 1798797651058,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDIwZDEzYzBjYzBlZWNhZmQ0YmFjMWUuanBn&s=lQY70WK2pUdVCQK0Dnz94KiIt6yGfIps",
       "tag": "Anime baru"
     }
   ],
