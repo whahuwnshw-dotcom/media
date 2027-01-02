@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ac72b396af",
+      "type": "anime",
+      "title": "Anime baru: Phantom: THE ANIMATION",
+      "body": "Phantom: THE ANIMATION sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/phantom-the-animation-ova-sub-indo",
+      "ts": 1798872044633,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDBjNjE5NGZkYzI1OGI0ZThhYzljYjgud2VicA&s=JobIeB-EBFXxom0BKbig5Zjgj0sAuDcG",
+      "tag": "Anime baru"
+    },
+    {
       "id": "25311bd599",
       "type": "anime",
       "title": "Anime baru: Piace: Watashi no Italian",
@@ -5056,16 +5066,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809571-5242-MV5BM2VlZDk4Y2MtYzVlNC00NTY5LWI4YWEtOTBiMDZmYTQwZDRjXkEyXkFqcGc@._V1_QL75_UY562_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
-    },
-    {
-      "id": "ce615aabf7",
-      "type": "anime",
-      "title": "Anime baru: Fumetsu no Anata e",
-      "body": "Fumetsu no Anata e sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fumetsu-no-anata-e-sub-indo",
-      "ts": 1798809339303,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTcyNWMwMjc5MjNhYTlmZTgyMDNiNmQuanBn&s=jYJ7fadoUea9RBCmbUhHNR68LbDRVkj7",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
