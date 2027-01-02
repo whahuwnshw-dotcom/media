@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5b9027f746",
+      "type": "anime",
+      "title": "Anime baru: Ling Jian Zun 4",
+      "body": "Ling Jian Zun 4 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ling-jian-zun-4-ona-sub-indo",
+      "ts": 1798864842039,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZTdlZWE5NWQ5NzgzZGJiMDRiZDFkYzEud2VicA&s=lE0O0NDqaM0FtSlyvMT8nVkjKQ0XEP8D",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff8a2021ac",
       "type": "anime",
       "title": "Anime baru: Ling Long 2",
@@ -5056,16 +5066,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2023/06/Soul-Land-2-The-Unrivaled-Tang-Sect-1.webp",
       "tag": "Donghua",
       "ep": "Episode 186"
-    },
-    {
-      "id": "3505d58d10",
-      "type": "anime",
-      "title": "Anime baru: Yamada-kun to Lv999 no Koi wo Suru",
-      "body": "Yamada-kun to Lv999 no Koi wo Suru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yamada-kun-to-lv999-no-koi-wo-suru-sub-indo",
-      "ts": 1798801248637,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80Y2RjMzRkMjM3YjA1NjIwYmZlNzRiMTcuanBn&s=qLyH5PRT-ICb7A_7lTXQtATQtLHU3SmR",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
