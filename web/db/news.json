@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8fe10e5aaa",
+      "type": "anime",
+      "title": "Anime baru: Li Xiongmao",
+      "body": "Li Xiongmao sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/li-xiongmao-ona-sub-indo",
+      "ts": 1798864535495,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmE5YmQ3MTI2MzE4M2ZkMjM1YjM4ZDMud2VicA&s=OpiI8UiTeA5bxa9S4YhlNEaxhWayznS8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e534e7b87f",
       "type": "anime",
       "title": "Anime baru: Kyoushoku Soukou Guyver (TV)",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/ranpo-kitan-game-of-laplace-sub-indo",
       "ts": 1798800940592,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWM5YTI4ZmIyZTNkNzBiOTg1ZmQ5ZTYuanBn&s=_6aGTeYQ8EQLmW-ZpxHm9P5G5OpIF-Tz",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e4b880f7dc",
-      "type": "anime",
-      "title": "Anime baru: Saikyou Onmyouji no Isekai Tenseiki",
-      "body": "Saikyou Onmyouji no Isekai Tenseiki sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/saikyou-onmyouji-no-isekai-tenseiki-sub-indo",
-      "ts": 1798800938829,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDIwZDEzYzBjYzBlZWNhZmQ0YmFjMWUuanBn&s=lQY70WK2pUdVCQK0Dnz94KiIt6yGfIps",
       "tag": "Anime baru"
     }
   ],
