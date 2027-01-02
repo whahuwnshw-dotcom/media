@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "69c8d4a141",
+      "type": "anime",
+      "title": "Anime baru: Hoshi no Umi no Amuri",
+      "body": "Hoshi no Umi no Amuri sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hoshi-no-umi-no-amuri-ova-sub-indo",
+      "ts": 1798854342130,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZmEyMTI3Njg5MzAwNmQ5YzU2NzZiNjkud2VicA&s=e5Eovh4WCCNryKQThLQzQV3D1EkSIi6e",
+      "tag": "Anime baru"
+    },
+    {
       "id": "20cecec65a",
       "type": "anime",
       "title": "Anime baru: Laidbackers",
@@ -5054,16 +5064,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798705396-3439-VBNoKO_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "58f357d764",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798789542348,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
