@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "75894b1a46",
+      "type": "anime",
+      "title": "Anime baru: Nana to Kaoru",
+      "body": "Nana to Kaoru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nana-to-kaoru-ova-sub-indo",
+      "ts": 1798869039688,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYTJkOTBhOWViZWU5ZjRlODAxOWE4OTAud2VicA&s=TUZNeLw_UwJ7VlaZcAwhgAL8W3B8y8ia",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fd4180ea79",
       "type": "anime",
       "title": "Anime baru: Nana Toshi Monogatari: Hokkyokukai Sensen",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/battle-spirits-re-zekkai-no-ku-sub-indo",
       "ts": 1798806939219,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWEzNjJiNzAzNzIwMWQ3NGY5NjdhZGIud2VicA&s=z4lMYiKkVuoW9-B7qn-gQnV960KmeHc9",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "67005fc78c",
-      "type": "anime",
-      "title": "Anime baru: Daxia Shou Mu Ren",
-      "body": "Daxia Shou Mu Ren sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/daxia-shou-mu-ren-ona-sub-indo",
-      "ts": 1798806937398,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zOTc4NmRlMzI4YWQ3YTNkODdiODFiODYud2VicA&s=D7ceY8a85Uq76X3txcD9NYdPEpWhd1h8",
       "tag": "Anime baru"
     }
   ],
