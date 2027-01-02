@@ -1,3 +1,6 @@
 {
-  "accent": "ember"
+  "accent": "ember",
+  "DEVICE": {
+    "komik_src": "main"
+  }
 }
