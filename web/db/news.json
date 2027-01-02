@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a4a43bbf0a",
+      "type": "anime",
+      "title": "Anime baru: One Punch Man 2nd Season Specials",
+      "body": "One Punch Man 2nd Season Specials sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/one-punch-man-season-2-specials-special-sub-indo",
+      "ts": 1798871417256,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ZDEyNjZlZDQ3MjQ1NzM1Y2VmYTg1YzIuanBn&s=0TXOa8MoUjeazAEv_PfYLRHuLTfAfpK-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5c1b6b00c7",
       "type": "anime",
       "title": "Anime baru: Onee-chan ga Kita: Hajimete no… Kitaa!",
@@ -5055,17 +5065,6 @@
       "thumb": "/api/img/e.3BUfrkUEI1MJPTuFAAAAAN_ppbJzWd-LbUGLc2_ZxmIrRxW5PjV5hv-5t-IAt4Wn0eMPmkZMzgfJf7IUuAiAv2LbkJldjDP0ia_XkLHl9T4tGLSuBf7_ECS0DRqGkWaYgpBbaa6eWRkMU7Zd4PXcdhnaY2N6Jp4",
       "tag": "Baru tayang",
       "ep": "Episode 1"
-    },
-    {
-      "id": "2c91774edc",
-      "type": "anime",
-      "title": "Baru tayang: STEEL BALL RUN: Jojo no Kimyou na Bouken",
-      "body": "STEEL BALL RUN: Jojo no Kimyou na Bouken Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/1644",
-      "ts": 1798808457269,
-      "thumb": "/api/img/e.Mj9v1jlk4mNhT-GWAAAAAHS8WR7D-xD_qxMXAmhpFJb4Di41Zp-ExS_2Qf-1itoBJidrbfXLKo7cLsuYEWEyND0woTXjhGkuomXgNet7fVID5lKTXVn9ITfrec1cq1yLIVhcI1l15PDvpln91iewTRmCfJopJ9jyVWNG4nEOVcPzAt2ByG-zaP9P16k4BugrBH5p",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
