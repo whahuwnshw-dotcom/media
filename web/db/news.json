@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "cfc94a1e79",
+      "type": "anime",
+      "title": "Anime baru: Namu Amida Butsu!: Rendai Utena",
+      "body": "Namu Amida Butsu!: Rendai Utena sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/namu-amida-butsu-rendai-utena-sub-indo",
+      "ts": 1798869041403,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDYxOTgyZmY2YzZjN2EyYWFhMWYxNTIuanBn&s=4o1mZg8vKN9TL_jFKiwLasRqm3BsxzYn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "75894b1a46",
       "type": "anime",
       "title": "Anime baru: Nana to Kaoru",
@@ -5056,16 +5066,6 @@
       "thumb": "https://anichin.moe/wp-content/uploads/2026/11/Dao-of-the-Bizarre-Immortal-scaled.webp",
       "tag": "Donghua",
       "ep": "Episode 07"
-    },
-    {
-      "id": "cc3bccf266",
-      "type": "anime",
-      "title": "Anime baru: Battle Spirits [Re] Zekkai No Ku",
-      "body": "Battle Spirits [Re] Zekkai No Ku sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/battle-spirits-re-zekkai-no-ku-sub-indo",
-      "ts": 1798806939219,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYWEzNjJiNzAzNzIwMWQ3NGY5NjdhZGIud2VicA&s=z4lMYiKkVuoW9-B7qn-gQnV960KmeHc9",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
