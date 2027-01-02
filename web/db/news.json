@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "15c69a44d4",
+      "type": "anime",
+      "title": "Anime baru: Wu Geng Ji 2",
+      "body": "Wu Geng Ji 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wu-geng-ji-2-ona-sub-indo",
+      "ts": 1798883138044,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNzU2OGI2MmJjYTNjYmFlYzhkOThkNDEud2VicA&s=7twqaSW3OHj7CC0eONTkuN6A4nQIPvmw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f4346bf6d5",
       "type": "anime",
       "title": "Anime baru: Wind: a breath of heart Specials",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/aa-megami-sama-season-2-sub-indo",
       "ts": 1798815944561,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80N2IxZGRjNDc5OTgxMTBmY2I2Njk4ZGIuanBn&s=dg5uQ_p0feCZ47bVGtGnZZhWujJWTXq7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6554ca3a04",
-      "type": "anime",
-      "title": "Anime baru: Seiyuu Radio no Uraomote",
-      "body": "Seiyuu Radio no Uraomote sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seiyuu-radio-no-uraomote-sub-indo",
-      "ts": 1798815942891,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDEzZjU1NWQ2M2MzN2RmYTQwNmNmYTkuanBn&s=kuwz0Yutc4bnzR03eD4fzBD80ozYhx9O",
       "tag": "Anime baru"
     }
   ],
