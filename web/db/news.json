@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "91d60fc986",
+      "type": "komik",
+      "title": "Komik baru: World Extinction War",
+      "body": "World Extinction War Chapter 25 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/komik/world-extinction-war?src=komikstation",
+      "ts": 1798860040818,
+      "thumb": "https://komikstation.org/wp-content/uploads/2026/09/World-Extinction-War-207x300.jpg",
+      "tag": "Komik · Server 2",
+      "ep": "Chapter 25"
+    },
+    {
       "id": "b9a1e4108d",
       "type": "komik",
       "title": "Komik baru: Zero no Shiki: Fukushuu no Keiyakusha",
@@ -5055,16 +5066,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798794050017,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3a1c84c40a",
-      "type": "anime",
-      "title": "Anime baru: Ookii Onnanoko wa Suki desu ka?",
-      "body": "Ookii Onnanoko wa Suki desu ka? sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ookii-onnanoko-wa-suki-desu-ka-ona-sub-indo",
-      "ts": 1798794048299,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82ZTdlMTA0YzFiNjYxOTNhOGFjNGU1OWQud2VicA&s=CWZuvYxH_aRhnkKtK-Ory09ST3kuYB57",
       "tag": "Anime baru"
     }
   ],
