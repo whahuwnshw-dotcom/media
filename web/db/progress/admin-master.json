@@ -1,6 +1,22 @@
 [
   {
     "userId": "admin-master",
+    "id": "comic|isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+    "scope": "comic",
+    "key": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+    "ep": "",
+    "chapter": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42",
+    "page": 20,
+    "off": 0.95,
+    "time": 0,
+    "duration": 0,
+    "label": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou Chapter 42",
+    "href": "/chapter/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42?src=ks&comic=isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+    "chs": "{\"isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42\":[20,28,1798852689064]}",
+    "updatedAt": 1798852699032
+  },
+  {
+    "userId": "admin-master",
     "id": "comic|in-her-eyes",
     "scope": "comic",
     "key": "in-her-eyes",
@@ -78,22 +94,6 @@
     "label": "",
     "href": "",
     "updatedAt": 1798850969582
-  },
-  {
-    "userId": "admin-master",
-    "id": "comic|isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
-    "scope": "comic",
-    "key": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
-    "ep": "",
-    "chapter": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42",
-    "page": 21,
-    "off": 0,
-    "time": 0,
-    "duration": 0,
-    "label": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou Chapter 42",
-    "href": "/chapter/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42?src=ks&comic=isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
-    "chs": "{\"isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou-chapter-42\":[21,28,1798824942428]}",
-    "updatedAt": 1798824947545
   },
   {
     "userId": "admin-master",
