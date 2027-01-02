@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d530cec0f4",
+      "type": "anime",
+      "title": "Anime baru: So Ra No Wo To OVA",
+      "body": "So Ra No Wo To OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/so-ra-no-wo-to-ova-sub-indo",
+      "ts": 1798878340668,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTVlMTFiYmMxZTdhYWM0N2NlODNlMDMud2VicA&s=SaJZxwSrhjPJnnx5TlAc-_cQnLcBBj7p",
+      "tag": "Anime baru"
+    },
+    {
       "id": "10aa278219",
       "type": "anime",
       "title": "Anime baru: Sol Bianca: Taiyou no Fune",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/ryza-no-atelier-tokoyami-no-joou-to-himitsu-no-kakurega-sub-indo",
       "ts": 1798813847870,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWZhNTNkM2MwMTJkM2E0YzBmOWJlNWIuanBn&s=ucWQvgMlT7yiaNS6K8kQ2hfC5gc7zphe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "23327f5b33",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798813846150,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
       "tag": "Anime baru"
     }
   ],
