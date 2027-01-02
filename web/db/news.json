@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f19dc53028",
+      "type": "anime",
+      "title": "Anime baru: Kouryuu Densetsu Villgust",
+      "body": "Kouryuu Densetsu Villgust sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kouryuu-densetsu-villgust-ova-sub-indo",
+      "ts": 1798863935851,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTIyOWRiNzJhNmU5Nzg4NjI3NGYyZjIud2VicA&s=dhK-7Tn422NhBCvhIJ9QYKTMI6LckiMH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "58b461c156",
       "type": "donghua",
       "title": "Donghua baru: Against the Sky Supreme Episode 580 Subtitle Indonesia",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
       "ts": 1798800340239,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9201c453eb",
-      "type": "anime",
-      "title": "Anime baru: Baccano!",
-      "body": "Baccano! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/baccano-sub-indo",
-      "ts": 1798800038441,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZWIzZGZhZmE2ZDRjZDAyN2Q1Njc5ZjQuanBn&s=fhD4KEeALBthH6_fVlyfZr2PNtVc9lN-",
       "tag": "Anime baru"
     }
   ],
