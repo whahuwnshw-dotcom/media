@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d89927cf32",
+      "type": "anime",
+      "title": "Anime baru: Uchuu Senkan Yamato 2",
+      "body": "Uchuu Senkan Yamato 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/uchuu-senkan-yamato-2-sub-indo",
+      "ts": 1798881340356,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNTdjNmE0M2Y3M2Q1ZjgxNGEyYTUwYjAud2VicA&s=6vX1HbDOwb_0G3Z3YIP5SBC7AnVL8p0Z",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2bd4a0fc80",
       "type": "anime",
       "title": "Anime baru: Tsuritama: Harikitte Contest",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/detail/6736",
       "ts": 1798815045377,
       "thumb": "/api/img/e.Jw_GGDY-sUmoOAQtAAAAAKDh977MVZow-gvohdr7soHL6FZ1scYh6iwzpIQ-CsdUHMAZi_6wNFcbP2P9DRK94ml32sSr0RzEJQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "45eca4d557",
-      "type": "anime",
-      "title": "Anime baru: Yuruyuru Zukan",
-      "body": "Yuruyuru Zukan sudah tersedia, tonton sekarang!",
-      "href": "/anime/yuruyuru-zukan-8yffxv",
-      "ts": 1798815043702,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzI5OC15bUIxU3cweURaMFkuanBn",
       "tag": "Anime baru"
     }
   ],
