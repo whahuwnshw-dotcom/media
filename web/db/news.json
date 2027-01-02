@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "877cac6cf3",
+      "type": "tokusatsu",
+      "title": "Tokusatsu baru: Ultraman Ginga S",
+      "body": "Ultraman Ginga S Episode 2 sudah tersedia, tonton sekarang!",
+      "href": "/tokusatsu/x/3792",
+      "ts": 1798877448869,
+      "thumb": "/api/img/e.w6RGYAsTrnUClroDAAAAAOWaqZhF1tL6Mjx2iBnHALV_YWiHT8pRYB0DFG0_22DeLxCS1P9VjiXTqDt4E9SoZGxi-McZznZxsshcMzpfVBnrd2X4Oh3_SvnJPuE8w0J8zTf9F2gKoA-5dYzxAuI6emw334FAysk",
+      "tag": "Tokusatsu baru",
+      "ep": "Episode 2"
+    },
+    {
       "id": "4b06f8fb51",
       "type": "anime",
       "title": "Anime baru: Shinigami no Ballad.",
@@ -5046,15 +5057,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798813242367,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "edafc9ed11",
-      "type": "anime",
-      "title": "Anime baru: Hakyuu",
-      "body": "Hakyuu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hakyuu-sub-indo-1",
-      "ts": 1798813240741,
       "tag": "Anime baru"
     }
   ],
