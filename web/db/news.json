@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1f2097ba3f",
+      "type": "anime",
+      "title": "Anime baru: Z/X: Ignition",
+      "body": "Z/X: Ignition sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/z-x-ignition-sub-indo",
+      "ts": 1798887941222,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MGU1MTg0NGU4MDhiNjY3N2Y5N2VkZmIuanBn&s=o2O3xfWhogLoGD0QnNGI5EUenL1aONpa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5c9ff5b50b",
       "type": "donghua",
       "title": "Donghua baru: Wu Dong Qian Kun Season 7 Episode 08 Subtitle Indonesia",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/rougo-ni-sonaete-isekai-de-8-manmai-no-kinka-wo-tamemasu-sub-indo",
       "ts": 1798818043070,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWI2NTU0MGU3ZTJlODU2ZTQ2YmIzNDIuanBn&s=SLfTp26jNybbjz55p0mn1O5AKu8-_NHe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fa80b5f78c",
-      "type": "anime",
-      "title": "Anime baru: Ayakashi Triangle",
-      "body": "Ayakashi Triangle sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ayakashi-triangle-sub-indo",
-      "ts": 1798817741589,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzM3NDUxZTIxZTdhNjY2OGUwNjljMTMucG5n&s=6ReiyxVTGNl11OiG75qR2FDL2jh95SM_",
       "tag": "Anime baru"
     }
   ],
