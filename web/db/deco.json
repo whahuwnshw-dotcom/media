@@ -2,7 +2,6 @@
   "admin-master": {
     "name": "nm-pelangi",
     "superbadge": "sb-galaksi",
-    "border": "bd-orbit",
-    "anim": "an-meteor"
+    "border": "bd-orbit"
   }
 }
