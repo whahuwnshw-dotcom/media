@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "84c9321c2e",
+      "type": "anime",
+      "title": "Anime baru: Strike the Blood",
+      "body": "Strike the Blood sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/strike-the-blood-sub-indo",
+      "ts": 1798850437510,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZDIxMjFlNjM3YzRmNzJkZTQ0YTExNmYuanBn&s=hiogAJ8iFo3U1SsbyLPkjtnpImumKgR8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b7ae29f416",
       "type": "anime",
       "title": "Anime baru: Gebaude=Baude",
@@ -5054,16 +5064,6 @@
       "thumb": "/api/img/e.JwZPB2VH4s8HRbFqAAAAAO_hF5uPex9Xx9w0DmRPy9FDC35Y4PCOM4HCAc0JQ2QYdtlmR1MuL1M33u6J3TbEj94N6z_Ta7uFlPL2TwPDiOxMEmaMZ0NrhfiUuUM0xY_jRvTHQfft2cK5wexsah6rRKNenHleig",
       "tag": "Anime baru",
       "ep": "Episode 2"
-    },
-    {
-      "id": "b1f52a8670",
-      "type": "anime",
-      "title": "Anime baru: SERVAMP: Alice in the Garden",
-      "body": "SERVAMP: Alice in the Garden sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/servamp-movie-alice-in-the-garden-sub-indo",
-      "ts": 1798785044364,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNWUxNjc1ZjI5ODEwNmFkZmFkMTRhMmQuanBn&s=Q03WhzyTPUZQd-Sme7xOUKbuKLOna77A",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
