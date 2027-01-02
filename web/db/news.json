@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "dd62cd46da",
+      "type": "anime",
+      "title": "Anime baru: Glass no Kamen",
+      "body": "Glass no Kamen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/glass-no-kamen-sub-indo",
+      "ts": 1798851041389,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWZhMmQ1ODEzODJlZDQ1YWI2MTM3OWYud2VicA&s=wU3cqpebtMgH1kA2Q_iH1ZUOKUhuEItF",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9a2e5d5d42",
       "type": "anime",
       "title": "Anime baru: Go! Go! Ackman",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798785941939,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "54133934bb",
-      "type": "anime",
-      "title": "Anime baru: Shadows House Season 2",
-      "body": "Shadows House Season 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/shadows-house-season-2-sub-indo",
-      "ts": 1798785639583,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2ZmYmFjMzc5NjdhNTFiODczNWZlOTYuanBn&s=Rbr99ewhbf1tLaYCWVQBy61BZdTG55M-",
       "tag": "Anime baru"
     }
   ],
