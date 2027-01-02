@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a16ef3f935",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long",
+      "body": "Yuan Long sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-ona-sub-indo",
+      "ts": 1798887338118,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTE3N2MxN2QyNWZlMjZhNGNlN2Q2MGYud2VicA&s=kph0Uep4VqFis487URlDebum1MUZiZsd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ec700342cb",
       "type": "anime",
       "title": "Anime baru: Yousei Hime Ren",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/ryza-no-atelier-tokoyami-no-joou-to-himitsu-no-kakurega-sub-indo",
       "ts": 1798817450098,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWZhNTNkM2MwMTJkM2E0YzBmOWJlNWIuanBn&s=ucWQvgMlT7yiaNS6K8kQ2hfC5gc7zphe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d36fc9d991",
-      "type": "anime",
-      "title": "Anime baru: Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi ",
-      "body": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou II Part 2 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/maou-gakuin-no-futekigousha-shijou-saikyou-no-maou-no-shiso-tensei-shite-shison-tachi-no-gakkou-e-kayou-season-2-part-2-sub-indo",
-      "ts": 1798817448414,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NzY4NDcwMDgxNDUwZmNmMTkzMGFhZjIuanBn&s=sMLTH-OygbFtWDLrkG5ymrLWhjZ5frYO",
       "tag": "Anime baru"
     }
   ],
