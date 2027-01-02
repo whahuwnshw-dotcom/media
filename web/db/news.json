@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b3e0d5ab90",
+      "type": "anime",
+      "title": "Anime baru: Ni Tian Zhizun",
+      "body": "Ni Tian Zhizun sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ni-tian-zhizun-ona-sub-indo",
+      "ts": 1798869649175,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xMmNmYmQ1NTczNTBhYjE1ZmJiODFhNzQud2VicA&s=-hnVIqXQzb4NuGqrLD6N6UN0yk0asFxz",
+      "tag": "Anime baru"
+    },
+    {
       "id": "84bdc10054",
       "type": "anime",
       "title": "Anime baru: Ni Zai Xingguang Shenchu",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-4-ona-sub-indo",
       "ts": 1798807541288,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTM3NDk4ZDVkMTZmZDMzZmIyYmVhYjQud2VicA&s=AS-84fDrsYVwCK6_Vc0a9H7r3iWRnN6g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c5a1caf07d",
-      "type": "anime",
-      "title": "Anime baru: Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru",
-      "body": "Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bleach-movie-2-the-diamonddust-rebellion-mou-hitotsu-no-hyourinmaru-sub-indo",
-      "ts": 1798807539513,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NDJiODZjMGNjMWEzNTZjMzMwY2ZlOTAuanBn&s=ZABxezavyVd9gXk1PmTGas2edMJ2PvOu",
       "tag": "Anime baru"
     }
   ],
