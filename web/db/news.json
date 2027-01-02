@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "fb63269336",
+      "type": "anime",
+      "title": "Anime baru: Fangkai Nage Nüwu",
+      "body": "Fangkai Nage Nüwu sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fangkai-nage-nuwu-ona-sub-indo",
+      "ts": 1798848941541,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNmEzMDJkNjJiMTQ5N2I0OGU3NzdlOWMud2VicA&s=Y10Xn3AdXVe0Rtdf9teJi7VERNkwc7C-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ef5ccf5657",
       "type": "anime",
       "title": "Anime baru: Fanpai Chushihua",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/kuroko-no-basket-movie-4-last-game-sub-indo",
       "ts": 1798783536295,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjVkNTU1MjFkYmI2MDdhNjFmZTk4ZGQuanBn&s=MnUrawpmYIMGaIuoD6g6Cfd6eqsjl9mQ",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1014c6d127",
-      "type": "anime",
-      "title": "Anime baru: Romeo x Juliet",
-      "body": "Romeo x Juliet sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/romeo-x-juliet-sub-indo",
-      "ts": 1798783253364,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMTliZDM2MjBjMzdiOGQ4ZDk0NWIzZjcuanBn&s=yAwl8DSYwWPqWJsx9PkMePAD_-LDHRM8",
       "tag": "Anime baru"
     }
   ],
