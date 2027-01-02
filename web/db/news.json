@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c964fe81f5",
+      "type": "anime",
+      "title": "Anime baru: Haitai Nanafa",
+      "body": "Haitai Nanafa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haitai-nanafa-sub-indo",
+      "ts": 1798852244114,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOGMxMDEyMDA4NjJjZmU1NDRhZWIyYzIud2VicA&s=-P0EZ_afz2Nh0GdL1SA-krB38XXSRbNK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f4575e6a4f",
       "type": "anime",
       "title": "Anime baru: Gundam Build Divers",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/star%25E2%2598%2586twinkle-precure-hoshi-no-uta-ni-omoi-wo-komete-sub-indo",
       "ts": 1798787137514,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZGIxNDM2NzVjYjM4NDA3NGY3NmE1ZDMucG5n&s=NVAmxap5msZpekOay5JoY0ZvFLOu2j2p",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "3423c24f55",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798786851356,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
       "tag": "Anime baru"
     }
   ],
