@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c550eebc67",
+      "type": "anime",
+      "title": "Anime baru: San Ti",
+      "body": "San Ti sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/san-ti-ona-sub-indo",
+      "ts": 1798874741167,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzI1N2Y0YjVhNGE0NzdjMjBjYzkwMTMud2VicA&s=QzmJKsFSocnlOqslvQoGWlrN2RnUf6fK",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e64458abd5",
       "type": "anime",
       "title": "Anime baru: San Xian Lun Hui",
@@ -5052,17 +5062,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Swindler-Couple-of-Ardel-207x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 29"
-    },
-    {
-      "id": "863ceab78a",
-      "type": "komik",
-      "title": "Komik baru: Zombie Apocalypse 82-08",
-      "body": "Zombie Apocalypse 82-08 Chapter 139 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/zombie-apocalypse-82-08?src=komikstation",
-      "ts": 1798812046534,
-      "thumb": "https://komikstation.org/wp-content/uploads/2023/09/Zombie-Apocalypse-82-08-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 139"
     }
   ],
   "seen": {
