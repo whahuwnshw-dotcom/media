@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "58eca1785a",
+      "type": "anime",
+      "title": "Anime baru: Mirai Shounen Conan",
+      "body": "Mirai Shounen Conan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mirai-shounen-conan-sub-indo",
+      "ts": 1798868442845,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMmUzNGZmNDUzNGU0N2Y3OTAwMTAxNDQud2VicA&s=OHlK_2ZT6C2V9T8PqAjsE6RI8SdS2Wmk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "59ce5d3301",
       "type": "anime",
       "title": "Anime baru: MIRU: Watashi no Mirai",
@@ -5057,16 +5067,6 @@
       "ts": 1798806642632,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=CG_gZ_QG3Toi3ooyE3j2eep4hUHiZp3w",
       "tag": "Anime baru"
-    },
-    {
-      "id": "2f1a3b46ff",
-      "type": "anime",
-      "title": "Baru tayang: Demons' Crest",
-      "body": "Demons' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6654",
-      "ts": 1798806336915,
-      "thumb": "/api/img/e.zxEQlJtJ1xg5tA6jAAAAAOlXLcCjNdNK8JrIBa61Z9LgakLMcyJS4wGmJjd3wkw4I-wAc8KjHN6VNpfecpJzc74M1w1RfaRSv1USd341s74bwZdvDCIxS5xG9zII-dmmaJOplr4XVn9CacaUUPrXGA",
-      "tag": "Baru tayang"
     }
   ],
   "seen": {
