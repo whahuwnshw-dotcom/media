@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "839923db53",
+      "type": "anime",
+      "title": "Anime baru: Kennel Tokorozawa",
+      "body": "Kennel Tokorozawa sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kennel-tokorozawa-ova-sub-indo",
+      "ts": 1798861844902,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZWNhZDhlOWU0MjBiOTE5YzNkOTQzZWUud2VicA&s=1-mYOyubGGfSn398LGfRHLRVHv2rsnjd",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9b5d173162",
       "type": "anime",
       "title": "Anime baru: Kenpuu Denki Berserk",
@@ -5057,16 +5067,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798705396-3439-VBNoKO_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "35e6cbad52",
-      "type": "anime",
-      "title": "Anime baru: Pokemon Sun & Moon",
-      "body": "Pokemon Sun & Moon sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
-      "ts": 1798797039976,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=uQAqENi8-tiE0v3w93uizbGQrXV6qs5m",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
