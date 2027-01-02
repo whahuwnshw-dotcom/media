@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "57cd40a87f",
+      "type": "anime",
+      "title": "Anime baru: KIZUNA: Koi no Karasawagi",
+      "body": "KIZUNA: Koi no Karasawagi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kizuna-koi-no-karasawagi-ova-sub-indo",
+      "ts": 1798862737183,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kM2Q2Nzk4NTI5MTIyMWIzY2U2NmM0NGEud2VicA&s=bTTB6UWiNG5hdjpK5fEI4biRv_wdx8oT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a9fd4b6ebe",
       "type": "anime",
       "title": "Anime baru: KIZUNA",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/pet-sub-indo",
       "ts": 1798798243782,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmNmYWNkNTFkMDE0NDY1YjkyYjZmNGEuanBn&s=xeIOrKLw1el9FB3Ba9XubYLeRxuY-3FF",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a4de001f95",
-      "type": "anime",
-      "title": "Anime baru: NANA",
-      "body": "NANA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
-      "ts": 1798798242073,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
       "tag": "Anime baru"
     }
   ],
