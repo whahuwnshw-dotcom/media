@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4297b19eb0",
+      "type": "anime",
+      "title": "Anime baru: Holy Knight",
+      "body": "Holy Knight sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/holy-knight-ova-sub-indo",
+      "ts": 1798853738113,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zY2QyMDU4MzI2NGM2YTk5YmRmY2U1Mjkud2VicA&s=2qy6SmkXNvBs2dqd5QOzCagQttU7XEX7",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b99e3cff6",
       "type": "anime",
       "title": "Anime baru: A Good Day to Ascend",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798788936194,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b4c0e65cbf",
-      "type": "anime",
-      "title": "Anime baru: Tamayura: Sotsugyou Shashin BD Part 1-4",
-      "body": "Tamayura: Sotsugyou Shashin BD Part 1-4 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tamayura-sotsugyou-shashin-part-1-4-sub-indo",
-      "ts": 1798788647093,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjMyZDhmNDNmZjNmODk4ZDBhOGFmNmQuanBn&s=_m2RRy5Namn7nUnUZbf8z8AwTW1dns9N",
       "tag": "Anime baru"
     }
   ],
