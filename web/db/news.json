@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "16a29f81f7",
+      "type": "anime",
+      "title": "Anime baru: HAUNTED Junction",
+      "body": "HAUNTED Junction sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/haunted-junction-sub-indo",
+      "ts": 1798853140476,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iOWFjMzhhZTgwZDIwNDFmNjQ3MWVlNGYud2VicA&s=AUUpL5d1klmZY-EBBXH9ylq5agFz3UOU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ab27dbd06d",
       "type": "anime",
       "title": "Anime baru: Hayou no Tsurugi: Shikkoku no Mashou",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/thermae-romae-sub-indo",
       "ts": 1798788336608,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjljZjY2MWJlYTdhNGZkZDBlYjZmMzYuanBn&s=KKmRhqWddrX2ddqa76nAXGv21IC5x_qo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c9ebc45305",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798788044567,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
