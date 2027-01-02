@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "91a5b14c98",
+      "type": "anime",
+      "title": "Anime baru: Zhanguo Qiannian",
+      "body": "Zhanguo Qiannian sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhanguo-qiannian-ona-sub-indo",
+      "ts": 1798888239948,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWU3OGE0MGZkNjA2YTg0N2RkMTc4YmEud2VicA&s=2KPmT73frm_tgiScmoiTenW-2EDJcUuN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7c3f956b89",
       "type": "anime",
       "title": "Anime baru: Zhe Tian",
@@ -5042,16 +5052,6 @@
       "href": "/anime-indo/n/bright-samurai-soul-sub-indo",
       "ts": 1798818343972,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjE5YWYwYWE1MTY0MmQ4NTQyMWYyODcuanBn&s=6dnG6AGv06LFhe-HzSiZxuxICVDy5ccM",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "22de1faf96",
-      "type": "anime",
-      "title": "Anime baru: Kai Byoui Ramune",
-      "body": "Kai Byoui Ramune sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kai-byoui-ramune-sub-indo",
-      "ts": 1798818342341,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yM2M4ZmFmNDQzMjA4ZjA5ODNlZjFlNmEuanBn&s=bso3Vnz-iXNQGrhHNl5CMHjVnj5wEwg5",
       "tag": "Anime baru"
     }
   ],
