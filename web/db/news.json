@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f7a8fca74",
+      "type": "anime",
+      "title": "Anime baru: Seikai no Senki III",
+      "body": "Seikai no Senki III sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/seikai-no-senki-iii-ova-sub-indo",
+      "ts": 1798875343284,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTRlZDY1NDcxNDBmNjY2MWZlYmZkNDAud2VicA&s=mAENzXrivZMrU7DHfiPWYzkwDmrOzQEb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "64b92612e8",
       "type": "anime",
       "title": "Anime baru: Seikon no Qwaser II Picture Drama",
@@ -5050,16 +5060,6 @@
       "thumb": "/api/img/e.5tOLoIt73-duF9Q7AAAAAFBWv9ZJuIdkcDw_uqb9SUVNMN3dIMF1Mw2Qw8sCMnzWy1vicUapRaR_DJugIqAr4A21-85cvRysWBTtOjaqqY4PW0kHiU9_chpVpNq52IPP1xzoxvSpqH7Kaclm4XrDoKTsUvdCqYY",
       "tag": "Anime baru",
       "ep": "Episode 10"
-    },
-    {
-      "id": "7c51e3f2ee",
-      "type": "anime",
-      "title": "Anime baru: Gakkou Gurashi!",
-      "body": "Gakkou Gurashi! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gakkou-gurashi-sub-indo",
-      "ts": 1798812055396,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yZWRhNWNiMmRhY2Y5MzIzOTg0OGY2MDkuanBn&s=hYtV0eHhvYdKgcNbh17KmOZfNUFmfOZL",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
