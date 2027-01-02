@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0d6ac3d369",
+      "type": "anime",
+      "title": "Anime baru: Mashin Souzouden Wataru",
+      "body": "Mashin Souzouden Wataru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mashin-souzouden-wataru-sub-indo",
+      "ts": 1798867542325,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzk5ODMyOTc1MDYxZWMyOTM2MzA2N2Qud2VicA&s=yyW4KVTdOr_c93I6mTEoSAID571c76sW",
+      "tag": "Anime baru"
+    },
+    {
       "id": "619a5c0be5",
       "type": "anime",
       "title": "Anime baru: Masou Gakuen HxH Specials",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/n/nisekoi-sub-indo",
       "ts": 1798805137690,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTljODFjYzg5NDRlMWJjNDljZGNjNWEuanBn&s=PlFwCwHTMq9TAcnWJ1HtmWRGXcv_8osi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "9ca8462da2",
-      "type": "anime",
-      "title": "Anime baru: Mahoutsukai no Yome",
-      "body": "Mahoutsukai no Yome sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
-      "ts": 1798804846529,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=CG_gZ_QG3Toi3ooyE3j2eep4hUHiZp3w",
       "tag": "Anime baru"
     }
   ],
