@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b93df5fd63",
+      "type": "anime",
+      "title": "Anime baru: Shining Hearts: Shiawase no Pan",
+      "body": "Shining Hearts: Shiawase no Pan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shining-hearts-shiawase-no-pan-sub-indo",
+      "ts": 1798877445341,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MDc2ZDZjYWNhMTA1MWMzZWI3MWNmMzUuanBn&s=Q5lq42UuiDqKIu6Vv9VwuJ5SRzKGbKfY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b22cd39381",
       "type": "anime",
       "title": "Anime baru: Phi Brain: Kami no Puzzle Season 3",
@@ -5045,16 +5055,6 @@
       "href": "/anime-indo/n/gakuen-babysitters-bd-sub-indo",
       "ts": 1798812943340,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTM0MmE4Zjk0NGY0ZTE2YWExYzA0ZTAuanBn&s=ZwK4I20R_o96K-kU831EfhRIxhFtOD8e",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "6a1e3a3375",
-      "type": "anime",
-      "title": "Anime baru: Emiya-san Chi no Kyou no Gohan",
-      "body": "Emiya-san Chi no Kyou no Gohan sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/emiya-san-chi-no-kyou-no-gohan-ona-sub-indo",
-      "ts": 1798812647227,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjFmODRmZTQyMDU3ZmFiZmE0MGQ2ZTEud2VicA&s=1ZL3PrnAfuSLzqiW-unYidLjOKbZT9yi",
       "tag": "Anime baru"
     }
   ],
