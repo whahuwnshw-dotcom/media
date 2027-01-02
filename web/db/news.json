@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f5b33017de",
+      "type": "anime",
+      "title": "Anime baru: Nozomi Witches",
+      "body": "Nozomi Witches sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/nozomi-witches-ova-sub-indo",
+      "ts": 1798870543656,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NGU1OWI3NjIxYTM0YjkxODkzMTFlOGQud2VicA&s=cbfh2kfWXa5SeAzuEhs1pgZ3IwLYTE53",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5a24c98176",
       "type": "anime",
       "title": "Anime baru: Nunchi Eobsneun Dolsoe",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/kimisen-sub-indo",
       "ts": 1798808142406,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDYzNWUzNDcxMTBiNjg3M2JmZTExMTkuanBn&s=CGq7OKcOt9-_4IW2LgzIiBDQFRewQx_k",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "bc8a1b04ba",
-      "type": "anime",
-      "title": "Anime baru: Choboraunyopomi Gekijou Ai Mai Mii",
-      "body": "Choboraunyopomi Gekijou Ai Mai Mii sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/choboraunyopomi-gekijou-ai-mai-mii-sub-indo",
-      "ts": 1798807988381,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NWYzOGMwMjA5MDFkY2I0ZWY3NWRjNDUuanBn&s=AoWMhWlTeb2rJS5DBAKts9_FHqLQ3t5o",
       "tag": "Anime baru"
     }
   ],
