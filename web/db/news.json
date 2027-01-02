@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e7cd7d645b",
+      "type": "anime",
+      "title": "Anime baru: Puso Ni Comi",
+      "body": "Puso Ni Comi sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/puso-ni-comi-ona-sub-indo",
+      "ts": 1798872637275,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTdjZjExMzU5MzExMDhiOWZhZDdiNGQud2VicA&s=lCMc1AzsjTh138lununXwumyETPgGL0A",
+      "tag": "Anime baru"
+    },
+    {
       "id": "be0dd3fd79",
       "type": "anime",
       "title": "Anime baru: Pokemon (2019)",
@@ -5050,17 +5060,6 @@
       "href": "/drama/detail/s3.movie-late-fame-2026-webdl",
       "ts": 1798809941946,
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809571-5242-MV5BM2VlZDk4Y2MtYzVlNC00NTY5LWI4YWEtOTBiMDZmYTQwZDRjXkEyXkFqcGc@._V1_QL75_UY562_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "ae6b654e1d",
-      "type": "drama",
-      "title": "Drama baru: Movie Sheep in the Box (2026) WEBDL",
-      "body": "Movie Sheep in the Box (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-sheep-in-the-box-2026-webdl",
-      "ts": 1798809940157,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809664-6812-MV5BMjliMTBlYWUtMDMwNy00MzQyLWI5NDAtNzZhZTAwN2FiZGFkXkEyXkFqcGc@._V1_SX300.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
