@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2a204e812f",
+      "type": "anime",
+      "title": "Anime baru: The Bloody Mary",
+      "body": "The Bloody Mary sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-bloody-mary-ona-sub-indo",
+      "ts": 1798879845035,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZDA0MTVjOWE1YjQ1YjdlYzFmNzljY2Yud2VicA&s=V_sGnEZKvQb5nVqopFLz_tixqVYe1jme",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d7803d64a4",
       "type": "anime",
       "title": "Anime baru: The Charm of Soul Pets",
@@ -5046,17 +5056,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797604296-2649-PenWk0_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 5"
-    },
-    {
-      "id": "e0e991fbef",
-      "type": "drama",
-      "title": "Drama baru: Family Register Episode 107",
-      "body": "Family Register Episode 107 Episode 107 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.family-register",
-      "ts": 1798814148555,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 107"
     }
   ],
   "seen": {
