@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "056be7ccbd",
+      "type": "drama",
+      "title": "Drama baru: Memperbaiki mobil, jadi viral",
+      "body": "Memperbaiki mobil, jadi viral Episode 111 sudah tersedia di Server 2, tonton sekarang!",
+      "href": "/drama/detail/s4.7723396791726953490",
+      "ts": 1798867850187,
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/a2aa1904511443e1b53a0bf8d7de059d~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=4cd0484d&x-expires=1798952400&x-signature=Y6%2BGkrvCTDu16hZIr1YaFxJFiIo%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my",
+      "tag": "Drama · Server 2",
+      "ep": "Episode 111"
+    },
+    {
       "id": "29dc05622d",
       "type": "anime",
       "title": "Anime baru: Megami Paradise",
@@ -5056,16 +5067,6 @@
       "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
       "ts": 1798805440431,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=CG_gZ_QG3Toi3ooyE3j2eep4hUHiZp3w",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7b00f26716",
-      "type": "anime",
-      "title": "Anime baru: Devils' Crest",
-      "body": "Devils' Crest sudah tersedia, tonton sekarang!",
-      "href": "/anime/devils-crest-nycpn4",
-      "ts": 1798805437798,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
       "tag": "Anime baru"
     }
   ],
