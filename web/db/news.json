@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1c49814d81",
+      "type": "anime",
+      "title": "Anime baru: Figure 17: Tsubasa & Hikaru",
+      "body": "Figure 17: Tsubasa & Hikaru sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/figure-17-tsubasa-hikaru-sub-indo",
+      "ts": 1798849241868,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTk1ZDIyNDIyMjhmNzcxOTUzMTNlNDUud2VicA&s=TwvoBevVN2lXav6_jvHItNayBRGvm7Pk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5ecf6dc6d2",
       "type": "anime",
       "title": "Anime baru: Final Fantasy",
@@ -5054,17 +5064,6 @@
       "ts": 1798784140504,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iYjcyNmVhODZmNGI5NzgzZmM4ZGNkY2IucG5n&s=SQc7u32grxJ_k3b4RfT7pAJM3Zqi065m",
       "tag": "Anime baru"
-    },
-    {
-      "id": "4d49052529",
-      "type": "drama",
-      "title": "Drama baru: Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri",
-      "body": "Tiga sahabat kecil menyesal setelah dia pergi ke luar negeri Episode 108 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7723214286084117525",
-      "ts": 1798783842134,
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/427a77e36182405dba85b0565e31c0c7~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=7c7fed42&x-expires=1798869600&x-signature=WAjjkya4ZTytc07263qgB8zPOI0%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 108"
     }
   ],
   "seen": {
