@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7a9a0ecbf4",
+      "type": "anime",
+      "title": "Anime baru: THE GOD OF HIGH SCHOOL",
+      "body": "THE GOD OF HIGH SCHOOL sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-god-of-high-school-sub-indo",
+      "ts": 1798879841395,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84OWRhMDFjZWE0MTFmNTNkYjZjNjMyNjAud2VicA&s=s15dLPeIMYVIR6eEXvvrVpOGgwKH4ZpY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "15b4d7c4cf",
       "type": "anime",
       "title": "Anime baru: Tales of Eternia THE ANIMATION",
@@ -5048,16 +5058,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/Frisco-King-Season-1-2026.webp?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 4"
-    },
-    {
-      "id": "75c79abbdd",
-      "type": "anime",
-      "title": "Anime baru: Ginga Tokkyuu Milky☆Subway",
-      "body": "Ginga Tokkyuu Milky☆Subway sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ginga-tokkyuu-milky-subway-sub-indo",
-      "ts": 1798814144857,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kN2JjNDQzMDZmMDk2MTg5NWZmYjVlNWUud2VicA&s=VxirvyYVFYWJ6j-aDk-gjuwvmAY-EcUw",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
