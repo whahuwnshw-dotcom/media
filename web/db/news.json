@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "481c016309",
+      "type": "anime",
+      "title": "Anime baru: Yami no Purple Eye",
+      "body": "Yami no Purple Eye sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yami-no-purple-eye-ova-sub-indo",
+      "ts": 1798885846701,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xODE1ZWE1NTMxNDJjYmI4ZWEzMjlkYmMud2VicA&s=tPmjlrJ0AmYiQTJ8S6dNM6-PRQbSj7-F",
+      "tag": "Anime baru"
+    },
+    {
       "id": "209dbceace",
       "type": "anime",
       "title": "Anime baru: Yami no Shihosha Judge",
@@ -5041,17 +5051,6 @@
       "href": "/drama/detail/s3.world-dice-tour-season-4",
       "ts": 1798816841953,
       "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795007879-2839-y6WmJB_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "9df88a41cb",
-      "type": "drama",
-      "title": "Drama baru: 1 Night 2 Days Season 4 Episode 355",
-      "body": "1 Night 2 Days Season 4 Episode 355 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.1-night-2-days-season-4",
-      "ts": 1798816840236,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796104889-3612-8QQd82_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
