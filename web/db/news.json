@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "080b54983f",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long 2",
+      "body": "Yuan Long 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-2-ona-sub-indo",
+      "ts": 1798887341613,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yYzFmYzEzNmZjZDM4M2U0ZThhODAzODUud2VicA&s=1kIAZVUwCzbDeu5Y0tRaXV4eUJoj-__K",
+      "tag": "Anime baru"
+    },
+    {
       "id": "f90f8ffe18",
       "type": "anime",
       "title": "Anime baru: Yuan Long 3",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/tonikaku-kawaii-joshikou-hen-sub-indo",
       "ts": 1798817739735,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NWU2YWJmMjcwMDU4YzE3ZGQ3ZTgyYTYuanBn&s=AgOJtmiiZppEwDXomFs3XkviF5ZcMVEH",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "440297cc7d",
-      "type": "anime",
-      "title": "Anime baru: Bartender: Kami no Glass",
-      "body": "Bartender: Kami no Glass sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bartender-kami-no-glass-sub-indo",
-      "ts": 1798817737949,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjkxMzJhYWE3NDhhYzhjOTdkOGQ3NGUuanBn&s=xyTDNuiAZ-9MtvLtKXmftxKSn_EHDGXo",
       "tag": "Anime baru"
     }
   ],
