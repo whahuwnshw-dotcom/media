@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "30901b1ab8",
+      "type": "anime",
+      "title": "Anime baru: Mao Zhi Ming 2",
+      "body": "Mao Zhi Ming 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/mao-zhi-ming-2-ona-sub-indo",
+      "ts": 1798867238505,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZTE5YWQyNmNlNzI4YzhkZGFiOWQwYTUud2VicA&s=2nqbzCfPYRJosQF7_4WgWXaE_mPsNupA",
+      "tag": "Anime baru"
+    },
+    {
       "id": "eae5c76a28",
       "type": "anime",
       "title": "Anime baru: Majin Tantei Nougami Neuro",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/mahoutsukai-no-yome-sub-indo",
       "ts": 1798804537351,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWVlMzZmYTg3YzNjZWNmZDE1ZmMwODYucG5n&s=CG_gZ_QG3Toi3ooyE3j2eep4hUHiZp3w",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "841d996947",
-      "type": "anime",
-      "title": "Anime baru: Nobunaga-sensei no Osanazuma",
-      "body": "Nobunaga-sensei no Osanazuma sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nobunaga-sensei-no-osanazuma-sub-indo",
-      "ts": 1798804239915,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMjIwZTllOGU2ZTMzMmFlYzE0NDk2NmYucG5n&s=aS0Y0xiQzphIS2CKMPmEm9p3yZL2HllV",
       "tag": "Anime baru"
     }
   ],
