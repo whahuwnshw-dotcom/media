@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "17b70575e0",
+      "type": "anime",
+      "title": "Anime baru: Xue Yu Xin",
+      "body": "Xue Yu Xin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/xue-yu-xin-ona-sub-indo",
+      "ts": 1798884943698,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZjk0ZTAwNTczYTVkYWVhYjJiN2JkZjAud2VicA&s=wD7SU-jZYIcjzQBtAuZTbOJ0k2pOd_rZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fe8a0bf70b",
       "type": "anime",
       "title": "Anime baru: Xuese Cangqiong",
@@ -5043,16 +5053,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798816838009,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e5fb2cbbbe",
-      "type": "anime",
-      "title": "Anime baru: Overtake!",
-      "body": "Overtake! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/overtake-sub-indo",
-      "ts": 1798816542449,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDQ5MzliZDA5NjQzYjBiM2U3NGEzNWUuanBn&s=xDsFGh2f6sXRlQfEuXAphyk38bV6rZga",
       "tag": "Anime baru"
     }
   ],
