@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a991330e94",
+      "type": "anime",
+      "title": "Anime baru: Soul Eater",
+      "body": "Soul Eater sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/soul-eater-sub-indo",
+      "ts": 1798878647229,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2UzYjc5MDU5NmQwNjEyZDI2MTRlMTUuanBn&s=BLQrYsGwd62vZW76nI_H1ORzDIx14unp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b90dd4a090",
       "type": "anime",
       "title": "Anime baru: Sousei Kishi Gaiarth",
@@ -5047,17 +5057,6 @@
       "ts": 1798814135980,
       "thumb": "/api/img/e.2XkTR4jJnMqXc2BeAAAAANXIXh3HMIbIvlGKoU8BQ1rfggbFwSAt8luIhkCltSRJ2lWUjHD0HASkimEKAqH6RsjrvICPMMRTLQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "7411fbf0d3",
-      "type": "drama",
-      "title": "Drama baru: Dexter: Resurrection Season 2 Episode 10 END",
-      "body": "Dexter: Resurrection Season 2 Episode 10 END Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dexter-resurrection-season-2",
-      "ts": 1798813853025,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/10/1793375835-9016-MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
