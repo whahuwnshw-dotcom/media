@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3889651f62",
+      "type": "anime",
+      "title": "Anime baru: Zoids Wild Zero",
+      "body": "Zoids Wild Zero sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zoids-wild-zero-sub-indo",
+      "ts": 1798888540928,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMWM3YjZmMjEzYWQ1NzNiYTEwODJlMmMuanBn&s=wvnN-5kxZI9X5APRdj5pp5P9sE1q8jGM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d911e9890f",
       "type": "anime",
       "title": "Anime baru: Zhan Shen: Fanchen Shenyu II",
@@ -5042,17 +5052,6 @@
       "thumb": "/api/img/e.aalG5WIWllyIHn8ZAAAAAOeqC2gpGKhTdFv5gIFImCUNNxWHO0v7PTXqnWySeOMLcll-2ld-Zf3SrfzSaxx48RGo2MHriNZHMgTYYJ0RUi8MxQpARysn3a10NUwJJ3GXVeb_Cq5WUPPB3MfpD0WpkXtFKxaj0Ic",
       "tag": "Tokusatsu baru",
       "ep": "Episode 51"
-    },
-    {
-      "id": "a87cae384d",
-      "type": "tokusatsu",
-      "title": "Tokusatsu baru: Kaitou Sentai Lupinranger VS Keisatsu Sentai Patranger  LuPat (ルパパト)",
-      "body": "Kaitou Sentai Lupinranger VS Keisatsu Sentai Patranger  LuPat (ルパパト) Episode 31 sudah tersedia, tonton sekarang!",
-      "href": "/tokusatsu/x/3819",
-      "ts": 1798818345654,
-      "thumb": "/api/img/e.aalG5WIWllyIHn8ZAAAAAOeqC2gpGKhTdFv5gIFImCUNNxWHO0v7PTXqnWySeOMLcll-2ld-Zf3SrfzSaxx48RGo2MHriNZHMgTYYJ0RUi8MxQpARysn3a10NUwJJ3GXVeb_Cq5WUPPB3MfpD0WpkXtFKxaj0Ic",
-      "tag": "Tokusatsu baru",
-      "ep": "Episode 31"
     }
   ],
   "seen": {
