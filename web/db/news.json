@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "fa7df77678",
+      "type": "drama",
+      "title": "Drama baru: Soldiers of Glory Episode 6",
+      "body": "Soldiers of Glory Episode 6 Episode 6 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.soldiers-of-glory",
+      "ts": 1798871138506,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798697890-5970-y6oB8R_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 6"
+    },
+    {
       "id": "1441927464",
       "type": "anime",
       "title": "Anime baru: Omoide Poroporo",
@@ -5054,16 +5065,6 @@
       "href": "/anime-indo/n/yi-nian-yongheng-4-ona-sub-indo",
       "ts": 1798808453876,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTM3NDk4ZDVkMTZmZDMzZmIyYmVhYjQud2VicA&s=AS-84fDrsYVwCK6_Vc0a9H7r3iWRnN6g",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4b2c18d1e4",
-      "type": "anime",
-      "title": "Anime baru: Xian Ni",
-      "body": "Xian Ni sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/xian-ni-ona-sub-indo",
-      "ts": 1798808452134,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
       "tag": "Anime baru"
     }
   ],
