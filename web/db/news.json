@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b2b64ca161",
+      "type": "anime",
+      "title": "Anime baru: Tensei Oujo to Tensai Reijou no Mahou Kakumei",
+      "body": "Tensei Oujo to Tensai Reijou no Mahou Kakumei sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tensei-oujo-to-tensai-reijou-no-mahou-kakumei-sub-indo",
+      "ts": 1798876538514,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNTUzMzcyOTAzZGQ3OTA1OTg2N2Q2NTEuanBn&s=A44TFSucg-Y1O7TuhDiRSRkOcws2vWJB",
+      "tag": "Anime baru"
+    },
+    {
       "id": "63b2065865",
       "type": "anime",
       "title": "Anime baru: Senki Zesshou Symphogear G: Senki Zesshou Shinai Symphogear",
@@ -5045,16 +5055,6 @@
       "href": "/anime/beyond-time-s-gaze-2-pd64d9",
       "ts": 1798812641934,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzM1Ni1uWUZUWDJ5ZU1CZDUuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "50ae88f223",
-      "type": "anime",
-      "title": "Anime baru: Gakuen BASARA",
-      "body": "Gakuen BASARA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gakuen-basara-sub-indo",
-      "ts": 1798812337287,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzQ2NmZmMjA4Y2M3ZTQwMzE0ZDIyM2EuanBn&s=LXNoQTmeu0ecPq1ZUfj-zlcjP7X0r_4B",
       "tag": "Anime baru"
     }
   ],
