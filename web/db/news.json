@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d7803d64a4",
+      "type": "anime",
+      "title": "Anime baru: The Charm of Soul Pets",
+      "body": "The Charm of Soul Pets sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/the-charm-of-soul-pets-ona-sub-indo",
+      "ts": 1798879843231,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hN2FjNGFkNWY2ZjkyOGM3ZDgwYmVlYjQud2VicA&s=a9PsaUe_s4JtVaLnORo31oK-dFpf_Yru",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7a9a0ecbf4",
       "type": "anime",
       "title": "Anime baru: THE GOD OF HIGH SCHOOL",
@@ -5047,17 +5057,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/09/1789741728-5022-73AL8B_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 107"
-    },
-    {
-      "id": "897d113c01",
-      "type": "drama",
-      "title": "Drama baru: Frisco King Season 1 Episode 4",
-      "body": "Frisco King Season 1 Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.frisco-king-season-1",
-      "ts": 1798814146824,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/Frisco-King-Season-1-2026.webp?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
