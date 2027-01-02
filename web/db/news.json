@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "10aa278219",
+      "type": "anime",
+      "title": "Anime baru: Sol Bianca: Taiyou no Fune",
+      "body": "Sol Bianca: Taiyou no Fune sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/sol-bianca-taiyou-no-fune-ova-sub-indo",
+      "ts": 1798878339001,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDFjNmVhMmE4ODgwNjJiNmNlZDE3Y2Qud2VicA&s=qsWAfGFrMySYQiaZ8CAHLg2XyQJm4-PE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0a9da6a9ed",
       "type": "tokusatsu",
       "title": "Tokusatsu baru: Ultraman Ginga S",
@@ -5048,16 +5058,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798813846150,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "1f79a64f8d",
-      "type": "anime",
-      "title": "Anime baru: Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Pl",
-      "body": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6730",
-      "ts": 1798813844491,
-      "thumb": "/api/img/e.pJdve5YWd0U3-EYmAAAAAN9jfu8OTJSmaxcK-oMqSsP70Br7LEA5YhPSPAWpI-dbeJf0gyBNktx_JRLElldYgBbcE1CpO7lTKQ",
       "tag": "Anime baru"
     }
   ],
