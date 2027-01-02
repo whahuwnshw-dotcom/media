@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3c8dd4c658",
+      "type": "anime",
+      "title": "Anime baru: Luck & Logic",
+      "body": "Luck & Logic sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/luck-logic-sub-indo",
+      "ts": 1798860943928,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTUzNmZhODdmMjQxN2I4YTE3ZDEyOTIuanBn&s=YtWqsHTUcxUG11cQIH1SMOEJt3p2WDg5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0308917310",
       "type": "donghua",
       "title": "Donghua baru: A Good Day to Ascend Episode 27 Subtitle Indonesia",
@@ -5058,16 +5068,6 @@
       "href": "/anime-indo/n/mondaiji-tachi-ga-isekai-kara-kuru-sou-desu-yo-sub-indo",
       "ts": 1798796439981,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNmVmMTMyMWM3MTBkNjIxMmIzOTViNTMuanBn&s=Cm-L8K2uepABZHZTdujOxO0KwzSX1TJD",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d62758ec0a",
-      "type": "anime",
-      "title": "Anime baru: Zhen Yang Wushen",
-      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
-      "ts": 1798796139240,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=YHEmzhc2k6YE94dTx5Cqmdo-fWfnoyPX",
       "tag": "Anime baru"
     }
   ],
