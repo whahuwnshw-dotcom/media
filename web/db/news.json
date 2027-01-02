@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63b2065865",
+      "type": "anime",
+      "title": "Anime baru: Senki Zesshou Symphogear G: Senki Zesshou Shinai Symphogear",
+      "body": "Senki Zesshou Symphogear G: Senki Zesshou Shinai Symphogear sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/senki-zesshou-symphogear-g-senki-zesshou-shinai-symphogear-special-sub-indo",
+      "ts": 1798875946547,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmEwZWZjZDY0ODE5ZmYyZWFjYTU4YWEud2VicA&s=r9LqhjT7yPj_Uq39yYIfAkxhUZcpF7ND",
+      "tag": "Anime baru"
+    },
+    {
       "id": "125bf56578",
       "type": "anime",
       "title": "Anime baru: Senki Zesshou Symphogear GX: Senki Zesshou Shinai Symphogear",
@@ -5046,17 +5056,6 @@
       "ts": 1798812337287,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzQ2NmZmMjA4Y2M3ZTQwMzE0ZDIyM2EuanBn&s=LXNoQTmeu0ecPq1ZUfj-zlcjP7X0r_4B",
       "tag": "Anime baru"
-    },
-    {
-      "id": "0ea4d3eb2a",
-      "type": "anime",
-      "title": "Baru tayang: Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "body": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi Episode 1 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/3816",
-      "ts": 1798812062489,
-      "thumb": "/api/img/e.h55yRQBkgKBtEtCVAAAAACA-ggl1pqjZL-y89wHJfT9bl0MMZs-K3-TCadXRQ-BpPRs6SF2BMSO0BKPDz_IzvL0ZD6JMWmCY57W5r5OMDlfE7L34hgZ4GAcBnPFguCZhiGqH_sUzODVThtx4G4QpXUOc27sPANo",
-      "tag": "Baru tayang",
-      "ep": "Episode 1"
     }
   ],
   "seen": {
