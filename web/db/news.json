@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f116055779",
+      "type": "anime",
+      "title": "Anime baru: ROBOMASTERS THE ANIMATED SERIES",
+      "body": "ROBOMASTERS THE ANIMATED SERIES sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/robomasters-the-animated-series-sub-indo",
+      "ts": 1798873840001,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xZjkwOWRiZjMyMDZlNGNlZWU5N2IyZDAud2VicA&s=zwAFHB6yX2Yt4Xa18wNNxXIA2pKQqT_c",
+      "tag": "Anime baru"
+    },
+    {
       "id": "218d4ec5e6",
       "type": "anime",
       "title": "Anime baru: Right Places: Sono Toki, Boku no Irubeki Basho",
@@ -5050,16 +5060,6 @@
       "body": "Hakyuu sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/hakyuu-sub-indo-1",
       "ts": 1798811141227,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a9f196664e",
-      "type": "anime",
-      "title": "Anime baru: Fujimoto Tatsuki 17-26",
-      "body": "Fujimoto Tatsuki 17-26 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fujimoto-tatsuki-17-26-ona-sub-indo",
-      "ts": 1798810798906,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDhlM2EwMDMxZWFlNzEyZWRjN2Y5Mjcud2VicA&s=2IIwK105_KGtyIOesk6hpDKlm8fYEybm",
       "tag": "Anime baru"
     }
   ],
