@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "67cac0d9fe",
+      "type": "anime",
+      "title": "Anime baru: Koharu Biyori",
+      "body": "Koharu Biyori sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/koharu-biyori-ova-sub-indo",
+      "ts": 1798863040297,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYjQ1ZjcwNDQ5ODQ3MmU2MDMyNzIyY2Eud2VicA&s=hW7BeUykV4ShSG563l37WCpt4U-MtfG5",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e6834000e1",
       "type": "anime",
       "title": "Anime baru: Kizumonogatari III: Reiketsu-hen",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
       "ts": 1798798539836,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "750785c1da",
-      "type": "anime",
-      "title": "Anime baru: Zhui Xu",
-      "body": "Zhui Xu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
-      "ts": 1798798537708,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=uaRTBEjeFmeSCpW7QaVITrsZHqv6IAy-",
       "tag": "Anime baru"
     }
   ],
