@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4b06f8fb51",
+      "type": "anime",
+      "title": "Anime baru: Shinigami no Ballad.",
+      "body": "Shinigami no Ballad. sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shinigami-no-ballad-sub-indo",
+      "ts": 1798877447135,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNDE2MzY3NTZjM2M4NjVmODA4YmZkZGUud2VicA&s=8XL5Xa63cLeMiLeDkwwlH2TVcwc9a1gM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "b93df5fd63",
       "type": "anime",
       "title": "Anime baru: Shining Hearts: Shiawase no Pan",
@@ -5045,16 +5055,6 @@
       "body": "Hakyuu sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/hakyuu-sub-indo-1",
       "ts": 1798813240741,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "283710d489",
-      "type": "anime",
-      "title": "Anime baru: Gakuen Babysitters",
-      "body": "Gakuen Babysitters sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/gakuen-babysitters-bd-sub-indo",
-      "ts": 1798812943340,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jYTM0MmE4Zjk0NGY0ZTE2YWExYzA0ZTAuanBn&s=ZwK4I20R_o96K-kU831EfhRIxhFtOD8e",
       "tag": "Anime baru"
     }
   ],
