@@ -88,5 +88,16 @@
       "dev": "f0db9c06311e5e2be7d068ab9b19a33c",
       "cty": "ID"
     }
+  ],
+  "1798871245499": [
+    {
+      "sid": "gW7gvXGCRhcV",
+      "name": "Chrome · Android",
+      "t": 1798871250706,
+      "ip": "103.130.18.177",
+      "ua": "Mozilla/5.0 (Linux; Android 11; vivo 2007) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.200 Mobile Safari/537.36 VivoBrowser/17.0.2.1",
+      "dev": "2fb81dbebdb8038b1767f92b76f78cf1",
+      "cty": "ID"
+    }
   ]
 }
