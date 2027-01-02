@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5bf2707055",
+      "type": "anime",
+      "title": "Anime baru: Shouwa Ahozoushi Akanuke Ichiban!",
+      "body": "Shouwa Ahozoushi Akanuke Ichiban! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/shouwa-ahozoushi-akanuke-ichiban-sub-indo",
+      "ts": 1798877740986,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NDQ5ZTMzMzQwMTc2MzYwNDRmZDI4ZTUud2VicA&s=J9KHJod_MiGlTLm8QzDOh8LIdilB04TM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "877cac6cf3",
       "type": "tokusatsu",
       "title": "Tokusatsu baru: Ultraman Ginga S",
@@ -5047,16 +5057,6 @@
       "href": "/anime-indo/n/gin-no-guardian-sub-indo-2",
       "ts": 1798813244077,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmMwMWVjNWRmZmFlMDBlYTFmOWY3ODcuanBn&s=ch9RrpUnPMN77ef67SaYlLz3sIawt-m4",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "063da3f57e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798813242367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
