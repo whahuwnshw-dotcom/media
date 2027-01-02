@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "09764a4488",
+      "type": "anime",
+      "title": "Anime baru: Gundam vs Hello Kitty",
+      "body": "Gundam vs Hello Kitty sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gundam-vs-hello-kitty-ona-sub-indo",
+      "ts": 1798851935757,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85OTBlNzc5YjgzZTBkMjIwMWU0NjkyMjMud2VicA&s=AvfFfe4pPFe0Np-YcfwEJUGAmurlSQUi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "8ac08b2f4e",
       "type": "anime",
       "title": "Anime baru: Grotesqqque",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/shukufuku-no-campanella-sub-indo",
       "ts": 1798786846460,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kYTkzNDZiYjgyOWEwMTQ0MDU1ZmQ4NTkuanBn&s=3pPzjmzECjs8bnb9gdAtyS3-Rnfn6W3-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "160818806b",
-      "type": "anime",
-      "title": "Anime baru: Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta… Movie",
-      "body": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta… Movie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/otome-game-no-hametsu-flag-shika-nai-akuyaku-reijou-ni-tensei-shiteshimatta-movie-sub-indo",
-      "ts": 1798786542660,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDY3Y2E0MjBjMWEyMmQ2ZDY3ZDNmNTMuanBn&s=ZQbOW15SPmD1ZspxTdPSgDmcm4DYG0Cz",
       "tag": "Anime baru"
     }
   ],
