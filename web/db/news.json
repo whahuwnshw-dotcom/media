@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9106f49192",
+      "type": "anime",
+      "title": "Anime baru: Papa no Iukoto wo Kikinasai! OVA",
+      "body": "Papa no Iukoto wo Kikinasai! OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/papa-no-iukoto-wo-kikinasai-ova-sub-indo",
+      "ts": 1798871739934,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84Y2VhNzY0Mzk3ZDI3N2I1OGJkOGU0MjAud2VicA&s=kAukvIfTUZWVF2Xfay3yfQQVHviukZgZ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ff187c3f28",
       "type": "drama",
       "title": "Drama baru: Soldiers of Glory Episode 7",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/bungou-stray-dogs-3rd-season-sub-indo",
       "ts": 1798808738399,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NjU4YzcyYmQzZTQwOGM4NjIyOGZjM2IuanBn&s=8_cQ7GQJH05D00Rs4Cb5gplCE2J5x0Y7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "013bf08f93",
-      "type": "anime",
-      "title": "Anime baru: Hundred",
-      "body": "Hundred sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hundrd-sub-indo",
-      "ts": 1798808735476,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTFjODY4MjMzNzM5ZWIyMjZiZjQ4ZjcucG5n&s=KNGcYXlWxHhSJlQb40z3ysUdF52ptAzy",
       "tag": "Anime baru"
     }
   ],
