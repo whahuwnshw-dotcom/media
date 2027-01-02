@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2d1efe9f0d",
+      "type": "anime",
+      "title": "Anime baru: Jewelpet Twinkle☆",
+      "body": "Jewelpet Twinkle☆ sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/jewelpet-twinkle-sub-indo",
+      "ts": 1798859140488,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNzVjZTI5NmY2MmYxMzcxODJlMDk4OTAud2VicA&s=dxDwFeKj0GnSWSINhlrzZKPYXXW6UIPN",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1c7a169c05",
       "type": "anime",
       "title": "Anime baru: Inuyasha: Kanketsu-hen",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/ling-yu-season-4-sub-indo",
       "ts": 1798792838250,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDlkOGRhYzJjOTE4YzA4NDUwM2RkNjUuanBn&s=TjyHDG55QXMyDIhta0QvWY5S_k6AZ6Xd",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "d64359195e",
-      "type": "anime",
-      "title": "Anime baru: Fire Emblem: Monshou no Nazo",
-      "body": "Fire Emblem: Monshou no Nazo sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fire-emblem-sub-indo",
-      "ts": 1798792537221,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNmI4YjEzN2M1NzI0YjJhN2MwZGE0YjIuanBn&s=wN4oSkOMs0hZrRPT_DyWJOfRTVN9iKX0",
       "tag": "Anime baru"
     }
   ],
