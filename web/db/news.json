@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c8d45f951e",
+      "type": "anime",
+      "title": "Anime baru: Hunter x Hunter Movie 1: Phantom Rouge",
+      "body": "Hunter x Hunter Movie 1: Phantom Rouge sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hunter-x-hunter-movie-1-phantom-rouge-sub-indo",
+      "ts": 1798854638182,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mNmIxYTM1MWZhMDQxYjJmMGQ3NDJjMzYuanBn&s=C1ZHU0LU4A-rf08N1_A5H3HTq5sB94J6",
+      "tag": "Anime baru"
+    },
+    {
       "id": "69c8d4a141",
       "type": "anime",
       "title": "Anime baru: Hoshi no Umi no Amuri",
@@ -5053,17 +5063,6 @@
       "ts": 1798789838704,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hY2UxMGE1MjgwNDcxYzIxMzRmZmM5ZjQuanBn&s=qqeEkJgtbsWp7dBait7uqm3JbaSq9jZr",
       "tag": "Anime baru"
-    },
-    {
-      "id": "f90ead74b6",
-      "type": "drama",
-      "title": "Drama baru: We Live in Nanjing Episode 4",
-      "body": "We Live in Nanjing Episode 4 Episode 4 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.we-live-in-nanjing",
-      "ts": 1798789544146,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798705396-3439-VBNoKO_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 4"
     }
   ],
   "seen": {
