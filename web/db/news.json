@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5c087f282e",
+      "type": "anime",
+      "title": "Anime baru: Time Bokan: Gyakushuu no San-Akunin",
+      "body": "Time Bokan: Gyakushuu no San-Akunin sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/time-bokan-gyakushuu-no-san-akunin-sub-indo",
+      "ts": 1798880452653,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMTZjZGFlNjlhZjViZDFlOGYxZmZhOWMud2VicA&s=nGC0dzTi8JwCs7OBk1uO2ufi7EztquTM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "40092523c8",
       "type": "anime",
       "title": "Anime baru: Time Bokan Series: Yatterman",
@@ -5046,17 +5056,6 @@
       "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 62"
-    },
-    {
-      "id": "fd11f3362f",
-      "type": "drama",
-      "title": "Drama baru: Yellowjackets Season 4 Episode 7",
-      "body": "Yellowjackets Season 4 Episode 7 Episode 7 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.yellowjackets-season-4",
-      "ts": 1798814451529,
-      "thumb": "https://i1.wp.com/oppadrama.io/wp-content/uploads/2026/11/1795203183-4482-MV5BMDAwMDNiNDAtZjM0Yi00OTEyLWFkMGUtMzIxOGU0NWYzYmM4XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 7"
     }
   ],
   "seen": {
