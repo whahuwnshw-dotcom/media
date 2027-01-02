@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f61e5bbfae",
+      "type": "anime",
+      "title": "Anime baru: Madan no Ou to Vanadis",
+      "body": "Madan no Ou to Vanadis sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/madan-no-ou-to-vanadis-sub-indo",
+      "ts": 1798873201459,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83YzFhODA1NzhiZGJkMTdiODE3M2YxMDYuanBn&s=FVzAJ5wLzeMl-cskHrmaJ60FbTm7BOP8",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cad75207f2",
       "type": "anime",
       "title": "Anime baru: Ququ Bucai, Zaixia Ye Guai 2",
@@ -5050,16 +5060,6 @@
       "href": "/anime-indo/n/fruits-basket-2nd-season-sub-indo",
       "ts": 1798810538715,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yMDA3MDAwNjkxNWRkYTc4YWZjNWQzMTQuanBn&s=09Ad478QBALxLBAD6XnfZ_KPHbt_OChB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fce9c7e371",
-      "type": "anime",
-      "title": "Anime baru: Kimi to Boku no Saigo no Senjo, Arui wa Sekai ga Hajimaru Seisen",
-      "body": "Kimi to Boku no Saigo no Senjo, Arui wa Sekai ga Hajimaru Seisen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kimisen-sub-indo",
-      "ts": 1798810535552,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDYzNWUzNDcxMTBiNjg3M2JmZTExMTkuanBn&s=CGq7OKcOt9-_4IW2LgzIiBDQFRewQx_k",
       "tag": "Anime baru"
     }
   ],
