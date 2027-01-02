@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0330cbbc9f",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam AGE",
+      "body": "Kidou Senshi Gundam AGE sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-age-sub-indo",
+      "ts": 1798862141948,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NjY3MjIwYzhhZmU2YjI4MzE4NTY0NjUud2VicA&s=tw9qpFiE9-TZaeR54sMObrp-FF3NLZEb",
+      "tag": "Anime baru"
+    },
+    {
       "id": "60fd48fdf6",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam MS IGLOO: 1-nen Sensou Hiwa",
@@ -5055,17 +5065,6 @@
       "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 10"
-    },
-    {
-      "id": "10f484a7df",
-      "type": "drama",
-      "title": "Drama baru: Dead or Love Episode 8 END",
-      "body": "Dead or Love Episode 8 END Episode 8 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.dead-or-love",
-      "ts": 1798797338882,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796370656-7241-Px8520_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 8"
     }
   ],
   "seen": {
