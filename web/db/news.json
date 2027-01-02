@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "50d7a14dad",
+      "type": "anime",
+      "title": "Anime baru: Kodomo no Omocha",
+      "body": "Kodomo no Omocha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kodomo-no-omocha-sub-indo",
+      "ts": 1798863041922,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NDZjZmRmZDliNWI4OTU4N2EwNDU5MDUud2VicA&s=j5MKdd4zFxcNMo-8dztMbXtynjbynmLk",
+      "tag": "Anime baru"
+    },
+    {
       "id": "67cac0d9fe",
       "type": "anime",
       "title": "Anime baru: Koharu Biyori",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/meitantei-conan-sub-indo",
       "ts": 1798799135313,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNjgwYTQxMDgxZTgwNjg3ZjJlYmExODMud2VicA&s=8NpEFK3SRyy049e0z0XUkLMs2sR4mswt",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "da1a2f869d",
-      "type": "anime",
-      "title": "Anime baru: NANA",
-      "body": "NANA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
-      "ts": 1798798539836,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
       "tag": "Anime baru"
     }
   ],
