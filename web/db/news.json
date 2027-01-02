@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "666878ee2a",
+      "type": "anime",
+      "title": "Anime baru: Urusei Yatsura OVA",
+      "body": "Urusei Yatsura OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/urusei-yatsura-ova-sub-indo",
+      "ts": 1798881641756,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mN2ZmMWJmNWQwYjA5ZmI5ZTZmYmNkZDQud2VicA&s=JlPKiYDL7Ix7SGK6g5XOTnFTH8I3thQt",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a51c28f268",
       "type": "anime",
       "title": "Anime baru: Urusei Yatsura",
@@ -5044,16 +5054,6 @@
       "href": "/anime/guan-k6kpbb",
       "ts": 1798815342274,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI3My1wcVExdERrRElMSmkuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a8b953b3da",
-      "type": "anime",
-      "title": "Anime baru: The Fledgling Demon Lord's Starter Shop",
-      "body": "The Fledgling Demon Lord's Starter Shop sudah tersedia, tonton sekarang!",
-      "href": "/anime/the-fledgling-demon-lord-s-starter-shop-2w2g4p",
-      "ts": 1798815340579,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzQ5Ny1iaTV1V1NXV3RHbUguanBn",
       "tag": "Anime baru"
     }
   ],
