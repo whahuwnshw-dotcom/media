@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5cc6777024",
+      "type": "drama",
+      "title": "Drama baru: We Live in Nanjing Episode 5",
+      "body": "We Live in Nanjing Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.we-live-in-nanjing",
+      "ts": 1798880135860,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798705396-3439-VBNoKO_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 5"
+    },
+    {
       "id": "2a204e812f",
       "type": "anime",
       "title": "Anime baru: The Bloody Mary",
@@ -5045,17 +5056,6 @@
       "ts": 1798814445127,
       "thumb": "/api/img/e.IXUb4fBvEXpksU0iAAAAAOcJtl1uScXbOZ3gFfhSlwTGN1GMVqfTfjbJhEM4_eyQSymjnQQvUbs1BTcoUvw3v3XZ_4gmb4PFmQ",
       "tag": "Anime baru"
-    },
-    {
-      "id": "371cf6e5fe",
-      "type": "drama",
-      "title": "Drama baru: Family Matters Season 2 Episode 5",
-      "body": "Family Matters Season 2 Episode 5 Episode 5 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.family-matters-season-2",
-      "ts": 1798814150193,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1797604296-2649-PenWk0_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 5"
     }
   ],
   "seen": {
