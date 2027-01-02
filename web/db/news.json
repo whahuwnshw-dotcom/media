@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f90f8ffe18",
+      "type": "anime",
+      "title": "Anime baru: Yuan Long 3",
+      "body": "Yuan Long 3 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yuan-long-3-ona-sub-indo",
+      "ts": 1798887339822,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTcwMzI2ZDJjYmE2Nzc3MGZkNzVlYTAud2VicA&s=vLirHwlWwMzJLIjOjxHw9F1n1Kge1GVM",
+      "tag": "Anime baru"
+    },
+    {
       "id": "a16ef3f935",
       "type": "anime",
       "title": "Anime baru: Yuan Long",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/bartender-kami-no-glass-sub-indo",
       "ts": 1798817737949,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YjkxMzJhYWE3NDhhYzhjOTdkOGQ3NGUuanBn&s=xyTDNuiAZ-9MtvLtKXmftxKSn_EHDGXo",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "2eab019307",
-      "type": "anime",
-      "title": "Anime baru: Ryza no Atelier: Tokoyami no Joou to Himitsu no Kakurega",
-      "body": "Ryza no Atelier: Tokoyami no Joou to Himitsu no Kakurega sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/ryza-no-atelier-tokoyami-no-joou-to-himitsu-no-kakurega-sub-indo",
-      "ts": 1798817450098,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MWZhNTNkM2MwMTJkM2E0YzBmOWJlNWIuanBn&s=ucWQvgMlT7yiaNS6K8kQ2hfC5gc7zphe",
       "tag": "Anime baru"
     }
   ],
