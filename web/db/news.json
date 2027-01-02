@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3d0ac3f367",
+      "type": "anime",
+      "title": "Anime baru: Hanasakeru Seishounen",
+      "body": "Hanasakeru Seishounen sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hanasakeru-seishounen-sub-indo",
+      "ts": 1798852538017,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MzY5ZmZjNGExNjdjYjcyZTAyNzkyOTYud2VicA&s=IUe9HU-TMS44fE5aRvNWuE53I3OSsSUS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "13c08f4e1e",
       "type": "anime",
       "title": "Anime baru: Haitai Nanafa 2nd Season",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/soul-eater-not-sub-indo",
       "ts": 1798787741016,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZjhjZGY5M2E4YjAwN2NjODlkYTE1MGQuanBn&s=DNMoMeJJ9R0v0CB-MXwy3OavZKvDmARP",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "771e1b4614",
-      "type": "anime",
-      "title": "Anime baru: Sousei no Aquarion",
-      "body": "Sousei no Aquarion sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/sousei-no-aquarion-sub-indo",
-      "ts": 1798787739151,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNThmMWY4MjJjYmUxODM1MzdlZDg5YTAuanBn&s=SvUISK8MLVHUcMmN1nUbe1FiQGFqREnO",
       "tag": "Anime baru"
     }
   ],
