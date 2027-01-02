@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4e9a5153d8",
+      "type": "anime",
+      "title": "Anime baru: Holo no Graffiti",
+      "body": "Holo no Graffiti sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/holo-no-graffiti-ona-sub-indo",
+      "ts": 1798853739939,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84MmU3MzNmMTBjOWE1NDdkYjc0OWE1YmEud2VicA&s=RJRA0qdolU20EBu1qudCZcrUJaiYHQan",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4297b19eb0",
       "type": "anime",
       "title": "Anime baru: Holy Knight",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/yami-shibai-5-sub-indo",
       "ts": 1798789238574,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NzgzMzcwNGZiOGRhY2MzZDI4MjY4MzQuanBn&s=_O6vmExtwteA1KOvt6MsyHjUklDCOfts",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "cab7e86be2",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798788936194,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
