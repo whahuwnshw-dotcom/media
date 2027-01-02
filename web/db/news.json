@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5c1b6b00c7",
+      "type": "anime",
+      "title": "Anime baru: Onee-chan ga Kita: Hajimete no… Kitaa!",
+      "body": "Onee-chan ga Kita: Hajimete no… Kitaa! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/onee-chan-ga-kita-hajimete-no-kitaa-ova-sub-indo",
+      "ts": 1798871415447,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYTg1N2Q1NDE2MzA2NDZiNzJiZWMwNzgud2VicA&s=Uz9BHHJSchI2Itt_uaXi0fgKShqop5jm",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4c2ac930bd",
       "type": "anime",
       "title": "Anime baru: Mob Psycho 100 Season 3",
@@ -5056,16 +5066,6 @@
       "thumb": "/api/img/e.Mj9v1jlk4mNhT-GWAAAAAHS8WR7D-xD_qxMXAmhpFJb4Di41Zp-ExS_2Qf-1itoBJidrbfXLKo7cLsuYEWEyND0woTXjhGkuomXgNet7fVID5lKTXVn9ITfrec1cq1yLIVhcI1l15PDvpln91iewTRmCfJopJ9jyVWNG4nEOVcPzAt2ByG-zaP9P16k4BugrBH5p",
       "tag": "Baru tayang",
       "ep": "Episode 12"
-    },
-    {
-      "id": "0a6c760bdc",
-      "type": "anime",
-      "title": "Anime baru: Hundred",
-      "body": "Hundred sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/hundrd-sub-indo",
-      "ts": 1798808455599,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zNTFjODY4MjMzNzM5ZWIyMjZiZjQ4ZjcucG5n&s=KNGcYXlWxHhSJlQb40z3ysUdF52ptAzy",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
