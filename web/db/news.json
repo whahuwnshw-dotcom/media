@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b613ecce29",
+      "type": "anime",
+      "title": "Anime baru: Hikari to Mizu no Daphne OVA",
+      "body": "Hikari to Mizu no Daphne OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hikari-to-mizu-no-daphne-ova-sub-indo",
+      "ts": 1798853441733,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjVkMThlNDdjNDJlYWMyNGU5Y2ZkNTYud2VicA&s=bcRCUmlhDO5WXtwuUYsS6N3j6bDLObUI",
+      "tag": "Anime baru"
+    },
+    {
       "id": "16a29f81f7",
       "type": "anime",
       "title": "Anime baru: HAUNTED Junction",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/overtake-sub-indo",
       "ts": 1798788339916,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MDQ5MzliZDA5NjQzYjBiM2U3NGEzNWUuanBn&s=xDsFGh2f6sXRlQfEuXAphyk38bV6rZga",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "afd89c1c5b",
-      "type": "anime",
-      "title": "Anime baru: Thermae Romae",
-      "body": "Thermae Romae sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/thermae-romae-sub-indo",
-      "ts": 1798788336608,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xYjljZjY2MWJlYTdhNGZkZDBlYjZmMzYuanBn&s=KKmRhqWddrX2ddqa76nAXGv21IC5x_qo",
       "tag": "Anime baru"
     }
   ],
