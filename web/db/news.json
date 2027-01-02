@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "5d4be74f2d",
+      "type": "anime",
+      "title": "Anime baru: Ninja Slayer from Animation",
+      "body": "Ninja Slayer from Animation sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ninja-slayer-from-animation-ona-sub-indo",
+      "ts": 1798869939529,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTJiMWU5ZjFhYTVjN2IxMTBhOTU5M2Uud2VicA&s=Corx5EsLm4q6Hf8d3Fk7ntkZVCr4QyUq",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0c77773e98",
       "type": "anime",
       "title": "Anime baru: NINKU: Knife no Bohyou",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/breakers-sub-indo",
       "ts": 1798807985016,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYWVhZmVmNmU3YjEwZWE0MTkzZGFhMmIucG5n&s=HewjRtM4Z_HhD12aitggv_lmv4JPsnWi",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "32449b4fcb",
-      "type": "anime",
-      "title": "Anime baru: Soul Eater",
-      "body": "Soul Eater sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/soul-eater-sub-indo",
-      "ts": 1798807842719,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2UzYjc5MDU5NmQwNjEyZDI2MTRlMTUuanBn&s=BLQrYsGwd62vZW76nI_H1ORzDIx14unp",
       "tag": "Anime baru"
     }
   ],
