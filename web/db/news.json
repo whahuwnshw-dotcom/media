@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2bd4a0fc80",
+      "type": "anime",
+      "title": "Anime baru: Tsuritama: Harikitte Contest",
+      "body": "Tsuritama: Harikitte Contest sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tsuritama-harikitte-contest-ova-sub-indo",
+      "ts": 1798881041779,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MTE5Zjk5NzJkYzEzMTNjNGIxMDRlZDgud2VicA&s=9tJpfPsxQUeqO7ul5h4EfwLNWC6NtxNp",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4893843866",
       "type": "anime",
       "title": "Anime baru: Tu Bian Yingxiong LEAF",
@@ -5044,16 +5054,6 @@
       "href": "/anime/yuruyuru-zukan-8yffxv",
       "ts": 1798815043702,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxMzI5OC15bUIxU3cweURaMFkuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "aac95d3ad9",
-      "type": "anime",
-      "title": "Anime baru: Onegai AiPri",
-      "body": "Onegai AiPri sudah tersedia, tonton sekarang!",
-      "href": "/anime/onegai-aipri-ppph3e",
-      "ts": 1798815039900,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjUyMy0ySWFKQ2s0UjdpNjMuanBn",
       "tag": "Anime baru"
     }
   ],
