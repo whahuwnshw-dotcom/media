@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "5e0ff02933",
+      "type": "drama",
+      "title": "Drama baru: Harry Potter Season 1 Episode 2",
+      "body": "Harry Potter Season 1 Episode 2 Episode 0 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.harry-potter-season-1",
+      "ts": 1798855542849,
+      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798202879-2468-MV5BMjAxY2M0NzAtZDZmZS00OTMxLWExODEtZTBlYmZkZjNiNzQzXkEyXkFqcGc@._V1_QL75_UY562_CR910380562_.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 0"
+    },
+    {
       "id": "36115b12f7",
       "type": "drama",
       "title": "Drama baru: Movie The Hunger Games: Sunrise on the Reaping (2026) WEBDL",
@@ -5053,16 +5064,6 @@
       "href": "/anime-indo/n/bokura-no-sub-indo",
       "ts": 1798791038610,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNGJkZjA1NjI3OTJlYWNiNzFmYmZmMGUuanBn&s=vxhnrQ76Dmggsewh7jMCYgsADvfUL9Sn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "c85c3ec28a",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798790739643,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
