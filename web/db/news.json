@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "6a456b8d89",
+      "type": "drama",
+      "title": "Drama baru: Soldiers of Glory Episode 10",
+      "body": "Soldiers of Glory Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
+      "href": "/drama/detail/s3.soldiers-of-glory",
+      "ts": 1798871744924,
+      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2026/12/1798697890-5970-y6oB8R_4f.jpg?resize=246,350",
+      "tag": "Drama · Server 1",
+      "ep": "Episode 10"
+    },
+    {
       "id": "21cbab4910",
       "type": "anime",
       "title": "Anime baru: Pants no Ana",
@@ -5054,16 +5065,6 @@
       "href": "/anime-indo/n/fumetsu-no-anata-e-sub-indo",
       "ts": 1798809044815,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xOTcyNWMwMjc5MjNhYTlmZTgyMDNiNmQuanBn&s=jYJ7fadoUea9RBCmbUhHNR68LbDRVkj7",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "b7eb9a3367",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798809043130,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
