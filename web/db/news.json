@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2f5aede086",
+      "type": "anime",
+      "title": "Anime baru: Kono Naka ni Hitori Imouto ga Iru!",
+      "body": "Kono Naka ni Hitori Imouto ga Iru! sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kono-naka-ni-hitori-imouto-ga-iru-sub-indo",
+      "ts": 1798863342645,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDFiMTY3MGZhYzE1ZGFhM2EyOWI2NDIuanBn&s=yuagY2Z9AyGb3SIv8WHXNhu8YmcAPh3r",
+      "tag": "Anime baru"
+    },
+    {
       "id": "cc4edf78e9",
       "type": "anime",
       "title": "Anime baru: Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/zhui-xu-ona-sub-indo",
       "ts": 1798799444205,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kZjY5MDU5NzFkZDBhM2QzZWM2ZDM1YzIud2VicA&s=uaRTBEjeFmeSCpW7QaVITrsZHqv6IAy-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "65ecf04de5",
-      "type": "anime",
-      "title": "Anime baru: NANA",
-      "body": "NANA sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nana-sub-indo-episode-1-47-end",
-      "ts": 1798799442506,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
       "tag": "Anime baru"
     }
   ],
