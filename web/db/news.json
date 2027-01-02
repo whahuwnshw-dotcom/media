@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "1b99e3cff6",
+      "type": "anime",
+      "title": "Anime baru: A Good Day to Ascend",
+      "body": "A Good Day to Ascend sudah tersedia, tonton sekarang!",
+      "href": "/anime/a-good-day-to-ascend-2449xn",
+      "ts": 1798853736341,
+      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIxNDI2MC1tMmZnNU93ZHV3U3QuanBn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ba46ee613b",
       "type": "anime",
       "title": "Anime baru: Hikari: Kariya wo Tsunagu Monogatari",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/tamayura-sotsugyou-shashin-part-1-4-sub-indo",
       "ts": 1798788647093,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NjMyZDhmNDNmZjNmODk4ZDBhOGFmNmQuanBn&s=_m2RRy5Namn7nUnUZbf8z8AwTW1dns9N",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "32fb6dd204",
-      "type": "anime",
-      "title": "Anime baru: Tomie",
-      "body": "Tomie sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tomie-sub-indo",
-      "ts": 1798788645381,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmExNTlkZTQ1OWJhYThmMzgxN2RhMjQuanBn&s=UuYIeHvo_rpeb14W2mTNDfWqbLZeN_Ky",
       "tag": "Anime baru"
     }
   ],
