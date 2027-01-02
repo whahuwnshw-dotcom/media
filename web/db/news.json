@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "76f5e2cc55",
+      "type": "anime",
+      "title": "Anime baru: Peter Grill to Kenja no Jikan",
+      "body": "Peter Grill to Kenja no Jikan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/peter-grill-to-kenja-no-jikan-sub-indo",
+      "ts": 1798872046452,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zYjVjYjg4MGU4NWJmYzRkYWMyYzE5NzkuanBn&s=rsJ9Nj1kepjarc4ipJsCJTV6SJgyB0A-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ac72b396af",
       "type": "anime",
       "title": "Anime baru: Phantom: THE ANIMATION",
@@ -5053,17 +5063,6 @@
       "href": "/drama/detail/s3.movie-fjord-2026-webdl",
       "ts": 1798809641396,
       "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809464-8300-MV5BOGQwZTQ0YzgtZjk5Mi00NTg1LTg0MmMtZmNjNGUwYjhjNWJhXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
-    },
-    {
-      "id": "97a099624f",
-      "type": "drama",
-      "title": "Drama baru: Late Fame (2026)",
-      "body": "Late Fame (2026) Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.late-fame-2026",
-      "ts": 1798809638277,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809571-5242-MV5BM2VlZDk4Y2MtYzVlNC00NTY5LWI4YWEtOTBiMDZmYTQwZDRjXkEyXkFqcGc@._V1_QL75_UY562_CR00380562_.jpg?resize=246,350",
       "tag": "Drama · Server 1",
       "ep": "Episode 0"
     }
