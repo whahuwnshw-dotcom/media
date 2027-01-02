@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "478d14b540",
+      "type": "anime",
+      "title": "Anime baru: Kamen no Maid Guy",
+      "body": "Kamen no Maid Guy sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kamen-no-maid-guy-sub-indo",
+      "ts": 1798860647460,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lZTBhOTI0NmNiYTM2OTVhNWQzYTBlNWIud2VicA&s=xqA2y-eljo9A63OjAOQPXUlFiox5dBwv",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c553aa0da2",
       "type": "anime",
       "title": "Anime baru: Kami Kuzu☆Idol",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/mobile-suit-gundam-nt-sub-indo",
       "ts": 1798795841825,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85YmRjMzUwMzY1OTcxZTZiMTExYzE0YmUuanBn&s=_C3AnxwkBxkZq9uHjtOsJuTe5Z-5MLen",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "898c5a5a4d",
-      "type": "anime",
-      "title": "Anime baru: Zhen Yang Wushen",
-      "body": "Zhen Yang Wushen sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/zhen-yang-wushen-ona-sub-indo",
-      "ts": 1798795237828,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZmVlODEzNGM5ZDAyOWMyNDE5OTBjOTQud2VicA&s=YHEmzhc2k6YE94dTx5Cqmdo-fWfnoyPX",
       "tag": "Anime baru"
     }
   ],
