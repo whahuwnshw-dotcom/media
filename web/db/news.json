@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bde1fd2235",
+      "type": "anime",
+      "title": "Anime baru: Pururun! Shizuku-chan",
+      "body": "Pururun! Shizuku-chan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pururun-shizuku-chan-sub-indo",
+      "ts": 1798872638972,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NmY0MWE0ODdjODBjNTk1NmNiZWFjM2Uud2VicA&s=LABEUttRmoEGUQh2rOXaITavpJP0qRZ-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "e7cd7d645b",
       "type": "anime",
       "title": "Anime baru: Puso Ni Comi",
@@ -5051,17 +5061,6 @@
       "ts": 1798810245997,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTM3NDk4ZDVkMTZmZDMzZmIyYmVhYjQud2VicA&s=AS-84fDrsYVwCK6_Vc0a9H7r3iWRnN6g",
       "tag": "Anime baru"
-    },
-    {
-      "id": "1ed17da936",
-      "type": "drama",
-      "title": "Drama baru: Movie Late Fame (2026) WEBDL",
-      "body": "Movie Late Fame (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-late-fame-2026-webdl",
-      "ts": 1798809941946,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809571-5242-MV5BM2VlZDk4Y2MtYzVlNC00NTY5LWI4YWEtOTBiMDZmYTQwZDRjXkEyXkFqcGc@._V1_QL75_UY562_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
