@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e51a68472e",
+      "type": "anime",
+      "title": "Anime baru: Megane na Kanojo",
+      "body": "Megane na Kanojo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/megane-na-kanojo-ova-sub-indo",
+      "ts": 1798867844995,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lNDkxMjcxZGY4MmYzY2E1NjFiMGI1Y2Eud2VicA&s=X_oZTje3LE3K3SG8ODpo48wxAdDvLvHw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0d6ac3d369",
       "type": "anime",
       "title": "Anime baru: Mashin Souzouden Wataru",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798805139594,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "fecd29de36",
-      "type": "anime",
-      "title": "Anime baru: Nisekoi",
-      "body": "Nisekoi sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/nisekoi-sub-indo",
-      "ts": 1798805137690,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85NTljODFjYzg5NDRlMWJjNDljZGNjNWEuanBn&s=PlFwCwHTMq9TAcnWJ1HtmWRGXcv_8osi",
       "tag": "Anime baru"
     }
   ],
