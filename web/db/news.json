@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "018bda21b1",
+      "type": "anime",
+      "title": "Anime baru: Tondemo Senshi Muteking",
+      "body": "Tondemo Senshi Muteking sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tondemo-senshi-muteking-sub-indo",
+      "ts": 1798880743978,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy84NGE3ZjgwMDllNjFhOWIwZjY2OWIyMWUud2VicA&s=4ICNdw8zjHTc1K_hasuQ_HbSySvPi8ZH",
+      "tag": "Anime baru"
+    },
+    {
       "id": "1b8506661a",
       "type": "anime",
       "title": "Anime baru: Tongari Boushi no Memole",
@@ -5044,16 +5054,6 @@
       "href": "/anime/shou-3-ashibe-qq-goma-chan-es7k65",
       "ts": 1798815038230,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwMjM4Ni13akZmOHViTTFYWlIucG5n",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "122cf0fe28",
-      "type": "anime",
-      "title": "Anime baru: Arei no Kagami: Way to the Virgin Space",
-      "body": "Arei no Kagami: Way to the Virgin Space sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/arei-no-kagami-way-to-the-virgin-space-sub-indo",
-      "ts": 1798814745013,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lMDU4OTAyZWYzZGY3YTk0Y2U1OGQwNDAuanBn&s=nWNVoStzLwvymUZZJtp-Ax_sokxpFdu1",
       "tag": "Anime baru"
     }
   ],
