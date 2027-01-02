@@ -3,6 +3,39 @@
   "devices": [],
   "log": [
     {
+      "t": 1798875936225,
+      "ip": "44.197.170.195",
+      "dev": "",
+      "site": "komik2-ten.vercel.app",
+      "path": "/api/auth",
+      "ua": "subs-check",
+      "blocked": false,
+      "why": "",
+      "det": {
+        "m": "POST",
+        "own": true,
+        "key": true,
+        "wlD": false,
+        "wlI": false,
+        "nav": false,
+        "ban": false,
+        "mode": "private",
+        "enc": "bebas (kunci API)",
+        "sfs": "same-origin",
+        "org": "https://komik2-ten.vercel.app",
+        "ref": "https://komik2-ten.vercel.app/",
+        "ver": "3",
+        "ses": "mye5cweg.0c9…(58)",
+        "sesExp": 1798877735944,
+        "akey": "B9ndSR…(44)",
+        "auth": "eyJpZC…(118)",
+        "ua": "subs-check",
+        "cty": "US",
+        "city": "Ashburn",
+        "xff": "44.197.170.195"
+      }
+    },
+    {
       "t": 1798875936196,
       "ip": "52.87.191.112",
       "dev": "",
@@ -10099,31 +10132,6 @@
         "cty": "US",
         "city": "Ashburn",
         "xff": "44.201.120.64"
-      }
-    },
-    {
-      "t": 1798855843101,
-      "ip": "3.84.189.152",
-      "dev": "",
-      "site": "(tanpa asal)",
-      "path": "/api/preferences",
-      "ua": "vercel-cron/1.0",
-      "blocked": true,
-      "why": "eksternal",
-      "det": {
-        "m": "GET",
-        "own": false,
-        "key": false,
-        "wlD": false,
-        "wlI": false,
-        "nav": false,
-        "ban": false,
-        "mode": "private",
-        "enc": "ENC_SESSION_REQUIRED",
-        "ua": "vercel-cron/1.0",
-        "cty": "US",
-        "city": "Ashburn",
-        "xff": "3.84.189.152"
       }
     }
   ],
