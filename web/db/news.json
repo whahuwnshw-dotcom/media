@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "ba46ee613b",
+      "type": "anime",
+      "title": "Anime baru: Hikari: Kariya wo Tsunagu Monogatari",
+      "body": "Hikari: Kariya wo Tsunagu Monogatari sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hikari-kariya-wo-tsunagu-monogatari-special-sub-indo",
+      "ts": 1798853445471,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNWRhNzM4ODU3MDgzNWRmN2U1YjE1M2Eud2VicA&s=bGq_q24lobUpSyRxy9tcq58O-oEtZPAJ",
+      "tag": "Anime baru"
+    },
+    {
       "id": "4746b4d91f",
       "type": "anime",
       "title": "Anime baru: Hikari no Densetsu",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/tomie-sub-indo",
       "ts": 1798788645381,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MmExNTlkZTQ1OWJhYThmMzgxN2RhMjQuanBn&s=UuYIeHvo_rpeb14W2mTNDfWqbLZeN_Ky",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "30fb46890b",
-      "type": "anime",
-      "title": "Anime baru: Tari Tari",
-      "body": "Tari Tari sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tari-tari-sub-indo",
-      "ts": 1798788341619,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNTAwOTcyMzNmZGQwMzgxYzhiMjhkY2EuanBn&s=QwWEkKaHahgk0fwzEEKgSXZnKiSk2626",
       "tag": "Anime baru"
     }
   ],
