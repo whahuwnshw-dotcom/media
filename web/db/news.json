@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9b5d173162",
+      "type": "anime",
+      "title": "Anime baru: Kenpuu Denki Berserk",
+      "body": "Kenpuu Denki Berserk sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kenpuu-denki-berserk-sub-indo",
+      "ts": 1798861842950,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNGFjOWE5M2IxMDc5N2IwMGVhODQxYjEuanBn&s=iCkP_lRx33e3X9ai15bJZpU7iKAh4yYn",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5bbf372f53",
       "type": "anime",
       "title": "Anime baru: Kenran Butou Sai: The Mars Daybreak",
@@ -5056,16 +5066,6 @@
       "href": "/anime-indo/n/pokemon-sun-moon-sub-indo",
       "ts": 1798797039976,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82MDI5ZjdjOTIzMThkM2VjM2I1ZGRhZGUuanBn&s=uQAqENi8-tiE0v3w93uizbGQrXV6qs5m",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0316bce4b2",
-      "type": "anime",
-      "title": "Anime baru: Tomo-chan wa Onnanoko!",
-      "body": "Tomo-chan wa Onnanoko! sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/tomo-chan-wa-onnanoko-sub-indo",
-      "ts": 1798797038194,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80ODllMDI3YWViYzBjM2E3ZjQyZTgyNGEuanBn&s=2z7V9lgUN6eUKAYABjjvCcS6Oh4pDqYi",
       "tag": "Anime baru"
     }
   ],
