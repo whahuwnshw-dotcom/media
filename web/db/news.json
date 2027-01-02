@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "29dc05622d",
+      "type": "anime",
+      "title": "Anime baru: Megami Paradise",
+      "body": "Megami Paradise sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/megami-paradise-ova-sub-indo",
+      "ts": 1798867848496,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hMTk5NmQ3NDQyYzkyMDgzMDdjOGNmMDAud2VicA&s=U4CWweCQJeIfi8kCKKdxAjWS5eFwshdi",
+      "tag": "Anime baru"
+    },
+    {
       "id": "ebe0aca70b",
       "type": "anime",
       "title": "Anime baru: Heika Watashi wo Wasurete Kudasai",
@@ -5056,16 +5066,6 @@
       "href": "/anime/devils-crest-nycpn4",
       "ts": 1798805437798,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9tZWRpdW0vYjIwMzI3NS1ZeU5IeWdreklqTUMuanBn",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7641d8ffa2",
-      "type": "anime",
-      "title": "Anime baru: ReLIFE: Kanketsu-hen BD",
-      "body": "ReLIFE: Kanketsu-hen BD sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/relife-kanketsu-hen-bd-sub-indo",
-      "ts": 1798805141386,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMzUzYTA5OTE3OGEwMTU2YmUyY2FkYWQuanBn&s=IvKX5BHlcauC1MuM1Xew4rmyi15wAb8W",
       "tag": "Anime baru"
     }
   ],
