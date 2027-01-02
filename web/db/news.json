@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "152403aaea",
+      "type": "anime",
+      "title": "Anime baru: Pokémon Concierge Part 2",
+      "body": "Pokémon Concierge Part 2 sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/pokemon-concierge-part-2-ona-sub-indo",
+      "ts": 1798872345095,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjI2NTE1ZGI1YTU4MDQ0NjJkOWMwNzkud2VicA&s=kays61y9-uoUxyXyWZo3l3r95avM24-v",
+      "tag": "Anime baru"
+    },
+    {
       "id": "76f5e2cc55",
       "type": "anime",
       "title": "Anime baru: Peter Grill to Kenja no Jikan",
@@ -5054,17 +5064,6 @@
       "ts": 1798809935994,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kNzI0NmZhMWMyOWQxZjM4ZmRlZDg3NmEud2VicA&s=ZLfTxo0qngE2ksDU3ZKshFhfYpuxcPSc",
       "tag": "Anime baru"
-    },
-    {
-      "id": "e368133bc9",
-      "type": "drama",
-      "title": "Drama baru: Movie Fjord (2026) WEBDL",
-      "body": "Movie Fjord (2026) WEBDL Episode 0 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.movie-fjord-2026-webdl",
-      "ts": 1798809641396,
-      "thumb": "https://i0.wp.com/oppadrama.io/wp-content/uploads/2027/01/1798809464-8300-MV5BOGQwZTQ0YzgtZjk5Mi00NTg1LTg0MmMtZmNjNGUwYjhjNWJhXkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 0"
     }
   ],
   "seen": {
