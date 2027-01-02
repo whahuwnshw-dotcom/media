@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "29bb60f5e9",
+      "type": "anime",
+      "title": "Anime baru: San Ti Duanpian Ji: Pingxing Zhi Jing",
+      "body": "San Ti Duanpian Ji: Pingxing Zhi Jing sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/san-ti-duanpian-ji-pingxing-zhi-jing-ona-sub-indo",
+      "ts": 1798874742897,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZDk3YjQ3ZTMwNGEyMjg4Mzc0NzRkNzkud2VicA&s=o4Cwc1_7IY42sr4k2dmBpviNVBLhVHq-",
+      "tag": "Anime baru"
+    },
+    {
       "id": "c550eebc67",
       "type": "anime",
       "title": "Anime baru: San Ti",
@@ -5051,17 +5061,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2021/05/Tanaka-ke-Tensei-Suru-Vol-5-211x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 70"
-    },
-    {
-      "id": "a030d2367d",
-      "type": "komik",
-      "title": "Komik baru: The Swindler Couple of Ardel",
-      "body": "The Swindler Couple of Ardel Chapter 29 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/the-swindler-couple-of-ardel?src=komikstation",
-      "ts": 1798812049778,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/The-Swindler-Couple-of-Ardel-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 29"
     }
   ],
   "seen": {
