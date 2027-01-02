@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "8057ab338c",
+      "type": "anime",
+      "title": "Anime baru: FAIRY TAIL OVA",
+      "body": "FAIRY TAIL OVA sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/fairy-tail-ova-sub-indo",
+      "ts": 1798848943252,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80NmRmOTlkMDNhNDA2ZjYwY2ViZjE3ZTUud2VicA&s=2eVE1I7LoAe-OilDhHLxMjFtoVR2KkIc",
+      "tag": "Anime baru"
+    },
+    {
       "id": "fb63269336",
       "type": "anime",
       "title": "Anime baru: Fangkai Nage Nüwu",
@@ -5055,16 +5065,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/8077ec44e6054d9abeb4dc16ad1d2d90~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=6e52a334&x-expires=1798869600&x-signature=%2BheuwV78b1KTYu6AawYXQcdWY20%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
       "tag": "Drama · Server 2",
       "ep": "Episode 47"
-    },
-    {
-      "id": "e31ed66bd9",
-      "type": "anime",
-      "title": "Anime baru: Kuroko no Basket: Last Game",
-      "body": "Kuroko no Basket: Last Game sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/kuroko-no-basket-movie-4-last-game-sub-indo",
-      "ts": 1798783536295,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wNjVkNTU1MjFkYmI2MDdhNjFmZTk4ZGQuanBn&s=MnUrawpmYIMGaIuoD6g6Cfd6eqsjl9mQ",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
