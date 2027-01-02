@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "7979214463",
+      "type": "anime",
+      "title": "Anime baru: Tales of Zestiria the Cross",
+      "body": "Tales of Zestiria the Cross sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tales-of-zestiria-the-cross-sub-indo",
+      "ts": 1798879242973,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NTMyMDRkMTJhZThmMTQ1OWEwMDVlNzAud2VicA&s=NS6s4jx_1wMUhnrf4ALsQNi2S-UwRBra",
+      "tag": "Anime baru"
+    },
+    {
       "id": "11161437e6",
       "type": "anime",
       "title": "Anime baru: Stratos 4 Advance: Kanketsu-hen",
@@ -5046,16 +5056,6 @@
       "body": "Hakyuu sudah tersedia, tonton sekarang!",
       "href": "/anime-indo/n/hakyuu-sub-indo-1",
       "ts": 1798814141402,
-      "tag": "Anime baru"
-    },
-    {
-      "id": "e25b7ff847",
-      "type": "anime",
-      "title": "Anime baru: Toratsugumi: Tsugumi Project",
-      "body": "Toratsugumi: Tsugumi Project sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/detail/6731",
-      "ts": 1798814139705,
-      "thumb": "/api/img/e.sMH-c4zJhNN4-1_1AAAAAFIwh_8agiS9Pdjr6pQI5_eYe3D406_KSEggrJDO3V3KfBsTa4LpYeAVPXzVPW_3OwfoQWJ3hoGbFQ",
       "tag": "Anime baru"
     }
   ],
