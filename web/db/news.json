@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "0fdc0ef8fa",
+      "type": "anime",
+      "title": "Anime baru: Virtua Fighter",
+      "body": "Virtua Fighter sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/virtua-fighter-sub-indo",
+      "ts": 1798881936518,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wYjBhNDJjZTZiYmY5NzM4MDZkMWU4ZGMud2VicA&s=UIBmn02MnY82Q2eeqAF3_FkSvULWt1dw",
+      "tag": "Anime baru"
+    },
+    {
       "id": "666878ee2a",
       "type": "anime",
       "title": "Anime baru: Urusei Yatsura OVA",
@@ -5044,16 +5054,6 @@
       "href": "/anime-indo/detail/6737",
       "ts": 1798815344020,
       "thumb": "/api/img/e.IR-2e_klmyA_MaI-AAAAAGidMpt9DkeemKbfPYM28i_W3x7YPCvQmxOhkyto2V4MZMVIpYx2WNhpqW1hGd7nKROTfgtTUHmc1A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a322040d70",
-      "type": "anime",
-      "title": "Anime baru: GuAn",
-      "body": "GuAn sudah tersedia, tonton sekarang!",
-      "href": "/anime/guan-k6kpbb",
-      "ts": 1798815342274,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNjI3My1wcVExdERrRElMSmkuanBn",
       "tag": "Anime baru"
     }
   ],
