@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9a2e5d5d42",
+      "type": "anime",
+      "title": "Anime baru: Go! Go! Ackman",
+      "body": "Go! Go! Ackman sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/go-go-ackman-ova-sub-indo",
+      "ts": 1798851038321,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iNjAzMjMyODU0N2QyM2VmYmI3Y2FlODAud2VicA&s=T9VtU8_pOjSYnE4n_kp4HbOAepoyjfwY",
+      "tag": "Anime baru"
+    },
+    {
       "id": "36a132d70f",
       "type": "anime",
       "title": "Anime baru: Gintama: Dai Hanseikai",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/shadows-house-season-2-sub-indo",
       "ts": 1798785639583,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8yN2ZmYmFjMzc5NjdhNTFiODczNWZlOTYuanBn&s=Rbr99ewhbf1tLaYCWVQBy61BZdTG55M-",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "a35a947d7d",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798785345562,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
       "tag": "Anime baru"
     }
   ],
