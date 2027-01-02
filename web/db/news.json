@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "63edf3cdeb",
+      "type": "anime",
+      "title": "Anime baru: Monster Strike: Deadverse Reloaded",
+      "body": "Monster Strike: Deadverse Reloaded sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/monster-strike-deadverse-reloaded-sub-indo",
+      "ts": 1798868748997,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mZTliZWIyNmUzOWQzOTEyY2RkMjU0MjMud2VicA&s=wz6bAqo6kJ_XF2Kc4Lu-4XV9IPrh4d8u",
+      "tag": "Anime baru"
+    },
+    {
       "id": "7ed78331e0",
       "type": "anime",
       "title": "Anime baru: Monster Strike: Kieyuku Uchuu-hen",
@@ -5056,17 +5066,6 @@
       "ts": 1798806935663,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9iZTM3NDk4ZDVkMTZmZDMzZmIyYmVhYjQud2VicA&s=AS-84fDrsYVwCK6_Vc0a9H7r3iWRnN6g",
       "tag": "Anime baru"
-    },
-    {
-      "id": "b045a0dd5b",
-      "type": "anime",
-      "title": "Baru tayang: Hyouken no Majutsushi ga Sekai wo Suberu II",
-      "body": "Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/x/2773",
-      "ts": 1798806649504,
-      "thumb": "/api/img/e.qcIPrfnTeB_j8yN7AAAAAK9MQqe8qmvjZj5nfyJK-hh6ge-00w4Uh_fiAy-4IufpffKOBGs7Ux3j3IzNshfLHDQVlIQqhqvL4bzuPG-g5PMIzroTTbpZZ0ydSxl0SbB3fvdUD1wfVk3KOG9M-womTgC-j9eF7To",
-      "tag": "Baru tayang",
-      "ep": "Episode 12"
     }
   ],
   "seen": {
