@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1dd1e3264",
+      "type": "anime",
+      "title": "Baru tayang: Princession Orchestra",
+      "body": "Princession Orchestra sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/detail/5884",
+      "ts": 1798880449040,
+      "thumb": "/api/img/e.N20xjHDDJo6DKuS5AAAAAHTnpnucqjd25y--1j3GkI0cGiP_RN8hSMDP5dLNy-tjqDaS27jt6GtIbcHGJyFKIRJ8NxvEL6RxNIVf0m4Bg5xA4diHKGMrswWiwja47ROFXQRFLuZjkAe8-JxpvXV7aQ",
+      "tag": "Baru tayang"
+    },
+    {
       "id": "c4c22bb6e1",
       "type": "drama",
       "title": "Drama baru: Iron Girls Season 3 Episode 6",
@@ -5046,16 +5056,6 @@
       "href": "/anime-indo/n/yuzuki-san-chi-no-yonkyoudai-sub-indo",
       "ts": 1798814449669,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83M2RjMTQyODVkZWEyN2Y0OGQyYWJlZGIuanBn&s=Mzum-gHG1dnETVBRgsbe9yz1rHFdrC89",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5052f1fb30",
-      "type": "anime",
-      "title": "Anime baru: Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω",
-      "body": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/isekai-maou-to-shoukan-shoujo-no-dorei-majutsu-season-2-sub-indo",
-      "ts": 1798814447725,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTc3Yzk2OGUyMmVlMjVmY2UzNDFiNzcuanBn&s=Pr6SIQuZjNMVJzAJgWLZEc2HgUYEGLXf",
       "tag": "Anime baru"
     }
   ],
