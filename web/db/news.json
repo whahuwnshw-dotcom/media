@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "c1df736dba",
+      "type": "anime",
+      "title": "Anime baru: Yousei Ou",
+      "body": "Yousei Ou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/yousei-ou-ova-sub-indo",
+      "ts": 1798887040182,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81YzEyNTg1ZTY0Yzk1YjdhZGZmZTU2OGMud2VicA&s=hTMWanKCXL7z782jtJ9Ur2dx36BVpMwr",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d5b63f25b1",
       "type": "anime",
       "title": "Anime baru: Seitokai no Ichizon",
@@ -5041,16 +5051,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798817446570,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "4958204ec4",
-      "type": "anime",
-      "title": "Anime baru: Soul Land 2: The Peerless Tang Clan",
-      "body": "Soul Land 2: The Peerless Tang Clan sudah tersedia, tonton sekarang!",
-      "href": "/anime/soul-land-2-the-peerless-tang-clan-rked7d",
-      "ts": 1798817444799,
-      "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDEzNzY4My1JTXV2SUVDZFpOQmgucG5n",
       "tag": "Anime baru"
     }
   ],
