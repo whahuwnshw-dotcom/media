@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "09e64150ea",
+      "type": "anime",
+      "title": "Anime baru: Katte ni Kaizou",
+      "body": "Katte ni Kaizou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/katte-ni-kaizou-ova-sub-indo",
+      "ts": 1798861544573,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NTQ3N2UyYzZjODQxZTEyYWE2NDFmMTMud2VicA&s=JOTZhFP5dDqh5A8iIZZre920XXN-T3bS",
+      "tag": "Anime baru"
+    },
+    {
       "id": "70c18123b5",
       "type": "anime",
       "title": "Anime baru: Kaze no Matasaburou",
@@ -5057,17 +5067,6 @@
       "ts": 1798796737737,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83OGNmMzY3NTk2OGZiYjU4MTE2M2JlOTUuanBn&s=NPHkx0-c648DTd5O1Lu04_iLsNI7Gcn6",
       "tag": "Anime baru"
-    },
-    {
-      "id": "74c46bb748",
-      "type": "drama",
-      "title": "Drama baru: Loveless Heroine Episode 10",
-      "body": "Loveless Heroine Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.loveless-heroine",
-      "ts": 1798796446690,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
