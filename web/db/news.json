@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "b7ae29f416",
+      "type": "anime",
+      "title": "Anime baru: Gebaude=Baude",
+      "body": "Gebaude=Baude sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gebaude-baude-sub-indo",
+      "ts": 1798850142040,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZWQzMTgzNTZiNGI4NmNiM2QyNzZiMjQud2VicA&s=0stpVbyJcgLgVnA0E4GiB-gO3AB-4HS1",
+      "tag": "Anime baru"
+    },
+    {
       "id": "22378f6620",
       "type": "anime",
       "title": "Anime baru: Geisters: Fractions of the Earth",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/servamp-movie-alice-in-the-garden-sub-indo",
       "ts": 1798785044364,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNWUxNjc1ZjI5ODEwNmFkZmFkMTRhMmQuanBn&s=Q03WhzyTPUZQd-Sme7xOUKbuKLOna77A",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7ab546d7c8",
-      "type": "anime",
-      "title": "Anime baru: Seiken no Blacksmith",
-      "body": "Seiken no Blacksmith sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/seiken-no-blacksmith-sub-indo",
-      "ts": 1798784741838,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8xNDA5Njg4MGJhNzBlOTI2MDUwMjlkZDQuanBn&s=xkpJaK_trS1U6Nn_FLeQGHWGUqBlL_uD",
       "tag": "Anime baru"
     }
   ],
