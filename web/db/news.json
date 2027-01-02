@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "36fe6571b9",
+      "type": "anime",
+      "title": "Anime baru: Zichuan: Yincang Hudong Ju",
+      "body": "Zichuan: Yincang Hudong Ju sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zichuan-yincang-hudong-ju-ona-sub-indo",
+      "ts": 1798888544273,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9lYzk5NjZmNjhhZTBlMDA1NzQyNGNhNTkud2VicA&s=WgOb3Dvx41oxJWmGkWWW-LTWoR4ZKRzT",
+      "tag": "Anime baru"
+    },
+    {
       "id": "52a70c0355",
       "type": "anime",
       "title": "Anime baru: Zoids Wild",
@@ -5040,17 +5050,6 @@
       "ts": 1798818939385,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81NWNjMTMyYzE4MzFlZDVlOTU5Zjg0OTIuanBn&s=kFUyN4J00bDh9fA9Ic87N54ox1xCYC9r",
       "tag": "Anime baru"
-    },
-    {
-      "id": "548cd311f5",
-      "type": "drama",
-      "title": "Drama baru: Pengemis itu adalah pewaris milyarder",
-      "body": "Pengemis itu adalah pewaris milyarder Episode 47 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/drama/detail/s4.7724140832114381842",
-      "ts": 1798818640394,
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/8077ec44e6054d9abeb4dc16ad1d2d90~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=fb18e73f&x-expires=1798902000&x-signature=OudFwfWcBJc46SnVtfDp%2FE3mNvs%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my2",
-      "tag": "Drama · Server 2",
-      "ep": "Episode 47"
     }
   ],
   "seen": {
