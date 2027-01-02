@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f39cbf1b5a",
+      "type": "anime",
+      "title": "Anime baru: Gokushufudou",
+      "body": "Gokushufudou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/gokushufudou-sub-indo",
+      "ts": 1798851338236,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83ZDI2ZTMwZWQxYTUyNDQxY2MwOWRlMjkuanBn&s=Jkk14MhtKDuvPG5SvvMIc_HGd9ElVAOC",
+      "tag": "Anime baru"
+    },
+    {
       "id": "14af8b9e14",
       "type": "anime",
       "title": "Anime baru: kiss×sis",
@@ -5052,16 +5062,6 @@
       "href": "/anime-indo/n/shingeki-no-kyojin-s2-sub-indo",
       "ts": 1798786242357,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8wZDhlMDBmYmQ0Mjk5ZGE5OWViZjE0MDcuanBn&s=bK5fEQinGhC6imF0_dDICo7ap4HJrPEC",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "99d4d5ffde",
-      "type": "anime",
-      "title": "Anime baru: Senran Kagura",
-      "body": "Senran Kagura sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/senran-kagura-sub-indo-2",
-      "ts": 1798785943615,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ODg2YjhmNGIxNDdlY2RmODczZTllOTAuanBn&s=Ak8YfeAstTK9Z-t0-3P7dtwaM30KZv_U",
       "tag": "Anime baru"
     }
   ],
