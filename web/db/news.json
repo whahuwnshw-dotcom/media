@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "3473eef73a",
+      "type": "anime",
+      "title": "Anime baru: Lance N' Masques",
+      "body": "Lance N' Masques sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/lance-n-masques-sub-indo",
+      "ts": 1798857046369,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82YzU0ZjdiNTZkZWE4MTY3NTQzNTQ3ODAuanBn&s=MoeKBttVHoocXfwtCSrvmF999xbMM9Xa",
+      "tag": "Anime baru"
+    },
+    {
       "id": "2aeae4966f",
       "type": "anime",
       "title": "Anime baru: Ling Yu",
@@ -5055,17 +5065,6 @@
       "thumb": "https://komikstation.org/wp-content/uploads/2026/08/Third-Rate-Martial-Family-Becomes-the-Best-Under-Heaven-210x300.jpg",
       "tag": "Komik · Server 2",
       "ep": "Chapter 41"
-    },
-    {
-      "id": "e2a5b60bff",
-      "type": "komik",
-      "title": "Komik baru: You Have Been Defended",
-      "body": "You Have Been Defended Chapter 6 sudah tersedia di Server 2, tonton sekarang!",
-      "href": "/komik/you-have-been-defended?src=komikstation",
-      "ts": 1798791935610,
-      "thumb": "https://komikstation.org/wp-content/uploads/2026/12/You-Have-Been-Defended-207x300.jpg",
-      "tag": "Komik · Server 2",
-      "ep": "Chapter 6"
     }
   ],
   "seen": {
