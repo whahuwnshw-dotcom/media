@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2029fead97",
+      "type": "anime",
+      "title": "Anime baru: Levius",
+      "body": "Levius sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/levius-ona-sub-indo",
+      "ts": 1798864539075,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80OWEwYmU2YzEzMTQ2NTY1OTc4NzE1OTAud2VicA&s=91U0ge5BDJA4Rtns_hxbh23ltJPS_3xU",
+      "tag": "Anime baru"
+    },
+    {
       "id": "6b70777cbf",
       "type": "anime",
       "title": "Anime baru: Li Linke De Xiao Guaner 2",
@@ -5055,16 +5065,6 @@
       "href": "/anime-indo/n/zuoshou-shanglan-ona-sub-indo",
       "ts": 1798801245122,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82NDY4NGY0ZWVlZTM0NDY0ZjgzNzFmZmQud2VicA&s=FrwHlhVkpKOApeqdXNbOJyRUlGZHcxlB",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "5fe20ba43b",
-      "type": "anime",
-      "title": "Anime baru: Chainsaw Man",
-      "body": "Chainsaw Man sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/chainsaw-man-sub-indo",
-      "ts": 1798800942287,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZmRjYjIwOGUzNThiZTEyNmI1ZWJmOTgucG5n&s=CxBzSnpvPWty_VaPOH5ASYtlAlAVi5YU",
       "tag": "Anime baru"
     }
   ],
