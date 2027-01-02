@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "a30f21d384",
+      "type": "anime",
+      "title": "Anime baru: Kaibutsu Oujo",
+      "body": "Kaibutsu Oujo sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kaibutsu-oujo-sub-indo",
+      "ts": 1798860042482,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mODRiZjRlYzZiNTZmMzNkNjFkZGQ2M2EuanBn&s=VWc64Xav69M_7n-JHYnORNWQl1Uvr4am",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91d60fc986",
       "type": "komik",
       "title": "Komik baru: World Extinction War",
@@ -5057,16 +5067,6 @@
       "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-fjfgkmyddx-sg/4fb71b5fdddf4c3b936164040958ae19~tplv-tiktokx-cropcenter:432:576.jpeg?dr=14579&refresh_token=09e8d5a6&x-expires=1798880400&x-signature=S3W0WjCqQpajDf%2BzfGzd1EG37Mk%3D&t=4d5b0474&ps=13740610&shp=823fac6e&shcp=9b759fb9&idc=my3",
       "tag": "Drama · Server 2",
       "ep": "Episode 60"
-    },
-    {
-      "id": "6f5df9878e",
-      "type": "anime",
-      "title": "Anime baru: Wu Dong Qian Kun 7th Season",
-      "body": "Wu Dong Qian Kun 7th Season sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
-      "ts": 1798794050017,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
