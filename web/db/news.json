@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "20cecec65a",
+      "type": "anime",
+      "title": "Anime baru: Laidbackers",
+      "body": "Laidbackers sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/laidbackers-sub-indo",
+      "ts": 1798854338034,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85ZGE5ZDlhM2M0OTlhZWFmNDI0Mzg4MDYuanBn&s=EyoKVjc4vB3d9tBD-PV3dgigelH1kG6w",
+      "tag": "Anime baru"
+    },
+    {
       "id": "9fa6cbf723",
       "type": "anime",
       "title": "Anime baru: Honto ni Atta! Reibai Sensei",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/xian-ni-ona-sub-indo",
       "ts": 1798789542348,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZTM3ZTQ3ZWMyOWYzMzIyYjA5YTIyYTMud2VicA&s=_c5pAEzuwxDlHdoxH2srtLVmmjJQS4b6",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "8630993a8b",
-      "type": "anime",
-      "title": "Anime baru: Yami Shibai 7",
-      "body": "Yami Shibai 7 sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/yami-shibai-7-sub-indo",
-      "ts": 1798789540333,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy82OWM0M2FlZjkwN2RkNDQ3YTY0NjU3ZjQuanBn&s=zaafniWTERg1-MW-hV3Xen-yXMrkNMem",
       "tag": "Anime baru"
     }
   ],
