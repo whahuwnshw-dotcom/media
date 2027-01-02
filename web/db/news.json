@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e44ad0d374",
+      "type": "anime",
+      "title": "Anime baru: Wizardry",
+      "body": "Wizardry sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/wizardry-ova-sub-indo",
+      "ts": 1798882838393,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83N2MwMzQ4NmU5YjFjYzhiMmRlZmQyMzgud2VicA&s=55289X9Ein0Z9Mdps2FgwhV0ksfmlgUV",
+      "tag": "Anime baru"
+    },
+    {
       "id": "737da5c94d",
       "type": "anime",
       "title": "Anime baru: Warau Salesman",
@@ -5044,17 +5054,6 @@
       "ts": 1798815939381,
       "thumb": "/api/img/e.IR-2e_klmyA_MaI-AAAAAGidMpt9DkeemKbfPYM28i_W3x7YPCvQmxOhkyto2V4MZMVIpYx2WNhpqW1hGd7nKROTfgtTUHmc1A",
       "tag": "Baru tayang"
-    },
-    {
-      "id": "86d4b0916c",
-      "type": "donghua",
-      "title": "Baru tayang: Da Zhuzai: Nian Fan 3",
-      "body": "Da Zhuzai: Nian Fan 3 Episode 2 sudah tersedia, tonton sekarang!",
-      "href": "/donghua/x/3752",
-      "ts": 1798815652666,
-      "thumb": "/api/img/e.8qAfBgwdcMfCXTLzAAAAANMHNy6ftKVgAQD_mzmWDHkK8RFrznhvI_JnQUxzi3Bp7p0bEXj50qxWNJB_jEUMx08gtH7k1Z0-IC4y_VKpE2AY6qhjdIQXZtgLgHph6YUMYsXhDDU6raQxYNVTF2PU63FKjV5_PUo",
-      "tag": "Baru tayang",
-      "ep": "Episode 2"
     }
   ],
   "seen": {
