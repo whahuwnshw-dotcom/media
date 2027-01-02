@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "108b2ee562",
+      "type": "anime",
+      "title": "Anime baru: Kidou Senshi Gundam 0083: Stardust Memory - Uchuu no Kagerou",
+      "body": "Kidou Senshi Gundam 0083: Stardust Memory - Uchuu no Kagerou sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/kidou-senshi-gundam-0083-stardust-memory-uchuu-no-kagerou-special-sub-indo",
+      "ts": 1798862143631,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81MjczMDlkNDljOGRkMGMyOGNmODU2MGEud2VicA&s=4Sd-C0FxPewDexz_OA6zqbb0Z65JOGPD",
+      "tag": "Anime baru"
+    },
+    {
       "id": "0330cbbc9f",
       "type": "anime",
       "title": "Anime baru: Kidou Senshi Gundam AGE",
@@ -5054,17 +5064,6 @@
       "ts": 1798797645319,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9hZDJiOGViNzIyNDM4ZTIxY2VjMDQ0NDEucG5n&s=ckQ0JX7SshSD-P5sCX8jhpDVl8Xx3DuW",
       "tag": "Anime baru"
-    },
-    {
-      "id": "cd0c885abd",
-      "type": "drama",
-      "title": "Drama baru: Loveless Heroine Episode 10",
-      "body": "Loveless Heroine Episode 10 Episode 10 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.loveless-heroine",
-      "ts": 1798797340564,
-      "thumb": "https://i3.wp.com/oppadrama.io/wp-content/uploads/2026/12/1796313368-3336-DyyXOn_4f.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 10"
     }
   ],
   "seen": {
