@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "e4fdb8c115",
+      "type": "anime",
+      "title": "Anime baru: éphémère",
+      "body": "éphémère sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ephemere-ona-sub-indo",
+      "ts": 1798848640371,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85Y2U5YzJiMzk1YWRjNWViNDA1Yzc1ODAud2VicA&s=Z8k41vJZ7VHP14DpQluUBNJ1_mvL034W",
+      "tag": "Anime baru"
+    },
+    {
       "id": "3c413365d0",
       "type": "anime",
       "title": "Anime baru: Hatsukoi Limited.",
@@ -5054,16 +5064,6 @@
       "href": "/anime-indo/n/wu-dong-qian-kun-season-7-sub-indo",
       "ts": 1798783251333,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy81ZGNmNzM1N2Y3YzZmYTE3N2M2Y2ExYjUud2VicA&s=DWzQuNbaneUYmoQrM3EO8cqJ4r2XW3CG",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "0c136b94d0",
-      "type": "anime",
-      "title": "Anime baru: Melty Lancer THE ANIMATION",
-      "body": "Melty Lancer THE ANIMATION sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/melty-lancer-the-animation-ova-sub-indo",
-      "ts": 1798782938095,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy83NTkzM2I3ZjgyZGY3NDAxNzk1Yjc4ZDkud2VicA&s=VnB6GUArQjjuFc5uWaqC9CiB6tOYxSs9",
       "tag": "Anime baru"
     }
   ],
