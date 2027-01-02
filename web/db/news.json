@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d911e9890f",
+      "type": "anime",
+      "title": "Anime baru: Zhan Shen: Fanchen Shenyu II",
+      "body": "Zhan Shen: Fanchen Shenyu II sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/zhan-shen-fanchen-shenyu-ii-ona-sub-indo",
+      "ts": 1798888241813,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy85MTZhMWI4MmM3NjBiZGQwNTExNTQ1ZTQud2VicA&s=-teQBXJiMlT6EPLt5uYgCRvKjMVdUD4R",
+      "tag": "Anime baru"
+    },
+    {
       "id": "91a5b14c98",
       "type": "anime",
       "title": "Anime baru: Zhanguo Qiannian",
@@ -5043,16 +5053,6 @@
       "thumb": "/api/img/e.aalG5WIWllyIHn8ZAAAAAOeqC2gpGKhTdFv5gIFImCUNNxWHO0v7PTXqnWySeOMLcll-2ld-Zf3SrfzSaxx48RGo2MHriNZHMgTYYJ0RUi8MxQpARysn3a10NUwJJ3GXVeb_Cq5WUPPB3MfpD0WpkXtFKxaj0Ic",
       "tag": "Tokusatsu baru",
       "ep": "Episode 31"
-    },
-    {
-      "id": "da3cf5f749",
-      "type": "anime",
-      "title": "Anime baru: BRIGHT: Samurai Soul",
-      "body": "BRIGHT: Samurai Soul sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/bright-samurai-soul-sub-indo",
-      "ts": 1798818343972,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jNjE5YWYwYWE1MTY0MmQ4NTQyMWYyODcuanBn&s=6dnG6AGv06LFhe-HzSiZxuxICVDy5ccM",
-      "tag": "Anime baru"
     }
   ],
   "seen": {
