@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "2cc824708a",
+      "type": "anime",
+      "title": "Anime baru: Hontoni Atta Gakkou Kaidan",
+      "body": "Hontoni Atta Gakkou Kaidan sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/hontoni-atta-gakkou-kaidan-ova-sub-indo",
+      "ts": 1798854040407,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9kMmM0MmMzZTg3NjYzNjcyNDgzYjE3YTUud2VicA&s=qi8TodRvDUqPDEoxTpk-FWthefLEfhKE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "24e7978254",
       "type": "anime",
       "title": "Anime baru: Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen OVA",
@@ -5053,16 +5063,6 @@
       "href": "/anime-indo/n/rougo-ni-sonaete-isekai-de-8-manmai-no-kinka-wo-tamemasu-sub-indo",
       "ts": 1798789537830,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zZWI2NTU0MGU3ZTJlODU2ZTQ2YmIzNDIuanBn&s=SLfTp26jNybbjz55p0mn1O5AKu8-_NHe",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "53bbd3234b",
-      "type": "anime",
-      "title": "Anime baru: Valkyrie Drive Mermaid Specials",
-      "body": "Valkyrie Drive Mermaid Specials sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/valkyrie-drive-mermaid-specials-sub-indo",
-      "ts": 1798789243552,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jMTVhZjBmNWI1NDc5MGI2M2I0YjBkYmYuanBn&s=UX2ypdxo5Z2Y42xKF2O7pxiMnMxWUZxj",
       "tag": "Anime baru"
     }
   ],
