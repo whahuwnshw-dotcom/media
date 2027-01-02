@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "9393eaf5de",
+      "type": "anime",
+      "title": "Anime baru: Ryuu no Haisha",
+      "body": "Ryuu no Haisha sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/ryuu-no-haisha-special-sub-indo",
+      "ts": 1798874142988,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy80N2IzNmRiMzBiNDIyNzc2NjQ1M2ViNzkuanBn&s=TdAUJDK-ztqnwpuJ-Lpb3eQ28lw7aPeE",
+      "tag": "Anime baru"
+    },
+    {
       "id": "d3690cee5b",
       "type": "anime",
       "title": "Anime baru: Ryuu Seiki",
@@ -5051,16 +5061,6 @@
       "href": "/anime-indo/n/full-metal-panic-fumoffu-sub-indo",
       "ts": 1798811443990,
       "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9jZjdhOWIxMzMwOTU4OTcyYWNkY2Y0YzIucG5n&s=5JVhAEOu2f1JmDwkaDiOVYn_nh9Pc5ov",
-      "tag": "Anime baru"
-    },
-    {
-      "id": "7e0f4a4a1a",
-      "type": "anime",
-      "title": "Anime baru: Fune wo Amu",
-      "body": "Fune wo Amu sudah tersedia, tonton sekarang!",
-      "href": "/anime-indo/n/fune-wo-amu-sub-indo",
-      "ts": 1798811442367,
-      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy9mMWZiYjNkNmZkOTIxMTdiYWJlZTAzNzcuanBn&s=yS0y_5mikZewVvyvOFI39X4mHaeMg5gI",
       "tag": "Anime baru"
     }
   ],
