@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "006b539667",
+      "type": "anime",
+      "title": "Anime baru: Tiger & Bunny",
+      "body": "Tiger & Bunny sudah tersedia, tonton sekarang!",
+      "href": "/anime-indo/n/tiger-bunny-sub-indo",
+      "ts": 1798880454445,
+      "thumb": "/api/animeindo2?op=img&u=aHR0cHM6Ly9uaW1lZ2FtaS5pZC9hc3NldHMvYW5pbWUtZGF0YS9pbWFnZXMvcG9zdGVycy8zMzk4YzM5NjhiNDAxOGUzZDZjMDU3MmMuanBn&s=cRY3MdgznEpTFhoP3z1wH-n8Qi1ABtk2",
+      "tag": "Anime baru"
+    },
+    {
       "id": "5c087f282e",
       "type": "anime",
       "title": "Anime baru: Time Bokan: Gyakushuu no San-Akunin",
@@ -5045,17 +5055,6 @@
       "ts": 1798814741728,
       "thumb": "/api/img/aHR0cHM6Ly9zNC5hbmlsaXN0LmNvL2ZpbGUvYW5pbGlzdGNkbi9tZWRpYS9hbmltZS9jb3Zlci9sYXJnZS9ieDIwNzc4Mi1qbXhyYlRGMXRMb2IuanBn",
       "tag": "Anime baru"
-    },
-    {
-      "id": "604393c7c2",
-      "type": "drama",
-      "title": "Drama baru: Mission: Mompossible Episode 62",
-      "body": "Mission: Mompossible Episode 62 Episode 62 sudah tersedia di Server 1, tonton sekarang!",
-      "href": "/drama/detail/s3.mission-mompossible",
-      "ts": 1798814453393,
-      "thumb": "https://i2.wp.com/oppadrama.io/wp-content/uploads/2026/10/1791392007-8584-MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR00380562_.jpg?resize=246,350",
-      "tag": "Drama · Server 1",
-      "ep": "Episode 62"
     }
   ],
   "seen": {
